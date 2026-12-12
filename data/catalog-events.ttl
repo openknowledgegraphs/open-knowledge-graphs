@@ -5244,6 +5244,16 @@ event:348df2451525066c0ea7585787507de35a762668a702b7283ff9e5a4705792a1 a okg:Cat
     okg:eventType "release" ;
     okg:releaseObservation <https://openknowledgegraphs.com/release-observations/a6541d7cf206a3260b8aa9e07aaef30e5d477fe91b777fe3f4cb996daec6e025> .
 
+event:34a30ffc8c0362e0fb8e5e89020225ca002f95ac70403f568c7c1699cc361362 a okg:CatalogEvent ;
+    okg:currentReleaseObservation <https://openknowledgegraphs.com/release-observations/2128a47588f53632b19a6271d6e9fbd8c14056f34abb02424b577d71cee9452e> ;
+    okg:discoveredAt "2026-12-12T22:33:20+00:00"^^xsd:dateTime ;
+    okg:eventDate "2026-12-06" ;
+    okg:eventDatePrecision "day" ;
+    okg:eventEligible true ;
+    okg:eventIdentity software:Q142536996 ;
+    okg:eventType "release" ;
+    okg:releaseObservation <https://openknowledgegraphs.com/release-observations/2128a47588f53632b19a6271d6e9fbd8c14056f34abb02424b577d71cee9452e> .
+
 event:34b1586a23d95a3970f7067fb842c254b952cfced33d9abed2c4c545e679a103 a okg:CatalogEvent ;
     okg:discoveredAt "2026-04-01T03:33:52+00:00"^^xsd:dateTime ;
     okg:eventDate "2026-04-01" ;
@@ -7965,6 +7975,14 @@ event:4fab03cf155253f44635fdaf253a4612df3db1073ff6b5bddee66bd69ecb8151 a okg:Cat
     okg:eventDatePrecision "day" ;
     okg:eventEligible true ;
     okg:eventIdentity resource:Q138494717 ;
+    okg:eventType "new-to-okg" .
+
+event:4fb8f3c4b3d272efd24567633d9674e868477ee80274532a5b459acffb6998ad a okg:CatalogEvent ;
+    okg:discoveredAt "2026-12-12T22:33:20+00:00"^^xsd:dateTime ;
+    okg:eventDate "2026-12-12" ;
+    okg:eventDatePrecision "day" ;
+    okg:eventEligible true ;
+    okg:eventIdentity software:Q142536996 ;
     okg:eventType "new-to-okg" .
 
 event:4fc4368d228efb25edfdd3642e0d51c7ba678b23a3fc1a7474fd359037651624 a okg:CatalogEvent ;
@@ -71189,6 +71207,16 @@ software:Q142368269 a okg:CatalogIdentity ;
     okg:sourceEntity wd:Q142368269 ;
     okg:title "DOSI" .
 
+software:Q142536996 a okg:CatalogIdentity ;
+    okg:catalogPresent true ;
+    okg:catalogUrl <https://openknowledgegraphs.com/software/la-gram/> ;
+    okg:eventKind "software" ;
+    okg:firstRecordedAt "2026-12-12T22:33:20+00:00"^^xsd:dateTime ;
+    okg:firstSeenAt "2026-12-12T22:33:20+00:00"^^xsd:dateTime ;
+    okg:firstSeenBasis "catalog-observation" ;
+    okg:sourceEntity wd:Q142536996 ;
+    okg:title "la-gram" .
+
 software:Q16928009 a okg:CatalogIdentity ;
     okg:catalogPresent true ;
     okg:catalogUrl <https://openknowledgegraphs.com/software/apache-marmotta/> ;
@@ -71770,6 +71798,9 @@ software:Q97348917 a okg:CatalogIdentity ;
 
 <https://openknowledgegraphs.com/release-observations/20f9e19c902b363c8418d30a777aa055be58570b2fd30c26114abf9634d64b61> a okg:ReleaseObservation ;
     okg:releaseMetadata "{\"date\": \"2026-09-30\", \"datePrecision\": \"day\", \"dates\": [{\"calendar\": \"http://www.wikidata.org/entity/Q1985727\", \"node\": \"http://www.wikidata.org/value/6313c60e52d36d1828823d2670046a86\", \"precision\": 11, \"value\": \"2026-09-30T00:00:00Z\"}], \"qualifiers\": {\"http://www.wikidata.org/prop/qualifier/P548\": [{\"type\": \"uri\", \"value\": \"http://www.wikidata.org/entity/Q2804309\"}], \"http://www.wikidata.org/prop/qualifier/P577\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-09-30T00:00:00Z\"}]}, \"rank\": \"http://wikiba.se/ontology#PreferredRank\", \"references\": {\"http://www.wikidata.org/reference/87d74c93ea2e19402c5de82f45996e65cf81414c\": {\"http://www.wikidata.org/prop/reference/P1476\": [{\"type\": \"literal\", \"value\": \"Release 5.5.1\", \"xml:lang\": \"en\"}], \"http://www.wikidata.org/prop/reference/P577\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-09-30T00:00:00Z\"}], \"http://www.wikidata.org/prop/reference/P813\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-10-01T00:00:00Z\"}], \"http://www.wikidata.org/prop/reference/P854\": [{\"type\": \"uri\", \"value\": \"https://github.com/RDARegistry/RDA-Vocabularies/releases/tag/v5.5.1\"}]}}, \"statement\": \"http://www.wikidata.org/entity/statement/Q104524125-B2E2114A-B2C0-4E7C-8BB7-08FB0EC3B34E\", \"version\": \"5.5.1\"}" .
+
+<https://openknowledgegraphs.com/release-observations/2128a47588f53632b19a6271d6e9fbd8c14056f34abb02424b577d71cee9452e> a okg:ReleaseObservation ;
+    okg:releaseMetadata "{\"date\": \"2026-12-06\", \"datePrecision\": \"day\", \"dates\": [{\"calendar\": \"http://www.wikidata.org/entity/Q1985727\", \"node\": \"http://www.wikidata.org/value/459321f2960a5fc496c40bcaf2b0e3f6\", \"precision\": 11, \"value\": \"2026-12-06T00:00:00Z\"}], \"qualifiers\": {\"http://www.wikidata.org/prop/qualifier/P577\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-12-06T00:00:00Z\"}]}, \"rank\": \"http://wikiba.se/ontology#NormalRank\", \"references\": {\"http://www.wikidata.org/reference/3f780055d6e5747bb2fb4d650f5170fe74c7517b\": {\"http://www.wikidata.org/prop/reference/P813\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-12-12T00:00:00Z\"}], \"http://www.wikidata.org/prop/reference/P854\": [{\"type\": \"uri\", \"value\": \"https://github.com/linked-archi/la-gram/releases/tag/la-gram-v0.6.0\"}]}}, \"statement\": \"http://www.wikidata.org/entity/statement/Q142536996-0923BB1B-DF40-407B-9FFF-F6F09BE1C264\", \"version\": \"0.6.0\"}" .
 
 <https://openknowledgegraphs.com/release-observations/2129b2af2ab0c6cb0d741e14530e607b3d0c22666436bee01df4400bfab15b10> a okg:ReleaseObservation ;
     okg:releaseMetadata "{\"date\": \"2026-09-25\", \"datePrecision\": \"day\", \"dates\": [{\"calendar\": \"http://www.wikidata.org/entity/Q1985727\", \"node\": \"http://www.wikidata.org/value/a28f832f51eaac47bea7801535e4f6d6\", \"precision\": 11, \"value\": \"2026-09-25T00:00:00Z\"}], \"qualifiers\": {\"http://www.wikidata.org/prop/qualifier/P577\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-09-25T00:00:00Z\"}]}, \"rank\": \"http://wikiba.se/ontology#PreferredRank\", \"references\": {\"http://www.wikidata.org/reference/00ace2f3055ff3ab85a05ada2f854791c21591c9\": {\"http://www.wikidata.org/prop/reference/P813\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-09-30T00:00:00Z\"}], \"http://www.wikidata.org/prop/reference/P854\": [{\"type\": \"uri\", \"value\": \"https://github.com/mem0ai/mem0/releases/tag/v2.2.1\"}]}, \"http://www.wikidata.org/reference/6b4683bafbf861c89ca1fb7850c87399d059eaf2\": {\"http://www.wikidata.org/prop/reference/P813\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-09-30T00:00:00Z\"}], \"http://www.wikidata.org/prop/reference/P854\": [{\"type\": \"uri\", \"value\": \"https://pypi.org/project/mem0ai/2.2.1/\"}]}}, \"statement\": \"http://www.wikidata.org/entity/statement/Q140639966-F93C4FE8-6047-41BB-86FE-A2814EB198D0\", \"version\": \"2.2.1\"}" .

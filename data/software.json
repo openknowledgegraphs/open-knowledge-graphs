@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:23:15Z",
+  "generatedAt": "2026-12-12T22:12:53Z",
   "items": [
     {
       "aliases": [],
@@ -43774,6 +43774,247 @@
         }
       ],
       "wikidataId": "https://www.wikidata.org/wiki/Q140900293"
+    },
+    {
+      "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/la-gram/",
+      "categories": [],
+      "description": "RDF-based modelling application for enterprise and IT architecture",
+      "detailStatements": [
+        {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142536996-00545637-EF50-4B3D-B955-5FF056641AAD",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
+        },
+        {
+          "label": "https://app.linked.archi/la-gram/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142536996-5CFC3F53-8072-4BB1-BB0B-BC0CF681ED82",
+          "value": {
+            "type": "uri",
+            "value": "https://app.linked.archi/la-gram/"
+          }
+        },
+        {
+          "label": "https://github.com/linked-archi/la-gram",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142536996-70E9BC40-A31A-4AAF-B491-D417F4481F87",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/linked-archi/la-gram"
+          }
+        }
+      ],
+      "documentation": [
+        "https://app.linked.archi/la-gram/docs/"
+      ],
+      "homepage": "https://app.linked.archi/la-gram/",
+      "latestRelease": {
+        "date": "2026-12-06",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/459321f2960a5fc496c40bcaf2b0e3f6",
+            "precision": 11,
+            "value": "2026-12-06T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-06T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/3f780055d6e5747bb2fb4d650f5170fe74c7517b": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-12T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/linked-archi/la-gram/releases/tag/la-gram-v0.6.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142536996-0923BB1B-DF40-407B-9FFF-F6F09BE1C264",
+        "version": "0.6.0"
+      },
+      "latestVersion": "0.6.0",
+      "licenses": [
+        "Apache License 2.0"
+      ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/resource-description-framework/",
+          "rank": 1,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q54872",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/la-gram/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q54872",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/resource-description-framework/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142536996",
+                "target": "http://www.wikidata.org/entity/Q54872"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/la-gram/#recommendation-4757497450f85f000221",
+          "title": "Resource Description Framework"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/shacl/",
+          "rank": 2,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q29377821",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/la-gram/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q29377821",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/shacl/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142536996",
+                "target": "http://www.wikidata.org/entity/Q29377821"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/la-gram/#recommendation-40d4aaff01f90f8ff136",
+          "title": "SHACL"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/sparql/",
+          "rank": 3,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q54871",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/la-gram/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q54871",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/sparql/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142536996",
+                "target": "http://www.wikidata.org/entity/Q54871"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/la-gram/#recommendation-ac24d1eff26c73778c63",
+          "title": "SPARQL"
+        }
+      ],
+      "releaseDate": "2026-12-06",
+      "releaseDatePrecision": "day",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "sourceRepo": "https://github.com/linked-archi/la-gram",
+      "title": "la-gram",
+      "types": [
+        "Software"
+      ],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q29377821",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142536996",
+              "target": "http://www.wikidata.org/entity/Q29377821"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q54871",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142536996",
+              "target": "http://www.wikidata.org/entity/Q54871"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q54872",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142536996",
+              "target": "http://www.wikidata.org/entity/Q54872"
+            }
+          ]
+        }
+      ],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142536996"
     },
     {
       "aliases": [],

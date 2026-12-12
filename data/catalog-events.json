@@ -143,6 +143,20 @@
       "dateBasis": "catalog-observation"
     },
     {
+      "id": "https://openknowledgegraphs.com/catalog-events/4fb8f3c4b3d272efd24567633d9674e868477ee80274532a5b459acffb6998ad",
+      "type": "new-to-okg",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q142536996",
+      "wikidataId": "http://www.wikidata.org/entity/Q142536996",
+      "title": "la-gram",
+      "url": "https://openknowledgegraphs.com/software/la-gram/",
+      "date": "2026-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-12T22:33:20Z",
+      "eligible": true,
+      "dateBasis": "catalog-observation"
+    },
+    {
       "id": "https://openknowledgegraphs.com/catalog-events/4f759ad6fafdd0bd71c5a5596862d4788c7961a745c156ae59d6116bd4e0df78",
       "type": "new-to-okg",
       "kind": "resource",
@@ -2750,6 +2764,64 @@
       },
       "history": [
         "https://openknowledgegraphs.com/release-observations/99add94631221fa7ed2c17d4cc1b29c0b5269873aebeb65316672d93a1be40de"
+      ]
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/34a30ffc8c0362e0fb8e5e89020225ca002f95ac70403f568c7c1699cc361362",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q142536996",
+      "wikidataId": "http://www.wikidata.org/entity/Q142536996",
+      "title": "la-gram",
+      "url": "https://openknowledgegraphs.com/software/la-gram/",
+      "date": "2026-12-06",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-12T22:33:20Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-06",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/459321f2960a5fc496c40bcaf2b0e3f6",
+            "precision": 11,
+            "value": "2026-12-06T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-06T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/3f780055d6e5747bb2fb4d650f5170fe74c7517b": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-12T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/linked-archi/la-gram/releases/tag/la-gram-v0.6.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142536996-0923BB1B-DF40-407B-9FFF-F6F09BE1C264",
+        "version": "0.6.0"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/2128a47588f53632b19a6271d6e9fbd8c14056f34abb02424b577d71cee9452e"
       ]
     },
     {
