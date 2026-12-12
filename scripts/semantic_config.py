@@ -184,6 +184,7 @@ class SourceClassMapping:
     required_source_property_id: str | None = None
     required_target_types: frozenset[URIRef] = frozenset()
     required_purpose_id: str | None = None
+    excluded_subclass_ids: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -388,6 +389,15 @@ def load_source_mappings(path: Path = SOURCES_PATH) -> SourceMappings:
         traversal = _optional_literal(graph, subject, OKG.includeSubclasses)
         if traversal not in (None, "true", "false", "1", "0"):
             raise SemanticConfigError(f"Invalid includeSubclasses for {source_class_id}: {traversal}")
+        excluded_subclasses = tuple(sorted(
+            str(value) for value in graph.objects(subject, OKG.excludedSubclassId)
+        ))
+        if excluded_subclasses and (
+            traversal in ("false", "0")
+            or source_class_id in excluded_subclasses
+            or not all(QID_RE.fullmatch(value) for value in excluded_subclasses)
+        ):
+            raise SemanticConfigError(f"Invalid excludedSubclassId for {source_class_id}: {excluded_subclasses}")
         purpose = _optional_literal(graph, subject, OKG.requiredPurposeId)
         if purpose is not None and (not re.fullmatch(r"Q[1-9][0-9]*", purpose)
                 or catalogs != frozenset({SOFTWARE_DATASET})):
@@ -416,6 +426,7 @@ def load_source_mappings(path: Path = SOURCES_PATH) -> SourceMappings:
                 required_source_property_id=relationship,
                 required_target_types=target_types,
                 required_purpose_id=purpose,
+                excluded_subclass_ids=excluded_subclasses,
             )
         )
 
