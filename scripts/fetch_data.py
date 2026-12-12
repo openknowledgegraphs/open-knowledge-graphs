@@ -100,6 +100,10 @@ REQUEST_TIMEOUT_SECONDS = int(os.getenv("WDQS_REQUEST_TIMEOUT_SECONDS", "180"))
 MAX_REQUEST_ATTEMPTS = 4
 BASE_BACKOFF_SECONDS = 5
 QUERY_PAUSE_SECONDS = float(os.getenv("WDQS_QUERY_PAUSE_SECONDS", "1.0"))
+# A refresh whose candidate cohort exceeds this multiple of the last validated
+# output stops before the per-record queries. Set 0 to disable for a reviewed,
+# intentional expansion.
+COHORT_GROWTH_LIMIT = float(os.getenv("OKG_COHORT_GROWTH_LIMIT", "2"))
 LABEL_QUERY_BATCH_SIZE = int(os.getenv("WDQS_LABEL_QUERY_BATCH_SIZE", "100"))
 SOFTWARE_QUERY_BATCH_SIZE = 100
 CATEGORY_CLASSIFICATION_BATCH_SIZE = int(
@@ -135,6 +139,54 @@ def wikidata_class_path(mappings: SourceMappings, catalog: URIRef, class_id: str
     return f"wdt:{instance_of}/wdt:{subclass_of}*"
 
 
+def baseline_item_count(path: Path) -> int | None:
+    """Item count of the last validated output, or None when there is none."""
+    try:
+        items = json.loads(path.read_text(encoding="utf-8"))["items"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    return len(items) if isinstance(items, list) else None
+
+
+def check_cohort_growth(label: str, count: int, baseline_path: Path, per_class: dict[str, int]) -> None:
+    """Fail fast when an upstream change multiplies the candidate cohort."""
+    baseline = baseline_item_count(baseline_path)
+    if not baseline or COHORT_GROWTH_LIMIT <= 0:
+        logging.info("%s cohort growth check skipped (baseline: %s)", label, baseline)
+        return
+    if count <= baseline * COHORT_GROWTH_LIMIT:
+        return
+    largest = ", ".join(
+        f"{qid}={n}" for qid, n in sorted(per_class.items(), key=lambda kv: -kv[1])[:3]
+    )
+    raise WDQSError(
+        f"{label} candidates grew from {baseline} to {count}, more than "
+        f"{COHORT_GROWTH_LIMIT:g}x the last validated output. Largest classes: "
+        f"{largest or 'n/a'}. Check Wikidata subclass changes before refreshing; "
+        "set OKG_COHORT_GROWTH_LIMIT=0 only for a reviewed expansion."
+    )
+
+
+def wikidata_class_membership(mappings: SourceMappings, catalog: URIRef, class_id: str) -> str:
+    """SPARQL pattern binding ?item to members of one mapped source class.
+
+    Excluded subclass branches are cut at the item's direct type, so an item
+    still matches through any other direct type under the mapped class.
+    """
+    mapping = next(m for m in mappings.class_mappings_for(catalog) if m.source_class_id == class_id)
+    if not mapping.excluded_subclass_ids:
+        return f"?item {wikidata_class_path(mappings, catalog, class_id)} wd:{class_id} ."
+    instance_of = wikidata_property(mappings, "instanceOf", catalog, "iri")
+    subclass_of = wikidata_property(mappings, "subclassOf", catalog, "iri")
+    excluded = " ".join(f"wd:{qid}" for qid in mapping.excluded_subclass_ids)
+    return (
+        f"?item wdt:{instance_of} ?sourceMemberType . "
+        f"?sourceMemberType wdt:{subclass_of}* wd:{class_id} . "
+        f"FILTER NOT EXISTS {{ VALUES ?excludedSourceClass {{ {excluded} }} "
+        f"?sourceMemberType wdt:{subclass_of}* ?excludedSourceClass . }}"
+    )
+
+
 def optional_direct_clause(
     mappings: SourceMappings,
     normalized_field: str,
@@ -161,7 +213,7 @@ def optional_union_clause(
 
 
 def build_type_base_query(type_qid: str, mappings: SourceMappings) -> str:
-    path = wikidata_class_path(mappings, ONTOLOGIES_DATASET, type_qid)
+    membership = wikidata_class_membership(mappings, ONTOLOGIES_DATASET, type_qid)
     direct_type_property = wikidata_property(mappings, "instanceOf", ONTOLOGIES_DATASET, "iri")
     clauses = [
         optional_direct_clause(mappings, "officialWebsite", "officialWebsite", ONTOLOGIES_DATASET, "iri"),
@@ -185,7 +237,7 @@ PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 
 SELECT DISTINCT ?item ?directType ?officialWebsite ?sourceCodeRepo ?documentation ?downloads ?namespaceURI ?license ?partOfEntity ?creator ?creditedCreator ?developer ?publisher ?maintainer ?standardsBody
 WHERE {{
-  ?item {path} wd:{type_qid} .
+  {membership}
   OPTIONAL {{ ?item wdt:{direct_type_property} ?directType . }}
 {chr(10).join(clauses)}
 }}
@@ -229,7 +281,7 @@ WHERE {{
 
 
 def build_software_class_query(type_qid: str, mappings: SourceMappings) -> str:
-    path = wikidata_class_path(mappings, SOFTWARE_DATASET, type_qid)
+    membership = wikidata_class_membership(mappings, SOFTWARE_DATASET, type_qid)
     mapping = next(m for m in mappings.class_mappings_for(SOFTWARE_DATASET)
                    if m.source_class_id == type_qid)
     purpose = (f"?item wdt:{mapping.required_source_property_id} wd:{mapping.required_purpose_id} ."
@@ -240,7 +292,7 @@ def build_software_class_query(type_qid: str, mappings: SourceMappings) -> str:
     return f"""
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
-SELECT DISTINCT ?item{target} WHERE {{ ?item {path} wd:{type_qid} . {relationship} {purpose} }}
+SELECT DISTINCT ?item{target} WHERE {{ {membership} {relationship} {purpose} }}
 """
 
 
@@ -1808,12 +1860,15 @@ def run(dataset="all") -> int:
 
     try:
         ontology_rows: list[dict] = []
+        class_counts: dict[str, int] = {}
         for type_qid in (source_mappings.class_ids_for(ONTOLOGIES_DATASET) if dataset != "software" else ()):
             logging.info("Querying Wikidata for class %s", type_qid)
             query = build_type_base_query(type_qid, source_mappings)
             typed_rows = run_wdqs_query(session, query, f"class {type_qid} query")
             for row in typed_rows:
                 row["matchedTypeQid"] = {"type": "literal", "value": type_qid}
+            class_counts[type_qid] = len({binding_value(row, "item") for row in typed_rows})
+            logging.info("Class %s returned %d items", type_qid, class_counts[type_qid])
             ontology_rows.extend(typed_rows)
             time.sleep(QUERY_PAUSE_SECONDS)
 
@@ -1849,6 +1904,8 @@ def run(dataset="all") -> int:
 
         raw_ontology_qids = set(ontology_candidate_facts(ontology_rows))
         raw_ontology_count = len(raw_ontology_qids)
+        if dataset != "software":
+            check_cohort_growth("Resource", raw_ontology_count, ONTOLOGIES_JSON_OUT, class_counts)
         ontology_rows, eligibility = filter_ontology_rows(
             ontology_rows,
             source_mappings.eligibility_policy_for(ONTOLOGIES_DATASET),
@@ -1862,6 +1919,8 @@ def run(dataset="all") -> int:
         )
 
         raw_software_qids = fetch_software_qids(session, source_mappings) if dataset != "resource" else set()
+        if dataset != "resource":
+            check_cohort_growth("Software", len(raw_software_qids), SOFTWARE_JSON_OUT, {})
         software_base_rows = fetch_software_batches(
             session, raw_software_qids, source_mappings,
             build_software_base_query, "software base query",

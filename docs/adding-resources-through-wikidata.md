@@ -142,6 +142,15 @@ three inclusion routes remain available when this class-based route does not app
 | Q7247749 | ControlledVocabulary (product classification) |
 | Q2976602 | Taxonomy (industry classification scheme) |
 
+Subclass traversal can be cut at a named branch with `okg:excludedSubclassId` on the
+class mapping. An item then matches only through a direct type outside that branch.
+`Q1469824` excludes `Q1128340` (subject heading). A subject heading is a term in a
+vocabulary, not a vocabulary. In Wikidata its branch holds MeSH headings, study types
+and about 392,000 clinical trials
+([#666](https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/666)).
+Use this for branches that are clearly not resources. Exclude a single item with a
+`SourceExclusion` instead.
+
 Data standards and schemas use **direct `P31` membership only**, with
 `okg:includeSubclasses false` in `sources.ttl`. Subclasses require separate review;
 this class expansion does not automatically admit other items. Separately reviewed

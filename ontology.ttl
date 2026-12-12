@@ -720,6 +720,12 @@ okg:includeSubclasses a rdf:Property ;
     rdfs:label "Include subclasses" ;
     rdfs:comment "Whether source matching traverses subclasses; defaults to true. False limits membership to direct instances of the mapped class." .
 
+okg:excludedSubclassId a rdf:Property ;
+    rdfs:domain okg:SourceClassMapping ;
+    rdfs:range xsd:string ;
+    rdfs:label "Excluded subclass identifier" ;
+    rdfs:comment "Wikidata QID of a subclass branch that subclass traversal must not enter. An item matches only through a direct type outside every excluded branch. Requires subclass traversal." .
+
 # Task 60: derived recommendation evidence, separate from source facts.
 okg:Recommendation a rdfs:Class ;
     rdfs:label "Recommendation" ;

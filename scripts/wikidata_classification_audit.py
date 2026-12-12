@@ -143,7 +143,7 @@ def sha256_file(path: Path) -> str:
 
 
 def build_audit_query(source_class_qid: str, mappings: SourceMappings) -> str:
-    path = fetch_data.wikidata_class_path(mappings, ONTOLOGIES_DATASET, source_class_qid)
+    membership = fetch_data.wikidata_class_membership(mappings, ONTOLOGIES_DATASET, source_class_qid)
     direct_type = fetch_data.wikidata_property(mappings, "instanceOf", ONTOLOGIES_DATASET, "iri")
     part_of = fetch_data.wikidata_property(mappings, "partOfEntity", ONTOLOGIES_DATASET, "iri")
     homepage = fetch_data.wikidata_property(mappings, "officialWebsite", ONTOLOGIES_DATASET, "iri")
@@ -153,7 +153,7 @@ PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 
 SELECT DISTINCT ?item ?directType ?partOfEntity ?officialWebsite
 WHERE {{
-  ?item {path} wd:{source_class_qid} .
+  {membership}
   OPTIONAL {{ ?item wdt:{direct_type} ?directType . }}
   OPTIONAL {{ ?item wdt:{part_of} ?partOfEntity . }}
   OPTIONAL {{ ?item wdt:{homepage} ?officialWebsite . }}

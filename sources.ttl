@@ -1156,8 +1156,14 @@ src:class-Q140639670 a okg:SourceClassMapping ;
     okg:sourceDataset src:WikidataDataset ;
     okg:targetTerm okg:Software .
 
+# QuickStatements batch #299992 (11-12 Dec 2026) made subject heading (Q1128340)
+# a subclass of controlled vocabulary and hung MeSH headings and study types
+# under it, bringing in ~392k clinical trials, cohort studies and individual
+# headings. A subject heading is a term in a vocabulary, not a vocabulary; no
+# catalog resource of 6 Dec 2026 is reached through it. See issue #666.
 src:class-Q1469824 a okg:SourceClassMapping ;
     okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:excludedSubclassId "Q1128340" ;
     okg:projectionValue "ControlledVocabulary" ;
     okg:sortOrder 2 ;
     okg:sourceClassId "Q1469824" ;
