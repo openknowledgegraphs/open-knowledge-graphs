@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:14:41Z",
+  "generatedAt": "2026-12-12T20:19:11Z",
   "items": [
     {
       "aliases": [
@@ -10635,18 +10635,6 @@
           "label": "https://github.com/EBISPOT/amphx_ontology",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q111144828-B052F4D5-63F0-45DD-BE8C-2D9736FDB7C1",
-          "value": {
-            "type": "uri",
-            "value": "https://github.com/EBISPOT/amphx_ontology"
-          }
-        },
-        {
-          "label": "https://github.com/EBISPOT/amphx_ontology",
-          "property": "http://www.wikidata.org/entity/P856",
-          "propertyLabel": "official website",
           "qualifiers": [
             {
               "label": "English",
@@ -15600,8 +15588,31 @@
           "title": "DOSI"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/",
           "rank": 3,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/apache-ossie/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/apache-ossie/#recommendation-c042c36454df2ae4f52e",
+          "title": "Craft Sharing Protocol"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "rank": 4,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -15624,7 +15635,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/n-quads/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -15644,29 +15655,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/apache-ossie/#recommendation-5d1c020afd3896586a31",
           "title": "N-Quads"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/n-triples/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/apache-ossie/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/n-triples/"
-              }
-            ],
-            "text": "Same domain: Technology & Web"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/apache-ossie/#recommendation-6c8af8b1ad0721a38647",
-          "title": "N-Triples"
         }
       ],
       "sharedTags": {
@@ -30875,39 +30863,8 @@
           "title": "Gene Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/",
-          "rank": 2,
-          "reason": {
-            "code": "uses",
-            "direction": "forward",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q7095051",
-                "predicate": "https://openknowledgegraphs.com/ontology#uses",
-                "subject": "https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/"
-              },
-              {
-                "object": "https://www.wikidata.org/wiki/Q7095051",
-                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
-                "subject": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"
-              }
-            ],
-            "sources": [
-              {
-                "kind": "wikidata",
-                "predicate": "http://www.wikidata.org/prop/direct/P2283",
-                "source": "https://www.wikidata.org/wiki/Q141432239",
-                "target": "http://www.wikidata.org/entity/Q7095051"
-              }
-            ],
-            "text": "Uses"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/#recommendation-57c5993d6a04c3fe27be",
-          "title": "Ontology for Biomedical Investigations"
-        },
-        {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/",
-          "rank": 3,
+          "rank": 2,
           "reason": {
             "code": "uses",
             "direction": "forward",
@@ -30938,7 +30895,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/emotion-ontology/",
-          "rank": 4,
+          "rank": 3,
           "reason": {
             "code": "uses",
             "direction": "forward",
@@ -30969,7 +30926,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/mental-functioning-ontology/",
-          "rank": 5,
+          "rank": 4,
           "reason": {
             "code": "uses",
             "direction": "forward",
@@ -30997,6 +30954,37 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/#recommendation-0e8497e5a69b6f5733d5",
           "title": "Mental Functioning Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/phenotype-and-trait-ontology/",
+          "rank": 5,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q81661522",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q81661522",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/phenotype-and-trait-ontology/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q141432239",
+                "target": "http://www.wikidata.org/entity/Q81661522"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/#recommendation-b7b7b724bd7230ebd9d5",
+          "title": "Phenotype And Trait Ontology"
         }
       ],
       "releaseDate": "2021-01-28",
@@ -43460,8 +43448,31 @@
           "title": "Ontology for Adverse Events"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/disease-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/",
           "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/biotop-a-biomedical-top-domain-ontology/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"
+              }
+            ],
+            "text": "Same domain: Life Sciences & Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/biotop-a-biomedical-top-domain-ontology/#recommendation-57c5993d6a04c3fe27be",
+          "title": "Ontology for Biomedical Investigations"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/disease-ontology/",
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -43481,29 +43492,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/biotop-a-biomedical-top-domain-ontology/#recommendation-3de8bbc5317b26f66037",
           "title": "Disease Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/biotop-a-biomedical-top-domain-ontology/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/"
-              }
-            ],
-            "text": "Same domain: Life Sciences & Healthcare"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/biotop-a-biomedical-top-domain-ontology/#recommendation-d75121366adbc77e9107",
-          "title": "Pathogen Transmission Ontology"
         }
       ],
       "sharedTags": {
@@ -56873,7 +56861,7 @@
           "title": "CTO: Core Ontology of Clinical Trials"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/epilepsy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495122/",
           "rank": 5,
           "reason": {
             "code": "shared_category",
@@ -56887,13 +56875,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#Healthcare",
                 "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/epilepsy-ontology/"
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
               }
             ],
             "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/cardiovascular-disease-ontology/#recommendation-e786ad9b3e3ccb4ae3f2",
-          "title": "Epilepsy Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/cardiovascular-disease-ontology/#recommendation-ad48bc89699674262112",
+          "title": "HPO - ORDO Ontological Module"
         }
       ],
       "sharedTags": {
@@ -69786,6 +69774,18 @@
           }
         },
         {
+          "label": "http://www.cidoc-crm.org/cidoc-crm/",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q624005-345E0432-725F-4D27-BD72-0F1FC71A10BC",
+          "value": {
+            "type": "uri",
+            "value": "http://www.cidoc-crm.org/cidoc-crm/"
+          }
+        },
+        {
           "label": "CIDOC-CRM",
           "property": "http://www.wikidata.org/entity/P13397",
           "propertyLabel": "GitLab.com topic ID",
@@ -69915,6 +69915,7 @@
         }
       ],
       "homepage": "http://www.cidoc-crm.org/",
+      "namespaceURI": "http://www.cidoc-crm.org/cidoc-crm/",
       "relatedTools": [
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/crminf/",
@@ -72138,8 +72139,31 @@
           "title": "CTO: Core Ontology of Clinical Trials"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/epilepsy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495122/",
           "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/clinical-laboratory-ontology/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/clinical-laboratory-ontology/#recommendation-ad48bc89699674262112",
+          "title": "HPO - ORDO Ontological Module"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/epilepsy-ontology/",
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -72159,29 +72183,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/clinical-laboratory-ontology/#recommendation-e786ad9b3e3ccb4ae3f2",
           "title": "Epilepsy Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hypertension-ontology/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/clinical-laboratory-ontology/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/hypertension-ontology/"
-              }
-            ],
-            "text": "Same domain: Healthcare"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/clinical-laboratory-ontology/#recommendation-50145e9b88b23dbe10d1",
-          "title": "Hypertension Ontology"
         }
       ],
       "sharedTags": {
@@ -84632,6 +84633,77 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q138494930"
     },
     {
+      "aliases": [
+        "COInd4"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/context-ontology-for-industry/",
+      "categories": [],
+      "description": "ontology developed as part of STEaMINg project",
+      "detailStatements": [
+        {
+          "label": "http://semanticweb.org/STEaMINg/ContextOntology-COInd4#",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142468840-c3a09e5d-4bf8-a372-006a-73a8f0607a31",
+          "value": {
+            "type": "uri",
+            "value": "http://semanticweb.org/STEaMINg/ContextOntology-COInd4#"
+          }
+        },
+        {
+          "label": "https://gitlab.insa-rouen.fr/fgiustozzi/STEaMINg-Ontology",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [
+            {
+              "label": "Git",
+              "property": "http://www.wikidata.org/entity/P8423",
+              "propertyLabel": "version control system",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q186055"
+              }
+            },
+            {
+              "label": "GitLab",
+              "property": "http://www.wikidata.org/entity/P10627",
+              "propertyLabel": "web interface software",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q16639197"
+              }
+            }
+          ],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142468840-df4f74d5-449c-5841-8f08-5ede42703e78",
+          "value": {
+            "type": "uri",
+            "value": "https://gitlab.insa-rouen.fr/fgiustozzi/STEaMINg-Ontology"
+          }
+        }
+      ],
+      "namespaceURI": "http://semanticweb.org/STEaMINg/ContextOntology-COInd4#",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "sourceRepo": "https://gitlab.insa-rouen.fr/fgiustozzi/STEaMINg-Ontology",
+      "title": "Context Ontology for Industry",
+      "types": [
+        "Ontology"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142468840"
+    },
+    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494548/",
       "categories": [
@@ -90680,7 +90752,10 @@
         "CSP"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "open data format and protocol for sharing reusable knowledge between AI agents and tools",
       "detailStatements": [
         {
@@ -90759,116 +90834,116 @@
           "canonicalUrl": "https://openknowledgegraphs.com/resource/apache-ossie/",
           "rank": 1,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#Standard",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#Standard",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/apache-ossie/"
               }
             ],
-            "text": "Same resource type: Standard"
+            "text": "Same domain: Technology & Web"
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/#recommendation-80349e65655096096ebc",
           "title": "Apache Ossie"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/beneficial-ownership-data-standard/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
           "rank": 2,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#Standard",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#Standard",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/beneficial-ownership-data-standard/"
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/hdt/"
               }
             ],
-            "text": "Same resource type: Standard"
+            "text": "Same domain: Technology & Web"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/#recommendation-9bd8938faac5cc90876d",
-          "title": "Beneficial Ownership Data Standard"
+          "recommendationId": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/#recommendation-292dc15e05d66d572cff",
+          "title": "HDT"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/akoma-ntoso-for-european-union/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/n-quads/",
           "rank": 3,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#Standard",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#Standard",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/akoma-ntoso-for-european-union/"
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/n-quads/"
               }
             ],
-            "text": "Same resource type: Standard"
+            "text": "Same domain: Technology & Web"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/#recommendation-2e3d2ee654b29b87df46",
-          "title": "Akoma Ntoso for European Union"
+          "recommendationId": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/#recommendation-5d1c020afd3896586a31",
+          "title": "N-Quads"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/allotrope-data-format/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/n-triples/",
           "rank": 4,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#Standard",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#Standard",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/allotrope-data-format/"
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/n-triples/"
               }
             ],
-            "text": "Same resource type: Standard"
+            "text": "Same domain: Technology & Web"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/#recommendation-c3e7733bc686772f953c",
-          "title": "Allotrope Data Format"
+          "recommendationId": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/#recommendation-6c8af8b1ad0721a38647",
+          "title": "N-Triples"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/ansi-x9-129-legal-orders-exchange/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/rdf-xml/",
           "rank": 5,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#Standard",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#Standard",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/ansi-x9-129-legal-orders-exchange/"
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/rdf-xml/"
               }
             ],
-            "text": "Same resource type: Standard"
+            "text": "Same domain: Technology & Web"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/#recommendation-985e5550449af69ffaa9",
-          "title": "ANSI X9.129 Legal Orders Exchange"
+          "recommendationId": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/#recommendation-1b91535f0d55daee37bb",
+          "title": "RDF/XML"
         }
       ],
       "sharedTags": {
@@ -90878,7 +90953,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "open data format and protocol for sharing reusable knowledge between AI agents and tools",
+              "reviewState": "reviewed",
+              "source": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "sourceRepo": "https://github.com/craftsharingprotocol/craftsharingprotocol",
@@ -93958,8 +94048,31 @@
           "title": "clinical LABoratory Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/epilepsy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495122/",
           "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/cto-core-ontology-of-clinical-trials/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/cto-core-ontology-of-clinical-trials/#recommendation-ad48bc89699674262112",
+          "title": "HPO - ORDO Ontological Module"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/epilepsy-ontology/",
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -93979,29 +94092,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/cto-core-ontology-of-clinical-trials/#recommendation-e786ad9b3e3ccb4ae3f2",
           "title": "Epilepsy Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hypertension-ontology/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/cto-core-ontology-of-clinical-trials/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/hypertension-ontology/"
-              }
-            ],
-            "text": "Same domain: Healthcare"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/cto-core-ontology-of-clinical-trials/#recommendation-50145e9b88b23dbe10d1",
-          "title": "Hypertension Ontology"
         }
       ],
       "sharedTags": {
@@ -103391,6 +103481,18 @@
           }
         },
         {
+          "label": "http://dbpedia.org/ontology/",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q138362428-E6D87C05-3B6E-4E03-AB10-5B7090265BBF",
+          "value": {
+            "type": "uri",
+            "value": "http://dbpedia.org/ontology/"
+          }
+        },
+        {
           "label": "17903",
           "property": "http://www.wikidata.org/entity/P2689",
           "propertyLabel": "BARTOC ID",
@@ -103404,6 +103506,7 @@
         }
       ],
       "homepage": "https://lov.linkeddata.es/dataset/lov/vocabs/dbpedia-owl",
+      "namespaceURI": "http://dbpedia.org/ontology/",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "relatedTools": [
         {
@@ -121450,7 +121553,8 @@
     },
     {
       "aliases": [
-        "NTA"
+        "NTA",
+        "Nationale Thesaurus voor Auteursnamen"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/dutch-national-thesaurus-for-author-names/",
       "categories": [
@@ -132986,7 +133090,7 @@
           "title": "CTO: Core Ontology of Clinical Trials"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hypertension-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495122/",
           "rank": 5,
           "reason": {
             "code": "shared_category",
@@ -133000,13 +133104,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#Healthcare",
                 "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/hypertension-ontology/"
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
               }
             ],
             "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/epilepsy-ontology/#recommendation-50145e9b88b23dbe10d1",
-          "title": "Hypertension Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/epilepsy-ontology/#recommendation-ad48bc89699674262112",
+          "title": "HPO - ORDO Ontological Module"
         }
       ],
       "releaseDate": "2021-05-19",
@@ -135911,6 +136015,202 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q138494753"
+    },
+    {
+      "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/etim/",
+      "categories": [],
+      "description": "classification system for technical products",
+      "detailStatements": [
+        {
+          "label": "/m/0fp_6bw",
+          "property": "http://www.wikidata.org/entity/P646",
+          "propertyLabel": "Freebase ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q1276102-201E6D91-0651-4F7E-A52D-AC350642E36A",
+          "value": {
+            "type": "literal",
+            "value": "/m/0fp_6bw"
+          }
+        },
+        {
+          "label": "1680",
+          "property": "http://www.wikidata.org/entity/P2689",
+          "propertyLabel": "BARTOC ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q1276102-57FA3ED5-54C7-4559-9ABA-6A269EDB608B",
+          "value": {
+            "type": "literal",
+            "value": "1680"
+          }
+        },
+        {
+          "label": "Open Data Commons Attribution License",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q1276102-A6C13B49-EC44-4972-9D6F-73256D11E879",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q30940585"
+          }
+        },
+        {
+          "label": "https://www.etim-international.com/classification/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q1276102-E5B2521D-DC58-463F-AAE8-AFBE1BD5969B",
+          "value": {
+            "type": "uri",
+            "value": "https://www.etim-international.com/classification/"
+          }
+        }
+      ],
+      "documentation": [
+        "https://www.etim-international.com/classification/release-policy/"
+      ],
+      "homepage": "https://www.etim-international.com/classification/",
+      "licenses": [
+        "Open Data Commons Attribution License"
+      ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/central-product-classification/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/etim/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/central-product-classification/"
+              }
+            ],
+            "text": "Same resource type: Controlled Vocabulary"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/etim/#recommendation-948efc08cf82625a2f7f",
+          "title": "Central Product Classification"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/common-procurement-vocabulary/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/etim/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/common-procurement-vocabulary/"
+              }
+            ],
+            "text": "Same resource type: Controlled Vocabulary"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/etim/#recommendation-e829caeed93906b9a005",
+          "title": "Common Procurement Vocabulary"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/eclass/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/etim/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/eclass/"
+              }
+            ],
+            "text": "Same resource type: Controlled Vocabulary"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/etim/#recommendation-3ffa95b82b5921c0a743",
+          "title": "ECLASS"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/harmonized-system/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/etim/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/harmonized-system/"
+              }
+            ],
+            "text": "Same resource type: Controlled Vocabulary"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/etim/#recommendation-24fe7553a7d7270a23eb",
+          "title": "Harmonized System"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/product-and-service-code/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/etim/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/product-and-service-code/"
+              }
+            ],
+            "text": "Same resource type: Controlled Vocabulary"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/etim/#recommendation-5b3d90d7adcffcbd3d80",
+          "title": "Product and Service Code"
+        }
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "ETIM",
+      "types": [
+        "ControlledVocabulary"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q1276102"
     },
     {
       "aliases": [],
@@ -163553,8 +163853,31 @@
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/bioportal-fbdv/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138524199/",
           "rank": 1,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138455817/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138524199/"
+              }
+            ],
+            "text": "Same domain: Life sciences"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138455817/#recommendation-3c4342c9927ca44282b7",
+          "title": "Human Reference Atlas"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bioportal-fbdv/",
+          "rank": 2,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -163577,7 +163900,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/causaly-bio-graph/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -163600,7 +163923,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/causaly-pipeline-graph/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -163623,7 +163946,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/cell-line-ontology-hpscreg/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -163643,29 +163966,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/en-q138455817/#recommendation-2ce3df10a5dd468a1226",
           "title": "Cell Line Ontology - hPSCreg"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/dbsnp/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138455817/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/dbsnp/"
-              }
-            ],
-            "text": "Same domain: Life sciences"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138455817/#recommendation-91ebcae4448220d06c9d",
-          "title": "dbSNP"
         }
       ],
       "sharedTags": {
@@ -170638,6 +170938,18 @@
           }
         },
         {
+          "label": "http://www.opengis.net/ont/geosparql#",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q5533918-75FFB478-19A5-47BA-8898-21AC4BD4E01B",
+          "value": {
+            "type": "uri",
+            "value": "http://www.opengis.net/ont/geosparql#"
+          }
+        },
+        {
           "label": "/m/0n_8chs",
           "property": "http://www.wikidata.org/entity/P646",
           "propertyLabel": "Freebase ID",
@@ -170706,6 +171018,7 @@
         }
       ],
       "homepage": "http://www.opengeospatial.org/standards/geosparql",
+      "namespaceURI": "http://www.opengis.net/ont/geosparql#",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "relatedTools": [
         {
@@ -198224,7 +198537,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -198247,7 +198560,7 @@
         ],
         "tools": []
       },
-      "title": "Google Product Taxonomy",
+      "title": "Google.oi",
       "types": [
         "ControlledVocabulary",
         "Taxonomy"
@@ -202263,8 +202576,31 @@
           "title": "Apache Ossie"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/json-ld/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/",
           "rank": 2,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/hdt/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/hdt/#recommendation-c042c36454df2ae4f52e",
+          "title": "Craft Sharing Protocol"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/json-ld/",
+          "rank": 3,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -202287,7 +202623,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/n-quads/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -202310,7 +202646,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/n-triples/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -202330,29 +202666,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/hdt/#recommendation-6c8af8b1ad0721a38647",
           "title": "N-Triples"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/rdf-xml/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/hdt/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/rdf-xml/"
-              }
-            ],
-            "text": "Same domain: Technology & Web"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/hdt/#recommendation-1b91535f0d55daee37bb",
-          "title": "RDF/XML"
         }
       ],
       "sharedTags": {
@@ -202743,7 +203056,10 @@
         "HSPO"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138493739/",
-      "categories": [],
+      "categories": [
+        "Healthcare"
+      ],
+      "category": "Healthcare",
       "description": "ontology for person-centric health and social information",
       "detailStatements": [
         {
@@ -202800,119 +203116,119 @@
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/",
           "rank": 1,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138493739/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/"
-              }
-            ],
-            "text": "Same resource type: Knowledge Graph"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493739/#recommendation-cdc082cc45007a3c5bc4",
-          "title": "Addiction Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/",
-          "rank": 2,
-          "reason": {
-            "code": "shared_resource_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138493739/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Healthcare"
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493739/#recommendation-cd08009a46136e286d0f",
           "title": "Adverse Event Reporting Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/agronomy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138493739/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493739/#recommendation-9c5778529dccdfd63102",
+          "title": "Apollo Structured Vocabulary"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/autism-dsm-adi-r-ontology/",
           "rank": 3,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138493739/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/agronomy-ontology/"
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/autism-dsm-adi-r-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493739/#recommendation-5c832b62122341339b34",
-          "title": "Agronomy Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493739/#recommendation-1e33630d2e0213469271",
+          "title": "Autism-DSM-ADI-R Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/cardiovascular-disease-ontology/",
           "rank": 4,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138493739/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/"
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/cardiovascular-disease-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493739/#recommendation-47dff7808d68e1e6bf1f",
-          "title": "Allotrope Merged Ontology Suite"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493739/#recommendation-9198df6af6c2fb4d31a4",
+          "title": "Cardiovascular Disease Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/clinical-laboratory-ontology/",
           "rank": 5,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138493739/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/"
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/clinical-laboratory-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493739/#recommendation-d1fb69a63b7a2775df8a",
-          "title": "Alzheimer's Disease Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493739/#recommendation-03a6c0b48e860906bf1d",
+          "title": "clinical LABoratory Ontology"
         }
       ],
       "sharedTags": {
@@ -202922,7 +203238,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "health and social information",
+              "reviewState": "reviewed",
+              "source": "https://github.com/SteveHedden/open-knowledge-graphs/issues/555",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#Healthcare",
+            "label": "Healthcare"
+          }
+        ],
         "tools": []
       },
       "sourceRepo": "https://github.com/IBM/hspo-ontology",
@@ -205859,7 +206192,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138493768/",
-      "categories": [],
+      "categories": [
+        "Healthcare"
+      ],
+      "category": "Healthcare",
       "description": "upper ontology for communication, collaboration and safety in healthcare robotics",
       "detailStatements": [
         {
@@ -205968,119 +206304,119 @@
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/",
           "rank": 1,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138493768/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/"
-              }
-            ],
-            "text": "Same resource type: Knowledge Graph"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493768/#recommendation-cdc082cc45007a3c5bc4",
-          "title": "Addiction Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/",
-          "rank": 2,
-          "reason": {
-            "code": "shared_resource_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138493768/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Healthcare"
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493768/#recommendation-cd08009a46136e286d0f",
           "title": "Adverse Event Reporting Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/agronomy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138493768/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493768/#recommendation-9c5778529dccdfd63102",
+          "title": "Apollo Structured Vocabulary"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/autism-dsm-adi-r-ontology/",
           "rank": 3,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138493768/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/agronomy-ontology/"
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/autism-dsm-adi-r-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493768/#recommendation-5c832b62122341339b34",
-          "title": "Agronomy Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493768/#recommendation-1e33630d2e0213469271",
+          "title": "Autism-DSM-ADI-R Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/cardiovascular-disease-ontology/",
           "rank": 4,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138493768/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/"
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/cardiovascular-disease-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493768/#recommendation-47dff7808d68e1e6bf1f",
-          "title": "Allotrope Merged Ontology Suite"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493768/#recommendation-9198df6af6c2fb4d31a4",
+          "title": "Cardiovascular Disease Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/clinical-laboratory-ontology/",
           "rank": 5,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138493768/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/"
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/clinical-laboratory-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493768/#recommendation-d1fb69a63b7a2775df8a",
-          "title": "Alzheimer's Disease Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138493768/#recommendation-03a6c0b48e860906bf1d",
+          "title": "clinical LABoratory Ontology"
         }
       ],
       "releaseDate": "2025-01-16",
@@ -206092,7 +206428,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "healthcare robotics",
+              "reviewState": "reviewed",
+              "source": "https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/555",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#Healthcare",
+            "label": "Healthcare"
+          }
+        ],
         "tools": []
       },
       "sourceRepo": "https://github.com/ioannidou135/HERON-Ontology",
@@ -206476,7 +206829,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495050/",
-      "categories": [],
+      "categories": [
+        "Life sciences"
+      ],
+      "category": "Life sciences",
       "description": "OWL representation of HGNC gene nomenclature with recurring releases",
       "detailStatements": [
         {
@@ -206496,119 +206852,119 @@
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/amphioxus-development-and-anatomy-ontology/",
           "rank": 1,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138495050/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/amphioxus-development-and-anatomy-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495050/#recommendation-cdc082cc45007a3c5bc4",
-          "title": "Addiction Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495050/#recommendation-c35da11a7b1381ee4267",
+          "title": "Amphioxus Development and Anatomy Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/",
           "rank": 2,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138495050/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495050/#recommendation-cd08009a46136e286d0f",
-          "title": "Adverse Event Reporting Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495050/#recommendation-a68fc8aa9142967148db",
+          "title": "Antibiotic Resistance Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/agronomy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/",
           "rank": 3,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138495050/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/agronomy-ontology/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495050/#recommendation-5c832b62122341339b34",
-          "title": "Agronomy Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495050/#recommendation-4b025f46985e0035136e",
+          "title": "Ascomycete phenotype ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/beta-cell-genomics-application-ontology/",
           "rank": 4,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138495050/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/beta-cell-genomics-application-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495050/#recommendation-47dff7808d68e1e6bf1f",
-          "title": "Allotrope Merged Ontology Suite"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495050/#recommendation-535fd0a070a08f6cec4a",
+          "title": "Beta Cell Genomics Application Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bioinformatics-web-service-ontology/",
           "rank": 5,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138495050/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/bioinformatics-web-service-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495050/#recommendation-d1fb69a63b7a2775df8a",
-          "title": "Alzheimer's Disease Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495050/#recommendation-1237de945ca69eb6c5b2",
+          "title": "Bioinformatics Web Service Ontology"
         }
       ],
       "sharedTags": {
@@ -206618,7 +206974,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "HGNC gene nomenclature",
+              "reviewState": "reviewed",
+              "source": "https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/555",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
+            "label": "Life sciences"
+          }
+        ],
         "tools": []
       },
       "title": "HGNC New Releases Ontology",
@@ -206632,7 +207005,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494526/",
-      "categories": [],
+      "categories": [
+        "Life sciences"
+      ],
+      "category": "Life sciences",
       "description": "ontology of study metadata properties for human health exposure research",
       "detailStatements": [
         {
@@ -206652,119 +207028,119 @@
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494524/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/amphioxus-development-and-anatomy-ontology/",
           "rank": 1,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138494526/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138494524/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/amphioxus-development-and-anatomy-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494526/#recommendation-39b2ef597a03341e92c0",
-          "title": "Human Health Exposure Analysis Resource"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494526/#recommendation-c35da11a7b1381ee4267",
+          "title": "Amphioxus Development and Anatomy Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/",
           "rank": 2,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138494526/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494526/#recommendation-cdc082cc45007a3c5bc4",
-          "title": "Addiction Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494526/#recommendation-a68fc8aa9142967148db",
+          "title": "Antibiotic Resistance Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/",
           "rank": 3,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138494526/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494526/#recommendation-cd08009a46136e286d0f",
-          "title": "Adverse Event Reporting Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494526/#recommendation-4b025f46985e0035136e",
+          "title": "Ascomycete phenotype ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/agronomy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/beta-cell-genomics-application-ontology/",
           "rank": 4,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138494526/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/agronomy-ontology/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/beta-cell-genomics-application-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494526/#recommendation-5c832b62122341339b34",
-          "title": "Agronomy Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494526/#recommendation-535fd0a070a08f6cec4a",
+          "title": "Beta Cell Genomics Application Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bioinformatics-web-service-ontology/",
           "rank": 5,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138494526/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/bioinformatics-web-service-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494526/#recommendation-47dff7808d68e1e6bf1f",
-          "title": "Allotrope Merged Ontology Suite"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494526/#recommendation-1237de945ca69eb6c5b2",
+          "title": "Bioinformatics Web Service Ontology"
         }
       ],
       "sharedTags": {
@@ -206774,7 +207150,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "human health exposure research",
+              "reviewState": "reviewed",
+              "source": "https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/555",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
+            "label": "Life sciences"
+          }
+        ],
         "tools": []
       },
       "title": "HHEAR Properties",
@@ -210596,7 +210989,11 @@
         "HOOM"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495122/",
-      "categories": [],
+      "categories": [
+        "Healthcare",
+        "Life sciences"
+      ],
+      "category": "Healthcare",
       "description": "ontology linking rare diseases to phenotypes, frequencies and diagnostic annotations",
       "detailStatements": [
         {
@@ -210634,119 +211031,119 @@
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/agronomy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/",
           "rank": 1,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/agronomy-ontology/"
-              }
-            ],
-            "text": "Same resource type: Knowledge Graph"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495122/#recommendation-5c832b62122341339b34",
-          "title": "Agronomy Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/",
-          "rank": 2,
-          "reason": {
-            "code": "shared_resource_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/"
-              }
-            ],
-            "text": "Same resource type: Knowledge Graph"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495122/#recommendation-d1fb69a63b7a2775df8a",
-          "title": "Alzheimer's Disease Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/",
-          "rank": 3,
-          "reason": {
-            "code": "shared_resource_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495122/#recommendation-a68fc8aa9142967148db",
           "title": "Antibiotic Resistance Ontology"
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/",
-          "rank": 4,
+          "rank": 2,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Healthcare"
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495122/#recommendation-9c5778529dccdfd63102",
           "title": "Apollo Structured Vocabulary"
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/",
-          "rank": 5,
+          "rank": 3,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495122/#recommendation-4b025f46985e0035136e",
           "title": "Ascomycete phenotype ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/brenda-tissue-ontology/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/brenda-tissue-ontology/"
+              }
+            ],
+            "text": "Same domain: Life sciences"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495122/#recommendation-33f3ff3d22342152299d",
+          "title": "BRENDA Tissue Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/c-elegans-phenotype/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/c-elegans-phenotype/"
+              }
+            ],
+            "text": "Same domain: Life sciences"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495122/#recommendation-757b4c40449a76bc6483",
+          "title": "C. elegans phenotype"
         }
       ],
       "sharedTags": {
@@ -210756,7 +211153,40 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "rare diseases",
+              "reviewState": "reviewed",
+              "source": "https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/555",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#Healthcare",
+            "label": "Healthcare"
+          },
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "phenotypes",
+              "reviewState": "reviewed",
+              "source": "https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/555",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
+            "label": "Life sciences"
+          }
+        ],
         "tools": []
       },
       "title": "HPO - ORDO Ontological Module",
@@ -210770,7 +211200,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494917/",
-      "categories": [],
+      "categories": [
+        "Life sciences"
+      ],
+      "category": "Life sciences",
       "description": "controlled vocabulary for HuBMAP and SenNet sample and single-cell research metadata",
       "detailStatements": [
         {
@@ -210790,119 +211223,119 @@
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/fish-archaeological-sciences-thesaurus/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/anatomical-entity-ontology/",
           "rank": 1,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138494917/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/fish-archaeological-sciences-thesaurus/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/anatomical-entity-ontology/"
               }
             ],
-            "text": "Same resource type: Controlled Vocabulary"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-f2ba2f268c6ce9e867c5",
-          "title": "FISH Archaeological Sciences Thesaurus"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-4a642c346d50664b886a",
+          "title": "Anatomical Entity Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/fish-evidence-thesaurus/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/cell-line-ontology/",
           "rank": 2,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138494917/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/fish-evidence-thesaurus/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/cell-line-ontology/"
               }
             ],
-            "text": "Same resource type: Controlled Vocabulary"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-b6afad53d6d8a691fa47",
-          "title": "FISH Evidence Thesaurus"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-a7875de04ad1a6c3f3b0",
+          "title": "Cell line Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/fish-thesaurus-of-monument-types/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/cell-ontology/",
           "rank": 3,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138494917/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/fish-thesaurus-of-monument-types/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/cell-ontology/"
               }
             ],
-            "text": "Same resource type: Controlled Vocabulary"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-1678fc9e67dd64607fd5",
-          "title": "FISH Thesaurus of Monument Types"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-2636c4be987c7657a381",
+          "title": "Cell Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/library-of-congress-demographic-group-terms/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/cephalopod-ontology/",
           "rank": 4,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138494917/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/library-of-congress-demographic-group-terms/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/cephalopod-ontology/"
               }
             ],
-            "text": "Same resource type: Controlled Vocabulary"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-b0d5700295fece5c81bb",
-          "title": "Library of Congress Demographic Group Terms"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-da19d35fc708b907a2bf",
+          "title": "Cephalopod Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/library-of-congress-genre-form-terms/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/",
           "rank": 5,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138494917/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/library-of-congress-genre-form-terms/"
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/"
               }
             ],
-            "text": "Same resource type: Controlled Vocabulary"
+            "text": "Same domain: Life sciences"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-a7d8b12afccd569d5cef",
-          "title": "Library of Congress Genre/Form Terms"
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-7c8fd7298be4b0afce49",
+          "title": "Chemical Entities of Biological Interest"
         }
       ],
       "sharedTags": {
@@ -210912,7 +211345,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "sample and single-cell research metadata",
+              "reviewState": "reviewed",
+              "source": "https://bioportal.bioontology.org/ontologies/HRAVS",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
+            "label": "Life sciences"
+          }
+        ],
         "tools": []
       },
       "title": "HuBMAP Research Attributes Value Set",
@@ -211361,9 +211811,11 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494491/",
       "categories": [
+        "Healthcare",
+        "Life sciences",
         "Life Sciences & Healthcare"
       ],
-      "category": "Life Sciences & Healthcare",
+      "category": "Healthcare",
       "description": "ontology of human dermatological diseases",
       "detailStatements": [
         {
@@ -211452,8 +211904,31 @@
           "title": "Addiction Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/",
           "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494491/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494491/#recommendation-cd08009a46136e286d0f",
+          "title": "Adverse Event Reporting Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/",
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -211473,29 +211948,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494491/#recommendation-d1fb69a63b7a2775df8a",
           "title": "Alzheimer's Disease Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/biological-imaging-methods-ontology/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138494491/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/biological-imaging-methods-ontology/"
-              }
-            ],
-            "text": "Same domain: Life Sciences & Healthcare"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494491/#recommendation-16f375a335249dbbc127",
-          "title": "Biological Imaging Methods Ontology"
         }
       ],
       "sharedTags": {
@@ -211506,6 +211958,38 @@
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "human dermatological diseases",
+              "reviewState": "reviewed",
+              "source": "https://bioportal.bioontology.org/ontologies/DERMO",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#Healthcare",
+            "label": "Healthcare"
+          },
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "human dermatological diseases",
+              "reviewState": "reviewed",
+              "source": "https://bioportal.bioontology.org/ontologies/DERMO",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
+            "label": "Life sciences"
+          },
           {
             "broader": [],
             "catalogPages": [],
@@ -213599,7 +214083,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138524199/",
-      "categories": [],
+      "categories": [
+        "Life sciences"
+      ],
+      "category": "Life sciences",
       "description": "knowledge graph representation of the Human Reference Atlas dataset",
       "detailStatements": [
         {
@@ -213622,116 +214109,116 @@
           "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138455817/",
           "rank": 1,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138524199/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138455817/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/en-q138524199/#recommendation-dc9095e19b0e413eb456",
           "title": "Gene Expression Atlas RDF"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bioportal-fbdv/",
           "rank": 2,
           "reason": {
-            "code": "shared_resource_type",
+            "code": "shared_category",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/en-q138524199/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
-              }
-            ],
-            "text": "Same resource type: Knowledge Graph"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138524199/#recommendation-6a899e91f4f1e0c31fd4",
-          "title": "Artificial Intelligence Knowledge Graph"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/babelnet/",
-          "rank": 3,
-          "reason": {
-            "code": "shared_resource_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138524199/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/babelnet/"
-              }
-            ],
-            "text": "Same resource type: Knowledge Graph"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138524199/#recommendation-f1c42bfa80da6b41405e",
-          "title": "BabelNet"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/bioportal-exo/",
-          "rank": 4,
-          "reason": {
-            "code": "shared_resource_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138524199/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/bioportal-exo/"
-              }
-            ],
-            "text": "Same resource type: Knowledge Graph"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138524199/#recommendation-fd5b26e6a09702e14869",
-          "title": "ExO"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/bioportal-fbdv/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_resource_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138524199/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
                 "subject": "https://openknowledgegraphs.com/resource/bioportal-fbdv/"
               }
             ],
-            "text": "Same resource type: Knowledge Graph"
+            "text": "Same domain: Life sciences"
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/en-q138524199/#recommendation-ed4bc823c999030ff819",
           "title": "Drosophila development"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/causaly-bio-graph/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138524199/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/causaly-bio-graph/"
+              }
+            ],
+            "text": "Same domain: Life sciences"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138524199/#recommendation-895a93c4065079f4679a",
+          "title": "Causaly Bio Graph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/causaly-pipeline-graph/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138524199/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/causaly-pipeline-graph/"
+              }
+            ],
+            "text": "Same domain: Life sciences"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138524199/#recommendation-6e66bfbd236ce00a67ed",
+          "title": "Causaly Pipeline Graph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/cell-line-ontology-hpscreg/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138524199/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/cell-line-ontology-hpscreg/"
+              }
+            ],
+            "text": "Same domain: Life sciences"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138524199/#recommendation-2ce3df10a5dd468a1226",
+          "title": "Cell Line Ontology - hPSCreg"
         }
       ],
       "sharedTags": {
@@ -213741,7 +214228,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Human Reference Atlas dataset",
+              "reviewState": "reviewed",
+              "source": "https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/555",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
+            "label": "Life sciences"
+          }
+        ],
         "tools": []
       },
       "title": "Human Reference Atlas",
@@ -215260,7 +215764,7 @@
           "title": "CTO: Core Ontology of Clinical Trials"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/epilepsy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495122/",
           "rank": 5,
           "reason": {
             "code": "shared_category",
@@ -215274,13 +215778,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#Healthcare",
                 "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/epilepsy-ontology/"
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
               }
             ],
             "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/hypertension-ontology/#recommendation-e786ad9b3e3ccb4ae3f2",
-          "title": "Epilepsy Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/hypertension-ontology/#recommendation-ad48bc89699674262112",
+          "title": "HPO - ORDO Ontological Module"
         }
       ],
       "sharedTags": {
@@ -219329,7 +219833,7 @@
           "title": "Apache Ossie"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/",
           "rank": 5,
           "reason": {
             "code": "shared_category",
@@ -219343,13 +219847,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
                 "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/hdt/"
+                "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
               }
             ],
             "text": "Same domain: Technology & Web"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/id3/#recommendation-292dc15e05d66d572cff",
-          "title": "HDT"
+          "recommendationId": "https://openknowledgegraphs.com/resource/id3/#recommendation-c042c36454df2ae4f52e",
+          "title": "Craft Sharing Protocol"
         }
       ],
       "sharedTags": {
@@ -219747,6 +220251,177 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q47757534"
+    },
+    {
+      "aliases": [
+        "IEC CDD"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/iec-common-data-dictionary/",
+      "categories": [],
+      "description": "a common repository of concepts for all industrial/technical domains",
+      "detailStatements": [
+        {
+          "label": "/g/11grpt98hb",
+          "property": "http://www.wikidata.org/entity/P2671",
+          "propertyLabel": "Google Knowledge Graph ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q60740694-0EDA8C2D-09C0-4693-AA9A-B14B37C09E49",
+          "value": {
+            "type": "literal",
+            "value": "/g/11grpt98hb"
+          }
+        },
+        {
+          "label": "https://cdd.iec.ch/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q60740694-BC28F4D5-0FC6-446B-8AB1-06D6FBF09135",
+          "value": {
+            "type": "uri",
+            "value": "https://cdd.iec.ch/"
+          }
+        }
+      ],
+      "documentation": [
+        "https://tc3.iec.ch/tc-activity/common-data-dictionary-cdd/"
+      ],
+      "homepage": "https://cdd.iec.ch/",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/adamlink/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/iec-common-data-dictionary/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/adamlink/"
+              }
+            ],
+            "text": "Same resource type: Controlled Vocabulary"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/iec-common-data-dictionary/#recommendation-88b9c379b119360dad3a",
+          "title": "Adamlink"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/aiatsis-place-thesaurus/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/iec-common-data-dictionary/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/aiatsis-place-thesaurus/"
+              }
+            ],
+            "text": "Same resource type: Controlled Vocabulary"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/iec-common-data-dictionary/#recommendation-b10f5d717bd1500f94f9",
+          "title": "AIATSIS Place Thesaurus"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/aiatsis-subject-thesaurus/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/iec-common-data-dictionary/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/aiatsis-subject-thesaurus/"
+              }
+            ],
+            "text": "Same resource type: Controlled Vocabulary"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/iec-common-data-dictionary/#recommendation-bfd2897eab05e7ff709d",
+          "title": "AIATSIS Subject Thesaurus"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/iec-common-data-dictionary/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/"
+              }
+            ],
+            "text": "Same resource type: Controlled Vocabulary"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/iec-common-data-dictionary/#recommendation-fbef37444198e2811a51",
+          "title": "American Folklore Society Ethnographic Thesaurus"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/iec-common-data-dictionary/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#ControlledVocabulary",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/"
+              }
+            ],
+            "text": "Same resource type: Controlled Vocabulary"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/iec-common-data-dictionary/#recommendation-e173778f5812ecac4040",
+          "title": "Anatomical Therapeutic Chemical Classification System"
+        }
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "IEC Common Data Dictionary",
+      "types": [
+        "ControlledVocabulary"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q60740694"
     },
     {
       "aliases": [
@@ -223569,7 +224244,7 @@
           "title": "Disease Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/",
           "rank": 5,
           "reason": {
             "code": "shared_category",
@@ -223583,13 +224258,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare",
                 "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/"
+                "subject": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"
               }
             ],
             "text": "Same domain: Life Sciences & Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/infectious-disease-ontology/#recommendation-d75121366adbc77e9107",
-          "title": "Pathogen Transmission Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/infectious-disease-ontology/#recommendation-57c5993d6a04c3fe27be",
+          "title": "Ontology for Biomedical Investigations"
         }
       ],
       "sharedTags": {
@@ -246084,6 +246759,18 @@
       "category": "Library & Cultural Heritage",
       "detailStatements": [
         {
+          "label": "http://id.loc.gov/ontologies/bflc/",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q138494523-2F5C49EF-121A-46FF-8661-0F253D606C92",
+          "value": {
+            "type": "uri",
+            "value": "http://id.loc.gov/ontologies/bflc/"
+          }
+        },
+        {
           "label": "https://bioportal.bioontology.org/ontologies/BFLC",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
@@ -246097,6 +246784,7 @@
         }
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/BFLC",
+      "namespaceURI": "http://id.loc.gov/ontologies/bflc/",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -248386,18 +249074,6 @@
           "value": {
             "type": "uri",
             "value": "http://www.wikidata.org/entity/Q19652"
-          }
-        },
-        {
-          "label": "http://lheo.gouv.fr/2.3/",
-          "property": "http://www.wikidata.org/entity/P856",
-          "propertyLabel": "official website",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q134515874-abbaf201-48d8-92cc-15b6-8ecf09ce1937",
-          "value": {
-            "type": "uri",
-            "value": "http://lheo.gouv.fr/2.3/"
           }
         },
         {
@@ -255317,18 +255993,6 @@
           }
         },
         {
-          "label": "https://www.lipidmaps.org/",
-          "property": "http://www.wikidata.org/entity/P856",
-          "propertyLabel": "official website",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q20968889-24E77016-EF98-4EC2-A650-BC7C13BA2770",
-          "value": {
-            "type": "uri",
-            "value": "https://www.lipidmaps.org/"
-          }
-        },
-        {
           "label": "/g/11fqxrtprs",
           "property": "http://www.wikidata.org/entity/P2671",
           "propertyLabel": "Google Knowledge Graph ID",
@@ -261724,9 +262388,22 @@
             "type": "uri",
             "value": "https://bioportal.bioontology.org/ontologies/MARC-RELATORS"
           }
+        },
+        {
+          "label": "http://id.loc.gov/vocabulary/relators/",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q138494249-E5475927-C5AD-4704-9BD6-E4850923F954",
+          "value": {
+            "type": "uri",
+            "value": "http://id.loc.gov/vocabulary/relators/"
+          }
         }
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/MARC-RELATORS",
+      "namespaceURI": "http://id.loc.gov/vocabulary/relators/",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -270361,7 +271038,7 @@
           "title": "Apache Ossie"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/",
           "rank": 5,
           "reason": {
             "code": "shared_category",
@@ -270375,13 +271052,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
                 "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/hdt/"
+                "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
               }
             ],
             "text": "Same domain: Technology & Web"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/metadata-for-images-in-xml-standard/#recommendation-292dc15e05d66d572cff",
-          "title": "HDT"
+          "recommendationId": "https://openknowledgegraphs.com/resource/metadata-for-images-in-xml-standard/#recommendation-c042c36454df2ae4f52e",
+          "title": "Craft Sharing Protocol"
         }
       ],
       "sharedTags": {
@@ -282905,8 +283582,31 @@
           "title": "Apache Ossie"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/",
           "rank": 3,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/n-quads/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/n-quads/#recommendation-c042c36454df2ae4f52e",
+          "title": "Craft Sharing Protocol"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "rank": 4,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -282929,7 +283629,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/json-ld/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -282949,29 +283649,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/n-quads/#recommendation-555a6ee31f469f64f0f9",
           "title": "JSON-LD"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/rdf-xml/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/n-quads/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/rdf-xml/"
-              }
-            ],
-            "text": "Same domain: Technology & Web"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/n-quads/#recommendation-1b91535f0d55daee37bb",
-          "title": "RDF/XML"
         }
       ],
       "sharedTags": {
@@ -283130,8 +283807,31 @@
           "title": "Apache Ossie"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/",
           "rank": 3,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/n-triples/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/n-triples/#recommendation-c042c36454df2ae4f52e",
+          "title": "Craft Sharing Protocol"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "rank": 4,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -283154,7 +283854,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/json-ld/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -283174,29 +283874,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/n-triples/#recommendation-555a6ee31f469f64f0f9",
           "title": "JSON-LD"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/rdf-xml/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/n-triples/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/rdf-xml/"
-              }
-            ],
-            "text": "Same domain: Technology & Web"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/n-triples/#recommendation-1b91535f0d55daee37bb",
-          "title": "RDF/XML"
         }
       ],
       "sharedTags": {
@@ -301411,7 +302088,7 @@
           "title": "CTO: Core Ontology of Clinical Trials"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/epilepsy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495122/",
           "rank": 5,
           "reason": {
             "code": "shared_category",
@@ -301425,13 +302102,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#Healthcare",
                 "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/epilepsy-ontology/"
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
               }
             ],
             "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/obstetric-and-neonatal-ontology/#recommendation-e786ad9b3e3ccb4ae3f2",
-          "title": "Epilepsy Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/obstetric-and-neonatal-ontology/#recommendation-ad48bc89699674262112",
+          "title": "HPO - ORDO Ontological Module"
         }
       ],
       "sharedTags": {
@@ -307531,8 +308208,31 @@
           "title": "Infectious Disease Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/disease-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/",
           "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/ontology-for-adverse-events/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"
+              }
+            ],
+            "text": "Same domain: Life Sciences & Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/ontology-for-adverse-events/#recommendation-57c5993d6a04c3fe27be",
+          "title": "Ontology for Biomedical Investigations"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/disease-ontology/",
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -307552,29 +308252,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/ontology-for-adverse-events/#recommendation-3de8bbc5317b26f66037",
           "title": "Disease Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/ontology-for-adverse-events/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/"
-              }
-            ],
-            "text": "Same domain: Life Sciences & Healthcare"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/ontology-for-adverse-events/#recommendation-d75121366adbc77e9107",
-          "title": "Pathogen Transmission Ontology"
         }
       ],
       "sharedTags": {
@@ -308258,6 +308935,18 @@
             "type": "literal",
             "value": "bioportal-obi"
           }
+        },
+        {
+          "label": "CL1799598",
+          "property": "http://www.wikidata.org/entity/P2892",
+          "propertyLabel": "UMLS CUI",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q7095051-f75c0880-4215-7f6d-4388-be1f7159b216",
+          "value": {
+            "type": "literal",
+            "value": "CL1799598"
+          }
         }
       ],
       "homepage": "http://obi-ontology.org",
@@ -308360,39 +309049,8 @@
           "title": "Basic Formal Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/",
-          "rank": 4,
-          "reason": {
-            "code": "used_by",
-            "direction": "reverse",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q7095051",
-                "predicate": "https://openknowledgegraphs.com/ontology#uses",
-                "subject": "https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/"
-              },
-              {
-                "object": "https://www.wikidata.org/wiki/Q7095051",
-                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
-                "subject": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"
-              }
-            ],
-            "sources": [
-              {
-                "kind": "wikidata",
-                "predicate": "http://www.wikidata.org/prop/direct/P2283",
-                "source": "https://www.wikidata.org/wiki/Q141432239",
-                "target": "http://www.wikidata.org/entity/Q7095051"
-              }
-            ],
-            "text": "Used by"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/#recommendation-045ee63e41219e79c1fe",
-          "title": "Behaviour Change Intervention Ontology"
-        },
-        {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/information-artifact-ontology/",
-          "rank": 5,
+          "rank": 4,
           "reason": {
             "code": "used_by",
             "direction": "reverse",
@@ -308420,6 +309078,37 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/#recommendation-1b173d5e4dac18a24d8e",
           "title": "Information Artifact Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/phenotype-and-trait-ontology/",
+          "rank": 5,
+          "reason": {
+            "code": "used_by",
+            "direction": "reverse",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q7095051",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/resource/phenotype-and-trait-ontology/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q7095051",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q81661522",
+                "target": "http://www.wikidata.org/entity/Q7095051"
+              }
+            ],
+            "text": "Used by"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/#recommendation-b7b7b724bd7230ebd9d5",
+          "title": "Phenotype And Trait Ontology"
         }
       ],
       "sharedTags": {
@@ -311657,7 +312346,7 @@
           "title": "CTO: Core Ontology of Clinical Trials"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/epilepsy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495122/",
           "rank": 5,
           "reason": {
             "code": "shared_category",
@@ -311671,13 +312360,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#Healthcare",
                 "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/epilepsy-ontology/"
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
               }
             ],
             "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/ontology-for-nutritional-epidemiology/#recommendation-e786ad9b3e3ccb4ae3f2",
-          "title": "Epilepsy Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/ontology-for-nutritional-epidemiology/#recommendation-ad48bc89699674262112",
+          "title": "HPO - ORDO Ontological Module"
         }
       ],
       "sharedTags": {
@@ -319544,7 +320233,7 @@
           "title": "CTO: Core Ontology of Clinical Trials"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/epilepsy-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495122/",
           "rank": 5,
           "reason": {
             "code": "shared_category",
@@ -319558,13 +320247,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#Healthcare",
                 "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/epilepsy-ontology/"
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495122/"
               }
             ],
             "text": "Same domain: Healthcare"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/ontology-of-organizational-structures-of-trauma-centers-and-trauma-systems/#recommendation-e786ad9b3e3ccb4ae3f2",
-          "title": "Epilepsy Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/ontology-of-organizational-structures-of-trauma-centers-and-trauma-systems/#recommendation-ad48bc89699674262112",
+          "title": "HPO - ORDO Ontological Module"
         }
       ],
       "sharedTags": {
@@ -321895,7 +322584,6 @@
       },
       "title": "OntoUML Vocabulary",
       "types": [
-        "ControlledVocabulary",
         "Ontology"
       ],
       "uses": [],
@@ -346268,9 +346956,22 @@
             "type": "uri",
             "value": "https://solid.github.io/vocab/"
           }
+        },
+        {
+          "label": "http://www.w3.org/ns/posix/stat#",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q120489201-EED16FE2-B32B-4A0E-A549-C570BF08A560",
+          "value": {
+            "type": "uri",
+            "value": "http://www.w3.org/ns/posix/stat#"
+          }
         }
       ],
       "homepage": "https://solid.github.io/vocab/",
+      "namespaceURI": "http://www.w3.org/ns/posix/stat#",
       "relatedTools": [
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/auth-acl-ontology/",
@@ -349265,8 +349966,21 @@
             "type": "literal",
             "value": "productontology"
           }
+        },
+        {
+          "label": "http://www.productontology.org/id/",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q99543767-97CE4B25-3998-4410-ACFE-D0B1CA8EA1D5",
+          "value": {
+            "type": "uri",
+            "value": "http://www.productontology.org/id/"
+          }
         }
       ],
+      "namespaceURI": "http://www.productontology.org/id/",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -358221,6 +358935,80 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q81661797"
+    },
+    {
+      "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/rational-rhapsody-uml-metamodel-vocabulary/",
+      "categories": [],
+      "detailStatements": [
+        {
+          "label": "http://jazz.net/ns/dm/rhapsody/uml#",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142535487-3b362dff-465e-a84a-6c90-599a8f34405f",
+          "value": {
+            "type": "uri",
+            "value": "http://jazz.net/ns/dm/rhapsody/uml#"
+          }
+        }
+      ],
+      "namespaceURI": "http://jazz.net/ns/dm/rhapsody/uml#",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "Rational Rhapsody UML Metamodel Vocabulary",
+      "types": [
+        "Ontology"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142535487"
+    },
+    {
+      "aliases": [
+        "RSA UML Vocabulary"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/rational-software-architect-uml-vocabulary/",
+      "categories": [],
+      "detailStatements": [
+        {
+          "label": "http://jazz.net/ns/dm/rsa/uml#",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142535495-97f99489-42f5-dd1f-f919-b62fd33c6f5c",
+          "value": {
+            "type": "uri",
+            "value": "http://jazz.net/ns/dm/rsa/uml#"
+          }
+        }
+      ],
+      "namespaceURI": "http://jazz.net/ns/dm/rsa/uml#",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "Rational Software Architect UML Vocabulary",
+      "types": [
+        "Ontology"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142535495"
     },
     {
       "aliases": [],
@@ -372642,18 +373430,6 @@
       "description": "The RDF Mapping language (RML) is a mapping language defined to express customized mapping rules from heterogeneous data structures and serializations to the RDF data model.",
       "detailStatements": [
         {
-          "label": "http://semweb.mmlab.be/ns/rml#",
-          "property": "http://www.wikidata.org/entity/P7510",
-          "propertyLabel": "XML namespace URL",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q108249512-4fd6c758-4ea0-bc68-3355-6fe7dd3c11cb",
-          "value": {
-            "type": "uri",
-            "value": "http://semweb.mmlab.be/ns/rml#"
-          }
-        },
-        {
           "label": "Q3084896",
           "property": "http://www.wikidata.org/entity/P11012",
           "propertyLabel": "EU Knowledge Graph item ID",
@@ -372666,23 +373442,35 @@
           }
         },
         {
-          "label": "https://rml.io/specs/rml/",
+          "label": "https://w3id.org/rml/",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q108249512-f690849d-4947-385a-d069-27d265c0c49c",
+          "value": {
+            "type": "uri",
+            "value": "https://w3id.org/rml/"
+          }
+        },
+        {
+          "label": "https://w3id.org/rml/resources/portal/",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
           "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q108249512-A0763C9B-1480-4D06-B752-477CE2C3EA54",
+          "statement": "http://www.wikidata.org/entity/statement/Q108249512-f89a0074-4ee3-14f0-6470-49627ff6b036",
           "value": {
             "type": "uri",
-            "value": "https://rml.io/specs/rml/"
+            "value": "https://w3id.org/rml/resources/portal/"
           }
         }
       ],
       "documentation": [
-        "https://rml.io/specs/rml/"
+        "https://w3id.org/rml/core/spec"
       ],
-      "homepage": "https://rml.io/specs/rml/",
-      "namespaceURI": "http://semweb.mmlab.be/ns/rml#",
+      "homepage": "https://w3id.org/rml/resources/portal/",
+      "namespaceURI": "https://w3id.org/rml/",
       "relatedTools": [
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/rml-fnml/",
@@ -372812,7 +373600,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/528b25926b20fe566d4979dfceac4d86f3b881825847164d09ff818b62f97986",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/45d977c1f77dbbdcd980c8a9f1aedd22797dd1bbc432bd7efb18b0da84507064",
                 "field": "description",
                 "kind": "classification",
                 "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -373467,8 +374255,31 @@
           "title": "Apache Ossie"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/",
           "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/rdf-xml/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/rdf-xml/#recommendation-c042c36454df2ae4f52e",
+          "title": "Craft Sharing Protocol"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -373488,29 +374299,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/rdf-xml/#recommendation-292dc15e05d66d572cff",
           "title": "HDT"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/n-quads/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/rdf-xml/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/n-quads/"
-              }
-            ],
-            "text": "Same domain: Technology & Web"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/rdf-xml/#recommendation-5d1c020afd3896586a31",
-          "title": "N-Quads"
         }
       ],
       "sharedTags": {
@@ -388808,8 +389596,31 @@
           "title": "Medical Subject Headings"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/cephalopod-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494917/",
           "rank": 2,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/rxnorm/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494917/"
+              }
+            ],
+            "text": "Same domain: Life sciences"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/rxnorm/#recommendation-0935b8f0486c5ac38f59",
+          "title": "HuBMAP Research Attributes Value Set"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/cephalopod-ontology/",
+          "rank": 3,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -388832,7 +389643,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/bioassay-ontology/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -388855,7 +389666,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/mosquito-gross-anatomy-ontology/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -388875,29 +389686,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/rxnorm/#recommendation-d38d8074d283631c2d6b",
           "title": "Mosquito gross anatomy ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/neuroscience-information-framework-cell-ontology/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/rxnorm/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/neuroscience-information-framework-cell-ontology/"
-              }
-            ],
-            "text": "Same domain: Life sciences"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/rxnorm/#recommendation-dd7048e659c195e2a13f",
-          "title": "Neuroscience Information Framework Cell Ontology"
         }
       ],
       "sharedTags": {
@@ -395219,8 +396007,31 @@
           "title": "Apache Ossie"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/",
           "rank": 2,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/security-assertion-markup-language/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/security-assertion-markup-language/#recommendation-c042c36454df2ae4f52e",
+          "title": "Craft Sharing Protocol"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "rank": 3,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -395243,7 +396054,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/n-quads/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -395266,7 +396077,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/n-triples/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -395286,29 +396097,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/security-assertion-markup-language/#recommendation-6c8af8b1ad0721a38647",
           "title": "N-Triples"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/rdf-xml/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/security-assertion-markup-language/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/rdf-xml/"
-              }
-            ],
-            "text": "Same domain: Technology & Web"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/security-assertion-markup-language/#recommendation-1b91535f0d55daee37bb",
-          "title": "RDF/XML"
         }
       ],
       "sharedTags": {
@@ -397174,6 +397962,18 @@
           }
         },
         {
+          "label": "http://data.semanticweb.org/ns/swc/ontology#",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q125500047-994EE6B9-39B9-46E9-8C13-28E048ECA14E",
+          "value": {
+            "type": "uri",
+            "value": "http://data.semanticweb.org/ns/swc/ontology#"
+          }
+        },
+        {
           "label": "Creative Commons Attribution 3.0 Unported",
           "property": "http://www.wikidata.org/entity/P275",
           "propertyLabel": "copyright license",
@@ -397189,6 +397989,7 @@
       "licenses": [
         "Creative Commons Attribution 3.0 Unported"
       ],
+      "namespaceURI": "http://data.semanticweb.org/ns/swc/ontology#",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -398741,6 +399542,18 @@
           }
         },
         {
+          "label": "http://semanticscience.org/resource/",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q55118609-93CE0F9E-E28F-4E2C-9E41-D3D007891FF2",
+          "value": {
+            "type": "uri",
+            "value": "http://semanticscience.org/resource/"
+          }
+        },
+        {
           "label": "818",
           "property": "http://www.wikidata.org/entity/P2689",
           "propertyLabel": "BARTOC ID",
@@ -398822,6 +399635,7 @@
       "licenses": [
         "Creative Commons Attribution 4.0 International"
       ],
+      "namespaceURI": "http://semanticscience.org/resource/",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "relatedTools": [
         {
@@ -401123,6 +401937,42 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q1148350"
+    },
+    {
+      "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/sfs-opas-99-2010/",
+      "categories": [],
+      "description": "Finnish and English vocabulary of metrology published by SFS in 2010",
+      "detailStatements": [
+        {
+          "label": "tuni.991995775305973",
+          "property": "http://www.wikidata.org/entity/P9478",
+          "propertyLabel": "Finna ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142517323-9EE9A159-6C25-4720-8C9B-64F1CC28E1C9",
+          "value": {
+            "type": "literal",
+            "value": "tuni.991995775305973"
+          }
+        }
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "SFS-opas 99:2010",
+      "types": [
+        "ControlledVocabulary"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142517323"
     },
     {
       "aliases": [],
@@ -424080,7 +424930,7 @@
           }
         },
         {
-          "label": "https://ted.com",
+          "label": "https://www.ted.com/",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [
@@ -424098,7 +424948,7 @@
           "statement": "http://www.wikidata.org/entity/statement/Q189021-8BE0E6A4-3548-433C-BD2B-7FE1FA9856BD",
           "value": {
             "type": "uri",
-            "value": "https://ted.com"
+            "value": "https://www.ted.com/"
           }
         },
         {
@@ -424419,7 +425269,7 @@
       "documentation": [
         "https://ted.com/about/conferences"
       ],
-      "homepage": "https://ted.com",
+      "homepage": "https://www.ted.com/",
       "relatedTools": [
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/adamlink/",
@@ -428905,6 +429755,18 @@
           }
         },
         {
+          "label": "http://purl.org/linked-data/cube#",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q62212264-6218E012-5DD5-45A1-8726-C8B2EB2ECA2F",
+          "value": {
+            "type": "uri",
+            "value": "http://purl.org/linked-data/cube#"
+          }
+        },
+        {
           "label": "https://www.w3.org/TR/vocab-data-cube/",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
@@ -428928,6 +429790,7 @@
         }
       ],
       "homepage": "https://www.w3.org/TR/vocab-data-cube/",
+      "namespaceURI": "http://purl.org/linked-data/cube#",
       "relatedTools": [
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/resource-description-framework/",
@@ -431632,6 +432495,18 @@
       "category": "Library & Cultural Heritage",
       "detailStatements": [
         {
+          "label": "http://purl.org/ontology/mo/",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q109499536-145C1303-9B5C-474F-9588-DE9B697FF246",
+          "value": {
+            "type": "uri",
+            "value": "http://purl.org/ontology/mo/"
+          }
+        },
+        {
           "label": "mo",
           "property": "http://www.wikidata.org/entity/P13001",
           "propertyLabel": "Linked Open Vocabularies ID",
@@ -431688,6 +432563,7 @@
         }
       ],
       "homepage": "http://musicontology.com",
+      "namespaceURI": "http://purl.org/ontology/mo/",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -439500,8 +440376,31 @@
           "title": "Apache Ossie"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/",
           "rank": 2,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/trig/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/craft-sharing-protocol/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/trig/#recommendation-c042c36454df2ae4f52e",
+          "title": "Craft Sharing Protocol"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/hdt/",
+          "rank": 3,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -439524,7 +440423,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/json-ld/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -439547,7 +440446,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/n-quads/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -439567,29 +440466,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/trig/#recommendation-5d1c020afd3896586a31",
           "title": "N-Quads"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/n-triples/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/trig/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/n-triples/"
-              }
-            ],
-            "text": "Same domain: Technology & Web"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/trig/#recommendation-6c8af8b1ad0721a38647",
-          "title": "N-Triples"
         }
       ],
       "sharedTags": {
@@ -443140,6 +444016,44 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q105358976"
+    },
+    {
+      "aliases": [
+        "UML ontology"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/uml-metaclass-ontology/",
+      "categories": [],
+      "detailStatements": [
+        {
+          "label": "http://www.semanticweb.org/uml-ontology#",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142534603-2301cf01-4dab-76d7-fd57-8065b311dd19",
+          "value": {
+            "type": "uri",
+            "value": "http://www.semanticweb.org/uml-ontology#"
+          }
+        }
+      ],
+      "namespaceURI": "http://www.semanticweb.org/uml-ontology#",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "UML Metaclass Ontology",
+      "types": [
+        "Ontology"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142534603"
     },
     {
       "aliases": [
