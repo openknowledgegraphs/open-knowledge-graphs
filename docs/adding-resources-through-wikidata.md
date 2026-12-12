@@ -1,7 +1,8 @@
 # Adding Resources Through Wikidata
 
-Open Knowledge Graphs (OKG) does not maintain its own resource records. Everything in the
-catalog is pulled from Wikidata by `scripts/fetch_data.py` on a daily refresh. This means the
+Open Knowledge Graphs (OKG) imports primary resource metadata from Wikidata through
+`scripts/fetch_data.py`. OKG-specific classifications and reviewed relationship evidence
+are maintained separately in the repository. This means the
 usual way to correct resource metadata is to **edit the corresponding Wikidata item**,
 then let (or trigger) a refresh pick it up. Discovery rules, reviewed inclusions and
 exclusions are configured in `sources.ttl`; changing those can also affect which
@@ -76,6 +77,9 @@ approved Wikidata changes, refresh OKG, and verify the results without repeating
 discovery work.
 
 Mark a resource **Included** only after verifying it in OKG, not merely after editing Wikidata.
+**Included does not by itself mean the addition workflow is complete.** Before closing an
+addition issue, complete the classification and relationship review below and verify its
+published outcome. A live entry with unreviewed empty fields is unfinished work.
 Use **Rejected** for duplicates, non-resource organizations, non-standalone components, resources
 outside OKG's scope, and candidates lacking sufficient evidence. Put the reason in the issue's
 Notes column rather than inventing additional statuses.
@@ -308,6 +312,40 @@ marked unresolved or rejected rather than published as organizations.
 Follow the existing script pattern for bot-driven creation (see §6) rather than hand-editing
 items one field at a time in the Wikidata UI, especially for batches.
 
+### Classification and relationship review is part of every addition
+
+For each new resource or software entry, complete this review as part of the same
+addition workflow, rather than waiting for someone to notice missing related resources:
+
+1. Read the official documentation and the definitions in
+   `vocabularies/categories.ttl` and `vocabularies/software-types.ttl`. Review
+   applicable domains and, for software, its functional type. Also review relevant
+   tools/resources and activities against their maintained vocabulary definitions.
+2. Review supported relationships, such as uses, part of, and creator/developer
+   organization roles. Resolve target identities and retain source evidence. Use
+   Wikidata for supported source facts (for example P2283 or P361); use maintained
+   OKG curation for OKG-specific classifications and reviewed evidence. Never add
+   facts or tags merely to obtain recommendations.
+3. Save changes through the existing curation/review machinery, including
+   `curation/classifications.ttl` and, where applicable, `curation/tag-decisions.ttl`
+   with matching source-field bindings in `curation/correction-state/`. Preserve
+   stale-evidence checks. Do not edit generated catalog JSON, pages or classification
+   projections as inputs.
+4. Validate the resulting classifications and recommendation evidence locally.
+   Follow [the recommendation rules](related-resource-recommendations.md): a generic
+   Software label, shared license or similar wording does not establish a qualifying
+   connection. A software domain alone does not qualify related tools.
+5. Record a per-item outcome: supported assignments/relationships, a reviewed
+   no-assignment outcome with its reason, or a specific unresolved evidence gap.
+   Missing evidence is not a reason to invent a tag or use General / Cross-domain
+   as a fallback. No qualifying related resources is an acceptable reviewed result.
+
+This is a required review, not a requirement to populate every field or guarantee
+recommendations. A generic pending flag alone neither proves that this review is
+complete nor invalidates explicitly verified decisions. Keep unresolved review work
+visible in the addition issue until resolved, or explicitly agree and link a scoped
+follow-up before closing it; do not silently defer it.
+
 ## 6. Cautious editing — human and agent, bot policy
 
 - **Prefer scripted, reviewable edits over ad-hoc UI clicks**, especially for batches. The
@@ -331,29 +369,35 @@ items one field at a time in the Wikidata UI, especially for batches.
   human reviewing the diff of claims added**, particularly for Track B–style edits to
   externally-maintained items.
 
-## 7. Post-refresh verification
+## 7. Publication verification and issue closure
 
-After new items are created or existing items are reclassified, they won't appear in OKG until
-the next catalog refresh:
+Wikidata changes require a refresh of the affected dataset before publication.
+Repository-only classification changes can be projected over existing validated
+snapshots by publication; they do not by themselves require another Wikidata
+acquisition run. Follow [independent refreshes and publication](independent-refreshes.md)
+and the user's existing authorization; this guide does not authorize Actions dispatch.
 
-1. Run `python scripts/fetch_data.py` (or wait for the daily `update-data.yml` GitHub Action).
-2. Confirm the resource now appears in `data/ontologies.json` / `data/software.json` (or the
-   corresponding `.ttl` file) with the QID you created/edited.
-3. Spot-check that the fields you expect (website, license, category, software type) are
-   populated, not just that the record exists.
-4. Confirm categorization: new items go through `scripts/classify_categories.py` (backfill) or
-   the incremental classification step inside `fetch_data.py` — check `data/categories.json` for
-   a sane category rather than leaving it unclassified.
-5. If a resource you expected to see is still missing after a refresh, re-check §3 first — it's
-   almost always a `P31` classification issue, not a bug in `fetch_data.py`.
-6. Note the outcome (created, reclassified, excluded for notability, deferred) in the tracking
-   issue so the batch has a clear paper trail — see the resource-batch issue template for the
-   expected structure.
+Before closing an addition issue:
+
+1. Verify the QID in the **published** resource/software dataset, with the expected
+   identity, description, links, license and any supported release metadata.
+2. Verify the reviewed domains, software type and other supported classifications
+   actually appear in the published record. Do not assume the refresh automatically
+   completes review, or that an empty field is a deliberate decision.
+3. Check the live detail page where eligible, including its related resources and
+   the evidence behind them. Distinguish lack of page eligibility from lack of
+   catalog membership. Explain any reviewed no-recommendation outcome.
+4. Record the live links, publication generation or run, classification/relationship
+   outcomes and intentional gaps in the issue. Close only after those checks pass
+   and unresolved work is handled as described above. Verify every item in a batch.
+5. If something is missing, locate the actual gap: upstream metadata, an inclusion
+   route, stale evidence bindings, pending classification, refresh selection or
+   publication/page eligibility. Do not assume every missing entry is a P31 problem.
 
 ## Scope note
 
-This workflow and its issue template cover **Wikidata research, modeling, and catalog
-ingestion only**. Social-media promotion of newly added resources is a separate, non-GitHub
+This workflow and its issue template cover **Wikidata research, modeling, catalog ingestion, classification/relationship
+review, and publication verification**. Social-media promotion of newly added resources is a separate, non-GitHub
 workflow and should not be folded into these issues or this guide.
 
 
