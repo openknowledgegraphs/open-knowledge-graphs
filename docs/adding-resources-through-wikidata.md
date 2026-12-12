@@ -412,7 +412,8 @@ Records must still meet the existing detail-page eligibility criteria. Adding do
 ### Additional metadata on individual pages
 
 The resource and software imports retain non-deprecated P275 license statements
-with their qualifiers, P155/P156 predecessor/successor relationships, P6216
+with their qualifiers, P155/P156 predecessor/successor relationships, P1366
+(replaced by), P1365 (replaces) and P2669 (discontinued date), P6216
 copyright status, P7510 namespace statements, additional P856 official websites
 and P1324 source repositories, and properties whose Wikidata type
 is ExternalId. These appear as `detailStatements` in catalog JSON, backed by
@@ -426,6 +427,14 @@ because they may describe different versions or components. Deprecated statement
 are omitted. Date qualifiers retain precision/calendar; unsupported date forms
 are identified rather than converted to an invented date. Scoped licenses are
 not flattened into an unqualified Schema.org license assertion.
+
+Endings and replacements are shown only when Wikidata has the statement, each
+with its link to that statement. Nothing is written by hand, and an archived
+repository is not treated as evidence of an ending. P1366, P1365 and P2669 are
+shown alongside P155/P156 when present; the page does not choose between P1366
+and P156. A discontinued date (P2669) is shown at the precision Wikidata records
+(year, month or day) rather than as a raw timestamp. To add or correct an ending,
+edit the statement in Wikidata with a reference.
 
 Documentation (P973) and download/full-text (P953) URLs continue to appear on
 existing individual pages. These supplementary fields do not add table columns,

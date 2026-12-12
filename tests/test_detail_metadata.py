@@ -309,3 +309,82 @@ def test_query_imports_licensed_versions_but_not_unlicensed_history():
     assert len(entries) == 1
     assert entries[0]['value']['value'] == '1.0.1'
     assert entries[0]['qualifiers'][0]['label'] == 'MIT License'
+
+
+WD = 'http://www.wikidata.org/entity/'
+
+
+def ending_entry(prop, label, value, **extra):
+    row = rows()[0]
+    for key in ('qualifier', 'qualifierLabel', 'qualifierValue'):
+        del row[key]
+    row.update(property=binding(WD + prop), propertyLabel=binding(label, 'literal'),
+               statement=binding(WD + 'statement/Q123-' + prop), **value)
+    row.update(extra)
+    return details.parse([row])[WD + 'Q123'][0]
+
+
+def test_replacement_and_predecessor_properties_link_their_statement():
+    for prop, heading in [('P1366', 'Replaced by'), ('P1365', 'Replaces'),
+                          ('P155', 'Predecessors'), ('P156', 'Successors')]:
+        entry = ending_entry(prop, 'x', {'value': binding(WD + 'Q9'), 'valueLabel': binding('Traqula', 'literal')})
+        html = details.render([entry])
+        assert f'<dt>{heading}</dt>' in html and 'Traqula' in html
+        assert f'href="{WD}statement/Q123-{prop}"' in html and 'Wikidata statement' in html
+        assert 'Catalog identifiers' not in html
+
+
+def test_discontinued_date_follows_precision_and_links_statement():
+    expected = {'9': '2020', '10': '2020-11', '11': '2020-11-05'}
+    for precision, text in expected.items():
+        entry = ending_entry('P2669', 'discontinued date',
+                             {'value': binding('2020-11-05T00:00:00Z', 'literal'),
+                              'valueLabel': binding('2020-11-05T00:00:00Z', 'literal')},
+                             valuePrecision=binding(precision, 'literal'),
+                             valueCalendar=binding(WD + 'Q1985727'))
+        html = details.render([entry])
+        assert '<dt>Discontinued</dt>' in html and f'<li>{text} ' in html
+        assert '2020-11-05T' not in html
+        assert f'href="{WD}statement/Q123-P2669"' in html
+
+
+def test_unsupported_discontinued_calendar_is_flagged_not_converted():
+    entry = ending_entry('P2669', 'discontinued date', {'value': binding('2020-11-05T00:00:00Z', 'literal')},
+                         valuePrecision=binding('11', 'literal'), valueCalendar=binding(WD + 'Q1985786'))
+    assert 'calendar or precision not supported' in details.render([entry])
+
+
+def test_endings_are_absent_when_wikidata_has_no_statement():
+    entries = details.parse(rows())[WD + 'Q123']
+    html = details.render(entries)
+    for heading in ('Replaced by', 'Replaces', 'Discontinued', 'Predecessors', 'Successors'):
+        assert heading not in html
+    assert details.render([]) == ''
+
+
+def test_deprecated_ending_statement_is_not_shown():
+    row = rows()[0]
+    row.update(property=binding(WD + 'P1366'), rank=binding(details.WB + 'DeprecatedRank'))
+    assert details.parse([row]) == {}
+
+
+def test_queries_request_endings_and_main_value_precision():
+    single = details.query(['Q123'])
+    parts = details.queries(['Q123'])
+    for token in ('wd:P1366', 'wd:P1365', 'wd:P2669', '?valuePrecision'):
+        assert token in single
+    assert len(parts) == 3 and all('wd:P2669' in part for part in parts)
+    assert '?valuePrecision' in parts[2]
+    # QLever runs out of memory on a variable value predicate; each time-valued
+    # property names its psv: predicate instead.
+    assert '<http://www.wikidata.org/prop/statement/value/P2669>' in parts[2]
+    assert '?valuePredicate' not in single and '?valuePredicate' not in parts[2]
+
+
+def test_ending_precision_survives_rdf_round_trip():
+    entry = ending_entry('P2669', 'discontinued date', {'value': binding('2020-11-01T00:00:00Z', 'literal')},
+                         valuePrecision=binding('10', 'literal'), valueCalendar=binding(WD + 'Q1985727'))
+    graph = Graph(); subject = URIRef('https://openknowledgegraphs.com/resource/example/')
+    details.add_to_graph(graph, subject, [entry])
+    restored = Graph().parse(data=graph.serialize(format='turtle'), format='turtle')
+    assert details.display_value(details.projection(restored, subject)[0]) == '2020-11'
