@@ -22,7 +22,7 @@ flowchart LR
   D --> L[Live checks then advance generation pointers]
 ```
 
-Use **Refresh Resources Software and Jobs** (`refresh-catalog-data.yml`) to update all three datasets. It starts the three refresh jobs in parallel, and successful completion requests publication after they finish. The nightly 06:17 UTC schedule (00:17 Costa Rica) uses this combined action. Scheduled starts may be delayed by GitHub; there is no separate publication recovery cron. Individual resource and software actions remain available for a single-dataset retry; they no longer have separate staggered schedules. All three dataset refreshes also support manual dispatch. Resource/software workflows use
+Use **Refresh Resources Software and Jobs** (`refresh-catalog-data.yml`) to update all three datasets. It starts the three refresh jobs in parallel, and successful completion requests publication after they finish. Cloudflare dispatches this combined action nightly at 06:17 UTC (00:17 Costa Rica), with reconciliation checks at 06:27 and 06:37 UTC. GitHub runner availability can still delay execution; there is no separate publication recovery cron. Individual resource and software actions remain available for a single-dataset retry; they no longer have separate staggered schedules. All three dataset refreshes also support manual dispatch. Resource/software workflows use
 existing per-request Wikidata retry limits and a 90-minute overall cap. Jobs retain
 source-specific budgets, bounded parallel fetches, last-good source evidence,
 manual single-source/force/dry-run controls and a 180-minute cap. A failed source
@@ -232,13 +232,12 @@ allowance. Usage counters are separate from immutable generation readiness.
 These controls supplement product spending limits, not an account-wide invoice
 cap. See the API README for concrete limits and failure behavior.
 
-## External scheduler preparation
+## External nightly scheduler
 
-A separate, disabled Cloudflare scheduler is maintained in
-[`scheduler/`](../scheduler/README.md) for issue #586. It can dispatch the existing
-combined refresh and reconcile daily attempts without changing acquisition or
-publication. The optional `scheduler_key` input identifies its runs; ordinary
-manual runs leave that input empty. The current GitHub cron remains the active
-schedule until a reviewed cutover removes it and activates the Worker. Deployment,
-credential provisioning, duplicate handling, verification and rollback are covered
-in the scheduler's runbook; merging the preparation does not activate it.
+The Cloudflare scheduler in [`scheduler/`](../scheduler/README.md) owns the
+nightly trigger for issue #586. GitHub's native cron is removed from the combined
+workflow. The optional `scheduler_key` input identifies nightly runs; ordinary
+manual runs leave it empty. Acquisition and successful-batch publication remain
+unchanged. The scheduler stores a daily dispatch receipt and reconciles follow-up
+ticks without blindly retrying an uncertain request. Credential rotation,
+verification, and rollback are covered in its runbook.
