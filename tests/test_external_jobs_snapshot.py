@@ -41,6 +41,7 @@ def test_collected_snapshot_becomes_normal_pinned_input(tmp_path):
     for name in ('activities.ttl','supplementary-entities.ttl'):
         shutil.copy2(external.ROOT/'vocabularies'/name,root/'vocabularies'/name)
     tags.write_json(root/'data/page_qids.json',{'resource':{},'software':{}})
+    tags.write_json(root/'jobs/catalog-mention-policy.json',LINK_POLICY)
     pinned=tmp_path/'pinned';pinned.mkdir()
     selection={k:{'bootstrap':True,'commit':'d'*40} for k in snapshots.KINDS}
     tags.write_json(pinned/'selection.json',selection)
@@ -75,3 +76,53 @@ def test_bad_input_cannot_mutate_staging(tmp_path):
 def test_no_checkout_mutation():
     with pytest.raises(ValueError,match='staging'):
         external.accept({},external.ROOT,external.ROOT)
+
+
+LINK_POLICY = {'schemaVersion':1, 'shortAcronymAllowlist':['RDF'],
+               'denylist':[], 'reviewedAliases':{}, 'disambiguationOverrides':{},
+               'pageGatedAliases':{}}
+
+
+@pytest.mark.parametrize('case', ['removed', 'moved', 'stale', 'valid', 'related-valid'])
+def test_consumer_rebuilds_json_and_rdf_links_from_current_catalog(tmp_path, case):
+    root=tmp_path/'stage';fixture(root)
+    tags.write_json(root/'jobs/catalog-mention-policy.json',LINK_POLICY)
+    old=tags.BASE+'resource/rdf/'
+    new=tags.BASE+'resource/resource-description-framework/'
+    description='Use RDF, SPARQL and Cypher to build knowledge graphs.' if case!='stale' else 'Build storage systems.'
+    row={'id':'fixture','title':'Engineer','description':description,'active':True,
+         'firstSeenAt':'2020-01-01T00:00:00Z','classification':'qualified',
+         'catalogMentions':[{'qid':'Q54872','title':'RDF','canonicalUrl':old}],
+         'jobTags':[{'label':'Obsolete','relatedCatalogPage':old}],
+         'sharedTags':{'reviewed-sentinel':True}}
+    tags.write_json(root/'data/jobs/jobs.json',[row])
+    resource={'title':'Resource Description Framework','aliases':['RDF'],'wikidataId':'https://www.wikidata.org/wiki/Q54872'}
+    tags.write_json(root/'data/ontologies.json',{'items':[resource]})
+    tags.write_json(root/'data/software.json',{'items':[{'title':'Neo4j','wikidataId':'https://www.wikidata.org/wiki/Q1628290'}] if case=='related-valid' else []})
+    slug='resource-description-framework' if case=='moved' else 'rdf'
+    tags.write_json(root/'data/page_qids.json',{'resource':{} if case=='removed' else {'Q54872':slug},'software':{'Q1628290':'neo4j'} if case=='related-valid' else {}})
+    graph=Graph();subject=URIRef(tags.subject(row,'jobs'))
+    schema=contract.SCHEMA
+    graph.add((subject,RDF.type,schema.JobPosting))
+    graph.add((subject,schema.description,Literal(description)))
+    graph.add((subject,schema.mentions,URIRef(old)))
+    related=URIRef(tags.BASE+'jobs/ontology#relatedCatalogPage')
+    graph.add((subject,related,URIRef(tags.BASE+'software/neo4j/')))
+    graph.add((subject,schema.keywords,Literal('Obsolete')))
+    tags.write_rdf(root/'data/jobs/jobs.ttl',graph)
+    external.reconcile_catalog_links(root)
+    result=tags.read(root/'data/jobs/jobs.json')[0]
+    expected=[] if case in {'removed','stale'} else [new if case=='moved' else old]
+    assert [m['canonicalUrl'] for m in result['catalogMentions']]==expected
+    rebuilt=Graph().parse(root/'data/jobs/jobs.ttl')
+    assert sorted(map(str,rebuilt.objects(subject,schema.mentions)))==expected
+    assert list(rebuilt.objects(subject,related))==([URIRef(tags.BASE+'software/neo4j/')] if case=='related-valid' else [])
+    assert Literal('Obsolete') not in rebuilt.objects(subject,schema.keywords)
+    assert rebuilt.value(subject,schema.description)==Literal(description)
+    for key in ['id','firstSeenAt','classification','sharedTags']:
+        assert result[key]==row[key]
+    if case!='stale':
+        cypher=next(t for t in result['jobTags'] if t['label']=='Cypher')
+        assert cypher.get('relatedCatalogPage')==(tags.BASE+'software/neo4j/' if case=='related-valid' else None)
+    external.reconcile_catalog_links(root)
+    assert tags.read(root/'data/jobs/jobs.json')[0]==result
