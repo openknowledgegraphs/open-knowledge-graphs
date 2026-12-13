@@ -326,12 +326,18 @@ addition workflow, rather than waiting for someone to notice missing related res
    Wikidata for supported source facts (for example P2283 or P361); use maintained
    OKG curation for OKG-specific classifications and reviewed evidence. Never add
    facts or tags merely to obtain recommendations.
-3. Save changes through the existing curation/review machinery, including
-   `curation/classifications.ttl` and, where applicable, `curation/tag-decisions.ttl`
-   with matching source-field bindings in `curation/correction-state/`. Preserve
+3. Save reviewed corrections in `curation/tag-decisions.ttl` with matching
+   source-field bindings in `curation/correction-state/`. Software type corrections
+   use `tagDimension "softwareType"`, one supported primary type, and an exact
+   supporting quote from the bound source field. `curation/classifications.ttl`
+   is a compatibility projection; editing it alone does not survive publication.
+   The versioned classification-review workflow is also supported. Preserve
    stale-evidence checks. Do not edit generated catalog JSON, pages or classification
    projections as inputs.
-4. Validate the resulting classifications and recommendation evidence locally.
+4. Validate the resulting classifications and recommendation evidence through the
+   publication projection path, starting from the pinned catalog without manually
+   inserting expected values into its records. Run projection twice and verify
+   that changed evidence invalidates the decision. Verify the published values too.
    Follow [the recommendation rules](related-resource-recommendations.md): a generic
    Software label, shared license or similar wording does not establish a qualifying
    connection. A software domain alone does not qualify related tools.
