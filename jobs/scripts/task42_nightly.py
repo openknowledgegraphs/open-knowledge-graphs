@@ -26,6 +26,7 @@ REPO_ROOT = ROOT.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import source_progress  # noqa: E402
+from source_state import has_last_good  # noqa: E402
 
 from career_discovery_monitor import (  # noqa: E402
     MAX_WORKERS as DISCOVERY_WORKERS,
@@ -284,18 +285,6 @@ def _replay_source(
     return run
 
 
-def _prior_refreshes(runtime_dir: Path) -> set[str]:
-    path = runtime_dir / "run.json"
-    if not path.is_file():
-        return set()
-    try:
-        payload = json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        return set()
-    values = payload.get("sourceRefreshes", {}) if isinstance(payload, dict) else {}
-    return set(values) if isinstance(values, dict) else set()
-
-
 def _candidate_runtime(runtime_dir: Path) -> Path:
     runtime_dir.parent.mkdir(parents=True, exist_ok=True)
     stage = Path(tempfile.mkdtemp(prefix=".kg-jobs-nightly-", dir=runtime_dir.parent))
@@ -340,7 +329,6 @@ def run_nightly(
             f"nightly worst-case budget {budget}s reaches the workflow timeout"
         )
 
-    prior_refreshes = _prior_refreshes(runtime_dir)
     due: dict[str, object] = {}
     not_due = []
     for key, source in selected.items():
@@ -415,11 +403,7 @@ def run_nightly(
                     })
                     source_progress.emit("source-refreshed", sourceKey=key, fetchedCount=run["fetchedCount"], publicSourceCount=run["publicSourceCount"], replayElapsedSeconds=round(time.monotonic()-replay_started, 3))
                     continue
-            had_last_good = (
-                key in prior_refreshes
-                or (runtime_dir / "sources" / f"{key}.json").is_file()
-                or (runtime_dir / "raw" / f"{key}.json").is_file()
-            )
+            had_last_good = has_last_good(runtime_dir, key)
             source_progress.emit("source-failed", sourceKey=key, retainedLastGood=had_last_good)
             source_results.append({
                 "sourceKey": key,

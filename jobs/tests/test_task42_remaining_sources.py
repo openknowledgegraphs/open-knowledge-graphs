@@ -1322,3 +1322,20 @@ def test_fixed_cohort_ignores_registry_growth_but_detects_missing_members(monkey
                                 if r["identifier"] != removed]
     with pytest.raises(audit.AuditError, match="cohort drifted"):
         audit.fixed_cohort()
+
+
+def test_nightly_history_without_source_file_is_not_reported_as_retained(tmp_path):
+    runtime = fixture_runtime(tmp_path)
+    key = "first-party-university-of-maryland"
+    (runtime / "sources" / f"{key}.json").unlink()
+    result = task42_nightly.run_nightly(
+        runtime_dir=runtime,
+        retrieved_at="2026-08-29T00:00:00Z",
+        selected_source=key,
+        batch_executor=lambda batch, sources, timeout_seconds: {
+            name: {"error": "simulated timeout", "rawPayload": None} for name in batch
+        },
+        monitor_runner=lambda **kwargs: {"counts": {"pages": 68}},
+    )
+    assert result["sourceResults"][0]["status"] == "isolated-failure"
+    assert result["sourceFailures"] == 1

@@ -22,6 +22,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: dataset-refresh-jobs
@@ -87,6 +88,27 @@ jobs:
           key: kg-jobs-private-last-good-${{ github.ref_name }}-${{ github.run_id }}
           restore-keys: |
             kg-jobs-private-last-good-${{ github.ref_name }}-
+
+      - name: Audit restored source state
+        id: source_state
+        run: python scripts/restore_source_state.py --runtime runtime --github-output "$GITHUB_OUTPUT"
+
+      - name: Fetch reviewed last-good recovery artifact
+        if: steps.source_state.outputs.needed == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          repository: openknowledgegraphs/open-knowledge-graphs
+          run-id: 48664103013
+          name: first-party-diagnostics-48664103013
+          path: ${{ runner.temp }}/jobs-state-recovery
+
+      - name: Restore missing state with pinned checksums and matching freshness
+        if: steps.source_state.outputs.needed == 'true'
+        run: >-
+          python scripts/restore_source_state.py --runtime runtime
+          --backup "$RUNNER_TEMP/jobs-state-recovery"
+          --receipt curation/state-recovery-2026-12-10.json
 
       - name: Build one bounded-parallel production snapshot
         id: refresh
