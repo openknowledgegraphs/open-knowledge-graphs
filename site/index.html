@@ -3,6 +3,18 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+      // Set theme and entry before paint; explicit links and history win.
+      let visited = false;
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('okg-theme') === 'light' ? 'light' : 'dark';
+        visited = localStorage.getItem('okg-catalog-visited') === 'true';
+      } catch (_) { /* Storage unavailable: retain the ordinary cover. */ }
+      const navigation = performance.getEntriesByType('navigation')[0];
+      if (!location.hash && (!navigation || navigation.type === 'navigate') && (location.search || visited)) {
+        document.documentElement.dataset.catalogEntry = 'true';
+      }
+    </script>
     <title>Open Knowledge Graphs</title>
     <meta
       name="description"
@@ -23,7 +35,6 @@
     <meta name="twitter:description" content="Browse ontologies, vocabularies, taxonomies, data standards, and semantic software from a daily-refreshed RDF catalog.">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png?v=20261210">
     <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5"></script>
-    <link rel="stylesheet" href="./style.css?v=d38663497615">
     <link rel="stylesheet" href="./contribute.css?v=e7b908e7ed81">
     <script type="application/ld+json">
     {
@@ -85,13 +96,31 @@
     }
     </script>
   <link rel="stylesheet" href="./shared-tags.css?v=a323037e901c">
+    <link rel="stylesheet" href="./style.css?v=8b8cc80423a1">
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
-<div class="cover-stage"><div class="cover-sticky"><div class="wrap"><div class="cover-main"><section class="hero" aria-labelledby="title"><div><h1 id="title"><span>Open Knowledge</span><span>Graphs</span></h1></div><div><p class="intro">knowledge built together</p><a class="button" href="#catalog">enter the catalog</a></div></section><nav class="destinations" aria-label="Project links"><a href="about.html">About</a><a href="https://stevehedden.substack.com/">Newsletter</a><a href="https://api.openknowledgegraphs.com/">API</a><a href="https://github.com/openknowledgegraphs/open-knowledge-graphs#readme">Docs / GitHub</a></nav></div></div></div></div>
+    <a class="skip-link" href="#catalog">Skip to catalog</a>
+    <section class="cover" id="introduction" aria-labelledby="title">
+      <div class="cover-topline">
+        <a href="./#introduction" class="cover-logo" aria-label="Open Knowledge Graphs introduction"><img src="./favicon.svg" alt="" width="32" height="32"></a>
+        <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+      </div>
+      <div class="cover-hero">
+        <h1 id="title">Open Knowledge Graphs</h1>
+        <p class="cover-tagline">knowledge built together</p>
+        <div class="network-globe"><canvas id="network" role="img" aria-label="An illustrative globe of connected nodes, representing shared knowledge"></canvas></div>
+        <a class="cover-enter" href="#catalog">enter the catalog</a>
+      </div>
+    </section>
 <div id="catalog">
+    <nav class="catalog-navigation" aria-label="Project links">
+      <a href="about.html">About</a>
+      <a href="https://stevehedden.substack.com/">Newsletter</a>
+      <a href="https://api.openknowledgegraphs.com/">API</a>
+      <a href="https://github.com/openknowledgegraphs/open-knowledge-graphs#readme">Docs / GitHub</a>
+    </nav>
     <header class="site-header">
-      <h2><a class="site-home-link" href="./" aria-label="Open Knowledge Graphs homepage"><img src="./favicon.svg" alt="" class="site-logo">Open Knowledge Graphs</a></h2>
+      <h2><a class="site-home-link" href="./#introduction" aria-label="Open Knowledge Graphs homepage"><img src="./favicon.svg" alt="" class="site-logo">Open Knowledge Graphs</a></h2>
       <p class="site-subtitle">
         Browse ontologies, vocabularies, taxonomies, data standards, and semantic software from a daily-refreshed RDF catalog.
       </p>
@@ -146,7 +175,7 @@
               id="catalog-search"
               name="q"
               type="search"
-              placeholder="Search catalog"
+              placeholder="Search"
               autocomplete="off"
             ><button class="search-submit" type="submit">Search</button></div>
           </div>
@@ -420,8 +449,14 @@
 </dialog>
 
 </div>
+    <script>
+      if (document.documentElement.dataset.catalogEntry) {
+        document.getElementById('catalog').scrollIntoView({behavior: 'instant'});
+        delete document.documentElement.dataset.catalogEntry;
+      }
+    </script>
     <script src="./contribute.js?v=a5bdfab72db5" defer></script>
     <script src="./shared-tags.js?v=5cc362186aa8" defer></script>
-    <script src="./app.js?v=a4d477f7f201" defer></script>
+    <script src="./app.js?v=8e2ecbf0950c" defer></script>
   </body>
 </html>

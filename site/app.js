@@ -2276,31 +2276,55 @@
   init();
 })();
 
-// Progressively enhance the cover; the catalog works without this animation.
+// Homepage theme and entry are separate from catalog filtering and ranking.
 (() => {
- const stage = document.querySelector('.cover-stage');
- if (!stage) return;
- const cover = stage.querySelector('.cover-sticky');
- const reduced = matchMedia('(prefers-reduced-motion: reduce)');
- let pending = false;
- function paint() {
-  pending = false;
-  const distance = stage.offsetHeight - window.innerHeight;
-  const progress = reduced.matches ? 0 : Math.max(0, Math.min(1, -stage.getBoundingClientRect().top / Math.max(1, distance)));
-  cover.style.opacity = String(1 - progress);
-  cover.style.transform = `translateY(${-progress * 65}px)`;
-  cover.inert = progress > .95;
- }
- addEventListener('scroll', () => { if (!pending) { pending = true; requestAnimationFrame(paint); } }, {passive:true});
- addEventListener('resize', paint);
- reduced.addEventListener('change', paint);
- paint();
- stage.querySelector('.hero .button').addEventListener('click', event => {
-  event.preventDefault();
-  document.getElementById('catalog').scrollIntoView({behavior: reduced.matches ? 'instant' : 'smooth'});
- });
- // Existing shared search/filter URLs land directly at their results.
- if (location.search || location.hash === '#catalog-results') {
-  document.getElementById('catalog').scrollIntoView({behavior:'instant'});
- }
+  const button = document.querySelector('.theme-toggle');
+  if (!button) return;
+  function showTheme() {
+    const light = document.documentElement.dataset.theme === 'light';
+    button.textContent = light ? 'Dark mode' : 'Light mode';
+    button.setAttribute('aria-pressed', String(light));
+  }
+  button.addEventListener('click', () => {
+    const theme = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem('okg-theme', theme); } catch (_) { /* Session-only theme. */ }
+    showTheme();
+    window.dispatchEvent(new Event('okg-theme-change'));
+  });
+  showTheme();
+  const catalog = document.getElementById('catalog');
+  const observer = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) {
+      try { localStorage.setItem('okg-catalog-visited', 'true'); } catch (_) { /* Optional preference. */ }
+      observer.disconnect();
+    }
+  });
+  observer.observe(catalog.querySelector('.site-header'));
+})();
+
+(() => {
+// Deterministic illustrative network, not a representation of catalog records.
+const canvas=document.getElementById('network');
+if (!canvas) return;
+const ctx=canvas.getContext('2d');
+if (!ctx) return;
+let seed=47;const rand=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296};const normal=()=>Math.sqrt(-2*Math.log(Math.max(rand(),.0001)))*Math.cos(2*Math.PI*rand());const unit=v=>{const m=Math.hypot(...v);return v.map(x=>x/m)};
+const centers=Array.from({length:17},()=>unit([normal(),normal(),normal()]));const nodes=Array.from({length:1600},(_,i)=>{const c=centers[i%17],spread=i<850?.085:.42;return {p:i<1000?unit(c.map(x=>x+normal()*spread)):unit([normal(),normal(),normal()]),size:i%37===0?2.8:.5+rand()*1.25,green:i%17<6}});
+const edges=[];for(let i=0;i<nodes.length;i++){let added=0;for(let j=i+1;j<nodes.length;j++){const d=Math.hypot(...nodes[i].p.map((x,k)=>x-nodes[j].p[k]));if((d<.13&&rand()<.33)||(d<.9&&rand()<.002)){edges.push([i,j]);if(++added>7)break}}}
+let rotation=.52;
+function draw(){const light=document.documentElement.dataset.theme==='light';const box=canvas.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);const pixels=Math.round(box.width*dpr);if(canvas.width!==pixels||canvas.height!==pixels){canvas.width=pixels;canvas.height=pixels}ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,box.width,box.height);const w=box.width,r=w*.455,angle=rotation,tilt=-.15;const pts=nodes.map(n=>{let [x,y,z]=n.p;const X=x*Math.cos(angle)+z*Math.sin(angle),Z=z*Math.cos(angle)-x*Math.sin(angle);return {x:w/2+(X*Math.cos(tilt)-y*Math.sin(tilt))*r,y:w/2+(X*Math.sin(tilt)+y*Math.cos(tilt))*r,z:Z,n}});
+for(const [a,b] of edges){const p=pts[a],q=pts[b],front=(p.z+q.z)/2;ctx.strokeStyle=`rgba(${light?'62,82,66':'211,207,180'},${.04+(front+1)*.085})`;ctx.lineWidth=.45;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke()}
+pts.sort((a,b)=>a.z-b.z).forEach(p=>{ctx.globalAlpha=.27+(p.z+1)*.34;ctx.fillStyle=light?(p.n.green?'#547353':'#394b40'):(p.n.green?'#a5b3a0':'#e1dac0');ctx.beginPath();ctx.arc(p.x,p.y,p.n.size*(.65+(p.z+1)*.23),0,Math.PI*2);ctx.fill()});ctx.globalAlpha=1}
+window.addEventListener('okg-theme-change',draw);
+new ResizeObserver(draw).observe(canvas.parentElement);draw();
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+let animationId=0,lastTick=0,globeVisible=true;
+function animate(now){animationId=0;if(lastTick)rotation+=Math.min(now-lastTick,100)*Math.PI*2/90000;lastTick=now;draw();animationId=requestAnimationFrame(animate)}
+function updateAnimation(){cancelAnimationFrame(animationId);animationId=0;lastTick=0;if(!reducedMotion.matches&&!document.hidden&&globeVisible)animationId=requestAnimationFrame(animate)}
+new IntersectionObserver(entries=>{globeVisible=entries[0].isIntersecting;updateAnimation()}).observe(canvas);
+reducedMotion.addEventListener('change',updateAnimation);
+document.addEventListener('visibilitychange',updateAnimation);
+updateAnimation();
+
 })();
