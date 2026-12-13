@@ -2,11 +2,11 @@
 
 This separate Cloudflare Worker addresses [issue #586](https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/586): GitHub's native cron has created runs hours after the requested time. The Worker dispatches `refresh-catalog-data.yml` on `main`; the existing successful-batch publication trigger stays unchanged. It does not run acquisition or publication itself, and cannot guarantee GitHub runner availability or a successful refresh.
 
-The committed configuration is **disabled, with no cron triggers**. Merging this code alone does not change the current nightly schedule. No public HTTP trigger is exposed and no catalog/API deployment is required.
+The committed configuration is **enabled**, with Cloudflare cron `17,27,37 6 * * *`. GitHub native cron is removed from the combined workflow. Deploy this configuration only after that removal reaches `main`. No public HTTP trigger is exposed and no catalog/API deployment is required.
 
 ## Operation
 
-After activation, use `17,27,37 6 * * *`: 00:17 Costa Rica, with follow-up checks at 00:27 and 00:37 (Costa Rica stays on UTC-6). A tick delayed by more than 30 minutes is rejected, rather than starting an old nightly run at an arbitrary time.
+The nightly schedule is `17,27,37 6 * * *`: 00:17 Costa Rica, with follow-up checks at 00:27 and 00:37 (Costa Rica stays on UTC-6). A tick delayed by more than 30 minutes is rejected, rather than starting an old nightly run at an arbitrary time.
 
 One Durable Object serializes all ticks. A durable record keyed by local calendar date is stored **before** the dispatch request. The Worker:
 
@@ -50,7 +50,9 @@ After code review and approval to deploy:
 5. Between trigger windows, after the cron removal is on `main`, check that no old scheduled/queued refresh remains. Deploy the enabled Worker from the reviewed cutover commit. Do not leave both cron systems active. Allow for Cloudflare trigger propagation (up to 15 minutes); avoid cutting over immediately before 00:17.
 6. Observe the first natural nightly tick: verify its daily title, one batch run ID, start time, three refresh jobs, and publication outcome. Follow-up ticks should reuse the receipt, not dispatch again. Check scheduled-event logs and actual GitHub creation times for a week before closing #586. Testing the dispatch sooner requires explicit authorization to start that workflow.
 
-The current PR intentionally stops before step 2; deployment and credential provisioning are separate activation work. A PR or local test does not establish that the scheduler is live.
+Initial provisioning used a disabled Worker. The December 13 cutover configuration enables Cloudflare after removing GitHub cron. Verify the deployed configuration and first natural nightly run; a merged PR alone does not establish that the scheduler is live.
+
+Credential owner: Steve Hedden. The dedicated token expires January 12, 2027; rotate it before that date using the same repository scope and Actions read/write permission.
 
 ## Recovery and rollback
 

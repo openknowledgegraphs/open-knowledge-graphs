@@ -171,11 +171,12 @@ test('ambiguous result and final blocked tick surface as failed scheduled events
   }
 });
 
-test('shipping configuration is inert and existing GitHub cron remains in place', () => {
+test('Cloudflare owns the nightly schedule and GitHub remains manually dispatchable', () => {
   const config = readFileSync(new URL('../wrangler.toml', import.meta.url), 'utf8');
   const workflow = readFileSync(new URL('../../.github/workflows/refresh-catalog-data.yml', import.meta.url), 'utf8');
-  assert.match(config, /ENABLED = "false"/); assert.match(config, /crons = \[\]/);
+  assert.match(config, /ENABLED = "true"/); assert.match(config, /crons = \["17,27,37 6 \* \* \*"\]/);
   assert.match(config, /workers_dev = false/); assert.match(config, /new_sqlite_classes = \["RefreshCoordinator"\]/);
-  assert.match(workflow, /cron: "17 6 \* \* \*"/);
+  assert.doesNotMatch(workflow, /schedule:/);
+  assert.match(workflow, /workflow_dispatch:/);
   assert.match(workflow, /scheduler_key:/); assert.match(workflow, /Nightly catalog refresh/);
 });

@@ -58,7 +58,7 @@ def test_combined_refresh_and_barrier_precede_publication():
     combined = (ROOT / '.github/workflows/refresh-catalog-data.yml').read_text()
     assert 'uses: ./.github/workflows/update-resource.yml' in combined
     assert 'uses: ./.github/workflows/update-software.yml' in combined
-    assert 'schedule:' in combined
+    assert 'schedule:' not in combined
     for name in ['update-resource.yml', 'update-software.yml', 'update-jobs.yml']:
         text = (ROOT / '.github/workflows' / name).read_text()
         assert 'workflow_call:' in text and 'workflow_dispatch:' in text
@@ -72,7 +72,10 @@ def test_combined_refresh_and_barrier_precede_publication():
 
 def test_midnight_batch_is_the_only_automatic_publication_trigger():
     combined = (ROOT / '.github/workflows/refresh-catalog-data.yml').read_text()
-    assert 'cron: "17 6 * * *"' in combined
+    assert 'workflow_dispatch:' in combined
+    config = (ROOT / 'scheduler/wrangler.toml').read_text()
+    assert 'ENABLED = "true"' in config
+    assert 'crons = ["17,27,37 6 * * *"]' in config
     assert 'uses: ./.github/workflows/update-jobs.yml' in combined
     assert 'secrets: inherit' in combined
     publisher = (ROOT / '.github/workflows/update-data.yml').read_text()
