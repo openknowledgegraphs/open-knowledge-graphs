@@ -102,6 +102,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           pip install -r jobs/requirements.txt
+          pip install -r requirements-jobs-contract.txt
 
       - name: Run complete jobs suite for catalog-mention changes
         if: steps.mention_scope.outputs.mentions_only == 'true'
