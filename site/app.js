@@ -63,6 +63,15 @@
     jobs: { sort: "firstSeenAt", order: "desc" },
   };
 
+  const tabSorts = new Map();
+  const SORT_LABELS = {
+    title: "Title", types: "Resource type", licenses: "License", partOf: "Parent project",
+    documentationScore: "Metadata completeness", releaseDate: "Latest release",
+    latestVersion: "Latest version", employer: "Employer", location: "Location",
+    remote: "Workplace", firstSeenAt: "Added to OKG", datePosted: "Date posted",
+    salary: "Salary", relevance: "Relevance",
+  };
+
   const SORT_FIELDS = {
     ontologies: new Set(["title", "types", "licenses", "partOf", "documentationScore", "releaseDate"]),
     software: new Set(["title", "licenses", "latestVersion", "releaseDate"]),
@@ -108,6 +117,9 @@
   const dom = {
     searchInput: document.getElementById("catalog-search"),
     resultsMeta: document.getElementById("results-meta"),
+    sortField: document.getElementById("catalog-sort"),
+    sortDirection: document.getElementById("catalog-sort-direction"),
+    sortHelp: document.getElementById("catalog-sort-help"),
     pagination: document.getElementById("catalog-pagination"),
     previousPage: document.getElementById("previous-page"),
     nextPage: document.getElementById("next-page"),
@@ -410,6 +422,7 @@
       normalized.order = "asc";
     }
 
+    if (normalized.sort === "relevance") normalized.order = "desc";
     return normalized;
   }
 
@@ -1549,7 +1562,8 @@
         ? ` in ${SOFTWARE_TYPE_ID_TO_LABEL.get(state.softwareType)}`
         : "";
     const catalogText = matchingCount === totalCount ? "" : ` (${totalText} total)`;
-    const rankingText = state.sort === "relevance" ? " Sorted by relevance." : "";
+    const rankingText = state.sort === "relevance" ? " Sorted by relevance."
+      : ` Sorted by ${SORT_LABELS[state.sort].toLowerCase()}, ${state.order === "asc" ? "ascending" : "descending"}.`;
     dom.resultsMeta.textContent = `Showing ${rangeText} of ${matchingText} ${label}${categoryText}${queryText}${catalogText}.${rankingText}`;
   }
 
@@ -1627,6 +1641,22 @@
   }
 
   function updateSortUi() {
+    if (dom.sortField && dom.sortDirection) {
+      clearChildren(dom.sortField);
+      const fields = [...SORT_FIELDS[state.tab]];
+      if (state.q.trim()) fields.unshift("relevance");
+      for (const field of fields) {
+        const option = document.createElement("option");
+        option.value = field;
+        option.textContent = SORT_LABELS[field];
+        dom.sortField.appendChild(option);
+      }
+      dom.sortField.value = state.sort;
+      dom.sortDirection.value = state.order;
+      dom.sortDirection.disabled = state.sort === "relevance";
+      if (dom.sortHelp) dom.sortHelp.hidden = state.sort !== "documentationScore";
+    }
+
     dom.sortButtons.forEach((button) => {
       const panel = button.closest("[data-panel]");
       if (!panel) {
@@ -1712,6 +1742,7 @@
 
   function applyState(nextState, historyAction = "push") {
     state = normalizeState(nextState);
+    tabSorts.set(state.tab, { sort: state.sort, order: state.order, q: state.q.trim() });
     syncSearchInput();
     if (historyAction !== "none") {
       updateUrlFromState(historyAction);
@@ -1746,11 +1777,11 @@
     syncSearchInput();
     if (nextTab === state.tab) return;
     const previousTab = state.tab;
-    const nextState = { ...state, tab: nextTab, page: 1 };
-    if (!isSortAllowed(nextState.tab, nextState.sort)) {
-      nextState.sort = nextState.q.trim() ? "relevance" : TAB_DEFAULT_SORT[nextState.tab].sort;
-      nextState.order = nextState.q.trim() ? "desc" : TAB_DEFAULT_SORT[nextState.tab].order;
-    }
+    const remembered = tabSorts.get(nextTab);
+    const sorting = remembered && remembered.q === state.q.trim()
+      ? remembered
+      : state.q.trim() ? { sort: "relevance", order: "desc" } : TAB_DEFAULT_SORT[nextTab];
+    const nextState = { ...state, tab: nextTab, sort: sorting.sort, order: sorting.order, page: 1 };
     applyState(nextState);
     trackAnalyticsEvent("tab_switch", {
       fromTab: previousTab,
@@ -1835,6 +1866,16 @@
         toggleSort(sortKey);
       });
     });
+
+    if (dom.sortField && dom.sortDirection) {
+      const selectSort = () => {
+        const sort = dom.sortField.value;
+        if (!isSortAllowed(state.tab, sort)) return;
+        applyState({ ...state, sort, order: dom.sortDirection.value, page: 1 });
+      };
+      dom.sortField.addEventListener("change", selectSort);
+      dom.sortDirection.addEventListener("change", selectSort);
+    }
 
     dom.categoryButtons.forEach((button) => {
       button.addEventListener("click", () => {

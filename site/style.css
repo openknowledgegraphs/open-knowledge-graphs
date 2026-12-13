@@ -898,3 +898,13 @@ a, a:hover, .activity-title, .resource-table td:first-child>a, .job-title-text, 
   .catalog-navigation { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; max-width: 388px; width: 100%; padding: 20px 24px 24px; justify-items: center; text-align: center; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
+
+/* Shared sort controls remain available in both table and card layouts. */
+.catalog-sorting { display:flex; align-items:center; flex-wrap:wrap; gap:.65rem; padding:1rem; }
+.catalog-sorting select { max-width:100%; min-width:0; font:inherit; color:inherit; background:var(--surface, #242925); border:1px solid #68776e; border-radius:.4rem; padding:.45rem .65rem; }
+.catalog-sorting select:focus-visible { outline:2px solid #b9d4e6; outline-offset:3px; }
+.catalog-sorting p { flex-basis:100%; margin:0; font-size:.9rem; }
+@media(max-width:760px) {
+  .catalog-sorting { display:grid; grid-template-columns:auto minmax(0,1fr); }
+  .catalog-sorting p { grid-column:1 / -1; }
+}
