@@ -3036,3 +3036,15 @@ src:include-Q60740694 a okg:SourceInclusion ;
     okg:sourceDataset src:WikidataDataset ;
     okg:sourceEntity wd:Q60740694 ;
     okg:targetTerm okg:ControlledVocabulary .
+
+# Reviewed standalone Python package; do not retype its bundled engine as a new database.
+src:include-Q142556035 a okg:SourceInclusion ;
+    dcterms:description "FalkorDB Lite is a separately released Python library that bundles and manages a local FalkorDB server. It derives from RedisLite but adds FalkorDB-specific graph APIs and packaging. Admit this reviewed library with its uses-FalkorDB relationship; library membership or use of a database alone does not qualify under the semantic-resource library route. The wrapper and bundled binaries have separate license scopes."@en ;
+    dcterms:source <https://github.com/FalkorDB/falkordblite>,
+        <https://pypi.org/project/falkordblite/>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/680> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142556035 ;
+    okg:targetTerm okg:Software .
