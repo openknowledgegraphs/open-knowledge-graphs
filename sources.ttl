@@ -3048,3 +3048,15 @@ src:include-Q142556035 a okg:SourceInclusion ;
     okg:sourceDataset src:WikidataDataset ;
     okg:sourceEntity wd:Q142556035 ;
     okg:targetTerm okg:Software .
+
+# Reviewed evaluation harness; distinct from the paper and companion benchmark dataset.
+src:include-Q142556047 a okg:SourceInclusion ;
+    dcterms:description "OntologyBench provides executable Python tooling for constructing, evaluating and refining ontology models over enterprise data. Admit this reviewed ontology-engineering evaluation harness without classifying the software or benchmark dataset as an ontology, or treating the harness as an ontology editor. Its Apache-2.0 code is distinct from the separately licensed companion data package."@en ;
+    dcterms:source <https://github.com/HKUST-KnowComp/OntologyBench>,
+        <https://arxiv.org/abs/2612.10226>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/680> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142556047 ;
+    okg:targetTerm okg:Software .
