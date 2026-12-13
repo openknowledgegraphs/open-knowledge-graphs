@@ -45,5 +45,15 @@ was attempted, rollback restores that pinned complete site, including the newer
 homepage, and verifies the homepage asset bytes as well as the catalog generation.
 
 The optional About page is checksum-verified in the homepage overlay even when it
-is new to the baseline. Existing five-asset releases remain valid. The scroll
+is new to the baseline. Existing five-asset releases remain valid. The version 4
 cover and catalog theme use the production catalog directly, with no preview iframe.
+The embedded Fraunces font, grain, and illustrative network globe stay within the
+existing homepage assets and use this homepage-only publishing path.
+
+The theme is stored under `okg-theme`. After a visitor reaches the catalog, ordinary
+new homepage navigations enter the catalog using `okg-catalog-visited`. Explicit
+anchors, logo links to `#introduction`, reloads, and browser history keep their
+normal navigation behavior. Both preferences are optional when storage is blocked.
+The single project-navigation row sits between cover and catalog without a sticky
+layout transition. The globe stops animating for reduced motion, a hidden document,
+or an offscreen canvas.

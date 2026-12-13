@@ -1375,7 +1375,7 @@ test("catalog browsing hides highlights while home and back restore them", async
   const home = await createApp({ payloads });
   home.document.getElementById("tab-ontologies").click();
   assert.equal(home.document.getElementById("recent-activity").hidden, true);
-  assert.match(SITE_SOURCE, /class="site-home-link" href="\.\/"/);
+  assert.match(SITE_SOURCE, /class="site-home-link" href="\.\/#introduction"/);
 });
 
 
@@ -1447,31 +1447,36 @@ test("jobs not confirmed by their source for 14 days are hidden by default and s
   assert.equal(ontologies.document.getElementById("job-freshness-filters").hidden, true);
 });
 
-test("entering the catalog scrolls without focusing an input or opening a mobile keyboard", () => {
-  const enhancement = APP_SOURCE.slice(APP_SOURCE.indexOf('// Progressively enhance the cover;'));
-  for (const reducedMotion of [false, true]) {
-    let click, scrolled, focused = false;
-    const cover = { style: {} };
-    const stage = {
-      offsetHeight: 1600,
-      getBoundingClientRect: () => ({ top: 0 }),
-      querySelector: selector => selector === '.cover-sticky' ? cover : {
-        addEventListener: (name, handler) => { click = handler; }
-      }
-    };
-    vm.runInNewContext(enhancement, {
-      document: {
-        querySelector: () => stage,
-        getElementById: id => id === 'catalog' ? {
-          scrollIntoView: options => { scrolled = options.behavior; }
-        } : { focus: () => { focused = true; } }
-      },
-      window: { innerHeight: 800 },
-      matchMedia: () => ({ matches: reducedMotion, addEventListener() {} }),
-      addEventListener() {}, requestAnimationFrame() {}, location: { search: '', hash: '' }
+test("homepage entry respects explicit links, history and unavailable storage", () => {
+  const bootstrap = SITE_SOURCE.match(/<script>\s*(\/\/ Set theme and entry before paint;[\s\S]*?)<\/script>/)[1];
+  for (const [visited, search, hash, type, blocked, expected] of [
+    [false, '', '', 'navigate', false, false],
+    [true, '', '', 'navigate', false, true],
+    [true, '', '#introduction', 'navigate', false, false],
+    [true, '', '#catalog-results', 'navigate', false, false],
+    [true, '', '', 'back_forward', false, false],
+    [true, '', '', 'reload', false, false],
+    [false, '?tab=jobs', '', 'navigate', false, true],
+    [true, '', '', 'navigate', true, false],
+    [false, '?tab=jobs', '', 'navigate', true, true],
+  ]) {
+    const document = {documentElement: {dataset: {}}};
+    vm.runInNewContext(bootstrap, {
+      document, location: {search, hash}, performance: {getEntriesByType: () => [{type}]},
+      localStorage: {getItem: key => {if (blocked) throw Error('Denied'); return key === 'okg-theme' ? 'light' : String(visited);}},
     });
-    click({ preventDefault() {} });
-    assert.equal(scrolled, reducedMotion ? 'instant' : 'smooth');
-    assert.equal(focused, false);
+    assert.equal(Boolean(document.documentElement.dataset.catalogEntry), expected);
+    if (!blocked) assert.equal(document.documentElement.dataset.theme, 'light');
   }
+});
+
+test("cover uses a native catalog link without input focus or preview scaffolding", () => {
+  assert.match(SITE_SOURCE, /class="cover-enter" href="#catalog"/);
+  assert.equal((SITE_SOURCE.match(/aria-label="Project links"/g) || []).length, 1);
+  assert.doesNotMatch(SITE_SOURCE, /<iframe|Version 3|catalog-frame/);
+  const enhancement = APP_SOURCE.slice(APP_SOURCE.indexOf('// Homepage theme and entry'));
+  assert.doesNotMatch(enhancement, /\.focus\(/);
+  assert.match(enhancement, /prefers-reduced-motion/);
+  assert.match(enhancement, /document\.hidden/);
+  assert.match(enhancement, /IntersectionObserver/);
 });
