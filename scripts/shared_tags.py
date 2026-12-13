@@ -352,6 +352,8 @@ def assessment_graph(record,assignments,terms,overrides):
     accepted={a['target']:dict(a) for a in assignments if a['state'] in ('accepted','reviewed') and record['subject'] not in terms[a['target']].get('catalogIdentities',terms[a['target']].get('catalogPages',[])) and record['subject']!=a['target']}
     for (owner,target),decision in overrides.items():
         if owner!=record['subject']:continue
+        # Scalar software types are resolved and annotated by classification_review.
+        if decision.get('tagDimension')=='softwareType':continue
         if decision['reviewState']=='rejected':accepted.pop(target,None)
         else:
             if target not in terms:raise ValueError('Human decision target not in vocabulary')

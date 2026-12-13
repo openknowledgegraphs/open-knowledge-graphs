@@ -274,6 +274,28 @@ def prepare_record(root, r, terms, prior, results, overrides, bindings=None):
         r['assessment_status']={'accepted':'complete','reviewed-empty':'reviewed-empty','deferred':'deferred'}[review['outcome']]
         r['findings']=review['findings'];r['method']=review['method'];r['reviewer']=review['reviewer']
         break
+    # Software types need the same maintained, evidence-bound correction path
+    # as tags. classifications.ttl is rebuilt from these decisions, not an input
+    # to replay. An invalidated correction must not fall back to a prior type.
+    type_decisions={k:v for k,v in overrides.items()
+                    if k[0]==r['subject'] and v.get('tagDimension')=='softwareType'}
+    if type_decisions:
+        if r['kind']!='software':raise ValueError('Software type correction on non-software record')
+        r['software_type']=None
+        r.pop('software_type_evidence',None)
+        accepted=[]
+        for key,decision in type_decisions.items():
+            if key not in r['overrides']:continue
+            term=terms.get(key[1])
+            if not term or term['dimension']!='softwareType':raise ValueError('Invalid software type correction target')
+            if decision['reviewState']=='rejected':continue
+            field=decision.get('sourceField','')
+            quote=decision.get('supportingText','')
+            if not quote or not tags.evidence_matches(quote,r['fields'].get(field,'')):
+                r['assessment_status']='pending';r['review_reason']='changed';continue
+            accepted.append((key[1],{'field':field,'quote':quote}))
+        if len(accepted)>1:raise ValueError('Conflicting primary software type corrections')
+        if accepted:r['software_type'],r['software_type_evidence']=accepted[0]
     rows.sort(key=lambda a:a['target'])
     r['vocabulary_context']={k:semantics(terms[k]) for k in ({a['target'] for a in rows}|set(r['candidates'])) if k in terms}
     r['key']=tags.digest([r['subject'],r['fields'],r['assessment_status'],rows,r.get('software_type'),r.get('applied_review'),r['vocabulary_context'],r['overrides'] if not r['overrides'] else sorted((list(k),v) for k,v in r['overrides'].items())])
