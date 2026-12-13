@@ -732,6 +732,11 @@ def make_page(item, dataset, slug, *, page_urls=()):
     page = f"""<!doctype html>
 <html lang="en">
   <head>
+    <script>
+      try {{
+        document.documentElement.dataset.theme = localStorage.getItem('okg-theme') === 'light' ? 'light' : 'dark';
+      }} catch (_) {{}}
+    </script>
     <meta charset="utf-8">
     <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5"></script>
     <script defer src="../../detail-analytics.js?v={analytics_version}"></script>

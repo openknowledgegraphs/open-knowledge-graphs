@@ -24,6 +24,30 @@ def statement(prop, value, label, qualifiers=()):
 
 
 class ResourceDetailDesignTests(unittest.TestCase):
+    def test_saved_theme_runs_before_styles_and_handles_unavailable_storage(self):
+        import subprocess
+        for dataset in ('resource', 'software'):
+            html = pages.make_page(fixture(), dataset, 'example')
+            bootstrap = re.search(r'<script>(.*?)</script>', html, re.S)
+            self.assertIsNotNone(bootstrap)
+            self.assertLess(bootstrap.start(), html.index('rel="stylesheet"'))
+            # Execute the generated script, including the blocked-storage path.
+            result = subprocess.run(['node', '-e', """
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const script = process.argv[1];
+for (const [saved, expected] of [['light', 'light'], ['dark', 'dark'], [null, 'dark'], ['invalid', 'dark']]) {
+  const context = {document: {documentElement: {dataset: {}}}, localStorage: {
+    getItem(key) { assert.equal(key, 'okg-theme'); return saved; }
+  }};
+  vm.runInNewContext(script, context);
+  assert.equal(context.document.documentElement.dataset.theme, expected);
+}
+vm.runInNewContext(script, {document: {documentElement: {dataset: {}}},
+  localStorage: {getItem() {throw new Error('Storage denied');}}});
+""", bootstrap.group(1)], capture_output=True, text=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_detail_analytics_context_is_escaped_and_tracker_loaded_once(self):
         from html.parser import HTMLParser
         class Tags(HTMLParser):
