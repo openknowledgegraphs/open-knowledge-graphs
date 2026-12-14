@@ -54,23 +54,23 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://openknowledgegraphs.com/software/parliament/",
+      "name": "Parliament"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://openknowledgegraphs.com/software/gh-rdf3x/",
+      "name": "GH-RDF3X"
+    },
+    {
+      "@type": "SoftwareApplication",
       "@id": "https://openknowledgegraphs.com/software/nitrosbase/",
       "name": "NitrosBase"
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/turingdb/",
-      "name": "TuringDB"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/4store/",
-      "name": "4store"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/allegrograph/",
-      "name": "AllegroGraph"
+      "@id": "https://openknowledgegraphs.com/software/ostrich/",
+      "name": "Ostrich"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -94,12 +94,38 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"assignment\":\"https://openknowledgegraphs.com/tag-assignments/ec5a3a334e6448e56164a1960527935fcfc8178f23193090c7bebc34875f853a\",\"field\":\"description\",\"kind\":\"classification\",\"method\":\"human-review\",\"quote\":\"gStore - a graph based RDF triple store.\",\"relation\":\"uses\",\"reviewState\":\"reviewed\",\"source\":\"https://openknowledgegraphs.com/software/gstore/\",\"target\":\"https://openknowledgegraphs.com/resource/resource-description-framework/\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/software/gstore/#recommendation-47e6570a2a0100e0f2e9",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/software/parliament/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Parliament",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/gstore/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/parliament/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Graph Database"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/software/gstore/#recommendation-be91497c52015ec3cdcd",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/software/gh-rdf3x/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "GH-RDF3X",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/gstore/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/gh-rdf3x/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Graph Database"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/software/gstore/#recommendation-10b2e3c9cffbb59bc8ba",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/software/nitrosbase/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "NitrosBase",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/gstore/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/nitrosbase/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
@@ -107,40 +133,14 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Graph Database"
     },
     {
-      "@id": "https://openknowledgegraphs.com/software/gstore/#recommendation-abf275b0e557adcf4c0b",
+      "@id": "https://openknowledgegraphs.com/software/gstore/#recommendation-edff648724ace8b9f9e1",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/turingdb/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "TuringDB",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/gstore/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/turingdb/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Graph Database"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/software/gstore/#recommendation-62aff605e2def5918bf5",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/4store/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "4store",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/gstore/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/4store/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Graph Database"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/software/gstore/#recommendation-fba34143ca1989b7a420",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/allegrograph/"
+        "@id": "https://openknowledgegraphs.com/software/ostrich/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "AllegroGraph",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/gstore/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/allegrograph/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Ostrich",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/gstore/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GraphDatabase\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/ostrich/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Graph Database"
@@ -428,7 +428,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/resource-description-framework/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Resource Description Framework</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/nitrosbase/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">NitrosBase</span><span class="detail-related-context">Graph Database</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/turingdb/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">TuringDB</span><span class="detail-related-context">Graph Database</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/4store/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">4store</span><span class="detail-related-context">Graph Database</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/allegrograph/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">AllegroGraph</span><span class="detail-related-context">Graph Database</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/resource-description-framework/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Resource Description Framework</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/parliament/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">Parliament</span><span class="detail-related-context">Graph Database</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/gh-rdf3x/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">GH-RDF3X</span><span class="detail-related-context">Graph Database</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/nitrosbase/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">NitrosBase</span><span class="detail-related-context">Graph Database</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/ostrich/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">Ostrich</span><span class="detail-related-context">Graph Database</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

@@ -72,6 +72,11 @@
   "mentions": [
     {
       "@type": "SoftwareApplication",
+      "@id": "https://openknowledgegraphs.com/software/streamingmassif/",
+      "name": "StreamingMassif"
+    },
+    {
+      "@type": "SoftwareApplication",
       "@id": "https://openknowledgegraphs.com/software/rmlmapper/",
       "name": "RMLMapper"
     },
@@ -87,13 +92,8 @@
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/sepa/",
-      "name": "SEPA"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/jelly/",
-      "name": "Jelly"
+      "@id": "https://openknowledgegraphs.com/software/katts/",
+      "name": "Katts"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -109,12 +109,26 @@
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
+      "@id": "https://openknowledgegraphs.com/software/smassif-rml/#recommendation-c0a17f2abaedf1fdd3db",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/software/streamingmassif/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "StreamingMassif",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q124653400\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/software/smassif-rml/\"},{\"object\":\"https://www.wikidata.org/wiki/Q124653400\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/software/streamingmassif/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"assignment\":\"https://openknowledgegraphs.com/tag-assignments/3690329400288fd50cd53ef06ae155d1629e92a511c7aac65df679fe5db3ad79\",\"field\":\"description\",\"kind\":\"classification\",\"method\":\"entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4\",\"quote\":\"extensions to the StreamingMASSIF framework\",\"relation\":\"uses\",\"reviewState\":\"automated\",\"source\":\"https://openknowledgegraphs.com/software/smassif-rml/\",\"target\":\"https://openknowledgegraphs.com/software/streamingmassif/\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/software/smassif-rml/#recommendation-ec69d62f3d183f46cbcc",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/software/rmlmapper/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "RMLMapper",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q140646499\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/software/smassif-rml/\"},{\"object\":\"https://www.wikidata.org/wiki/Q140646499\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/software/rmlmapper/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
@@ -128,7 +142,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/software/ssb-consum-up/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ssb-consum-up",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#StreamProcessing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/smassif-rml/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#StreamProcessing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/ssb-consum-up/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
@@ -141,7 +155,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/software/cqels/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "CQELS",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#StreamProcessing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/smassif-rml/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#StreamProcessing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/cqels/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
@@ -149,27 +163,14 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Stream Processing"
     },
     {
-      "@id": "https://openknowledgegraphs.com/software/smassif-rml/#recommendation-c4c653e20652dcf879b4",
+      "@id": "https://openknowledgegraphs.com/software/smassif-rml/#recommendation-8d0aa46a88295ee82603",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/sepa/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "SEPA",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#StreamProcessing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/smassif-rml/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#StreamProcessing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/sepa/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Stream Processing"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/software/smassif-rml/#recommendation-5cbef5f233550434a679",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/jelly/"
+        "@id": "https://openknowledgegraphs.com/software/katts/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Jelly",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#StreamProcessing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/smassif-rml/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#StreamProcessing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/jelly/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Katts",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#StreamProcessing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/smassif-rml/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#StreamProcessing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/katts/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Stream Processing"
@@ -474,7 +475,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/software/rmlmapper/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">RMLMapper</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/ssb-consum-up/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">ssb-consum-up</span><span class="detail-related-context">Stream Processing</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/cqels/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">CQELS</span><span class="detail-related-context">Stream Processing</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/sepa/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">SEPA</span><span class="detail-related-context">Stream Processing</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/jelly/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">Jelly</span><span class="detail-related-context">Stream Processing</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/software/streamingmassif/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">StreamingMassif</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/rmlmapper/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">RMLMapper</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/ssb-consum-up/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">ssb-consum-up</span><span class="detail-related-context">Stream Processing</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/cqels/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">CQELS</span><span class="detail-related-context">Stream Processing</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/katts/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">Katts</span><span class="detail-related-context">Stream Processing</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

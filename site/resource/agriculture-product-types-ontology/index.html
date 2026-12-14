@@ -59,6 +59,16 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/behavior-perspective-model/",
+      "name": "Behavior Perspective Model"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/bonsai-core-ontology/",
+      "name": "BONSAI core ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138494501/",
       "name": "FirstOntologyForUMMS"
     },
@@ -66,16 +76,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/environmental-conditions-treatments-and-exposures-ontology/",
       "name": "Environmental conditions, treatments and exposures ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/flower-visiting-domain-ontology/",
-      "name": "Flower-Visiting Domain Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/followthemoney/",
-      "name": "FollowTheMoney"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -98,12 +98,38 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/#recommendation-f7ab65bbc70f1d3eea27",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/behavior-perspective-model/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Behavior Perspective Model",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/behavior-perspective-model/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Finance & Business"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/#recommendation-4682a25fca821a44218e",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/bonsai-core-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "BONSAI core ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bonsai-core-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/#recommendation-557487b3f3777b3a35b8",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494501/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "FirstOntologyForUMMS",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494501/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -116,38 +142,12 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/environmental-conditions-treatments-and-exposures-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Environmental conditions, treatments and exposures ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/environmental-conditions-treatments-and-exposures-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/#recommendation-8c80576f2719a226deac",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/flower-visiting-domain-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Flower-Visiting Domain Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/flower-visiting-domain-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/#recommendation-480f0325c5cad030e544",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/followthemoney/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "FollowTheMoney",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/followthemoney/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Finance & Business"
     }
   ],
   "license": {
@@ -459,7 +459,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/conservation-results-chain-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Conservation Results Chain Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494501/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">FirstOntologyForUMMS</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/environmental-conditions-treatments-and-exposures-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Environmental conditions, treatments and exposures ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/flower-visiting-domain-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Flower-Visiting Domain Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/followthemoney/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">FollowTheMoney</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/conservation-results-chain-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Conservation Results Chain Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/behavior-perspective-model/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Behavior Perspective Model</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bonsai-core-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BONSAI core ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494501/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">FirstOntologyForUMMS</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/environmental-conditions-treatments-and-exposures-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Environmental conditions, treatments and exposures ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

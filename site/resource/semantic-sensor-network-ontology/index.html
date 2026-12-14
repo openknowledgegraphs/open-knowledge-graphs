@@ -54,6 +54,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/context-ontology-for-industry/",
+      "name": "Context Ontology for Industry"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/industrial-data-ontology-ido/",
       "name": "Industrial Data Ontology (IDO)"
     },
@@ -71,21 +76,29 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/vsso-the-vehicle-signal-specification-ontology/",
       "name": "VSSo: the Vehicle Signal Specification Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/aeros-building-ontology/",
-      "name": "aerOS Building ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/#recommendation-5df68ac94108c9ddc526",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/context-ontology-for-industry/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Context Ontology for Industry",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/context-ontology-for-industry/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Engineering & Built Environment"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/#recommendation-f0eef9ea6e70daa9aa9c",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/industrial-data-ontology-ido/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Industrial Data Ontology (IDO)",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/industrial-data-ontology-ido/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -98,7 +111,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/iof-core/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "IOF Core",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/iof-core/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -111,7 +124,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/soma/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "SOMA",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/soma/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -124,22 +137,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/vsso-the-vehicle-signal-specification-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "VSSo: the Vehicle Signal Specification Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/vsso-the-vehicle-signal-specification-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Engineering & Built Environment"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/#recommendation-89c64bb530f01a84499c",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/aeros-building-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "aerOS Building ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/aeros-building-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Engineering & Built Environment"
@@ -437,7 +437,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/industrial-data-ontology-ido/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Industrial Data Ontology (IDO)</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/iof-core/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">IOF Core</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/soma/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">SOMA</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vsso-the-vehicle-signal-specification-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">VSSo: the Vehicle Signal Specification Ontology</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/aeros-building-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">aerOS Building ontology</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/context-ontology-for-industry/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Context Ontology for Industry</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/industrial-data-ontology-ido/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Industrial Data Ontology (IDO)</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/iof-core/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">IOF Core</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/soma/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">SOMA</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vsso-the-vehicle-signal-specification-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">VSSo: the Vehicle Signal Specification Ontology</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
