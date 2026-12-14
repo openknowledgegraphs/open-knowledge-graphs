@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:16:19Z",
+  "generatedAt": "2026-12-14T13:43:44Z",
   "items": [
     {
       "aliases": [],
@@ -15441,6 +15441,121 @@
     },
     {
       "aliases": [
+        "FalkorDBLite",
+        "falkordblite"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/falkordb-lite/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "Python library for running and querying a bundled local FalkorDB graph database",
+      "detailStatements": [
+        {
+          "label": "https://github.com/FalkorDB/falkordblite",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142556035-9D27A63B-76F2-441D-A950-FF023CD3080F",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/FalkorDB/falkordblite"
+          }
+        }
+      ],
+      "documentation": [
+        "https://github.com/FalkorDB/falkordblite#readme",
+        "https://github.com/FalkorDB/falkordblite/blob/master/LICENSE.txt"
+      ],
+      "latestRelease": {
+        "date": "2026-12-05",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/d21c0de399fc64b17570219b9a3e08f8",
+            "precision": 11,
+            "value": "2026-12-05T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-05T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/4ce6ee23dd302481763f013759ec87fd7c19b2c6": {
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/FalkorDB/falkordblite/releases/tag/v0.13.1"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142556035-CD3DE8C8-B054-414E-9230-47B5162B7BC9",
+        "version": "0.13.1"
+      },
+      "latestVersion": "0.13.1",
+      "programmingLanguages": [
+        "Python"
+      ],
+      "releaseDate": "2026-12-05",
+      "releaseDatePrecision": "day",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Python library for running and querying a bundled local FalkorDB graph database",
+              "reviewState": "reviewed",
+              "source": "https://github.com/FalkorDB/falkordblite#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "softwareType": "Developer Library",
+      "sourceRepo": "https://github.com/FalkorDB/falkordblite",
+      "title": "FalkorDB Lite",
+      "types": [
+        "Software"
+      ],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q141103185",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142556035",
+              "target": "http://www.wikidata.org/entity/Q141103185"
+            }
+          ]
+        }
+      ],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142556035"
+    },
+    {
+      "aliases": [
         "fast-graphrag"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/fast-graphrag/",
@@ -19892,7 +20007,10 @@
         "GrafeoDB"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/grafeo/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "graph database written in Rust supporting property graphs and RDF",
       "detailStatements": [
         {
@@ -19986,9 +20104,25 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "graph database written in Rust supporting property graphs and RDF",
+              "reviewState": "reviewed",
+              "source": "https://github.com/GrafeoDB/grafeo#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
+      "softwareType": "Graph Database",
       "sourceRepo": "https://github.com/GrafeoDB/grafeo",
       "title": "Grafeo",
       "types": [
@@ -23514,7 +23648,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/holonic/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "Python library for building holonic RDF knowledge graphs",
       "detailStatements": [
         {
@@ -23661,15 +23798,48 @@
       "releaseDate": "2026-12-11",
       "releaseDatePrecision": "day",
       "sharedTags": {
-        "activities": [],
+        "activities": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/vocabularies/activities/knowledge-modeling"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Python library for building holonic RDF knowledge graphs",
+              "reviewState": "reviewed",
+              "source": "https://github.com/zwelz3/holonic#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/vocabularies/activities/knowledge-graph-construction",
+            "label": "Knowledge graph construction"
+          }
+        ],
         "assessment": {
           "limitedText": true,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Python library for building holonic RDF knowledge graphs",
+              "reviewState": "reviewed",
+              "source": "https://github.com/zwelz3/holonic#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
+      "softwareType": "Developer Library",
       "sourceRepo": "https://github.com/zwelz3/holonic",
       "title": "Holonic",
       "types": [
@@ -28450,7 +28620,10 @@
         "komplyt-zero"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/komplyt-zero/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "persistent knowledge-graph memory server for AI agents",
       "detailStatements": [
         {
@@ -28492,15 +28665,46 @@
         "TypeScript"
       ],
       "sharedTags": {
-        "activities": [],
+        "activities": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "persistent knowledge-graph memory server for AI agents",
+              "reviewState": "reviewed",
+              "source": "https://github.com/Komplyzen/komplyt-zero#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/vocabularies/activities/agent-memory",
+            "label": "AI agent memory and context"
+          }
+        ],
         "assessment": {
           "limitedText": true,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "persistent knowledge-graph memory server for AI agents",
+              "reviewState": "reviewed",
+              "source": "https://github.com/Komplyzen/komplyt-zero#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
+      "softwareType": "AI Agent Tooling",
       "sourceRepo": "https://github.com/Komplyzen/komplyt-zero",
       "title": "Komplyt Zero",
       "types": [
@@ -38027,7 +38231,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/nornicdb/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "graph and vector database with temporal versioning",
       "detailStatements": [
         {
@@ -38108,9 +38315,25 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "graph and vector database with temporal versioning",
+              "reviewState": "reviewed",
+              "source": "https://github.com/orneryd/NornicDB#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
+      "softwareType": "Graph Database",
       "sourceRepo": "https://github.com/orneryd/NornicDB",
       "title": "NornicDB",
       "types": [
@@ -40419,7 +40642,10 @@
         "ontology-anything"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/ontology-anything/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "software for extracting schema-grounded knowledge graphs from multimodal data",
       "detailStatements": [
         {
@@ -40494,15 +40720,48 @@
       "releaseDate": "2026-12-13",
       "releaseDatePrecision": "day",
       "sharedTags": {
-        "activities": [],
+        "activities": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/vocabularies/activities/knowledge-modeling"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software for extracting schema-grounded knowledge graphs from multimodal data",
+              "reviewState": "reviewed",
+              "source": "https://github.com/gogoymh/ontology-anything#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/vocabularies/activities/knowledge-graph-construction",
+            "label": "Knowledge graph construction"
+          }
+        ],
         "assessment": {
           "limitedText": true,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software for extracting schema-grounded knowledge graphs from multimodal data",
+              "reviewState": "reviewed",
+              "source": "https://github.com/gogoymh/ontology-anything#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
+      "softwareType": "Knowledge Graph Construction",
       "sourceRepo": "https://github.com/gogoymh/ontology-anything",
       "title": "Ontology Anything",
       "types": [
@@ -41674,6 +41933,116 @@
         }
       ],
       "wikidataId": "https://www.wikidata.org/wiki/Q138778759"
+    },
+    {
+      "aliases": [
+        "OntologyBench evaluation harness"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/ontologybench/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "Python evaluation harness for constructing, assessing and refining ontologies over enterprise data",
+      "detailStatements": [
+        {
+          "label": "https://github.com/HKUST-KnowComp/OntologyBench",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142556047-138B3C4D-D39B-4D20-B1A2-EAAECEC3ADDC",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/HKUST-KnowComp/OntologyBench"
+          }
+        },
+        {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142556047-DABCD61B-3885-4A93-AE05-0D7CEC38F3C2",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
+        }
+      ],
+      "documentation": [
+        "https://arxiv.org/abs/2612.10226",
+        "https://github.com/HKUST-KnowComp/OntologyBench#readme",
+        "https://github.com/HKUST-KnowComp/OntologyBench/blob/main/harness/RUNBOOK.md"
+      ],
+      "licenses": [
+        "Apache License 2.0"
+      ],
+      "programmingLanguages": [
+        "Python"
+      ],
+      "sharedTags": {
+        "activities": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/vocabularies/activities/knowledge-modeling"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Python evaluation harness for constructing, assessing and refining ontologies over enterprise data",
+              "reviewState": "reviewed",
+              "source": "https://github.com/HKUST-KnowComp/OntologyBench#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/vocabularies/activities/ontology-engineering",
+            "label": "Ontology engineering"
+          }
+        ],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Python evaluation harness for constructing, assessing and refining ontologies over enterprise data",
+              "reviewState": "reviewed",
+              "source": "https://github.com/HKUST-KnowComp/OntologyBench#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "softwareType": "Ontology Engineering",
+      "sourceRepo": "https://github.com/HKUST-KnowComp/OntologyBench",
+      "title": "OntologyBench",
+      "types": [
+        "Software"
+      ],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q141916381",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142556047",
+              "target": "http://www.wikidata.org/entity/Q141916381"
+            }
+          ]
+        }
+      ],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142556047"
     },
     {
       "aliases": [],
@@ -76508,7 +76877,10 @@
         "uni-db"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/uni/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "embedded property-graph and vector database written in Rust",
       "detailStatements": [
         {
@@ -76602,9 +76974,25 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "embedded property-graph and vector database written in Rust",
+              "reviewState": "reviewed",
+              "source": "https://github.com/rustic-ai/uni-db#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
+      "softwareType": "Graph Database",
       "sourceRepo": "https://github.com/rustic-ai/uni-db",
       "title": "Uni",
       "types": [
