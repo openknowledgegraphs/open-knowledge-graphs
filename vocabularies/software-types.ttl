@@ -11,8 +11,8 @@
     dcterms:title "OKG Software Types"@en ;
     dcterms:description "Functional categories used to classify semantic-web and knowledge-graph software in Open Knowledge Graphs."@en ;
     dcterms:issued "2026-08-13"^^xsd:date ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
-    owl:versionInfo "0.2.0" ;
+    dcterms:modified "2026-12-14"^^xsd:date ;
+    owl:versionInfo "0.3.0" ;
     vann:preferredNamespacePrefix "okg" ;
     vann:preferredNamespaceUri "https://openknowledgegraphs.com/ontology#" ;
     okg:conceptClass okg:SoftwareType ;
@@ -75,8 +75,8 @@ okg:DataMappingETL
     a skos:Concept, okg:SoftwareType ;
     rdfs:label "RDF Data Mapping / ETL" ;
     skos:prefLabel "RDF Data Mapping / ETL"@en ;
-    skos:definition "Software that converts non-RDF data into RDF or virtualizes non-RDF sources as RDF."@en ;
-    skos:scopeNote "Use for relational, spreadsheet, CSV, XML, or other source-to-RDF conversion, including R2RML and ontology-based data access systems."@en ;
+    skos:definition "Software whose primary purpose is defining, translating, compiling, optimizing or executing mappings that convert non-RDF data into RDF or expose non-RDF sources as RDF."@en ;
+    skos:scopeNote "Includes mapping editors and generators, mapping-language translators and compilers, mapping-plan optimizers, execution engines, and ontology-based data access systems. Mapping preparation tools need not execute the final conversion themselves. Excludes generic ETL without an RDF purpose, ontology alignment alone, general graph editors, and generic RDF libraries whose primary purpose is not mapping."@en ;
     skos:inScheme <https://openknowledgegraphs.com/vocabularies/software-types> ;
     okg:urlSlug "data-mapping-etl" ;
     okg:sortOrder 5 .
