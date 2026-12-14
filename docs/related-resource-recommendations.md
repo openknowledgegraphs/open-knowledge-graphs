@@ -93,6 +93,9 @@ The coordinated publisher combines pinned resource/software graphs, recomputes
 recommendations, then recomputes once more using the final surviving page set in
 `generate_pages.py --refresh-shared-projections`. An unavailable target cannot
 consume a top-five slot. RDF, JSON and pages share the surviving relationships.
+Verified pages reached through repository or documentation links participate just
+like pages with homepages. Final page membership is authoritative, including
+reviewed historical pages; an access URL alone does not bypass page admission.
 No foreign resource records are copied into the other dataset. Independent
 snapshot validation checks its local facts and projections; full evidence
 validation requires both graphs at assembly. Shared tags, classification reviews,

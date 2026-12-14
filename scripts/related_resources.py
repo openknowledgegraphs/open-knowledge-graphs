@@ -350,14 +350,20 @@ def features_for_resource(graph: Graph, subject: URIRef) -> ResourceFeatures:
     )
 
 
-def _comparable_subjects(graph: Graph) -> list[URIRef]:
+def _has_publication_access(graph: Graph, subject: URIRef) -> bool:
+    return any((subject, predicate, None) in graph for predicate in
+               (OKG.homepage, OKG.sourceRepo, OKG.documentation))
+
+
+def _comparable_subjects(graph: Graph, eligible_urls: set[str] | None = None) -> list[URIRef]:
     return sorted(
         {
             subject
             for subject in graph.subjects(OKG.wikidataId, None)
             if isinstance(subject, URIRef)
             and str(subject).startswith(('https://openknowledgegraphs.com/resource/', 'https://openknowledgegraphs.com/software/'))
-            and (subject, OKG.homepage, None) in graph
+            and (str(subject) in eligible_urls if eligible_urls is not None
+                 else _has_publication_access(graph, subject))
         },
         key=str,
     )
@@ -377,7 +383,7 @@ def build_similarity_context(graphs: Iterable[Graph]) -> SimilarityContext:
                 source_type_members.setdefault(source_type, set()).add(str(subject))
             # Page eligibility still controls parent/candidate behavior; it must
             # not control the apparent rarity of a source type.
-            if (subject, OKG.homepage, None) not in graph:
+            if not _has_publication_access(graph, subject):
                 continue
             catalog_source_entities.update(features.source_entities)
             for parent in features.parents:
@@ -604,11 +610,11 @@ def add_related_resources(
     """Replace related links in one graph and return deterministic diagnostics."""
     clear_recommendations(graph)
     corpus = candidate_graph if candidate_graph is not None else graph
-    subjects = _comparable_subjects(graph)
-    candidates_in_corpus = _comparable_subjects(corpus)
-    if eligible_urls is not None:
-        subjects = [s for s in subjects if str(s) in eligible_urls]
-        candidates_in_corpus = [s for s in candidates_in_corpus if str(s) in eligible_urls]
+    # Final verified membership is authoritative, including reviewed historical
+    # pages. Before admission, repository/documentation fallbacks are candidates
+    # only; they do not bypass the publisher's access checks.
+    subjects = _comparable_subjects(graph, eligible_urls)
+    candidates_in_corpus = _comparable_subjects(corpus, eligible_urls)
     feature_map = {subject: features_for_resource(corpus, subject) for subject in candidates_in_corpus}
     feature_values = list(feature_map.values())
     indexes = {

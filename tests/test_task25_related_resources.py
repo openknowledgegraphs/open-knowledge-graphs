@@ -70,6 +70,33 @@ def add_resource(
 
 
 class ScoringTests(unittest.TestCase):
+    def test_verified_repository_and_documentation_pages_receive_recommendations(self):
+        for predicate in (OKG.sourceRepo, OKG.documentation):
+            with self.subTest(predicate=predicate):
+                graph = Graph()
+                left = add_resource(graph, "fallback", "Q1", uses=["http://www.wikidata.org/entity/Q2"])
+                right = add_resource(graph, "target", "Q2")
+                graph.remove((left, OKG.homepage, None))
+                graph.add((left, predicate, URIRef("https://example.test/access")))
+                related_resources.add_related_resources(graph, "resource", eligible_urls={str(left), str(right)})
+                self.assertEqual(related_resources.project_recommendations(graph, left)[0]["canonicalUrl"], str(right))
+                context = related_resources.build_similarity_context((graph,))
+                self.assertIn("http://www.wikidata.org/entity/Q1", context.catalog_source_entities)
+                # A candidate access URL is not permission to link an unadmitted page.
+                related_resources.add_related_resources(graph, "resource", eligible_urls={str(right)})
+                self.assertEqual(related_resources.project_recommendations(graph, left), [])
+                self.assertEqual(related_resources.project_recommendations(graph, right), [])
+
+    def test_verified_membership_can_include_reviewed_page_without_access_url(self):
+        graph = Graph()
+        left = add_resource(graph, "historical", "Q1", uses=["http://www.wikidata.org/entity/Q2"])
+        right = add_resource(graph, "target", "Q2")
+        graph.remove((left, OKG.homepage, None))
+        related_resources.add_related_resources(graph, "resource")
+        self.assertEqual(related_resources.project_recommendations(graph, left), [])
+        related_resources.add_related_resources(graph, "resource", eligible_urls={str(left), str(right)})
+        self.assertEqual(related_resources.project_recommendations(graph, left)[0]["canonicalUrl"], str(right))
+
     def score(self, graph, left, right, config=related_resources.DEFAULT_CONFIG):
         return related_resources.score_pair(
             related_resources.features_for_resource(graph, left),
