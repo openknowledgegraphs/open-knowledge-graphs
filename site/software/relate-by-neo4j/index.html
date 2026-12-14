@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('okg-theme') === 'light' ? 'light' : 'dark';
+      } catch (_) {}
+    </script>
     <meta charset="utf-8">
     <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5"></script>
     <script defer src="../../detail-analytics.js?v=dfddebc39539"></script>
@@ -41,7 +46,7 @@
     "name": "Open Knowledge Graphs",
     "url": "https://openknowledgegraphs.com"
   },
-  "softwareVersion": "1.0.1",
+  "softwareVersion": "1.6.0",
   "applicationCategory": "Graph Database",
   "programmingLanguage": "Rust",
   "mentions": [
@@ -145,8 +150,8 @@
   },
   "releasedEvent": {
     "@type": "PublicationEvent",
-    "startDate": "2026-11-12",
-    "name": "Release 1.0.1"
+    "startDate": "2026-12-08",
+    "name": "Release 1.6.0"
   },
   "hasPart": [
     {
@@ -408,7 +413,7 @@
         <a href="https://www.wikidata.org/wiki/Q142136740" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/relatedb/relate" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
-      <dl class="detail-facts"><div><dt>Latest version</dt><dd>1.0.1</dd></div><div><dt>Released</dt><dd>2026-11-12</dd></div><div><dt>License</dt><dd>Apache License 2.0</dd></div></dl>
+      <dl class="detail-facts"><div><dt>Latest version</dt><dd>1.6.0</dd></div><div><dt>Released</dt><dd>2026-12-08</dd></div><div><dt>License</dt><dd>Apache License 2.0</dd></div></dl>
 
 
       <div class="detail-related">

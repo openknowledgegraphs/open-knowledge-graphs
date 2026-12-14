@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('okg-theme') === 'light' ? 'light' : 'dark';
+      } catch (_) {}
+    </script>
     <meta charset="utf-8">
     <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5"></script>
     <script defer src="../../detail-analytics.js?v=dfddebc39539"></script>
@@ -52,6 +57,13 @@
     "sameAs": "http://www.wikidata.org/entity/Q20007257"
   },
   "subjectOf": [
+    {
+      "@type": "WebPage",
+      "url": "https://philarchive.org/rec/BEVAAO",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/argument-ontology/"
+      }
+    },
     {
       "@type": "WebPage",
       "url": "https://github.com/NCOR-Organization/Argument-Ontology",
@@ -308,6 +320,7 @@
         <a href="https://github.com/NCOR-Organization/Argument-Ontology" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
       <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons Attribution 4.0 International</dd></div></dl>
+      <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://philarchive.org/rec/BEVAAO" target="_blank" rel="noopener noreferrer">philarchive.org/rec/BEVAAO &nearr;</a></li></ul></section>
 
 
 

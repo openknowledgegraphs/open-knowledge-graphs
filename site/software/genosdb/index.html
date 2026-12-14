@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('okg-theme') === 'light' ? 'light' : 'dark';
+      } catch (_) {}
+    </script>
     <meta charset="utf-8">
     <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5"></script>
     <script defer src="../../detail-analytics.js?v=dfddebc39539"></script>
@@ -38,6 +43,7 @@
     "name": "Open Knowledge Graphs",
     "url": "https://openknowledgegraphs.com"
   },
+  "softwareVersion": "0.1.0",
   "programmingLanguage": "JavaScript",
   "creator": {
     "@type": "Person",
@@ -52,10 +58,15 @@
     "name": "proprietary license",
     "sameAs": "http://www.wikidata.org/entity/Q3238057"
   },
+  "releasedEvent": {
+    "@type": "PublicationEvent",
+    "startDate": "2026-12-13",
+    "name": "Release 0.1.0"
+  },
   "hasPart": [
     {
       "@type": "SoftwareSourceCode",
-      "codeRepository": "https://github.com/estebanrfp/gdb.git"
+      "codeRepository": "https://github.com/estebanrfp/gdb"
     }
   ],
   "subjectOf": [
@@ -96,7 +107,7 @@
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q142419971-b57cfb86-47e3-1c27-a92c-9662e3b29680",
-        "description": "source code repository URL: https://github.com/estebanrfp/gdb.git; version control system: Git; web interface software: GitHub"
+        "description": "source code repository URL: https://github.com/estebanrfp/gdb; version control system: Git; web interface software: GitHub"
       },
       {
         "@type": "WebPage",
@@ -323,9 +334,9 @@
       <div class="detail-links">
         <a href="https://genosdb.com" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q142419971" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
-        <a href="https://github.com/estebanrfp/gdb.git" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
+        <a href="https://github.com/estebanrfp/gdb" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
-      <dl class="detail-facts"><div><dt>License</dt><dd>proprietary license</dd></div></dl>
+      <dl class="detail-facts"><div><dt>Latest version</dt><dd>0.1.0</dd></div><div><dt>Released</dt><dd>2026-12-13</dd></div><div><dt>License</dt><dd>proprietary license</dd></div></dl>
 
 
 
@@ -335,7 +346,7 @@
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Copyright status</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q50423863" target="_blank" rel="noopener noreferrer">copyrighted</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142419971-5c729136-4bc0-6a3c-11f0-f9fb5c857ef0">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q3238057" target="_blank" rel="noopener noreferrer">proprietary license</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142419971-4303dc59-4793-3b4b-c955-d0fba92cea23">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://genosdb.com" target="_blank" rel="noopener noreferrer">https://genosdb.com</a><ul class="detail-qualifiers"><li>language of work or name: <a href="http://www.wikidata.org/entity/Q1860" target="_blank" rel="noopener noreferrer">English</a></li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142419971-d38b1a44-4ad4-0706-100c-181aa576e6c0">Wikidata statement</a></li></ul></dd></div>
-<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/estebanrfp/gdb.git" target="_blank" rel="noopener noreferrer">https://github.com/estebanrfp/gdb.git</a><ul class="detail-qualifiers"><li>version control system: <a href="http://www.wikidata.org/entity/Q186055" target="_blank" rel="noopener noreferrer">Git</a></li><li>web interface software: <a href="http://www.wikidata.org/entity/Q364" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142419971-b57cfb86-47e3-1c27-a92c-9662e3b29680">Wikidata statement</a></li></ul></dd></div></dl></details>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/estebanrfp/gdb" target="_blank" rel="noopener noreferrer">https://github.com/estebanrfp/gdb</a><ul class="detail-qualifiers"><li>version control system: <a href="http://www.wikidata.org/entity/Q186055" target="_blank" rel="noopener noreferrer">Git</a></li><li>web interface software: <a href="http://www.wikidata.org/entity/Q364" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142419971-b57cfb86-47e3-1c27-a92c-9662e3b29680">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>
