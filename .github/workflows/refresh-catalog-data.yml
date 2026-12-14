@@ -24,5 +24,8 @@ jobs:
   software:
     uses: ./.github/workflows/update-software.yml
   jobs_data:
+    permissions:
+      contents: write
+      actions: read
     uses: ./.github/workflows/update-jobs.yml
     secrets: inherit
