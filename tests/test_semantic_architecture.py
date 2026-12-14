@@ -235,7 +235,7 @@ class SemanticArchitectureTests(unittest.TestCase):
         for vocabulary in (self.category_vocab, self.software_vocab):
             self.assertEqual(
                 str(next(vocabulary.graph.objects(vocabulary.scheme, OWL.versionInfo))),
-                "1.1.1" if vocabulary is self.category_vocab else "0.2.0",
+                "1.1.1" if vocabulary is self.category_vocab else "0.3.0",
             )
             for predicate in (
                 DCTERMS.title,
