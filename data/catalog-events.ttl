@@ -23,6 +23,14 @@ event:00340300784209118843bc4c3a50c9a85d4c12dcdf9afa79f3a10fc26ced8e35 a okg:Cat
     okg:eventIdentity resource:Q142076916 ;
     okg:eventType "new-to-okg" .
 
+event:003e0dbd25944bc8003ec420badf410df9b9544cca737a8ec2af753d53d7b104 a okg:CatalogEvent ;
+    okg:discoveredAt "2026-12-14T13:53:00+00:00"^^xsd:dateTime ;
+    okg:eventDate "2026-12-14" ;
+    okg:eventDatePrecision "day" ;
+    okg:eventEligible true ;
+    okg:eventIdentity software:Q142556047 ;
+    okg:eventType "new-to-okg" .
+
 event:004f7fc4d9d8e578742059551ec547e264498b0793326d0b149f64eff5f901bb a okg:CatalogEvent ;
     okg:discoveredAt "2026-04-01T03:33:52+00:00"^^xsd:dateTime ;
     okg:eventDate "2026-04-01" ;
@@ -9710,6 +9718,16 @@ event:5f0810e0f2ac50de2c214af14a3ce74db03a424682d945698237e58e4a72b69c a okg:Cat
     okg:releaseObservation <https://openknowledgegraphs.com/release-observations/7eb70a6ef77550631c18a2f9b58506efb5c042bdcac69d6db82404b0d022413a>,
         <https://openknowledgegraphs.com/release-observations/9a6752b65b8f31cbeb10e2ba9eea7b2983a04df7d7cb1e21cfdf883fbd796788> .
 
+event:5f1337e4bef06f8b64c11a913cc8af9ab2286958293435140c805da7ca4a0eab a okg:CatalogEvent ;
+    okg:currentReleaseObservation <https://openknowledgegraphs.com/release-observations/e1c9590832ee466bc36ab50553d0df66d8bda4cab0f271c4c08783d0a46b031f> ;
+    okg:discoveredAt "2026-12-14T13:53:00+00:00"^^xsd:dateTime ;
+    okg:eventDate "2026-12-05" ;
+    okg:eventDatePrecision "day" ;
+    okg:eventEligible true ;
+    okg:eventIdentity software:Q142556035 ;
+    okg:eventType "release" ;
+    okg:releaseObservation <https://openknowledgegraphs.com/release-observations/e1c9590832ee466bc36ab50553d0df66d8bda4cab0f271c4c08783d0a46b031f> .
+
 event:5f505878023da506f7e1b6d9ebb62547ce41cd41c8e0a089592c26e2c5254307 a okg:CatalogEvent ;
     okg:discoveredAt "2026-10-30T11:47:44+00:00"^^xsd:dateTime ;
     okg:eventDate "2026-10-30" ;
@@ -11934,6 +11952,14 @@ event:7426919a4881d65b0208948b2e19a55e784f058547db4ea8be3c8e818d3cf3cb a okg:Cat
     okg:eventIdentity resource:Q142336047 ;
     okg:eventType "release" ;
     okg:releaseObservation <https://openknowledgegraphs.com/release-observations/790a7c47c9e38e1e2afd739c7ffc4773982bcfdb63217ea9086457d0bb1e370c> .
+
+event:742fdea8624a88cfcb4521cae0bacddf4465a533096c155da4b8da79b989e22c a okg:CatalogEvent ;
+    okg:discoveredAt "2026-12-14T13:53:00+00:00"^^xsd:dateTime ;
+    okg:eventDate "2026-12-14" ;
+    okg:eventDatePrecision "day" ;
+    okg:eventEligible true ;
+    okg:eventIdentity software:Q142556035 ;
+    okg:eventType "new-to-okg" .
 
 event:7475539955d06192ffc1ee6cf923bdfe54a242613ab9782650ed8830c9a23d14 a okg:CatalogEvent ;
     okg:currentReleaseObservation <https://openknowledgegraphs.com/release-observations/cc6a0f43509815edcd6268b6d586e27b4981035e3427305b0e8b311431709cea> ;
@@ -69293,6 +69319,16 @@ software:Q142555993 a okg:CatalogIdentity ;
     okg:sourceEntity wd:Q142555993 ;
     okg:title "Komplyt Zero" .
 
+software:Q142556047 a okg:CatalogIdentity ;
+    okg:catalogPresent true ;
+    okg:catalogUrl <https://openknowledgegraphs.com/software/ontologybench/> ;
+    okg:eventKind "software" ;
+    okg:firstRecordedAt "2026-12-14T13:53:00+00:00"^^xsd:dateTime ;
+    okg:firstSeenAt "2026-12-14T13:53:00+00:00"^^xsd:dateTime ;
+    okg:firstSeenBasis "catalog-observation" ;
+    okg:sourceEntity wd:Q142556047 ;
+    okg:title "OntologyBench" .
+
 software:Q16354758 a okg:CatalogIdentity ;
     okg:catalogPresent true ;
     okg:catalogUrl <https://openknowledgegraphs.com/software/wikibase/> ;
@@ -71558,6 +71594,16 @@ software:Q142555995 a okg:CatalogIdentity ;
     okg:firstSeenBasis "catalog-observation" ;
     okg:sourceEntity wd:Q142555995 ;
     okg:title "Holonic" .
+
+software:Q142556035 a okg:CatalogIdentity ;
+    okg:catalogPresent true ;
+    okg:catalogUrl <https://openknowledgegraphs.com/software/falkordb-lite/> ;
+    okg:eventKind "software" ;
+    okg:firstRecordedAt "2026-12-14T13:53:00+00:00"^^xsd:dateTime ;
+    okg:firstSeenAt "2026-12-14T13:53:00+00:00"^^xsd:dateTime ;
+    okg:firstSeenBasis "catalog-observation" ;
+    okg:sourceEntity wd:Q142556035 ;
+    okg:title "FalkorDB Lite" .
 
 software:Q16928009 a okg:CatalogIdentity ;
     okg:catalogPresent true ;
@@ -74393,6 +74439,9 @@ software:Q97348917 a okg:CatalogIdentity ;
 
 <https://openknowledgegraphs.com/release-observations/e1090ea7952be9f1635a6b11f919d48a7d1d6ec2de7b5c1c40d1e5199c102ae8> a okg:ReleaseObservation ;
     okg:releaseMetadata "{\"date\": \"2026-11-02\", \"datePrecision\": \"day\", \"dates\": [{\"calendar\": \"http://www.wikidata.org/entity/Q1985727\", \"node\": \"http://www.wikidata.org/value/762bec04ed33207b1e860fa406d42dfe\", \"precision\": 11, \"value\": \"2026-11-02T00:00:00Z\"}], \"qualifiers\": {\"http://www.wikidata.org/prop/qualifier/P548\": [{\"type\": \"uri\", \"value\": \"http://www.wikidata.org/entity/Q2804309\"}], \"http://www.wikidata.org/prop/qualifier/P577\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-11-02T00:00:00Z\"}]}, \"rank\": \"http://wikiba.se/ontology#PreferredRank\", \"references\": {\"http://www.wikidata.org/reference/d4ef463e05e9394523c78d6e16441c3531461c42\": {\"http://www.wikidata.org/prop/reference/P1476\": [{\"type\": \"literal\", \"value\": \"Release 1.10.2\", \"xml:lang\": \"en\"}], \"http://www.wikidata.org/prop/reference/P577\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-11-02T00:00:00Z\"}], \"http://www.wikidata.org/prop/reference/P813\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-11-03T00:00:00Z\"}], \"http://www.wikidata.org/prop/reference/P854\": [{\"type\": \"uri\", \"value\": \"https://github.com/SPAROntologies/scoro/releases/tag/v1.10.2\"}]}}, \"statement\": \"http://www.wikidata.org/entity/statement/Q141961818-B69324D9-AA65-4D8D-8298-2F3878B7D3AE\", \"version\": \"1.10.2\"}" .
+
+<https://openknowledgegraphs.com/release-observations/e1c9590832ee466bc36ab50553d0df66d8bda4cab0f271c4c08783d0a46b031f> a okg:ReleaseObservation ;
+    okg:releaseMetadata "{\"date\": \"2026-12-05\", \"datePrecision\": \"day\", \"dates\": [{\"calendar\": \"http://www.wikidata.org/entity/Q1985727\", \"node\": \"http://www.wikidata.org/value/d21c0de399fc64b17570219b9a3e08f8\", \"precision\": 11, \"value\": \"2026-12-05T00:00:00Z\"}], \"qualifiers\": {\"http://www.wikidata.org/prop/qualifier/P577\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-12-05T00:00:00Z\"}]}, \"rank\": \"http://wikiba.se/ontology#NormalRank\", \"references\": {\"http://www.wikidata.org/reference/4ce6ee23dd302481763f013759ec87fd7c19b2c6\": {\"http://www.wikidata.org/prop/reference/P854\": [{\"type\": \"uri\", \"value\": \"https://github.com/FalkorDB/falkordblite/releases/tag/v0.13.1\"}]}}, \"statement\": \"http://www.wikidata.org/entity/statement/Q142556035-CD3DE8C8-B054-414E-9230-47B5162B7BC9\", \"version\": \"0.13.1\"}" .
 
 <https://openknowledgegraphs.com/release-observations/e2640ebeaa6940b470a8223fc486b611cc77ee74c60cadc69975af18c5b9c127> a okg:ReleaseObservation ;
     okg:releaseMetadata "{\"date\": \"2026-09-19\", \"datePrecision\": \"day\", \"dates\": [{\"calendar\": \"http://www.wikidata.org/entity/Q1985727\", \"node\": \"http://www.wikidata.org/value/97c0412c13bf786d6fd56a64af3e59a2\", \"precision\": 11, \"value\": \"2026-09-19T00:00:00Z\"}], \"qualifiers\": {\"http://www.wikidata.org/prop/qualifier/P548\": [{\"type\": \"uri\", \"value\": \"http://www.wikidata.org/entity/Q2804309\"}], \"http://www.wikidata.org/prop/qualifier/P577\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-09-19T00:00:00Z\"}]}, \"rank\": \"http://wikiba.se/ontology#PreferredRank\", \"references\": {\"http://www.wikidata.org/reference/24aabfe36ceda370497d2701e6930ae34cc9454e\": {\"http://www.wikidata.org/prop/reference/P1476\": [{\"type\": \"literal\", \"value\": \"Release 5.5.0\", \"xml:lang\": \"en\"}], \"http://www.wikidata.org/prop/reference/P577\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-09-19T00:00:00Z\"}], \"http://www.wikidata.org/prop/reference/P813\": [{\"datatype\": \"http://www.w3.org/2001/XMLSchema#dateTime\", \"type\": \"literal\", \"value\": \"2026-09-19T00:00:00Z\"}], \"http://www.wikidata.org/prop/reference/P854\": [{\"type\": \"uri\", \"value\": \"https://github.com/RDARegistry/RDA-Vocabularies/releases/tag/v5.5.0\"}]}}, \"statement\": \"http://www.wikidata.org/entity/statement/Q104532158-51D48F30-A3BC-426F-A6E9-BC486090F0F3\", \"version\": \"5.5.0\"}" .
