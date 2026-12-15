@@ -195,6 +195,15 @@ def optional_direct_clause(
     value_kind: str,
 ) -> str:
     property_id = wikidata_property(mappings, normalized_field, catalog, value_kind)
+    if normalized_field == "documentation":
+        # Documentation is a collection: a preferred link must not hide other
+        # valid links. Keep normal and preferred statements, excluding deprecated.
+        return f"""  OPTIONAL {{
+    ?item <http://www.wikidata.org/prop/{property_id}> ?{variable}Statement .
+    ?{variable}Statement <http://www.wikidata.org/prop/statement/{property_id}> ?{variable} ;
+        <http://wikiba.se/ontology#rank> ?{variable}Rank .
+    FILTER(?{variable}Rank != <http://wikiba.se/ontology#DeprecatedRank>)
+  }}"""
     return f"  OPTIONAL {{ ?item wdt:{property_id} ?{variable} . }}"
 
 
