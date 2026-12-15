@@ -9,6 +9,8 @@ from pathlib import Path
 
 import pytest
 
+pytestmark = pytest.mark.usefixtures("isolated_fixture_generator")
+
 ROOT = Path(__file__).resolve().parent.parent
 
 EVIDENCE_FIELDS = {

@@ -14,6 +14,7 @@ the content of every file it reads.
 """
 
 import hashlib
+import shutil
 import sys
 from functools import lru_cache
 from pathlib import Path
@@ -89,3 +90,19 @@ def _cached_match_index(catalog_root: Path, policy_path: Path):
 @pytest.fixture(autouse=True)
 def _reuse_catalog_match_index(monkeypatch):
     monkeypatch.setattr(live_pipeline, "load_match_index", _cached_match_index)
+
+
+@pytest.fixture(scope="module")
+def isolated_fixture_generator(request, tmp_path_factory):
+    """Give each generator test module private files under parallel pytest."""
+    source = Path(__file__).resolve().parents[1]
+    root = tmp_path_factory.mktemp("fixture-generator") / "jobs"
+    root.mkdir()
+    for folder in ("scripts", "vocabularies", "fixtures", "data"):
+        shutil.copytree(source / folder, root / folder,
+                        ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+    for filename in ("ontology.ttl", "employers.ttl"):
+        shutil.copy2(source / filename, root / filename)
+    with pytest.MonkeyPatch.context() as patch:
+        patch.setattr(request.module, "ROOT", root)
+        yield root

@@ -9,10 +9,14 @@ import json
 import shutil
 import subprocess
 import sys
+
+import pytest
 from pathlib import Path
 
 from rdflib import Graph
 from rdflib.compare import isomorphic
+
+pytestmark = pytest.mark.usefixtures("isolated_fixture_generator")
 
 ROOT = Path(__file__).resolve().parent.parent
 
