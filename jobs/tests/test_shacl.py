@@ -2,10 +2,14 @@
 
 import subprocess
 import sys
+
+import pytest
 from pathlib import Path
 
 from pyshacl import validate
 from rdflib import Graph
+
+pytestmark = pytest.mark.usefixtures("isolated_fixture_generator")
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO_ROOT = ROOT.parent

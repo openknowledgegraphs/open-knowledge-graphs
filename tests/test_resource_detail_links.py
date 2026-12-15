@@ -2,7 +2,7 @@
 import sys
 from pathlib import Path
 
-from rdflib import URIRef
+from rdflib import Graph, URIRef
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import fetch_data as fetch
@@ -50,7 +50,7 @@ def test_queries_request_declared_link_properties():
     for query in [fetch.build_type_base_query('Q324254', mappings),
                   fetch.build_inclusion_base_query(('Q123',), mappings),
                   fetch.build_software_base_query(('Q123',), mappings)]:
-        assert 'wdt:P973 ?documentation' in query
+        assert '<http://www.wikidata.org/prop/statement/P973> ?documentation' in query
         assert 'wdt:P953 ?downloads' in query
 
 
@@ -73,3 +73,36 @@ def test_catalog_validation_rejects_non_array_or_relative_link_values():
         report = validate_catalog.ValidationReport()
         validate_catalog.validate_public_iris([], {'catalog': {'documentation': value}}, report)
         assert report.has_error('json-contract')
+
+
+def test_documentation_keeps_normal_links_alongside_preferred_without_deprecated():
+    # BabelNet's About page is preferred, but the license is a valid normal-rank
+    # link. The truthy wdt edge intentionally contains only the preferred value.
+    graph = Graph().parse(data="""
+        @prefix wd: <http://www.wikidata.org/entity/> .
+        @prefix wdt: <http://www.wikidata.org/prop/direct/> .
+        @prefix p: <http://www.wikidata.org/prop/> .
+        @prefix ps: <http://www.wikidata.org/prop/statement/> .
+        @prefix wikibase: <http://wikiba.se/ontology#> .
+        wd:Q123 wdt:P31 wd:Q324254 ;
+            wdt:P973 <https://babelnet.org/about> ;
+            p:P973 [ ps:P973 <https://babelnet.org/about>; wikibase:rank wikibase:PreferredRank ],
+                   [ ps:P973 <https://babelnet.org/license>; wikibase:rank wikibase:NormalRank ],
+                   [ ps:P973 <https://example.org/old>; wikibase:rank wikibase:DeprecatedRank ],
+                   [ ps:P973 <https://babelnet.org/license>; wikibase:rank wikibase:NormalRank ] .
+        wd:Q124 wdt:P31 wd:Q324254 .
+        wd:Q125 wdt:P31 wd:Q324254 ;
+            p:P973 [ ps:P973 <https://example.org/old>; wikibase:rank wikibase:DeprecatedRank ] .
+    """, format='turtle')
+    mappings = semantic_config.load_source_mappings()
+    for query in [fetch.build_type_base_query('Q324254', mappings),
+                  fetch.build_inclusion_base_query(('Q123', 'Q124', 'Q125'), mappings),
+                  fetch.build_software_base_query(('Q123', 'Q124', 'Q125'), mappings)]:
+        rows = list(graph.query(query))
+        docs = [str(row.documentation) for row in rows if row.documentation]
+        assert sorted(docs) == ['https://babelnet.org/about', 'https://babelnet.org/license']
+        assert {str(row.item) for row in rows} == {
+            'http://www.wikidata.org/entity/Q123',
+            'http://www.wikidata.org/entity/Q124',
+            'http://www.wikidata.org/entity/Q125',
+        }
