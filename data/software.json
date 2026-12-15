@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:43:44Z",
+  "generatedAt": "2026-12-15T06:21:27Z",
   "items": [
     {
       "aliases": [],
@@ -5731,14 +5731,14 @@
       ],
       "homepage": "https://www.arangodb.com",
       "latestRelease": {
-        "date": "2026-11-19",
+        "date": "2026-12-14",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/dbc1bf311f347bddac13926a7914e627",
+            "node": "http://www.wikidata.org/value/5b48c4d1eccc24e8058bad5f8529d393",
             "precision": 11,
-            "value": "2026-11-19T00:00:00Z"
+            "value": "2026-12-14T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -5752,17 +5752,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-11-19T00:00:00Z"
+              "value": "2026-12-14T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/bf2f8c2fc56349e2d34b5efc4469446ded3371cb": {
+          "http://www.wikidata.org/reference/1ff220ca26588d3cfe4f7f3174bbc79541018ecd": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 3.12.14",
+                "value": "Release 4.0.0",
                 "xml:lang": "en"
               }
             ],
@@ -5770,28 +5770,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-19T00:00:00Z"
+                "value": "2026-12-14T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-20T00:00:00Z"
+                "value": "2026-12-15T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/arangodb/arangodb/releases/tag/v3.12.14"
+                "value": "https://github.com/arangodb/arangodb/releases/tag/v4.0.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q20072115-8FD600EF-2067-4B40-8975-641391A80B22",
-        "version": "3.12.14"
+        "statement": "http://www.wikidata.org/entity/statement/Q20072115-E4C70CE3-198C-4194-9585-E5DCF8CC7C3C",
+        "version": "4.0.0"
       },
-      "latestVersion": "3.12.14",
+      "latestVersion": "4.0.0",
       "licenses": [
         "Business Source License 1.1"
       ],
@@ -5915,7 +5915,7 @@
           "title": "OrientDB"
         }
       ],
-      "releaseDate": "2026-11-19",
+      "releaseDate": "2026-12-14",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -8009,8 +8009,31 @@
           "title": "FalkorDB"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/graphify/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
           "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/auryn/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/auryn/#recommendation-067bb65d232261ca8f85",
+          "title": "GoCarbonTracker"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphify/",
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -8033,7 +8056,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -8056,7 +8079,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/bobinet/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -8076,29 +8099,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/auryn/#recommendation-8f00940c8ced17b099f7",
           "title": "Bobinet"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/graphrag/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/auryn/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/graphrag/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/auryn/#recommendation-dccc4275417d788c56c8",
-          "title": "GraphRAG"
         }
       ],
       "releaseDate": "2026-12-14",
@@ -10672,8 +10672,83 @@
             "type": "uri",
             "value": "https://github.com/kg-construct/BURP"
           }
+        },
+        {
+          "label": "https://zenodo.org/records/23412668",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142467868-BA7643FE-B493-4563-BF8D-A7155F219424",
+          "value": {
+            "type": "uri",
+            "value": "https://zenodo.org/records/23412668"
+          }
         }
       ],
+      "homepage": "https://zenodo.org/records/23412668",
+      "latestRelease": {
+        "date": "2026-08-14",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/5e3cc9d1504b601cc82c27b9a7c39741",
+            "precision": 11,
+            "value": "2026-08-14T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-08-14T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/8457d681d756efe844b7d95e611f8cdb495b4691": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.1.3",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-08-14T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/kg-construct/BURP/releases/tag/v0.1.3"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142467868-34881207-3985-44F9-80B9-8EA5BEC7EB26",
+        "version": "0.1.3"
+      },
+      "latestVersion": "0.1.3",
       "licenses": [
         "MIT License"
       ],
@@ -10810,6 +10885,8 @@
           "title": "R2RML-F"
         }
       ],
+      "releaseDate": "2026-08-14",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
           {
@@ -23733,7 +23810,7 @@
           "title": "Fluree Nakaya"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/google-knowledge-catalog/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -23747,13 +23824,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/google-knowledge-catalog/"
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
               }
             ],
             "text": "Same software type: Knowledge Graph Construction"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/erwin-data-modeler/#recommendation-ee9f6aee5cb0ce5201fb",
-          "title": "Google Knowledge Catalog"
+          "recommendationId": "https://openknowledgegraphs.com/software/erwin-data-modeler/#recommendation-067bb65d232261ca8f85",
+          "title": "GoCarbonTracker"
         }
       ],
       "sharedTags": {
@@ -26787,14 +26864,14 @@
       ],
       "homepage": "https://github.com/wintechis/flex-rml",
       "latestRelease": {
-        "date": "2026-08-12",
+        "date": "2026-12-14",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/5d8d61e88332e08af268c50d3e0a5e7a",
+            "node": "http://www.wikidata.org/value/5b48c4d1eccc24e8058bad5f8529d393",
             "precision": 11,
-            "value": "2026-08-12T00:00:00Z"
+            "value": "2026-12-14T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -26808,17 +26885,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-08-12T00:00:00Z"
+              "value": "2026-12-14T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/21eb4f5cf3c1e09f7bdd99c744df2ae75329a9e4": {
+          "http://www.wikidata.org/reference/00dc7dd201212a2be89ee17ebeeb90ef9f7bc51f": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 3.1.0",
+                "value": "Release 3.2.0",
                 "xml:lang": "en"
               }
             ],
@@ -26826,28 +26903,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-08-12T00:00:00Z"
+                "value": "2026-12-14T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-08-13T00:00:00Z"
+                "value": "2026-12-15T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/wintechis/flex-rml/releases/tag/3.1.0"
+                "value": "https://github.com/wintechis/flex-rml/releases/tag/3.2.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140706217-C91DC439-AC74-477A-979D-5B47639C9995",
-        "version": "3.1.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q140706217-E1683B80-AC43-40EE-8522-16B79E46182A",
+        "version": "3.2.0"
       },
-      "latestVersion": "3.1.0",
+      "latestVersion": "3.2.0",
       "licenses": [
         "GNU Affero General Public License"
       ],
@@ -26892,7 +26969,7 @@
           "title": "RDF Mapping Language"
         }
       ],
-      "releaseDate": "2026-08-12",
+      "releaseDate": "2026-12-14",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -28915,7 +28992,7 @@
           "title": "erwin Data Modeler"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/google-knowledge-catalog/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -28929,13 +29006,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/google-knowledge-catalog/"
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
               }
             ],
             "text": "Same software type: Knowledge Graph Construction"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/fluree-nakaya/#recommendation-ee9f6aee5cb0ce5201fb",
-          "title": "Google Knowledge Catalog"
+          "recommendationId": "https://openknowledgegraphs.com/software/fluree-nakaya/#recommendation-067bb65d232261ca8f85",
+          "title": "GoCarbonTracker"
         }
       ],
       "sharedTags": {
@@ -32873,6 +32950,270 @@
     },
     {
       "aliases": [
+        "gct"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
+      "categories": [
+        "Environment & Agriculture"
+      ],
+      "category": "Environment & Agriculture",
+      "description": "software for extracting corporate sustainability-report claims and constructing evidence-linked hypergraphs",
+      "detailStatements": [
+        {
+          "label": "MIT License",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142578846-12D796C7-51AC-43EB-8C13-546470D903B1",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q334661"
+          }
+        },
+        {
+          "label": "https://github.com/GoCarbonTracker-Hq/go-carbon-tracker",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142578846-49837AE0-90C3-4593-BD21-D611FB23478B",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/GoCarbonTracker-Hq/go-carbon-tracker"
+          }
+        },
+        {
+          "label": "https://gocarbontracker.net/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142578846-8A469473-E5D6-44ED-A970-C1FBB1EB9713",
+          "value": {
+            "type": "uri",
+            "value": "https://gocarbontracker.net/"
+          }
+        }
+      ],
+      "documentation": [
+        "https://github.com/GoCarbonTracker-Hq/go-carbon-tracker#readme",
+        "https://github.com/GoCarbonTracker-Hq/go-carbon-tracker/blob/main/docs/views.md"
+      ],
+      "homepage": "https://gocarbontracker.net/",
+      "latestRelease": {
+        "date": "2026-11-15",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/286a4b501ddcf37dfa9ecfec87624810",
+            "precision": 11,
+            "value": "2026-11-15T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-11-15T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/bd71857448d1532b15bc9950ffa8ebd38a95a115": {
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/GoCarbonTracker-Hq/go-carbon-tracker/releases/tag/v0.2.1-alpha"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142578846-B4CAC627-E952-4461-84EE-563AAF634A0C",
+        "version": "0.2.1-alpha"
+      },
+      "latestVersion": "0.2.1-alpha",
+      "licenses": [
+        "MIT License"
+      ],
+      "programmingLanguages": [
+        "Python"
+      ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/auryn/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/gocarbontracker/#recommendation-7f618d185df5018ef301",
+          "title": "Auryn"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphify/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphify/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/gocarbontracker/#recommendation-6da4651892cf9f932f0a",
+          "title": "Graphify"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/atomrdf/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/gocarbontracker/#recommendation-1506b66181de64da9dc6",
+          "title": "atomRDF"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/bobinet/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/bobinet/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/gocarbontracker/#recommendation-8f00940c8ced17b099f7",
+          "title": "Bobinet"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphrag/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphrag/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/gocarbontracker/#recommendation-dccc4275417d788c56c8",
+          "title": "GraphRAG"
+        }
+      ],
+      "releaseDate": "2026-11-15",
+      "releaseDatePrecision": "day",
+      "sharedTags": {
+        "activities": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/vocabularies/activities/knowledge-modeling"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software for extracting corporate sustainability-report claims and constructing evidence-linked hypergraphs",
+              "reviewState": "reviewed",
+              "source": "https://github.com/GoCarbonTracker-Hq/go-carbon-tracker/blob/02a59ecd405d6bc9c71cd9de1c2931dade2cbba6/docs/views.md",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/vocabularies/activities/knowledge-graph-construction",
+            "label": "Knowledge graph construction"
+          }
+        ],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software for extracting corporate sustainability-report claims and constructing evidence-linked hypergraphs",
+              "reviewState": "reviewed",
+              "source": "https://github.com/GoCarbonTracker-Hq/go-carbon-tracker/blob/02a59ecd405d6bc9c71cd9de1c2931dade2cbba6/docs/views.md",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+            "label": "Environment & Agriculture"
+          }
+        ],
+        "tools": []
+      },
+      "softwareType": "Knowledge Graph Construction",
+      "sourceRepo": "https://github.com/GoCarbonTracker-Hq/go-carbon-tracker",
+      "title": "GoCarbonTracker",
+      "types": [
+        "Software"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142578846"
+    },
+    {
+      "aliases": [
         "Dataplex",
         "Dataplex Universal Catalog",
         "Google Cloud Dataplex",
@@ -32996,7 +33337,7 @@
           "title": "Fluree Nakaya"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/graphify/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -33010,13 +33351,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/graphify/"
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
               }
             ],
             "text": "Same software type: Knowledge Graph Construction"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/google-knowledge-catalog/#recommendation-6da4651892cf9f932f0a",
-          "title": "Graphify"
+          "recommendationId": "https://openknowledgegraphs.com/software/google-knowledge-catalog/#recommendation-067bb65d232261ca8f85",
+          "title": "GoCarbonTracker"
         }
       ],
       "sharedTags": {
@@ -34748,8 +35089,31 @@
           "title": "Auryn"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
           "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphify/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/graphify/#recommendation-067bb65d232261ca8f85",
+          "title": "GoCarbonTracker"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -34772,7 +35136,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/ontology-anything/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -34795,7 +35159,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -34815,29 +35179,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/graphify/#recommendation-1506b66181de64da9dc6",
           "title": "atomRDF"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/bobinet/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/graphify/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/bobinet/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/graphify/#recommendation-8f00940c8ced17b099f7",
-          "title": "Bobinet"
         }
       ],
       "releaseDate": "2026-04-05",
@@ -35479,7 +35820,7 @@
           "title": "Bobinet"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/knwler/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -35493,13 +35834,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/knwler/"
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
               }
             ],
             "text": "Same software type: Knowledge Graph Construction"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/graphrag/#recommendation-086811d9b8c5a531c0c7",
-          "title": "Knwler"
+          "recommendationId": "https://openknowledgegraphs.com/software/graphrag/#recommendation-067bb65d232261ca8f85",
+          "title": "GoCarbonTracker"
         }
       ],
       "releaseDate": "2026-10-08",
@@ -38615,12 +38956,87 @@
             "type": "uri",
             "value": "http://www.wikidata.org/entity/Q334661"
           }
+        },
+        {
+          "label": "https://arxiv.org/abs/2405.14831",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142457063-D3AF5262-8B97-4115-8D5D-F8BC5C04C053",
+          "value": {
+            "type": "uri",
+            "value": "https://arxiv.org/abs/2405.14831"
+          }
         }
       ],
       "documentation": [
         "https://arxiv.org/abs/2405.14831",
         "https://arxiv.org/abs/2502.14802"
       ],
+      "homepage": "https://arxiv.org/abs/2405.14831",
+      "latestRelease": {
+        "date": "2025-02-25",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/087f106950d5f4b2d2d7e02e47917d23",
+            "precision": 11,
+            "value": "2025-02-25T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2025-02-25T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/baafe5edc4d49b9f49abc85c037e9f146d9b88e9": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 1.0.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2025-02-25T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/OSU-NLP-Group/HippoRAG/releases/tag/v1.0.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142457063-E70B3790-25D9-423D-8B17-CFE0EF23014D",
+        "version": "1.0.0"
+      },
+      "latestVersion": "1.0.0",
       "licenses": [
         "MIT License"
       ],
@@ -38741,6 +39157,8 @@
           "title": "Linked Open Agent Memory"
         }
       ],
+      "releaseDate": "2025-02-25",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
           {
@@ -39104,6 +39522,18 @@
       "description": "Python library for building holonic RDF knowledge graphs",
       "detailStatements": [
         {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142555995-34F5B24E-E142-40D9-9069-DD11F9CF06AA",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
+        },
+        {
           "label": "https://zwelz3.github.io/holonic/",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
@@ -39142,7 +39572,7 @@
               }
             }
           ],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q142555995-7CCCBEDF-D7A1-46D2-B339-F8829820FBC1",
           "value": {
             "type": "literal",
@@ -39226,7 +39656,7 @@
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
           "http://www.wikidata.org/reference/ab30417440f46c68d9b5aa950013435db7dd727f": {
             "http://www.wikidata.org/prop/reference/P854": [
@@ -39241,6 +39671,9 @@
         "version": "0.9.0"
       },
       "latestVersion": "0.9.0",
+      "licenses": [
+        "Apache License 2.0"
+      ],
       "programmingLanguages": [
         "Python"
       ],
@@ -39370,7 +39803,7 @@
           "title": "SPARQL"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/falkordb-lite/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -39384,13 +39817,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/falkordb-lite/"
+                "subject": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/"
               }
             ],
             "text": "Same software type: Developer Library"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/holonic/#recommendation-d4f8bbdf3b7808a77510",
-          "title": "FalkorDB Lite"
+          "recommendationId": "https://openknowledgegraphs.com/software/holonic/#recommendation-152ead1960411ea8048c",
+          "title": "Redland RDF Application Framework"
         }
       ],
       "releaseDate": "2026-12-11",
@@ -44748,11 +45181,86 @@
             "type": "uri",
             "value": "https://github.com/OpenSPG/KAG"
           }
+        },
+        {
+          "label": "https://spg.openkg.cn/en-US",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142456798-C9937048-21F6-4DCE-B6A9-F157759B2C80",
+          "value": {
+            "type": "uri",
+            "value": "https://spg.openkg.cn/en-US"
+          }
         }
       ],
       "documentation": [
         "https://arxiv.org/abs/2409.13731"
       ],
+      "homepage": "https://spg.openkg.cn/en-US",
+      "latestRelease": {
+        "date": "2025-06-28",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/ef8aeffd4a08b0a3cd083b10228a3ced",
+            "precision": 11,
+            "value": "2025-06-28T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2025-06-28T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/26f5a56ae152e572ef30432d3c9102c6ff03ebda": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.8.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2025-06-28T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/OpenSPG/KAG/releases/tag/v0.8.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142456798-957DFC8B-B3FB-4F54-945A-CE71EB7E66E2",
+        "version": "0.8.0"
+      },
+      "latestVersion": "0.8.0",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -44873,6 +45381,8 @@
           "title": "Cognee"
         }
       ],
+      "releaseDate": "2025-06-28",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
           {
@@ -48393,7 +48903,7 @@
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
           "http://www.wikidata.org/reference/3f780055d6e5747bb2fb4d650f5170fe74c7517b": {
             "http://www.wikidata.org/prop/reference/P813": [
@@ -49393,6 +49903,18 @@
       "description": "software framework for knowledge graph construction and retrieval-augmented generation",
       "detailStatements": [
         {
+          "label": "https://arxiv.org/abs/2410.05779",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142456666-0DC9EB29-6BD1-471F-9A07-E38A1ADF4F61",
+          "value": {
+            "type": "uri",
+            "value": "https://arxiv.org/abs/2410.05779"
+          }
+        },
+        {
           "label": "https://github.com/HKUDS/LightRAG",
           "property": "http://www.wikidata.org/entity/P1324",
           "propertyLabel": "source code repository URL",
@@ -49420,6 +49942,69 @@
       "documentation": [
         "https://arxiv.org/abs/2410.05779"
       ],
+      "homepage": "https://arxiv.org/abs/2410.05779",
+      "latestRelease": {
+        "date": "2026-11-23",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/ddb31bbb4b6b1e9bfd2a01e63606d36b",
+            "precision": 11,
+            "value": "2026-11-23T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-11-23T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/c310354165276132960a4797f4cbc27456873f9a": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 1.5.8",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-11-23T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142456666-91CC71A8-607C-48E0-A92D-2C39D84DEFEF",
+        "version": "1.5.8"
+      },
+      "latestVersion": "1.5.8",
       "licenses": [
         "MIT License"
       ],
@@ -49540,6 +50125,8 @@
           "title": "Linked Open Agent Memory"
         }
       ],
+      "releaseDate": "2026-11-23",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
           {
@@ -53054,6 +53641,18 @@
       "description": "CLI translator from RML and ShExML to mapping algebra",
       "detailStatements": [
         {
+          "label": "https://rmlio.github.io/mappingloom-rs/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142468290-19EB8B21-98D1-4C47-824B-E614DF18D6AC",
+          "value": {
+            "type": "uri",
+            "value": "https://rmlio.github.io/mappingloom-rs/"
+          }
+        },
+        {
           "label": "https://github.com/RMLio/mappingloom-rs",
           "property": "http://www.wikidata.org/entity/P1324",
           "propertyLabel": "source code repository URL",
@@ -53078,6 +53677,69 @@
           }
         }
       ],
+      "homepage": "https://rmlio.github.io/mappingloom-rs/",
+      "latestRelease": {
+        "date": "2026-08-19",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/56eced44cd0c218b8bc26152cde058cc",
+            "precision": 11,
+            "value": "2026-08-19T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-08-19T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/3c15a7a5a0236ebbeee9fd8f2866eda9491d74e2": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.8.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-08-19T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/RMLio/mappingloom-rs/releases/tag/v0.8.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142468290-C2ED7063-D6CD-412B-9E7C-0354924B07DE",
+        "version": "0.8.0"
+      },
+      "latestVersion": "0.8.0",
       "licenses": [
         "MIT License"
       ],
@@ -53201,6 +53863,8 @@
           "title": "CoW"
         }
       ],
+      "releaseDate": "2026-08-19",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -53288,6 +53952,68 @@
           }
         }
       ],
+      "latestRelease": {
+        "date": "2026-07-30",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/dd68411ba704d795ee9d7a49736ce174",
+            "precision": 11,
+            "value": "2026-07-30T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-07-30T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/8f48fea89dfef96bcf59242a2b9453898e02ed64": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.3.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-07-30T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/RMLio/MappingWeaver-java/releases/tag/v0.3.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142468223-E228F7ED-6B6A-4869-AF4B-1C4CF6EC1022",
+        "version": "0.3.0"
+      },
+      "latestVersion": "0.3.0",
       "licenses": [
         "MIT License"
       ],
@@ -53424,6 +54150,8 @@
           "title": "R2RML-F"
         }
       ],
+      "releaseDate": "2026-07-30",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
           {
@@ -60785,8 +61513,31 @@
           "title": "Apache Jena"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/raptor-rdf-syntax-library/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/holonic/",
           "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/neo4j-ontology-graph-specification-library/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/holonic/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/neo4j-ontology-graph-specification-library/#recommendation-90cad864aa93bf7b6235",
+          "title": "Holonic"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/raptor-rdf-syntax-library/",
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -60809,7 +61560,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/rdf-encryption/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -60829,29 +61580,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/neo4j-ontology-graph-specification-library/#recommendation-60bea6f675ff53cf7921",
           "title": "rdf-encryption"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/rdf-to-text/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/neo4j-ontology-graph-specification-library/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/rdf-to-text/"
-              }
-            ],
-            "text": "Same software type: Developer Library"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/neo4j-ontology-graph-specification-library/#recommendation-8f7bb8942cedd5dbc31c",
-          "title": "RDF to text"
         }
       ],
       "releaseDate": "2026-12-10",
@@ -95655,8 +96383,31 @@
           "title": "CubicWeb"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/pyshacl/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/holonic/",
           "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/holonic/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/#recommendation-90cad864aa93bf7b6235",
+          "title": "Holonic"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/pyshacl/",
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -95676,29 +96427,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/#recommendation-5c2741e297e4258a028a",
           "title": "pySHACL"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/apache-jena/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/apache-jena/"
-              }
-            ],
-            "text": "Same software type: Developer Library"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/#recommendation-812b9c593c456fbe122a",
-          "title": "Apache Jena"
         }
       ],
       "releaseDate": "2013-12-28",
@@ -96531,7 +97259,7 @@
           "title": "Fluree Nakaya"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/google-knowledge-catalog/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -96545,13 +97273,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/google-knowledge-catalog/"
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
               }
             ],
             "text": "Same software type: Knowledge Graph Construction"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/relationalai/#recommendation-ee9f6aee5cb0ce5201fb",
-          "title": "Google Knowledge Catalog"
+          "recommendationId": "https://openknowledgegraphs.com/software/relationalai/#recommendation-067bb65d232261ca8f85",
+          "title": "GoCarbonTracker"
         }
       ],
       "sharedTags": {
