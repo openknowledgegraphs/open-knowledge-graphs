@@ -600,6 +600,15 @@
     return midpoint * multiplier;
   }
 
+  // Temporary visibility hold (2026-12-15): Jooble job pages reject direct
+  // visits even when the same job opens from Jooble's own search results.
+  // Keep source records intact; remove this hold once external access works.
+  // Check the destination so a separate employer/other-board listing survives.
+  function isTemporarilyHiddenJob(record) {
+    const host = extractHost(record.canonicalUrl);
+    return host === "jooble.org" || host.endsWith(".jooble.org");
+  }
+
   function normalizeJobItem(record) {
     const safeItem = { ...record };
     safeItem.catalogMentions = Array.isArray(record.catalogMentions)
@@ -2289,6 +2298,7 @@
     // own handling rather than joining the generic per-tab loop above.
     if (jobsResult.status === "fulfilled" && Array.isArray(jobsResult.value.payload)) {
       store.jobs = jobsResult.value.payload
+        .filter((record) => !isTemporarilyHiddenJob(record))
         .filter((record) => record.active !== false && (!record.validThrough || record.validThrough.slice(0, 10) >= new Date().toISOString().slice(0, 10)) && (record.classification === "qualified" || record.classification === "review"))
         .map(normalizeJobItem);
       store.loadStatus.jobs = "ready";
