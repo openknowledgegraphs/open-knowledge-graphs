@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:17:34Z",
+  "generatedAt": "2026-12-15T03:08:50Z",
   "items": [
     {
       "aliases": [
@@ -2894,12 +2894,12 @@
       "latestRelease": {
         "dates": [],
         "qualifiers": {},
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {},
-        "statement": "http://www.wikidata.org/entity/statement/Q142568471-596500ac-4c9a-c768-cb6c-9996df794c82",
-        "version": "0.8"
+        "statement": "http://www.wikidata.org/entity/statement/Q142568471-bbfe41a2-4543-b0c6-9f45-8b127d8d472b",
+        "version": "0.9"
       },
-      "latestVersion": "0.8",
+      "latestVersion": "0.9",
       "licenses": [
         "Creative Commons Attribution 4.0 International"
       ],
@@ -10412,7 +10412,10 @@
         "ArgO"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/argument-ontology/",
-      "categories": [],
+      "categories": [
+        "General / Cross-domain"
+      ],
+      "category": "General / Cross-domain",
       "description": "BFO-based ontological approach to argument representation",
       "detailStatements": [
         {
@@ -10484,7 +10487,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "BFO-based ontological approach to argument representation",
+              "reviewState": "reviewed",
+              "source": "https://github.com/NCOR-Organization/Argument-Ontology#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#GeneralCrossDomain",
+            "label": "General / Cross-domain"
+          }
+        ],
         "tools": []
       },
       "sourceRepo": "https://github.com/NCOR-Organization/Argument-Ontology",
@@ -14623,7 +14641,19 @@
       "types": [
         "ControlledVocabulary"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q2013",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q127410120",
+              "target": "http://www.wikidata.org/entity/Q2013"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q127410120"
     },
     {
@@ -14779,7 +14809,9 @@
         }
       ],
       "documentation": [
-        "https://babelnet.org/about"
+        "https://babelnet.org/about",
+        "https://babelnet.org/license",
+        "https://marketplace.sshopencloud.eu/tool-or-service/CEgdSF"
       ],
       "homepage": "https://babelnet.org/",
       "latestRelease": {
@@ -22695,7 +22727,7 @@
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q4914639-1946fdad-48b2-36c1-86af-fcc9d9dae42b",
           "value": {
             "type": "uri",
@@ -22763,7 +22795,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1522",
+      "homepage": "http://www.biopax.org/",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -25494,7 +25526,7 @@
       "description": "assigns a grade to a tumor starting from the 3 criteria of the NGS",
       "detailStatements": [
         {
-          "label": "http://bioportal.bioontology.org/ontologies/1304",
+          "label": "https://bioportal.bioontology.org/ontologies/BCGO",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -25502,7 +25534,7 @@
           "statement": "http://www.wikidata.org/entity/statement/Q99542986-7F35B1CD-7CF2-4148-A8A5-4E29F02E0D7F",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1304"
+            "value": "https://bioportal.bioontology.org/ontologies/BCGO"
           }
         },
         {
@@ -25518,7 +25550,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1304",
+      "homepage": "https://bioportal.bioontology.org/ontologies/BCGO",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -25989,7 +26021,7 @@
       "description": "ontology of tissues, cell types and enzyme sources",
       "detailStatements": [
         {
-          "label": "http://bioportal.bioontology.org/ontologies/1005",
+          "label": "https://bioportal.bioontology.org/ontologies/BTO",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -25997,7 +26029,7 @@
           "statement": "http://www.wikidata.org/entity/statement/Q4836352-26BD1C3C-B31F-495B-AD44-B2C0AD0F2DAB",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1005"
+            "value": "https://bioportal.bioontology.org/ontologies/BTO"
           }
         },
         {
@@ -26131,7 +26163,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1005",
+      "homepage": "http://www.brenda-enzymes.org",
       "licenses": [
         "Creative Commons Attribution 4.0 International"
       ],
@@ -28065,7 +28097,7 @@
           }
         },
         {
-          "label": "http://bioportal.bioontology.org/ontologies/1067",
+          "label": "https://bioportal.bioontology.org/ontologies/WB-PHENOTYPE",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -28073,7 +28105,7 @@
           "statement": "http://www.wikidata.org/entity/statement/Q81660503-7EFE7D74-A1EF-401F-9763-35B96BC8B779",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1067"
+            "value": "https://bioportal.bioontology.org/ontologies/WB-PHENOTYPE"
           }
         },
         {
@@ -28089,7 +28121,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1067",
+      "homepage": "https://bioportal.bioontology.org/ontologies/WB-PHENOTYPE",
       "licenses": [
         "Creative Commons Attribution 4.0 International"
       ],
@@ -31563,18 +31595,6 @@
       "description": "ontology which describes anatomic origin and nature of eukaryotic cell lines",
       "detailStatements": [
         {
-          "label": "bioportal-mccl_x1",
-          "property": "http://www.wikidata.org/entity/P8605",
-          "propertyLabel": "Linked Open Data Cloud ID",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q21039006-13A5876C-B34A-4A7C-8EA3-1EEEC62CEDA9",
-          "value": {
-            "type": "literal",
-            "value": "bioportal-mccl_x1"
-          }
-        },
-        {
           "label": "Creative Commons Attribution 3.0 Unported",
           "property": "http://www.wikidata.org/entity/P275",
           "propertyLabel": "copyright license",
@@ -31584,18 +31604,6 @@
           "value": {
             "type": "uri",
             "value": "http://www.wikidata.org/entity/Q14947546"
-          }
-        },
-        {
-          "label": "bioportal-mccl",
-          "property": "http://www.wikidata.org/entity/P8605",
-          "propertyLabel": "Linked Open Data Cloud ID",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q21039006-2B1F87F1-AFFA-45ED-83C0-E899B068DABC",
-          "value": {
-            "type": "literal",
-            "value": "bioportal-mccl"
           }
         },
         {
@@ -31705,19 +31713,22 @@
           }
         },
         {
-          "label": "http://bioportal.bioontology.org/ontologies/1245",
+          "label": "https://obofoundry.org/ontology/clo.html",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q21039006-F9A1B979-CEEE-4C03-8DA6-8299B34C84D7",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q21039006-FFC96672-1B2C-458A-B194-C07B0ED7138B",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1245"
+            "value": "https://obofoundry.org/ontology/clo.html"
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1245",
+      "documentation": [
+        "https://bioportal.bioontology.org/ontologies/CLO"
+      ],
+      "homepage": "https://obofoundry.org/ontology/clo.html",
       "licenses": [
         "Creative Commons Attribution 4.0 International"
       ],
@@ -31922,6 +31933,18 @@
       "description": "ontology of cell lines and related biological concepts developed by Usha Mahadevan and colleagues",
       "detailStatements": [
         {
+          "label": "bioportal-mccl",
+          "property": "http://www.wikidata.org/entity/P8605",
+          "propertyLabel": "Linked Open Data Cloud ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q138494937-152EAD91-EBAF-4CA4-91F5-ADF1951040E3",
+          "value": {
+            "type": "literal",
+            "value": "bioportal-mccl"
+          }
+        },
+        {
           "label": "https://bioportal.bioontology.org/ontologies/MCCL",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
@@ -31931,6 +31954,18 @@
           "value": {
             "type": "uri",
             "value": "https://bioportal.bioontology.org/ontologies/MCCL"
+          }
+        },
+        {
+          "label": "bioportal-mccl_x1",
+          "property": "http://www.wikidata.org/entity/P8605",
+          "propertyLabel": "Linked Open Data Cloud ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q138494937-D38712B2-AEE3-4B24-9207-F39794AD55AA",
+          "value": {
+            "type": "literal",
+            "value": "bioportal-mccl_x1"
           }
         }
       ],
@@ -33169,7 +33204,7 @@
       "description": "historical ontology of cereal plant development and growth stages, superseded by Plant Ontology",
       "detailStatements": [
         {
-          "label": "http://bioportal.bioontology.org/ontologies/1047",
+          "label": "https://bioportal.bioontology.org/ontologies/GRO-CPD",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -33177,14 +33212,14 @@
           "statement": "http://www.wikidata.org/entity/statement/Q138362306-106DABDB-736A-4C01-B1F2-A01766672183",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1047"
+            "value": "https://bioportal.bioontology.org/ontologies/GRO-CPD"
           }
         }
       ],
       "documentation": [
         "https://lod-cloud.net/json/bioportal-gro"
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1047",
+      "homepage": "https://bioportal.bioontology.org/ontologies/GRO-CPD",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -37063,6 +37098,50 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q44955364"
     },
     {
+      "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/claimskg/",
+      "categories": [],
+      "creators": [
+        {
+          "name": "NFDI4DataScience",
+          "type": "Organization",
+          "wikidataId": "https://www.wikidata.org/wiki/Q108542422"
+        }
+      ],
+      "description": "knowledge graph of fact-checked claims and their metadata, published by GESIS",
+      "detailStatements": [
+        {
+          "label": "https://data.gesis.org/claimskg",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575338-87AB0B90-FCC7-469F-8AA7-8D1188745306",
+          "value": {
+            "type": "uri",
+            "value": "https://data.gesis.org/claimskg"
+          }
+        }
+      ],
+      "homepage": "https://data.gesis.org/claimskg",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "ClaimsKG",
+      "types": [
+        "KnowledgeGraph"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142575338"
+    },
+    {
       "aliases": [
         "CIP"
       ],
@@ -38999,7 +39078,7 @@
       "description": "BioPortal ontology representation of cognitive concepts, tasks and their measurement relations",
       "detailStatements": [
         {
-          "label": "http://bioportal.bioontology.org/ontologies/1633",
+          "label": "https://bioportal.bioontology.org/ontologies/COGAT",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -39007,11 +39086,11 @@
           "statement": "http://www.wikidata.org/entity/statement/Q138455886-D0F489F3-0DA1-4900-9056-EE961B14E58E",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1633"
+            "value": "https://bioportal.bioontology.org/ontologies/COGAT"
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1633",
+      "homepage": "https://bioportal.bioontology.org/ontologies/COGAT",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -41099,7 +41178,19 @@
       "types": [
         "ControlledVocabulary"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q2013",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q19366588",
+              "target": "http://www.wikidata.org/entity/Q2013"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q19366588"
     },
     {
@@ -46290,7 +46381,19 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q2013",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q64784883",
+              "target": "http://www.wikidata.org/entity/Q2013"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q64784883"
     },
     {
@@ -47039,7 +47142,8 @@
         }
       ],
       "documentation": [
-        "https://wiki.creativecommons.org/images/d/d6/Ccrel-1.0.pdf"
+        "https://wiki.creativecommons.org/images/d/d6/Ccrel-1.0.pdf",
+        "https://wiki.creativecommons.org/wiki/CC_REL"
       ],
       "homepage": "https://wiki.creativecommons.org/wiki/CC_REL",
       "namespaceURI": "http://creativecommons.org/ns#",
@@ -55491,7 +55595,19 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q2013",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q65095558",
+              "target": "http://www.wikidata.org/entity/Q2013"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q65095558"
     },
     {
@@ -55997,6 +56113,10 @@
       ],
       "category": "General / Cross-domain",
       "description": "context ontology distinguishing situations from the descriptions used to interpret them",
+      "documentation": [
+        "https://iris.cnr.it/handle/20.500.14243/136584",
+        "https://www.loa.istc.cnr.it/old/Papers/ODBASE-CONTEXT.pdf"
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -61340,7 +61460,7 @@
       "description": "BioPortal representation of the Drosophila developmental ontology",
       "detailStatements": [
         {
-          "label": "http://bioportal.bioontology.org/ontologies/1016",
+          "label": "https://bioportal.bioontology.org/ontologies/FB-DV",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -61348,11 +61468,11 @@
           "statement": "http://www.wikidata.org/entity/statement/Q138358795-BFE7DCA8-2FF5-41ED-80F1-B9321E061A9C",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1016"
+            "value": "https://bioportal.bioontology.org/ontologies/FB-DV"
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1016",
+      "homepage": "https://bioportal.bioontology.org/ontologies/FB-DV",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -61599,7 +61719,7 @@
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q81661620-A981BA00-936C-4E3A-A355-4D07C0C314BF",
           "value": {
             "type": "uri",
@@ -61634,7 +61754,7 @@
       "documentation": [
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4015547/"
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1015",
+      "homepage": "http://purl.obolibrary.org/obo/fbbt",
       "licenses": [
         "Creative Commons Attribution 4.0 International"
       ],
@@ -73548,7 +73668,7 @@
       "description": "historical BioPortal RDF distribution of the Exposure Ontology",
       "detailStatements": [
         {
-          "label": "http://bioportal.bioontology.org/ontologies/1575",
+          "label": "https://bioportal.bioontology.org/ontologies/EXO",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -73556,11 +73676,11 @@
           "statement": "http://www.wikidata.org/entity/statement/Q138358800-DF244D8B-E7A5-4A8B-9E08-564B09DBDFB3",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1575"
+            "value": "https://bioportal.bioontology.org/ontologies/EXO"
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1575",
+      "homepage": "https://bioportal.bioontology.org/ontologies/EXO",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -74064,7 +74184,7 @@
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q16251642-BE3594E3-0534-4E05-ABA5-29A8909C44B7",
           "value": {
             "type": "uri",
@@ -74084,7 +74204,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1136",
+      "homepage": "https://www.ebi.ac.uk/ols4/ontologies/efo",
       "latestRelease": {
         "date": "2026-11-11",
         "datePrecision": "day",
@@ -118526,6 +118646,47 @@
     },
     {
       "aliases": [
+        "Helmholtz KG",
+        "Unified Helmholtz Information and Data Exchange",
+        "unHIDE"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/helmholtz-knowledge-graph/",
+      "categories": [],
+      "description": "knowledge graph of metadata harvested across the Helmholtz Association by the unHIDE initiative",
+      "detailStatements": [
+        {
+          "label": "https://search.unhide.helmholtz-metadaten.de/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575368-DAF5163A-2751-4356-A45B-563519CF0C15",
+          "value": {
+            "type": "uri",
+            "value": "https://search.unhide.helmholtz-metadaten.de/"
+          }
+        }
+      ],
+      "homepage": "https://search.unhide.helmholtz-metadaten.de/",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "Helmholtz Knowledge Graph",
+      "types": [
+        "KnowledgeGraph"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142575368"
+    },
+    {
+      "aliases": [
         "Bank of Terminology in Finland in Arts and Sciences",
         "HTB",
         "Helsinki Term Bank",
@@ -124375,7 +124536,7 @@
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q81661648-A3C72920-E75F-43AF-AD1E-6942C92245C6",
           "value": {
             "type": "uri",
@@ -124395,7 +124556,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1362",
+      "homepage": "http://hymao.org",
       "licenses": [
         "Creative Commons CC0 License"
       ],
@@ -154557,7 +154718,7 @@
               }
             }
           ],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q111793495-CD79D44B-83ED-4EF8-8BDB-7DDB80C9BB32",
           "value": {
             "type": "uri",
@@ -154565,7 +154726,7 @@
           }
         }
       ],
-      "homepage": "http://maot.co.il/",
+      "homepage": "https://www.ribao.co.uk/index.php",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -156661,6 +156822,68 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q55118438"
     },
     {
+      "aliases": [
+        "MSE-KG",
+        "MatWerk Knowledge Graph"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/materials-science-and-engineering-knowledge-graph/",
+      "categories": [],
+      "creators": [
+        {
+          "name": "NFDI-MatWerk",
+          "type": "Organization",
+          "wikidataId": "https://www.wikidata.org/wiki/Q108542607"
+        }
+      ],
+      "description": "knowledge graph for materials science and engineering of the NFDI-MatWerk consortium",
+      "detailStatements": [
+        {
+          "label": "MIT License",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575373-62B8A38C-2DA7-417F-A36C-22A6043779A1",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q334661"
+          }
+        },
+        {
+          "label": "https://nfdi.fiz-karlsruhe.de/matwerk/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575373-8E6E4A6C-5362-43A6-8163-0E48E7D96511",
+          "value": {
+            "type": "uri",
+            "value": "https://nfdi.fiz-karlsruhe.de/matwerk/"
+          }
+        }
+      ],
+      "homepage": "https://nfdi.fiz-karlsruhe.de/matwerk/",
+      "licenses": [
+        "MIT License"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "Materials Science and Engineering Knowledge Graph",
+      "types": [
+        "KnowledgeGraph"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142575373"
+    },
+    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495109/",
       "categories": [],
@@ -157551,7 +157774,7 @@
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q81661696-3FCB68B3-BDD4-4730-B746-6A07BA16D0F3",
           "value": {
             "type": "uri",
@@ -157595,7 +157818,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1584",
+      "homepage": "https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000",
       "licenses": [
         "Creative Commons CC0 License"
       ],
@@ -161738,7 +161961,7 @@
       "description": "Concepts, definitions, terms, and resources for standardized description of a microarray experiment in support of MAGE v.1.",
       "detailStatements": [
         {
-          "label": "http://bioportal.bioontology.org/ontologies/1131",
+          "label": "https://bioportal.bioontology.org/ontologies/MO",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -161746,7 +161969,7 @@
           "statement": "http://www.wikidata.org/entity/statement/Q99528585-45CE567D-D6C1-4B36-B01D-F3FD5A2779A8",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1131"
+            "value": "https://bioportal.bioontology.org/ontologies/MO"
           }
         },
         {
@@ -161762,7 +161985,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1131",
+      "homepage": "https://bioportal.bioontology.org/ontologies/MO",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -164788,6 +165011,12 @@
             "value": "bioportal-imr"
           }
         }
+      ],
+      "documentation": [
+        "https://dbarchive.biosciencedbc.jp/en/inoh/data-1.html"
+      ],
+      "downloads": [
+        "https://dbarchive.biosciencedbc.jp/data/inoh/LATEST/inoh_moleculerole_ontology.zip"
       ],
       "homepage": "http://bioportal.bioontology.org/ontologies/1029",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
@@ -170892,6 +171121,9 @@
           }
         }
       ],
+      "documentation": [
+        "https://nsm-approach.net/resources"
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -171263,7 +171495,7 @@
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q81661717-34B5EF35-3DC7-4512-91FE-F27270436448",
           "value": {
             "type": "uri",
@@ -171307,7 +171539,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1132",
+      "homepage": "https://github.com/obophenotype/ncbitaxon",
       "licenses": [
         "Creative Commons CC0 License"
       ],
@@ -172467,7 +172699,7 @@
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q55118465-93B33222-50F8-489D-A7F0-BDFBFE6545A9",
           "value": {
             "type": "uri",
@@ -172499,7 +172731,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1686",
+      "homepage": "https://bioportal.bioontology.org/ontologies/NEOMARK4",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -174722,6 +174954,101 @@
     },
     {
       "aliases": [
+        "N4BIKG",
+        "NFDI4BIOIMAGE KG"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/nfdi4bioimage-knowledge-graph/",
+      "categories": [],
+      "creators": [
+        {
+          "name": "NFDI4BIOIMAGE",
+          "type": "Organization",
+          "wikidataId": "https://www.wikidata.org/wiki/Q113500855"
+        }
+      ],
+      "description": "knowledge graph about the NFDI4BIOIMAGE consortium and related bioimage data repositories",
+      "detailStatements": [
+        {
+          "label": "Creative Commons Attribution-ShareAlike 4.0 International",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575378-9DD8A820-C013-4F4C-A9B7-DB763ACC92C8",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q18199165"
+          }
+        }
+      ],
+      "licenses": [
+        "Creative Commons Attribution-ShareAlike 4.0 International"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "NFDI4BIOIMAGE Knowledge Graph",
+      "types": [
+        "KnowledgeGraph"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142575378"
+    },
+    {
+      "aliases": [
+        "NFDI4Earth Knowledge Graph"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/",
+      "categories": [],
+      "creators": [
+        {
+          "name": "NFDI4Earth",
+          "type": "Organization",
+          "wikidataId": "https://www.wikidata.org/wiki/Q108542504"
+        }
+      ],
+      "description": "knowledge graph about resources in the Earth system sciences, run by NFDI4Earth",
+      "detailStatements": [
+        {
+          "label": "https://knowledgehub.nfdi4earth.de/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575344-34BB24B8-585D-48C6-B5F3-537E4D1018AB",
+          "value": {
+            "type": "uri",
+            "value": "https://knowledgehub.nfdi4earth.de/"
+          }
+        }
+      ],
+      "homepage": "https://knowledgehub.nfdi4earth.de/",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "NFDI4Earth Knowledge Hub",
+      "types": [
+        "KnowledgeGraph"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142575344"
+    },
+    {
+      "aliases": [
         "OCMDP"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/nfdi4objects-object-core-metadata-profile/",
@@ -176149,7 +176476,7 @@
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q114677901-1275812B-2E87-4CE1-803C-5088AAD07C58",
           "value": {
             "type": "uri",
@@ -176169,7 +176496,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1033",
+      "homepage": "http://msi-ontology.sourceforge.net/",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -180948,7 +181275,7 @@
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q138456014-76A883C8-12D9-4E28-989A-0504C832DF78",
           "value": {
             "type": "uri",
@@ -180968,7 +181295,7 @@
           }
         }
       ],
-      "homepage": "http://ogg-ontology.org",
+      "homepage": "https://github.com/OGG-Ontology/OGG-Bacteria",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -185031,7 +185358,7 @@
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q55118506-64A7BE7D-9AB8-4333-BF28-0456246AB610",
           "value": {
             "type": "uri",
@@ -185063,7 +185390,7 @@
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1540",
+      "homepage": "http://purl.org/ddi/home",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -188925,7 +189252,7 @@
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q55118537-239E7DEE-D8AA-4E8E-A5A6-A7A7837095C4",
           "value": {
             "type": "uri",
@@ -188969,7 +189296,7 @@
           }
         }
       ],
-      "homepage": "http://code.google.com/p/ontology-of-clinical-research/source/browse/trunk/Archive/OCRe-with-BFO.owl",
+      "homepage": "https://github.com/samsontu/ontology-of-clinical-research",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -190245,7 +190572,7 @@
           }
         },
         {
-          "label": "http://bioportal.bioontology.org/ontologies/1085",
+          "label": "https://bioportal.bioontology.org/ontologies/OGMD",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -190253,11 +190580,11 @@
           "statement": "http://www.wikidata.org/entity/statement/Q99543788-C39C5166-5558-4DBA-B096-33A22666D786",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1085"
+            "value": "https://bioportal.bioontology.org/ontologies/OGMD"
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1085",
+      "homepage": "https://bioportal.bioontology.org/ontologies/OGMD",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -194617,7 +194944,19 @@
       "types": [
         "ControlledVocabulary"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q2013",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q108928644",
+              "target": "http://www.wikidata.org/entity/Q2013"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q108928644"
     },
     {
@@ -203676,7 +204015,19 @@
       "types": [
         "ControlledVocabulary"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q2013",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q54878968",
+              "target": "http://www.wikidata.org/entity/Q2013"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q54878968"
     },
     {
@@ -214193,6 +214544,58 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q117324348"
+    },
+    {
+      "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/question-features-sample/",
+      "categories": [],
+      "description": "knowledge graph of annotated survey questions, published by GESIS",
+      "detailStatements": [
+        {
+          "label": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575350-673C09CA-D71F-4C60-828A-CDBB648A6A90",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q24082749"
+          }
+        },
+        {
+          "label": "https://data.gesis.org/questionfeaturessample",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575350-A95EFA0D-7FAB-4AFB-BAA5-C83A20F575A9",
+          "value": {
+            "type": "uri",
+            "value": "https://data.gesis.org/questionfeaturessample"
+          }
+        }
+      ],
+      "homepage": "https://data.gesis.org/questionfeaturessample",
+      "licenses": [
+        "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "Question Features Sample",
+      "types": [
+        "KnowledgeGraph"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142575350"
     },
     {
       "aliases": [
@@ -227624,7 +228027,19 @@
       "types": [
         "ControlledVocabulary"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q2013",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q110235640",
+              "target": "http://www.wikidata.org/entity/Q2013"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q110235640"
     },
     {
@@ -241467,9 +241882,10 @@
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/semiotic-ontology/",
       "categories": [
+        "Language & Linguistics",
         "Technology & Web"
       ],
-      "category": "Technology & Web",
+      "category": "Language & Linguistics",
       "creators": [
         {
           "name": "Aldo Gangemi",
@@ -241477,7 +241893,7 @@
           "wikidataId": "https://www.wikidata.org/wiki/Q30103138"
         }
       ],
-      "description": "ontology design pattern",
+      "description": "ontology design pattern for expressions, meanings, references, and their communicative context",
       "detailStatements": [
         {
           "label": "http://www.ontologydesignpatterns.org/cp/owl/semiotics.owl#",
@@ -241492,24 +241908,43 @@
           }
         }
       ],
+      "documentation": [
+        "https://www.w3.org/community/ontolex/wiki/Semiotics.owl"
+      ],
       "namespaceURI": "http://www.ontologydesignpatterns.org/cp/owl/semiotics.owl#",
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "ontology design pattern for expressions, meanings, references, and their communicative context",
+              "reviewState": "reviewed",
+              "source": "https://www.w3.org/community/ontolex/wiki/Semiotics.owl",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LanguageLinguistics",
+            "label": "Language & Linguistics"
+          },
           {
             "broader": [],
             "catalogPages": [],
             "evidence": {
               "field": "description",
               "method": "human-review",
-              "phrase": "ontology design pattern",
+              "phrase": "ontology design pattern for expressions, meanings, references, and their communicative context",
               "reviewState": "reviewed",
-              "source": "https://openknowledgegraphs.com/resource/semiotic-ontology/",
+              "source": "https://www.w3.org/community/ontolex/wiki/Semiotics.owl",
               "vocabularyVersion": "1.0.0"
             },
             "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
@@ -243105,7 +243540,7 @@
               }
             }
           ],
-          "rank": "http://wikiba.se/ontology#NormalRank",
+          "rank": "http://wikiba.se/ontology#PreferredRank",
           "statement": "http://www.wikidata.org/entity/statement/Q3460832-42d4fba4-4b0b-6184-ad38-6ca364b085d0",
           "value": {
             "type": "uri",
@@ -243161,7 +243596,7 @@
           }
         }
       ],
-      "homepage": "http://sgd.bio2rdf.org/",
+      "homepage": "http://www.yeastgenome.org",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [
@@ -246379,7 +246814,19 @@
       "types": [
         "ControlledVocabulary"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q2013",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q29861311",
+              "target": "http://www.wikidata.org/entity/Q2013"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q29861311"
     },
     {
@@ -247812,6 +248259,65 @@
     },
     {
       "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/softwarekg/",
+      "categories": [],
+      "creators": [
+        {
+          "name": "NFDI4DataScience",
+          "type": "Organization",
+          "wikidataId": "https://www.wikidata.org/wiki/Q108542422"
+        }
+      ],
+      "description": "knowledge graphs of software mentions in social science and PubMed articles",
+      "detailStatements": [
+        {
+          "label": "Creative Commons Attribution 4.0 International",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142574835-201EDA7A-0D1B-4513-880F-15ADB5BD58D3",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q20007257"
+          }
+        },
+        {
+          "label": "https://data.gesis.org/softwarekg/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142574835-F9996A42-2DCB-4401-BB63-662ECD901E49",
+          "value": {
+            "type": "uri",
+            "value": "https://data.gesis.org/softwarekg/"
+          }
+        }
+      ],
+      "homepage": "https://data.gesis.org/softwarekg/",
+      "licenses": [
+        "Creative Commons Attribution 4.0 International"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "SoftwareKG",
+      "types": [
+        "KnowledgeGraph"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142574835"
+    },
+    {
+      "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494898/",
       "categories": [
         "Environment & Agriculture"
@@ -247887,7 +248393,7 @@
           }
         },
         {
-          "label": "http://bioportal.bioontology.org/ontologies/3029",
+          "label": "https://bioportal.bioontology.org/ontologies/SPTO",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -247895,11 +248401,11 @@
           "statement": "http://www.wikidata.org/entity/statement/Q99542996-E4DE7949-1C6C-4634-89F0-C49A9ECC9E76",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/3029"
+            "value": "https://bioportal.bioontology.org/ontologies/SPTO"
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/3029",
+      "homepage": "https://bioportal.bioontology.org/ontologies/SPTO",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -270203,6 +270709,124 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q114409"
     },
     {
+      "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/tweetscov19/",
+      "categories": [],
+      "creators": [
+        {
+          "name": "NFDI4DataScience",
+          "type": "Organization",
+          "wikidataId": "https://www.wikidata.org/wiki/Q108542422"
+        }
+      ],
+      "description": "semantically annotated knowledge base of tweets about the COVID-19 pandemic, published by GESIS",
+      "detailStatements": [
+        {
+          "label": "Creative Commons Attribution 4.0 International",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575357-0926853A-929D-4E9E-BA5A-EA1B04B90DAF",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q20007257"
+          }
+        },
+        {
+          "label": "https://data.gesis.org/tweetscov19/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575357-D4C72FF5-6BE7-479F-9BF6-B905A0B96088",
+          "value": {
+            "type": "uri",
+            "value": "https://data.gesis.org/tweetscov19/"
+          }
+        }
+      ],
+      "homepage": "https://data.gesis.org/tweetscov19/",
+      "licenses": [
+        "Creative Commons Attribution 4.0 International"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "TweetsCOV19",
+      "types": [
+        "KnowledgeGraph"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142575357"
+    },
+    {
+      "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/tweetskb/",
+      "categories": [],
+      "creators": [
+        {
+          "name": "NFDI4DataScience",
+          "type": "Organization",
+          "wikidataId": "https://www.wikidata.org/wiki/Q108542422"
+        }
+      ],
+      "description": "public RDF corpus of anonymized, semantically annotated tweets, published by GESIS",
+      "detailStatements": [
+        {
+          "label": "https://data.gesis.org/tweetskb",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575363-E2834D04-DE7A-4545-A78D-E25FF809925A",
+          "value": {
+            "type": "uri",
+            "value": "https://data.gesis.org/tweetskb"
+          }
+        },
+        {
+          "label": "Creative Commons Attribution 4.0 International",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142575363-FC1883A9-197A-4E04-A29B-9FE0D40EE9A6",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q20007257"
+          }
+        }
+      ],
+      "homepage": "https://data.gesis.org/tweetskb",
+      "licenses": [
+        "Creative Commons Attribution 4.0 International"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "TweetsKB",
+      "types": [
+        "KnowledgeGraph"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142575363"
+    },
+    {
       "aliases": [
         "bacteria-archaea system"
       ],
@@ -274582,7 +275206,19 @@
       "types": [
         "ControlledVocabulary"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q2013",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q2494649",
+              "target": "http://www.wikidata.org/entity/Q2013"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q2494649"
     },
     {
@@ -275403,7 +276039,7 @@
       "description": "ontology of units of measurement",
       "detailStatements": [
         {
-          "label": "http://bioportal.bioontology.org/ontologies/1650",
+          "label": "https://bioportal.bioontology.org/ontologies/UNITSONT",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -275411,11 +276047,11 @@
           "statement": "http://www.wikidata.org/entity/statement/Q105846678-A3A05AD6-598D-486D-9618-FD4CD2F46F49",
           "value": {
             "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1650"
+            "value": "https://bioportal.bioontology.org/ontologies/UNITSONT"
           }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1650",
+      "homepage": "https://bioportal.bioontology.org/ontologies/UNITSONT",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -278355,6 +278991,66 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q65211158"
     },
     {
+      "aliases": [
+        "ValueNet ontology"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/valuenet/",
+      "categories": [
+        "Social & Behavioral Sciences"
+      ],
+      "category": "Social & Behavioral Sciences",
+      "description": "modular ontology network representing human, moral and social values",
+      "detailStatements": [
+        {
+          "label": "https://github.com/StenDoipanni/ValueNet",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142581547-40198AF6-A6E3-43C5-812B-CDE98A8EBA18",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/StenDoipanni/ValueNet"
+          }
+        }
+      ],
+      "documentation": [
+        "https://research.vu.nl/en/publications/basic-human-values-and-moral-foundations-theory-in-valuenet-ontol/"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "modular ontology network representing human, moral and social values",
+              "reviewState": "reviewed",
+              "source": "https://research.vu.nl/en/publications/basic-human-values-and-moral-foundations-theory-in-valuenet-ontol/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#SocialBehavioralSciences",
+            "label": "Social & Behavioral Sciences"
+          }
+        ],
+        "tools": []
+      },
+      "sourceRepo": "https://github.com/StenDoipanni/ValueNet",
+      "title": "ValueNet",
+      "types": [
+        "Ontology"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142581547"
+    },
+    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/vann/",
       "categories": [
@@ -280391,6 +281087,17 @@
               "predicate": "http://www.wikidata.org/prop/direct/P2283",
               "source": "https://www.wikidata.org/wiki/Q54919",
               "target": "http://www.wikidata.org/entity/Q19938912"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q2013",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q54919",
+              "target": "http://www.wikidata.org/entity/Q2013"
             }
           ]
         },
