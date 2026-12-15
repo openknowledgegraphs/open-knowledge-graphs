@@ -1573,3 +1573,29 @@ test("mobile controls and desktop headers produce identical date order and stabl
   assert.equal(desktop.document.getElementById("catalog-sort").value,"releaseDate");
   assert.equal(desktop.window.location.search,mobile.window.location.search);
 });
+
+
+test("temporary Jooble hold excludes postings from board and highlights without deleting data", async () => {
+  const today = new Date().toISOString();
+  const job = (id, canonicalUrl) => ({
+    id, title: `${id} job`, canonicalUrl, classification: "qualified", active: true,
+    datePosted: today.slice(0, 10), firstSeenAt: today, lastSeenAt: today,
+    hiringOrganization: "Fixture Labs", provider: "jooble",
+  });
+  const payloads = defaultPayloads(syntheticItems(3, "Resource"), syntheticItems(3, "Software"));
+  payloads.jobs = [
+    job("blocked", "https://jooble.org/desc/123"),
+    job("regional", "https://uk.jooble.org/desc/456"),
+    job("employer", "https://careers.example.com/job/123"),
+  ];
+  const before = JSON.stringify(payloads.jobs);
+  const app = await createApp({ payloads, search: "?tab=jobs&unconfirmed=include" });
+  const board = app.document.getElementById("jobs-table-body").textContent;
+  const highlights = app.document.getElementById("new-jobs").textContent;
+  for (const text of [board, highlights]) {
+    assert.match(text, /employer job/);
+    assert.doesNotMatch(text, /blocked job|regional job/);
+  }
+  assert.equal(app.document.getElementById("jobs-table-body").children.length, 1);
+  assert.equal(JSON.stringify(payloads.jobs), before);
+});
