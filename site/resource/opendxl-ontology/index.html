@@ -46,6 +46,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/banks-integrated-reporting-dictionary/",
+      "name": "Banks\u2019 Integrated Reporting Dictionary"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/airr-knowledge-schema/",
       "name": "AIRR Knowledge Schema"
     },
@@ -63,11 +68,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/information-resource-registry-schema/",
       "name": "Information Resource Registry Schema"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/openhistoricalmap-vector-tiles/",
-      "name": "OpenHistoricalMap vector tiles"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -80,12 +80,25 @@
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
+      "@id": "https://openknowledgegraphs.com/resource/opendxl-ontology/#recommendation-85368f2987e2b6b9d971",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/banks-integrated-reporting-dictionary/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Banks\u2019 Integrated Reporting Dictionary",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/opendxl-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/banks-integrated-reporting-dictionary/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Schema"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/opendxl-ontology/#recommendation-5eb7933f77315a582661",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/airr-knowledge-schema/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "AIRR Knowledge Schema",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/opendxl-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/airr-knowledge-schema/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
@@ -98,7 +111,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/bridge2ai-model-card-schema/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Bridge2AI Model Card Schema",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/opendxl-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/bridge2ai-model-card-schema/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
@@ -111,7 +124,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/cosmos-biomedical-concepts-schema/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "COSMoS Biomedical Concepts Schema",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/opendxl-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/cosmos-biomedical-concepts-schema/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
@@ -124,22 +137,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/information-resource-registry-schema/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Information Resource Registry Schema",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/opendxl-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/information-resource-registry-schema/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Schema"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/opendxl-ontology/#recommendation-44347a82a8c4952156d9",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/openhistoricalmap-vector-tiles/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "OpenHistoricalMap vector tiles",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/opendxl-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Schema\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/openhistoricalmap-vector-tiles/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Schema"
@@ -431,7 +431,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/airr-knowledge-schema/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">AIRR Knowledge Schema</span><span class="detail-related-context">Schema</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bridge2ai-model-card-schema/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Bridge2AI Model Card Schema</span><span class="detail-related-context">Schema</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cosmos-biomedical-concepts-schema/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">COSMoS Biomedical Concepts Schema</span><span class="detail-related-context">Schema</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/information-resource-registry-schema/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Information Resource Registry Schema</span><span class="detail-related-context">Schema</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/openhistoricalmap-vector-tiles/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">OpenHistoricalMap vector tiles</span><span class="detail-related-context">Schema</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/banks-integrated-reporting-dictionary/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Banks’ Integrated Reporting Dictionary</span><span class="detail-related-context">Schema</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/airr-knowledge-schema/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">AIRR Knowledge Schema</span><span class="detail-related-context">Schema</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bridge2ai-model-card-schema/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Bridge2AI Model Card Schema</span><span class="detail-related-context">Schema</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cosmos-biomedical-concepts-schema/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">COSMoS Biomedical Concepts Schema</span><span class="detail-related-context">Schema</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/information-resource-registry-schema/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Information Resource Registry Schema</span><span class="detail-related-context">Schema</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

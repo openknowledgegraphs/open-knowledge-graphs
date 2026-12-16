@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:21:27Z",
+  "generatedAt": "2026-12-16T06:24:06Z",
   "items": [
     {
       "aliases": [],
@@ -4476,6 +4476,21 @@
           }
         },
         {
+          "calendar": "http://www.wikidata.org/entity/Q1985727",
+          "label": "2020-11-01T00:00:00Z",
+          "precision": 10,
+          "property": "http://www.wikidata.org/entity/P2669",
+          "propertyLabel": "discontinuation date",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q16928009-4397D487-C114-47BE-BA8E-CE5B289E06A4",
+          "value": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+            "type": "literal",
+            "value": "2020-11-01T00:00:00Z"
+          }
+        },
+        {
           "label": "marmotta",
           "property": "http://www.wikidata.org/entity/P1972",
           "propertyLabel": "Open Hub ID",
@@ -8055,8 +8070,31 @@
           "title": "Graphify"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/",
           "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/auryn/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/auryn/#recommendation-1c7fddb98b156d67b357",
+          "title": "Unified Knowledge Graph RAG on AWS"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -8076,29 +8114,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/auryn/#recommendation-1506b66181de64da9dc6",
           "title": "atomRDF"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/bobinet/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/auryn/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/bobinet/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/auryn/#recommendation-8f00940c8ced17b099f7",
-          "title": "Bobinet"
         }
       ],
       "releaseDate": "2026-12-14",
@@ -11035,8 +11050,31 @@
           "title": "Graph Modeler"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kosmeo/",
           "rank": 2,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/cainc/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
+              }
+            ],
+            "text": "Both classified as: graph visualization software"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/cainc/#recommendation-01ef01b30f899a65b4e9",
+          "title": "Kosmeo"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "rank": 3,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -11059,7 +11097,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/meurs-challenger/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -11082,7 +11120,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/relationship-visualizer/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -11102,29 +11140,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/cainc/#recommendation-088b022b0336fa0daf5d",
           "title": "Relationship Visualizer"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/sen/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/cainc/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/sen/"
-              }
-            ],
-            "text": "Both classified as: graph visualization software"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/cainc/#recommendation-1f7b91d16bab8accab10",
-          "title": "SEN"
         }
       ],
       "sharedTags": {
@@ -13976,14 +13991,14 @@
       ],
       "homepage": "https://www.cognee.ai/",
       "latestRelease": {
-        "date": "2026-12-13",
+        "date": "2026-12-16",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/092fd23ac002dbe448a02a9a3f8c68db",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
             "precision": 11,
-            "value": "2026-12-13T00:00:00Z"
+            "value": "2026-12-16T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -13997,17 +14012,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-13T00:00:00Z"
+              "value": "2026-12-16T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/fb11325aaf7c203adb83ceec8aa799efb87f97eb": {
+          "http://www.wikidata.org/reference/e7ff9901577d5f2bc3afec149049be687a152d2a": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 1.6.13",
+                "value": "Release 1.6.14",
                 "xml:lang": "en"
               }
             ],
@@ -14015,28 +14030,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-13T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-14T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/topoteretes/cognee/releases/tag/v1.6.13"
+                "value": "https://github.com/topoteretes/cognee/releases/tag/v1.6.14"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140639987-AE6CF1FA-CA73-4EA0-8618-56E15DA9615A",
-        "version": "1.6.13"
+        "statement": "http://www.wikidata.org/entity/statement/Q140639987-D3705920-9746-4FA4-AC0B-D49E6CB7A9BB",
+        "version": "1.6.14"
       },
-      "latestVersion": "1.6.13",
+      "latestVersion": "1.6.14",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -14176,7 +14191,7 @@
           "title": "TrustGraph"
         }
       ],
-      "releaseDate": "2026-12-13",
+      "releaseDate": "2026-12-16",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -22254,8 +22269,31 @@
           "title": "SEN"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/cainc/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kosmeo/",
           "rank": 2,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/edgextract/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
+              }
+            ],
+            "text": "Both classified as: graph visualization software"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/edgextract/#recommendation-01ef01b30f899a65b4e9",
+          "title": "Kosmeo"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/cainc/",
+          "rank": 3,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -22278,7 +22316,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/graph-modeler/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -22301,7 +22339,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -22321,29 +22359,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/edgextract/#recommendation-e9ea6bc033ab46222e4b",
           "title": "Linkurious Enterprise"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/meurs-challenger/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/edgextract/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/meurs-challenger/"
-              }
-            ],
-            "text": "Both classified as: graph visualization software"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/edgextract/#recommendation-f8112b9c3f7e285f8dad",
-          "title": "Meurs Challenger"
         }
       ],
       "sharedTags": {
@@ -25416,14 +25431,14 @@
       ],
       "homepage": "https://www.falkordb.com/",
       "latestRelease": {
-        "date": "2026-11-24",
+        "date": "2026-12-15",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/3f31374b5c62336ca306a8763a803360",
+            "node": "http://www.wikidata.org/value/322115960107f9c283f6f6688bb9ebe4",
             "precision": 11,
-            "value": "2026-11-24T00:00:00Z"
+            "value": "2026-12-15T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -25437,17 +25452,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-11-24T00:00:00Z"
+              "value": "2026-12-15T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/e1347b6a127d40ac67fe0418d9b2946d0a168e06": {
+          "http://www.wikidata.org/reference/be4d761e90fbe24b377a0f94ae547532a5acd3de": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 6.2.1",
+                "value": "Release 6.4.0",
                 "xml:lang": "en"
               }
             ],
@@ -25455,28 +25470,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-24T00:00:00Z"
+                "value": "2026-12-15T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-25T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/FalkorDB/FalkorDB/releases/tag/v6.2.1"
+                "value": "https://github.com/FalkorDB/FalkorDB/releases/tag/v6.4.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q141103185-1AB5604A-ABC3-4503-BCC1-6809AF840068",
-        "version": "6.2.1"
+        "statement": "http://www.wikidata.org/entity/statement/Q141103185-139A63AC-984D-468D-BD9D-5657D2C7B02E",
+        "version": "6.4.0"
       },
-      "latestVersion": "6.2.1",
+      "latestVersion": "6.4.0",
       "licenses": [
         "Server Side Public License"
       ],
@@ -25616,7 +25631,7 @@
           "title": "Neo4j"
         }
       ],
-      "releaseDate": "2026-11-24",
+      "releaseDate": "2026-12-15",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -33090,8 +33105,31 @@
           "title": "Graphify"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/",
           "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/gocarbontracker/#recommendation-1c7fddb98b156d67b357",
+          "title": "Unified Knowledge Graph RAG on AWS"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -33114,7 +33152,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/bobinet/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -33134,29 +33172,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/gocarbontracker/#recommendation-8f00940c8ced17b099f7",
           "title": "Bobinet"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/graphrag/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/graphrag/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/gocarbontracker/#recommendation-dccc4275417d788c56c8",
-          "title": "GraphRAG"
         }
       ],
       "releaseDate": "2026-11-15",
@@ -33826,8 +33841,31 @@
           "title": "CAINC"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kosmeo/",
           "rank": 3,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/graph-modeler/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
+              }
+            ],
+            "text": "Both classified as: graph visualization software"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/graph-modeler/#recommendation-01ef01b30f899a65b4e9",
+          "title": "Kosmeo"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "rank": 4,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -33850,7 +33888,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/meurs-challenger/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -33870,29 +33908,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/graph-modeler/#recommendation-f8112b9c3f7e285f8dad",
           "title": "Meurs Challenger"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/sen/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/graph-modeler/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/sen/"
-              }
-            ],
-            "text": "Both classified as: graph visualization software"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/graph-modeler/#recommendation-1f7b91d16bab8accab10",
-          "title": "SEN"
         }
       ],
       "releaseDate": "2026-11-20",
@@ -35066,8 +35081,31 @@
       ],
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/",
           "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphify/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/graphify/#recommendation-1c7fddb98b156d67b357",
+          "title": "Unified Knowledge Graph RAG on AWS"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 2,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -35090,7 +35128,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -35113,7 +35151,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -35136,7 +35174,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/ontology-anything/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -35156,29 +35194,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/graphify/#recommendation-011ac56d3e0ce970319c",
           "title": "Ontology Anything"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/graphify/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/atomrdf/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/graphify/#recommendation-1506b66181de64da9dc6",
-          "title": "atomRDF"
         }
       ],
       "releaseDate": "2026-04-05",
@@ -40893,14 +40908,14 @@
       ],
       "homepage": "https://hydradb.com/",
       "latestRelease": {
-        "date": "2026-11-20",
+        "date": "2026-12-15",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/f052581f2d4d32aab4d63eb5624cffed",
+            "node": "http://www.wikidata.org/value/322115960107f9c283f6f6688bb9ebe4",
             "precision": 11,
-            "value": "2026-11-20T00:00:00Z"
+            "value": "2026-12-15T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -40914,17 +40929,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-11-20T00:00:00Z"
+              "value": "2026-12-15T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/9726a18774234c0dbdd423de9eb092e8ff107b8d": {
+          "http://www.wikidata.org/reference/62eacf624a19ce946648e5eceef42c56518a5dfd": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.5.0",
+                "value": "Release 0.6.0",
                 "xml:lang": "en"
               }
             ],
@@ -40932,28 +40947,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-20T00:00:00Z"
+                "value": "2026-12-15T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-20T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/hydra-db/hydradb/releases/tag/v0.5.0"
+                "value": "https://github.com/hydra-db/hydradb/releases/tag/v0.6.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142076741-C4D86CD1-586D-4FA5-9C55-18485115195C",
-        "version": "0.5.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142076741-8CBACE96-990F-43C2-B220-D4C5B310B073",
+        "version": "0.6.0"
       },
-      "latestVersion": "0.5.0",
+      "latestVersion": "0.6.0",
       "licenses": [
         "GNU Affero General Public License, version 3.0"
       ],
@@ -41077,7 +41092,7 @@
           "title": "Apache AGE"
         }
       ],
-      "releaseDate": "2026-11-20",
+      "releaseDate": "2026-12-15",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -48637,6 +48652,254 @@
     },
     {
       "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/kosmeo/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "graph layout and visualization software with Rust, WebAssembly and Python bindings",
+      "detailStatements": [
+        {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142609988-34C180BB-B2FC-4FE4-BC15-0655F2C86118",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
+        },
+        {
+          "label": "https://kosmeo.dev/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142609988-C124E351-A84E-4DAA-8398-CF38D21B59C2",
+          "value": {
+            "type": "uri",
+            "value": "https://kosmeo.dev/"
+          }
+        },
+        {
+          "label": "https://github.com/GrafeoDB/kosmeo",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142609988-F86AB4D0-B5BD-4AD6-A6B8-4A7D6382EC13",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/GrafeoDB/kosmeo"
+          }
+        }
+      ],
+      "documentation": [
+        "https://docs.rs/kosmeo/0.4.0/kosmeo/"
+      ],
+      "homepage": "https://kosmeo.dev/",
+      "latestRelease": {
+        "date": "2026-12-14",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/5b48c4d1eccc24e8058bad5f8529d393",
+            "precision": 11,
+            "value": "2026-12-14T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-14T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/531aae4dabfcf0278155f0bc9596621b4fa9cf7c": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/GrafeoDB/kosmeo/releases/tag/v0.4.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142609988-4D8B6606-032A-4D18-9AD8-25B66B2FBDDF",
+        "version": "0.4.0"
+      },
+      "latestVersion": "0.4.0",
+      "licenses": [
+        "Apache License 2.0"
+      ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/cainc/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/cainc/"
+              }
+            ],
+            "text": "Both classified as: graph visualization software"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/kosmeo/#recommendation-e108fce7367ac65f94e2",
+          "title": "CAINC"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graph-modeler/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/graph-modeler/"
+              }
+            ],
+            "text": "Both classified as: graph visualization software"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/kosmeo/#recommendation-0e213c41d65e72a07a78",
+          "title": "Graph Modeler"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/linkurious-enterprise/"
+              }
+            ],
+            "text": "Both classified as: graph visualization software"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/kosmeo/#recommendation-e9ea6bc033ab46222e4b",
+          "title": "Linkurious Enterprise"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/meurs-challenger/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/meurs-challenger/"
+              }
+            ],
+            "text": "Both classified as: graph visualization software"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/kosmeo/#recommendation-f8112b9c3f7e285f8dad",
+          "title": "Meurs Challenger"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/relationship-visualizer/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/relationship-visualizer/"
+              }
+            ],
+            "text": "Both classified as: graph visualization software"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/kosmeo/#recommendation-088b022b0336fa0daf5d",
+          "title": "Relationship Visualizer"
+        }
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseDatePrecision": "day",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "graph layout and visualization software with Rust, WebAssembly and Python bindings",
+              "reviewState": "reviewed",
+              "source": "https://github.com/GrafeoDB/kosmeo#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "softwareType": "Visualization",
+      "sourceRepo": "https://github.com/GrafeoDB/kosmeo",
+      "title": "Kosmeo",
+      "types": [
+        "Software"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142609988"
+    },
+    {
+      "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/kuzudb/",
       "categories": [
         "Technology & Web"
@@ -52344,7 +52607,7 @@
           "title": "Graph Modeler"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/meurs-challenger/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kosmeo/",
           "rank": 5,
           "reason": {
             "code": "shared_source_type",
@@ -52358,13 +52621,13 @@
               {
                 "object": "http://www.wikidata.org/entity/Q108810446",
                 "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/meurs-challenger/"
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
               }
             ],
             "text": "Both classified as: graph visualization software"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/linkurious-enterprise/#recommendation-f8112b9c3f7e285f8dad",
-          "title": "Meurs Challenger"
+          "recommendationId": "https://openknowledgegraphs.com/software/linkurious-enterprise/#recommendation-01ef01b30f899a65b4e9",
+          "title": "Kosmeo"
         }
       ],
       "sharedTags": {
@@ -54868,14 +55131,14 @@
       ],
       "homepage": "https://matgui.matdata.eu/",
       "latestRelease": {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/6c836df64860c5d2c1b3feab359b3ef1",
+            "node": "http://www.wikidata.org/value/322115960107f9c283f6f6688bb9ebe4",
             "precision": 11,
-            "value": "2026-12-08T00:00:00Z"
+            "value": "2026-12-15T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -54889,17 +55152,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-08T00:00:00Z"
+              "value": "2026-12-15T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/21bebc9de61868156254ab49bab18f6de720e337": {
+          "http://www.wikidata.org/reference/f5f524f54846af2d921cd30337584f90ba70d74f": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 6.17.0",
+                "value": "Release 6.18.0",
                 "xml:lang": "en"
               }
             ],
@@ -54907,28 +55170,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-08T00:00:00Z"
+                "value": "2026-12-15T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-09T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/Matdata-eu/MatGUI/releases/tag/v6.17.0"
+                "value": "https://github.com/Matdata-eu/MatGUI/releases/tag/v6.18.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140834866-58719A6B-16EE-4707-9DC6-3F68F66C1C51",
-        "version": "6.17.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q140834866-3BD9BA6A-62EA-4812-831C-C519250286EF",
+        "version": "6.18.0"
       },
-      "latestVersion": "6.17.0",
+      "latestVersion": "6.18.0",
       "licenses": [
         "MIT License"
       ],
@@ -55050,7 +55313,7 @@
           "title": "grlc SPARQL API constructor"
         }
       ],
-      "releaseDate": "2026-12-08",
+      "releaseDate": "2026-12-15",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -56769,8 +57032,31 @@
           "title": "Graph Modeler"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kosmeo/",
           "rank": 3,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/meurs-challenger/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
+              }
+            ],
+            "text": "Both classified as: graph visualization software"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/meurs-challenger/#recommendation-01ef01b30f899a65b4e9",
+          "title": "Kosmeo"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "rank": 4,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -56793,7 +57079,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/relationship-visualizer/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -56813,29 +57099,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/meurs-challenger/#recommendation-088b022b0336fa0daf5d",
           "title": "Relationship Visualizer"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/sen/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/meurs-challenger/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/sen/"
-              }
-            ],
-            "text": "Both classified as: graph visualization software"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/meurs-challenger/#recommendation-1f7b91d16bab8accab10",
-          "title": "SEN"
         }
       ],
       "sharedTags": {
@@ -64209,14 +64472,14 @@
       ],
       "homepage": "https://ohi.dev/",
       "latestRelease": {
-        "date": "2026-12-09",
+        "date": "2026-12-14",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/6da5fbea5d540646c55f2c5c3f1a2617",
+            "node": "http://www.wikidata.org/value/5b48c4d1eccc24e8058bad5f8529d393",
             "precision": 11,
-            "value": "2026-12-09T00:00:00Z"
+            "value": "2026-12-14T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -64230,17 +64493,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-09T00:00:00Z"
+              "value": "2026-12-14T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/1c8cf84ea3f4370a5d08598536fe3c225d1a1225": {
+          "http://www.wikidata.org/reference/f14f33ba35c5bf3eba21be2b31b6c1699af09444": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.19.0",
+                "value": "Release 0.19.1",
                 "xml:lang": "en"
               }
             ],
@@ -64248,28 +64511,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-09T00:00:00Z"
+                "value": "2026-12-14T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-10T00:00:00Z"
+                "value": "2026-12-15T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/NeverBlink-OSS/ohi/releases/tag/v0.19.0"
+                "value": "https://github.com/NeverBlink-OSS/ohi/releases/tag/v0.19.1"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142266807-97779A94-8533-4F4A-9B67-CBC257E68D8A",
-        "version": "0.19.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142266807-E6A2BAED-9B3B-418C-87A1-A8B2416EFD45",
+        "version": "0.19.1"
       },
-      "latestVersion": "0.19.0",
+      "latestVersion": "0.19.1",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -64422,7 +64685,7 @@
           "title": "SHACL"
         }
       ],
-      "releaseDate": "2026-12-09",
+      "releaseDate": "2026-12-14",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -64605,14 +64868,14 @@
       ],
       "homepage": "https://linkml.ohi.dev/",
       "latestRelease": {
-        "date": "2026-12-09",
+        "date": "2026-12-14",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/6da5fbea5d540646c55f2c5c3f1a2617",
+            "node": "http://www.wikidata.org/value/5b48c4d1eccc24e8058bad5f8529d393",
             "precision": 11,
-            "value": "2026-12-09T00:00:00Z"
+            "value": "2026-12-14T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -64626,17 +64889,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-09T00:00:00Z"
+              "value": "2026-12-14T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/1c8cf84ea3f4370a5d08598536fe3c225d1a1225": {
+          "http://www.wikidata.org/reference/f14f33ba35c5bf3eba21be2b31b6c1699af09444": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.19.0",
+                "value": "Release 0.19.1",
                 "xml:lang": "en"
               }
             ],
@@ -64644,28 +64907,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-09T00:00:00Z"
+                "value": "2026-12-14T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-10T00:00:00Z"
+                "value": "2026-12-15T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/NeverBlink-OSS/ohi/releases/tag/v0.19.0"
+                "value": "https://github.com/NeverBlink-OSS/ohi/releases/tag/v0.19.1"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140621056-3A7E7255-057E-4F70-89F6-F236D346F366",
-        "version": "0.19.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q140621056-62167298-72EC-4296-AC70-0DAFB57D83E1",
+        "version": "0.19.1"
       },
-      "latestVersion": "0.19.0",
+      "latestVersion": "0.19.1",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -64790,7 +65053,7 @@
           "title": "OWLAPI"
         }
       ],
-      "releaseDate": "2026-12-09",
+      "releaseDate": "2026-12-14",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -67520,8 +67783,31 @@
           "title": "Graphify"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/",
           "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/ontology-anything/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/ontology-anything/#recommendation-1c7fddb98b156d67b357",
+          "title": "Unified Knowledge Graph RAG on AWS"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -67544,7 +67830,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/erwin-data-modeler/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -67564,29 +67850,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/ontology-anything/#recommendation-b5fd221b8fa662ded46d",
           "title": "erwin Data Modeler"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/fluree-nakaya/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/ontology-anything/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/fluree-nakaya/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/ontology-anything/#recommendation-60667eb7208fa724f195",
-          "title": "Fluree Nakaya"
         }
       ],
       "releaseDate": "2026-12-13",
@@ -76593,14 +76856,14 @@
       ],
       "homepage": "https://orientdb.com",
       "latestRelease": {
-        "date": "2026-11-09",
+        "date": "2026-12-14",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/0a7fabccd64a222276e30c21488ad948",
+            "node": "http://www.wikidata.org/value/5b48c4d1eccc24e8058bad5f8529d393",
             "precision": 11,
-            "value": "2026-11-09T00:00:00Z"
+            "value": "2026-12-14T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -76614,17 +76877,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-11-09T00:00:00Z"
+              "value": "2026-12-14T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/87563b44f488a6c5a8e98078c29ffd35d3e42325": {
+          "http://www.wikidata.org/reference/18352c0cdeb86ba031a4730009fbbcb1de9ee06f": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 3.2.58",
+                "value": "Release 3.2.59",
                 "xml:lang": "en"
               }
             ],
@@ -76632,28 +76895,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-09T00:00:00Z"
+                "value": "2026-12-14T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-11T00:00:00Z"
+                "value": "2026-12-15T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/orientechnologies/orientdb/releases/tag/3.2.58"
+                "value": "https://github.com/orientechnologies/orientdb/releases/tag/3.2.59"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q808716-809C3BE5-6109-4E94-BFD9-80085949DD73",
-        "version": "3.2.58"
+        "statement": "http://www.wikidata.org/entity/statement/Q808716-F5AA1349-A080-4747-BC40-3CC9A739C097",
+        "version": "3.2.59"
       },
-      "latestVersion": "3.2.58",
+      "latestVersion": "3.2.59",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -76777,7 +77040,7 @@
           "title": "Polypheny"
         }
       ],
-      "releaseDate": "2026-11-09",
+      "releaseDate": "2026-12-14",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -85225,6 +85488,68 @@
           }
         }
       ],
+      "latestRelease": {
+        "date": "2025-05-13",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/2476f3a142626022bf57bc2a59211034",
+            "precision": 11,
+            "value": "2025-05-13T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2025-05-13T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/cd612f74b40a8cc4f9818a77c9043243eea82ddc": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.6.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2025-05-13T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/anuzzolese/pyrml/releases/tag/v0.6.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142468352-1F182CCF-5D56-4955-A0FC-7B949C42E3B2",
+        "version": "0.6.0"
+      },
+      "latestVersion": "0.6.0",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -85361,6 +85686,8 @@
           "title": "Tiny RML"
         }
       ],
+      "releaseDate": "2025-05-13",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
           {
@@ -89686,6 +90013,68 @@
       "documentation": [
         "https://github.com/doga/rdf-to-text/blob/main/README.md"
       ],
+      "latestRelease": {
+        "date": "2026-11-15",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/286a4b501ddcf37dfa9ecfec87624810",
+            "precision": 11,
+            "value": "2026-11-15T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-11-15T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/93f0c78cd386c8ef75720b6977a3dfd8d4ea1ff6": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 1.1.1",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-11-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/doga/rdf-to-text/releases/tag/1.1.1"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142501823-41AFA0E8-AFC5-4833-93EA-988A0BEAA91D",
+        "version": "1.1.1"
+      },
+      "latestVersion": "1.1.1",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -89830,6 +90219,8 @@
           "title": "JSON-LD Playground"
         }
       ],
+      "releaseDate": "2026-11-15",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -90326,6 +90717,68 @@
         "https://github.com/doga/rdf-viewer-chrome-extension/blob/main/README.md"
       ],
       "homepage": "https://chromewebstore.google.com/detail/rdf-viewer/faagocbckgmgaihajdohdogcjglpeccc",
+      "latestRelease": {
+        "date": "2026-11-01",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/8996a30d6b2f7c80e7e7919d1ba4b5c8",
+            "precision": 11,
+            "value": "2026-11-01T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-11-01T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/19667425fe808c42c18d22132ab8c49f0b575316": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 1.10",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-11-01T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/doga/rdf-viewer-chrome-extension/releases/tag/1.10"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142501825-DF5CCEBF-94CC-44B4-9310-73CC545F4CE9",
+        "version": "1.10"
+      },
+      "latestVersion": "1.10",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -90470,6 +90923,8 @@
           "title": "Sampo-UI"
         }
       ],
+      "releaseDate": "2026-11-01",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
           {
@@ -97483,8 +97938,31 @@
           "title": "CAINC"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kosmeo/",
           "rank": 3,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/relationship-visualizer/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
+              }
+            ],
+            "text": "Both classified as: graph visualization software"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/relationship-visualizer/#recommendation-01ef01b30f899a65b4e9",
+          "title": "Kosmeo"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "rank": 4,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -97507,7 +97985,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/meurs-challenger/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -97527,29 +98005,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/relationship-visualizer/#recommendation-f8112b9c3f7e285f8dad",
           "title": "Meurs Challenger"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/sen/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/relationship-visualizer/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/sen/"
-              }
-            ],
-            "text": "Both classified as: graph visualization software"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/relationship-visualizer/#recommendation-1f7b91d16bab8accab10",
-          "title": "SEN"
         }
       ],
       "releaseDate": "2026-09-17",
@@ -97851,6 +98306,68 @@
         "https://caviri.github.io/rete/docs/"
       ],
       "homepage": "https://caviri.github.io/rete/",
+      "latestRelease": {
+        "date": "2026-12-11",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/23f5e9b434b3cfe660a8e8db54f92f39",
+            "precision": 11,
+            "value": "2026-12-11T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-11T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/8c3237ebd092a88fe0fc2463cd45a0a443870471": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.8.1",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-11T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/caviri/rete/releases/tag/v0.8.1"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142502299-4F2E4F14-A64B-471B-A471-266BC9AAD059",
+        "version": "0.8.1"
+      },
+      "latestVersion": "0.8.1",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -97984,6 +98501,8 @@
           "title": "CumulusRDF"
         }
       ],
+      "releaseDate": "2026-12-11",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -103856,8 +104375,31 @@
           "title": "Graph Modeler"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kosmeo/",
           "rank": 4,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/sen/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q108810446",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
+              }
+            ],
+            "text": "Both classified as: graph visualization software"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/sen/#recommendation-01ef01b30f899a65b4e9",
+          "title": "Kosmeo"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -103877,29 +104419,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/sen/#recommendation-e9ea6bc033ab46222e4b",
           "title": "Linkurious Enterprise"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/meurs-challenger/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/sen/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q108810446",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/meurs-challenger/"
-              }
-            ],
-            "text": "Both classified as: graph visualization software"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/sen/#recommendation-f8112b9c3f7e285f8dad",
-          "title": "Meurs Challenger"
         }
       ],
       "sharedTags": {
@@ -112154,6 +112673,18 @@
           "value": {
             "type": "uri",
             "value": "https://github.com/RubenVerborgh/SPARQL.js"
+          }
+        },
+        {
+          "label": "Traqula",
+          "property": "http://www.wikidata.org/entity/P1366",
+          "propertyLabel": "replaced by",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q140696647-D534022F-024C-4007-ABC9-82270EDF2FB8",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q140764069"
           }
         },
         {
@@ -125238,6 +125769,251 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q142555840"
     },
     {
+      "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "creators": [
+        {
+          "name": "Amazon Web Services",
+          "type": "Organization",
+          "wikidataId": "https://www.wikidata.org/wiki/Q456157"
+        }
+      ],
+      "description": "software framework for constructing knowledge graphs from documents and graph-based retrieval-augmented generation",
+      "detailStatements": [
+        {
+          "label": "https://github.com/awslabs/unified-kg-rag-on-aws",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142613705-52954F91-F15A-4B2D-84B2-C7D0E777F477",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/awslabs/unified-kg-rag-on-aws"
+          }
+        },
+        {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142613705-CA4D949B-E8D9-4421-8227-46D3A092F3FD",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
+        }
+      ],
+      "documentation": [
+        "https://github.com/awslabs/unified-kg-rag-on-aws/blob/main/docs/index.md"
+      ],
+      "latestRelease": {
+        "date": "2026-12-02",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/e6dad2d8486cf465bafe89e94890543b",
+            "precision": 11,
+            "value": "2026-12-02T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-02T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/38dcabb09e76ed8785564b27d58c7d79164e7a62": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/awslabs/unified-kg-rag-on-aws/releases/tag/v0.4.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142613705-25C16213-4177-4BB1-B4F3-17E64F25BD53",
+        "version": "0.4.0"
+      },
+      "latestVersion": "0.4.0",
+      "licenses": [
+        "Apache License 2.0"
+      ],
+      "programmingLanguages": [
+        "Python"
+      ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphify/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphify/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/#recommendation-6da4651892cf9f932f0a",
+          "title": "Graphify"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/auryn/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/#recommendation-7f618d185df5018ef301",
+          "title": "Auryn"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/#recommendation-067bb65d232261ca8f85",
+          "title": "GoCarbonTracker"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/edgextract/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/#recommendation-2368f3d43abb089f6101",
+          "title": "edgextract"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/ontology-anything/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/ontology-anything/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/#recommendation-011ac56d3e0ce970319c",
+          "title": "Ontology Anything"
+        }
+      ],
+      "releaseDate": "2026-12-02",
+      "releaseDatePrecision": "day",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software framework for constructing knowledge graphs from documents and graph-based retrieval-augmented generation",
+              "reviewState": "reviewed",
+              "source": "https://github.com/awslabs/unified-kg-rag-on-aws#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "softwareType": "Knowledge Graph Construction",
+      "sourceRepo": "https://github.com/awslabs/unified-kg-rag-on-aws",
+      "title": "Unified Knowledge Graph RAG on AWS",
+      "types": [
+        "Software"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142613705"
+    },
+    {
       "aliases": [
         "UniProt Knowledge Base"
       ],
@@ -127875,6 +128651,18 @@
           "value": {
             "type": "uri",
             "value": "https://github.com/RDFLib/VocPrez"
+          }
+        },
+        {
+          "label": "Prez Linked Data API",
+          "property": "http://www.wikidata.org/entity/P1366",
+          "propertyLabel": "replaced by",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q140705494-B177C5D7-D513-4064-B1BC-F310F825331A",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q140705560"
           }
         }
       ],
@@ -131615,7 +132403,7 @@
           "title": "Graph Modeler"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/linkurious-enterprise/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kosmeo/",
           "rank": 5,
           "reason": {
             "code": "shared_source_type",
@@ -131629,13 +132417,13 @@
               {
                 "object": "http://www.wikidata.org/entity/Q108810446",
                 "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/linkurious-enterprise/"
+                "subject": "https://openknowledgegraphs.com/software/kosmeo/"
               }
             ],
             "text": "Both classified as: graph visualization software"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/wikiframe-visual-graph/#recommendation-e9ea6bc033ab46222e4b",
-          "title": "Linkurious Enterprise"
+          "recommendationId": "https://openknowledgegraphs.com/software/wikiframe-visual-graph/#recommendation-01ef01b30f899a65b4e9",
+          "title": "Kosmeo"
         }
       ],
       "releaseDate": "2023-09-08",
