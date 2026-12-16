@@ -12,7 +12,8 @@ from rdflib import Literal, URIRef
 from rdflib.namespace import RDF
 from semantic_config import OKG
 
-FIELDS = {'P348': 'Versions', 'P275': 'Licenses', 'P155': 'Predecessors', 'P156': 'Successors', 'P629': 'Edition of',
+FIELDS = {'P348': 'Versions', 'P275': 'Licenses', 'P155': 'Predecessors', 'P156': 'Successors',
+          'P1365': 'Replaces', 'P1366': 'Replaced by', 'P2669': 'Discontinued', 'P629': 'Edition of',
           'P6216': 'Copyright status', 'P7510': 'Namespace identifiers',
           'P856': 'Official websites', 'P1324': 'Source repositories'}
 WB = 'http://wikiba.se/ontology#'
@@ -36,11 +37,20 @@ _QUALIFIERS = """   ?qualifier wikibase:qualifier ?qualifierPredicate .
    }
 """
 
+# Precision and calendar of a main (not qualifier) time value, so a dated statement
+# such as P2669 is formatted by its precision instead of as a raw timestamp.
+# The value predicate is named per property: a variable predicate here makes
+# query-next.wikidata.org (QLever) fail with an out-of-memory error.
+TIME_VALUED = ('P2669',)
+_MAIN_VALUE = ("   " + " UNION ".join(
+    '{ ?statement <http://www.wikidata.org/prop/statement/value/%s> ?valueNode . }' % p for p in TIME_VALUED)
+    + "\n   ?valueNode wikibase:timePrecision ?valuePrecision ; wikibase:timeCalendarModel ?valueCalendar .\n")
+
 
 def _statements(qids):
     values = ' '.join('wd:' + q for q in qids)
     return f''' VALUES ?item {{ {values} }}
- {{ VALUES ?property {{ wd:P275 wd:P155 wd:P156 wd:P629 wd:P6216 wd:P7510 wd:P856 wd:P1324 }} }}
+ {{ VALUES ?property {{ wd:P275 wd:P155 wd:P156 wd:P1365 wd:P1366 wd:P2669 wd:P629 wd:P6216 wd:P7510 wd:P856 wd:P1324 }} }}
  UNION {{ ?property wikibase:propertyType wikibase:ExternalId . }}
  UNION {{ BIND(wd:P348 AS ?property) }}
  ?property wikibase:claim ?claim ; wikibase:statementProperty ?statementProperty .
@@ -56,9 +66,9 @@ def _statements(qids):
 def query(qids):
     return (_HEAD + """SELECT DISTINCT ?item ?statement ?property ?propertyLabel ?value ?valueLabel ?rank
                 ?qualifier ?qualifierLabel ?qualifierValue ?qualifierValueLabel
-                ?precision ?calendar
+                ?precision ?calendar ?valuePrecision ?valueCalendar
 WHERE {
-""" + _statements(qids) + _LABELS + " OPTIONAL {\n" + _QUALIFIERS + " }\n}")
+""" + _statements(qids) + _LABELS + " OPTIONAL {\n" + _MAIN_VALUE + " }\n OPTIONAL {\n" + _QUALIFIERS + " }\n}")
 
 
 def queries(qids):
@@ -68,7 +78,8 @@ def queries(qids):
     variable-predicate qualifier block in query() times out on
     query-next.wikidata.org. As a required join in its own query it runs.
     Statement rows come first, so parse() builds each entry (with its labels)
-    from them and then adds qualifiers; the result equals parse() of query() rows.
+    from them and then adds qualifiers and main-value date precision; the result
+    equals parse() of query() rows.
     """
     statements = _statements(qids)
     return [
@@ -79,6 +90,8 @@ def queries(qids):
                 ?precision ?calendar
 WHERE {
 """ + statements + _QUALIFIERS + "}",
+        _HEAD + "SELECT DISTINCT ?item ?statement ?property ?value ?rank ?valuePrecision ?valueCalendar\nWHERE {\n"
+        + statements + _MAIN_VALUE + "}",
     ]
 
 
@@ -95,6 +108,8 @@ def parse(rows):
             'propertyLabel': v('propertyLabel') or v('property').rsplit('/', 1)[-1],
             'value': dict(row['value']), 'label': v('valueLabel') or v('value'),
             'rank': v('rank'), 'qualifiers': []})
+        if v('valuePrecision'):
+            entry.update(precision=int(v('valuePrecision')), calendar=v('valueCalendar'))
         if v('qualifier') and v('qualifierValue'):
             q = {'property': v('qualifier'), 'propertyLabel': v('qualifierLabel') or v('qualifier').rsplit('/', 1)[-1],
                  'value': dict(row['qualifierValue']), 'label': v('qualifierValueLabel') or v('qualifierValue')}
@@ -147,12 +162,18 @@ def entry_display_name(entry):
     return entry['label']
 
 
-def display_value(entry, unavailable_urls=()):
+def entry_text(entry):
+    """Plain text of a value; dates follow their precision (year, month or day)."""
     text = entry_display_name(entry)
     if entry.get('precision') is not None:
         from release_metadata import normalized_date
         date = normalized_date(entry['value']['value'], entry['precision'], entry.get('calendar'))
         text = date or text + ' (source date; calendar or precision not supported)'
+    return text
+
+
+def display_value(entry, unavailable_urls=()):
+    text = entry_text(entry)
     escaped = escape(text)
     value = entry['value']
     if value.get('type') == 'uri' and value['value'] in unavailable_urls:
@@ -294,7 +315,7 @@ def enrich_schema(ld, item, dataset, unavailable_urls=()):
         value = entry['value']['value']
         qualifiers = entry.get('qualifiers', [])
         if safe_url(entry['statement']):
-            text = entry['propertyLabel'] + ': ' + entry_display_name(entry)
+            text = entry['propertyLabel'] + ': ' + entry_text(entry)
             if qualifiers:
                 text += '; ' + '; '.join(q['propertyLabel'] + ': ' + q['label'] for q in qualifiers)
             evidence.append({'@type': 'WebPage', 'url': entry['statement'], 'description': text})

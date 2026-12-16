@@ -26,16 +26,22 @@ GRAPH = Graph().parse(data='''
     @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
     @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
     @prefix v: <http://www.wikidata.org/value/> .
+    @prefix psv: <http://www.wikidata.org/prop/statement/value/> .
 
     wd:P275 wb:claim p:P275 ; wb:statementProperty ps:P275 ; rdfs:label "copyright license"@en .
     wd:P348 wb:claim p:P348 ; wb:statementProperty ps:P348 ; rdfs:label "software version identifier"@en .
+    wd:P2669 wb:claim p:P2669 ; wb:statementProperty ps:P2669 ; wb:statementValue psv:P2669 ; rdfs:label "discontinued date"@en .
     wd:P580 wb:qualifier pq:P580 ; wb:qualifierValue pqv:P580 ; rdfs:label "start time"@en .
     wd:P577 wb:qualifier pq:P577 ; wb:qualifierValue pqv:P577 ; rdfs:label "publication date"@en .
     wd:P3744 wb:qualifier pq:P3744 ; rdfs:label "number of subscribers"@en .
     wd:Q334661 rdfs:label "MIT License"@en .
 
     wd:Q1 p:P275 wd:Q1-lic, wd:Q1-plain ;
-          p:P348 wd:Q1-v1, wd:Q1-v2, wd:Q1-old .
+          p:P348 wd:Q1-v1, wd:Q1-v2, wd:Q1-old ;
+          p:P2669 wd:Q1-end .
+    wd:Q1-end ps:P2669 "2020-11-01T00:00:00Z"^^xsd:dateTime ; psv:P2669 v:t3 ; wb:rank wb:NormalRank .
+    v:t3 wb:timeValue "2020-11-01T00:00:00Z"^^xsd:dateTime ; wb:timePrecision 10 ;
+        wb:timeCalendarModel wd:Q1985727 .
     wd:Q1-lic ps:P275 wd:Q334661 ; wb:rank wb:PreferredRank ;
         pq:P580 "2021-09-21T00:00:00Z"^^xsd:dateTime ; pqv:P580 v:t1 ;
         pq:P3744 "2580"^^xsd:decimal .
@@ -91,6 +97,8 @@ class SplitQueriesMatchOriginal(unittest.TestCase):
         self.assertEqual(licence['label'], 'MIT License')
         start = next(q for q in licence['qualifiers'] if q['property'].endswith('P580'))
         self.assertEqual(start['precision'], 11)
+        end = next(e for e in original['http://www.wikidata.org/entity/Q1'] if e['statement'].endswith('Q1-end'))
+        self.assertEqual((end['precision'], detail_metadata.display_value(end)), (10, '2020-11'))
 
 
 class LexicalNormalization(unittest.TestCase):
@@ -121,7 +129,7 @@ class EndpointSwitch(unittest.TestCase):
     def test_endpoint_paths_preserve_results_and_request_counts(self):
         cases = [
             (release_metadata, ('VALUES ?item { wd:Q1 }',), 4, release_metadata.candidates),
-            (detail_metadata, (['Q1'],), 2, detail_metadata.parse),
+            (detail_metadata, (['Q1'],), 3, detail_metadata.parse),
         ]
         for module, args, split_count, parse in cases:
             expected = canonical(parse(rows(module.query(*args))))
