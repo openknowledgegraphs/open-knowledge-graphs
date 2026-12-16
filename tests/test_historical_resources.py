@@ -69,14 +69,20 @@ def test_generation_and_next_night_baseline_keep_reviewed_resources():
 
 def test_actual_catalog_records_preserve_evidence_without_linking_dead_websites():
     root = Path(__file__).resolve().parents[1]
-    items = json.loads((root / 'data/ontologies.json').read_text())['items']
-    reviewed = [item for item in items if historical_record(item)]
-    assert {item['wikidataId'].rsplit('/', 1)[-1] for item in reviewed} == set(POLICY)
-    for item in reviewed:
-        rendered = pages.make_page(item, 'resource', 'historical')
+    reviewed = [(item, dataset) for dataset, filename in
+                [('resource', 'ontologies.json'), ('software', 'software.json')]
+                for item in json.loads((root / 'data' / filename).read_text())['items']
+                if historical_record(item)]
+    assert {item['wikidataId'].rsplit('/', 1)[-1] for item, _ in reviewed} == set(POLICY)
+    for item, dataset in reviewed:
+        rendered = pages.make_page(item, dataset, 'historical')
+        assert historical_record(item)['notice'] in rendered
+        for link in historical_record(item)['links']:
+            assert f'href="{pages.esc(link["url"])}"' in rendered
         if item.get('homepage'):
             assert f'href="{pages.esc(item["homepage"])}"' not in rendered
-            ld = json.loads(pages.make_json_ld(item, 'resource'))
+            ld = json.loads(pages.make_json_ld(item, dataset))
+            assert ld['url'] == item['canonicalUrl']
             assert not any(entry.get('url') == item['homepage'] for entry in ld.get('subjectOf', []))
             for entry in item.get('detailStatements', []):
                 if entry['property'].endswith('/P856'):
