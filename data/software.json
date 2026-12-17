@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:24:06Z",
+  "generatedAt": "2026-12-17T06:21:30Z",
   "items": [
     {
       "aliases": [],
@@ -6476,6 +6476,299 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q113997665"
     },
     {
+      "aliases": [
+        "Aryx Lite"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "software for constructing knowledge graphs from multiple data sources with entity resolution and provenance",
+      "detailStatements": [
+        {
+          "label": "https://github.com/giggsoinc/aryx",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142646720-09BBEC5D-0330-4EAE-A2EA-93D8D847899A",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/giggsoinc/aryx"
+          }
+        },
+        {
+          "label": "Business Source License 1.1",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142646720-5012C16D-E5DD-40B6-8C07-B7BD0D915C4C",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q121359688"
+          }
+        },
+        {
+          "label": "https://github.com/giggsoinc/aryx",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142646720-B97B94E4-94DE-4ED7-9017-67190D730569",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/giggsoinc/aryx"
+          }
+        }
+      ],
+      "documentation": [
+        "https://github.com/giggsoinc/aryx/blob/main/docs/RDF_EXPORT_GUIDE.md",
+        "https://github.com/giggsoinc/aryx/blob/main/docs/USER_GUIDE.md"
+      ],
+      "homepage": "https://github.com/giggsoinc/aryx",
+      "latestRelease": {
+        "date": "2026-08-20",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/583405bda515c847deced33fc353145e",
+            "precision": 11,
+            "value": "2026-08-20T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-08-20T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/235e4ecaf0acb90cc6befdb5cbf947d2c6993f41": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-16T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/giggsoinc/aryx/blob/main/CHANGELOG.md"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142646720-721BA774-7462-42CE-913B-7F9CD664FBB9",
+        "version": "1.9.0"
+      },
+      "latestVersion": "1.9.0",
+      "licenses": [
+        "Business Source License 1.1"
+      ],
+      "programmingLanguages": [
+        "Python"
+      ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/resource-description-framework/",
+          "rank": 1,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q54872",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q54872",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/resource-description-framework/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142646720",
+                "target": "http://www.wikidata.org/entity/Q54872"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/aryx/#recommendation-4757497450f85f000221",
+          "title": "Resource Description Framework"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/web-ontology-language/",
+          "rank": 2,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q826165",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q826165",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/web-ontology-language/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142646720",
+                "target": "http://www.wikidata.org/entity/Q826165"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/aryx/#recommendation-d6001ef1871e39204f58",
+          "title": "Web Ontology Language"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/auryn/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/aryx/#recommendation-7f618d185df5018ef301",
+          "title": "Auryn"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/aryx/#recommendation-067bb65d232261ca8f85",
+          "title": "GoCarbonTracker"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphify/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphify/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/aryx/#recommendation-6da4651892cf9f932f0a",
+          "title": "Graphify"
+        }
+      ],
+      "releaseDate": "2026-08-20",
+      "releaseDatePrecision": "day",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software for constructing knowledge graphs from multiple data sources with entity resolution and provenance",
+              "reviewState": "reviewed",
+              "source": "https://github.com/giggsoinc/aryx#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "softwareType": "Knowledge Graph Construction",
+      "sourceRepo": "https://github.com/giggsoinc/aryx",
+      "title": "Aryx",
+      "types": [
+        "Software"
+      ],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q54872",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142646720",
+              "target": "http://www.wikidata.org/entity/Q54872"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q826165",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142646720",
+              "target": "http://www.wikidata.org/entity/Q826165"
+            }
+          ]
+        }
+      ],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142646720"
+    },
+    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/asqc/",
       "categories": [
@@ -7261,14 +7554,14 @@
       ],
       "homepage": "https://atomicserver.eu/",
       "latestRelease": {
-        "date": "2026-12-13",
+        "date": "2026-12-16",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/092fd23ac002dbe448a02a9a3f8c68db",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
             "precision": 11,
-            "value": "2026-12-13T00:00:00Z"
+            "value": "2026-12-16T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -7282,17 +7575,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-13T00:00:00Z"
+              "value": "2026-12-16T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/45ba094b183c4e168b2ed08872d6685d2c0ab859": {
+          "http://www.wikidata.org/reference/47e3bafdcf76cc051858afd1996a4e546db3a798": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.41.4",
+                "value": "Release 0.41.5",
                 "xml:lang": "en"
               }
             ],
@@ -7300,28 +7593,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-13T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-14T00:00:00Z"
+                "value": "2026-12-17T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/ontola/atomic-server/releases/tag/v0.41.4"
+                "value": "https://github.com/ontola/atomic-server/releases/tag/v0.41.5"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q124653388-D38E62E1-0A56-42A6-BC42-FDE4FDB054A4",
-        "version": "0.41.4"
+        "statement": "http://www.wikidata.org/entity/statement/Q124653388-E2C1733F-9869-46F3-BA8F-5CE16CED1A1F",
+        "version": "0.41.5"
       },
-      "latestVersion": "0.41.4",
+      "latestVersion": "0.41.5",
       "licenses": [
         "MIT License"
       ],
@@ -7446,7 +7739,7 @@
           "title": "Oxigraph"
         }
       ],
-      "releaseDate": "2026-12-13",
+      "releaseDate": "2026-12-16",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -8047,8 +8340,31 @@
           "title": "GoCarbonTracker"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/graphify/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
           "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/auryn/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/auryn/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphify/",
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -8071,7 +8387,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -8091,29 +8407,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/auryn/#recommendation-1c7fddb98b156d67b357",
           "title": "Unified Knowledge Graph RAG on AWS"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/auryn/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/atomrdf/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/auryn/#recommendation-1506b66181de64da9dc6",
-          "title": "atomRDF"
         }
       ],
       "releaseDate": "2026-12-14",
@@ -10156,8 +10449,31 @@
           "title": "Framework"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
           "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/bnf-authorities/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/bnf-authorities/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -10180,7 +10496,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -10200,29 +10516,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/bnf-authorities/#recommendation-7f618d185df5018ef301",
           "title": "Auryn"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/bobinet/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/bnf-authorities/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/bobinet/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/bnf-authorities/#recommendation-8f00940c8ced17b099f7",
-          "title": "Bobinet"
         }
       ],
       "sharedTags": {
@@ -10703,14 +10996,14 @@
       ],
       "homepage": "https://zenodo.org/records/23412668",
       "latestRelease": {
-        "date": "2026-08-14",
+        "date": "2026-12-16",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/5e3cc9d1504b601cc82c27b9a7c39741",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
             "precision": 11,
-            "value": "2026-08-14T00:00:00Z"
+            "value": "2026-12-16T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -10724,17 +11017,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-08-14T00:00:00Z"
+              "value": "2026-12-16T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/8457d681d756efe844b7d95e611f8cdb495b4691": {
+          "http://www.wikidata.org/reference/e97704bbc936a5dafa1fd5346b0a4c71cb1da6a8": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.1.3",
+                "value": "Release 0.1.4",
                 "xml:lang": "en"
               }
             ],
@@ -10742,28 +11035,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-08-14T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-15T00:00:00Z"
+                "value": "2026-12-17T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/kg-construct/BURP/releases/tag/v0.1.3"
+                "value": "https://github.com/kg-construct/BURP/releases/tag/v0.1.4"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142467868-34881207-3985-44F9-80B9-8EA5BEC7EB26",
-        "version": "0.1.3"
+        "statement": "http://www.wikidata.org/entity/statement/Q142467868-E3139ED0-8311-4C96-AAB4-11E02107FF53",
+        "version": "0.1.4"
       },
-      "latestVersion": "0.1.3",
+      "latestVersion": "0.1.4",
       "licenses": [
         "MIT License"
       ],
@@ -10900,7 +11193,7 @@
           "title": "R2RML-F"
         }
       ],
-      "releaseDate": "2026-08-14",
+      "releaseDate": "2026-12-16",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -14018,11 +14311,11 @@
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/e7ff9901577d5f2bc3afec149049be687a152d2a": {
+          "http://www.wikidata.org/reference/a28453ac0ff15cb846eeed62399836420887b5e6": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 1.6.14",
+                "value": "Release 1.6.15",
                 "xml:lang": "en"
               }
             ],
@@ -14037,21 +14330,21 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-16T00:00:00Z"
+                "value": "2026-12-17T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/topoteretes/cognee/releases/tag/v1.6.14"
+                "value": "https://github.com/topoteretes/cognee/releases/tag/v1.6.15"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140639987-D3705920-9746-4FA4-AC0B-D49E6CB7A9BB",
-        "version": "1.6.14"
+        "statement": "http://www.wikidata.org/entity/statement/Q140639987-1C05FC45-D84C-477A-A23A-E8E56B1272EF",
+        "version": "1.6.15"
       },
-      "latestVersion": "1.6.14",
+      "latestVersion": "1.6.15",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -23756,8 +24049,31 @@
           "title": "Resource Description Framework"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
           "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/erwin-data-modeler/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/erwin-data-modeler/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -23780,7 +24096,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -23803,7 +24119,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/fluree-nakaya/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -23823,29 +24139,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/erwin-data-modeler/#recommendation-60667eb7208fa724f195",
           "title": "Fluree Nakaya"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/erwin-data-modeler/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/erwin-data-modeler/#recommendation-067bb65d232261ca8f85",
-          "title": "GoCarbonTracker"
         }
       ],
       "sharedTags": {
@@ -25703,6 +25996,18 @@
       "description": "Python library for running and querying a bundled local FalkorDB graph database",
       "detailStatements": [
         {
+          "label": "https://www.falkordb.com/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142556035-86C9031C-1BA4-4C0B-9B8A-8DAAE42B4633",
+          "value": {
+            "type": "uri",
+            "value": "https://www.falkordb.com/"
+          }
+        },
+        {
           "label": "https://github.com/FalkorDB/falkordblite",
           "property": "http://www.wikidata.org/entity/P1324",
           "propertyLabel": "source code repository URL",
@@ -25719,41 +26024,69 @@
         "https://github.com/FalkorDB/falkordblite#readme",
         "https://github.com/FalkorDB/falkordblite/blob/master/LICENSE.txt"
       ],
+      "homepage": "https://www.falkordb.com/",
       "latestRelease": {
-        "date": "2026-12-05",
+        "date": "2026-12-16",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/d21c0de399fc64b17570219b9a3e08f8",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
             "precision": 11,
-            "value": "2026-12-05T00:00:00Z"
+            "value": "2026-12-16T00:00:00Z"
           }
         ],
         "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
           "http://www.wikidata.org/prop/qualifier/P577": [
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-05T00:00:00Z"
+              "value": "2026-12-16T00:00:00Z"
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/4ce6ee23dd302481763f013759ec87fd7c19b2c6": {
+          "http://www.wikidata.org/reference/786dbf973c5b3db52cbc7a01900196b64d54eb58": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.14.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-16T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-17T00:00:00Z"
+              }
+            ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/FalkorDB/falkordblite/releases/tag/v0.13.1"
+                "value": "https://github.com/FalkorDB/falkordblite/releases/tag/v0.14.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142556035-CD3DE8C8-B054-414E-9230-47B5162B7BC9",
-        "version": "0.13.1"
+        "statement": "http://www.wikidata.org/entity/statement/Q142556035-5946A76E-E4B1-44B0-9D3C-F2B67A7E5C40",
+        "version": "0.14.0"
       },
-      "latestVersion": "0.13.1",
+      "latestVersion": "0.14.0",
       "programmingLanguages": [
         "Python"
       ],
@@ -25882,7 +26215,7 @@
           "title": "Apache Jena"
         }
       ],
-      "releaseDate": "2026-12-05",
+      "releaseDate": "2026-12-16",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -28938,8 +29271,31 @@
           "title": "Fluree"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
           "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/fluree-nakaya/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/fluree-nakaya/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -28962,7 +29318,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -28985,7 +29341,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/erwin-data-modeler/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -29005,29 +29361,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/fluree-nakaya/#recommendation-b5fd221b8fa662ded46d",
           "title": "erwin Data Modeler"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/fluree-nakaya/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/fluree-nakaya/#recommendation-067bb65d232261ca8f85",
-          "title": "GoCarbonTracker"
         }
       ],
       "sharedTags": {
@@ -29948,8 +30281,31 @@
           "title": "Wikibase"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
           "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/framework/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/framework/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -29972,7 +30328,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -29992,29 +30348,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/framework/#recommendation-7f618d185df5018ef301",
           "title": "Auryn"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/bobinet/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/framework/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/bobinet/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/framework/#recommendation-8f00940c8ced17b099f7",
-          "title": "Bobinet"
         }
       ],
       "sharedTags": {
@@ -33082,8 +33415,31 @@
           "title": "Auryn"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/graphify/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
           "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/gocarbontracker/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphify/",
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -33106,7 +33462,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -33129,7 +33485,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/atomrdf/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -33149,29 +33505,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/gocarbontracker/#recommendation-1506b66181de64da9dc6",
           "title": "atomRDF"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/bobinet/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/bobinet/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/gocarbontracker/#recommendation-8f00940c8ced17b099f7",
-          "title": "Bobinet"
         }
       ],
       "releaseDate": "2026-11-15",
@@ -33260,8 +33593,31 @@
       "homepage": "https://cloud.google.com/products/knowledge-catalog",
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
           "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/google-knowledge-catalog/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/google-knowledge-catalog/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 2,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -33284,7 +33640,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -33307,7 +33663,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/erwin-data-modeler/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -33330,7 +33686,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/fluree-nakaya/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -33350,29 +33706,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/google-knowledge-catalog/#recommendation-60667eb7208fa724f195",
           "title": "Fluree Nakaya"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/google-knowledge-catalog/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/google-knowledge-catalog/#recommendation-067bb65d232261ca8f85",
-          "title": "GoCarbonTracker"
         }
       ],
       "sharedTags": {
@@ -35104,8 +35437,31 @@
           "title": "Unified Knowledge Graph RAG on AWS"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
           "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphify/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/graphify/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -35128,7 +35484,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -35151,7 +35507,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -35171,29 +35527,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/graphify/#recommendation-2368f3d43abb089f6101",
           "title": "edgextract"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/ontology-anything/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/graphify/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/ontology-anything/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/graphify/#recommendation-011ac56d3e0ce970319c",
-          "title": "Ontology Anything"
         }
       ],
       "releaseDate": "2026-04-05",
@@ -35346,14 +35679,14 @@
       ],
       "homepage": "https://help.getzep.com/graphiti",
       "latestRelease": {
-        "date": "2026-11-24",
+        "date": "2026-12-16",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/3f31374b5c62336ca306a8763a803360",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
             "precision": 11,
-            "value": "2026-11-24T00:00:00Z"
+            "value": "2026-12-16T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -35367,17 +35700,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-11-24T00:00:00Z"
+              "value": "2026-12-16T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/efd328043e99e68aaab63f20c1aefb1965c1b8bf": {
+          "http://www.wikidata.org/reference/d036fef912726be1ba3d6ab71ca6d8a32fca40e9": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.32.1",
+                "value": "Release 1.0.0",
                 "xml:lang": "en"
               }
             ],
@@ -35385,28 +35718,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-24T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-25T00:00:00Z"
+                "value": "2026-12-17T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/getzep/graphiti/releases/tag/v0.32.1"
+                "value": "https://github.com/getzep/graphiti/releases/tag/v1.0.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140639972-469E3EC8-6134-4CF7-A4D2-FACD76149465",
-        "version": "0.32.1"
+        "statement": "http://www.wikidata.org/entity/statement/Q140639972-6753E32E-154E-479A-8973-423AEF75F7C5",
+        "version": "1.0.0"
       },
-      "latestVersion": "0.32.1",
+      "latestVersion": "1.0.0",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -35538,7 +35871,7 @@
           "title": "SEAM"
         }
       ],
-      "releaseDate": "2026-11-24",
+      "releaseDate": "2026-12-16",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -38186,6 +38519,280 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q140706218"
     },
     {
+      "aliases": [
+        "HelixFoundry"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/helix-foundry/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "software for AI-assisted ontology drafting and knowledge graph construction from databases and documents",
+      "detailStatements": [
+        {
+          "label": "https://foundry.helix-db.com/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142646843-C04F74F9-F377-4EEB-B0CD-D6B2E58CFEA7",
+          "value": {
+            "type": "uri",
+            "value": "https://foundry.helix-db.com/"
+          }
+        },
+        {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142646843-ED6C6228-6424-460C-B617-76950C1E2BE5",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
+        },
+        {
+          "label": "https://github.com/HelixDB/helix-foundry",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142646843-F5AC9865-245E-441B-850B-47D70577E944",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/HelixDB/helix-foundry"
+          }
+        }
+      ],
+      "documentation": [
+        "https://docs.helix-db.com/foundry"
+      ],
+      "homepage": "https://foundry.helix-db.com/",
+      "latestRelease": {
+        "date": "2026-12-16",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
+            "precision": 11,
+            "value": "2026-12-16T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-16T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/da1f3b87b940125be71bee6f5fec1b80b2af7e80": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-16T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/HelixDB/helix-foundry/releases/tag/local-0.1.11"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142646843-6AECFC69-D550-4D9D-A463-E5904AFEA14D",
+        "version": "local-0.1.11"
+      },
+      "latestVersion": "local-0.1.11",
+      "licenses": [
+        "Apache License 2.0"
+      ],
+      "programmingLanguages": [
+        "Go",
+        "TypeScript"
+      ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/helixdb/",
+          "rank": 1,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q141919775",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/helix-foundry/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q141919775",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/software/helixdb/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142646843",
+                "target": "http://www.wikidata.org/entity/Q141919775"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/helix-foundry/#recommendation-693a7c38bed766424688",
+          "title": "HelixDB"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/helix-foundry/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/edgextract/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/helix-foundry/#recommendation-2368f3d43abb089f6101",
+          "title": "edgextract"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphify/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/helix-foundry/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphify/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/helix-foundry/#recommendation-6da4651892cf9f932f0a",
+          "title": "Graphify"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/ontology-anything/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/helix-foundry/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/ontology-anything/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/helix-foundry/#recommendation-011ac56d3e0ce970319c",
+          "title": "Ontology Anything"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/helix-foundry/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/helix-foundry/#recommendation-1c7fddb98b156d67b357",
+          "title": "Unified Knowledge Graph RAG on AWS"
+        }
+      ],
+      "releaseDate": "2026-12-16",
+      "releaseDatePrecision": "day",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software for AI-assisted ontology drafting and knowledge graph construction from databases and documents",
+              "reviewState": "reviewed",
+              "source": "https://github.com/HelixDB/helix-foundry#readme",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "softwareType": "Knowledge Graph Construction",
+      "sourceRepo": "https://github.com/HelixDB/helix-foundry",
+      "title": "Helix Foundry",
+      "types": [
+        "Software"
+      ],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q141919775",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142646843",
+              "target": "http://www.wikidata.org/entity/Q141919775"
+            }
+          ]
+        }
+      ],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142646843"
+    },
+    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/helixdb/",
       "categories": [
@@ -38299,8 +38906,39 @@
       ],
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/uni/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/helix-foundry/",
           "rank": 1,
+          "reason": {
+            "code": "used_by",
+            "direction": "reverse",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q141919775",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/helix-foundry/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q141919775",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/software/helixdb/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142646843",
+                "target": "http://www.wikidata.org/entity/Q141919775"
+              }
+            ],
+            "text": "Used by"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/helixdb/#recommendation-f631ef400324b2f63918",
+          "title": "Helix Foundry"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/uni/",
+          "rank": 2,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -38323,7 +38961,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/agensgraph/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -38346,7 +38984,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/apache-age/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -38369,7 +39007,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/grafeo/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -38389,29 +39027,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/helixdb/#recommendation-2ec88e8daf5359ad1198",
           "title": "Grafeo"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/relate-by-neo4j/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#GraphDatabase",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/helixdb/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#GraphDatabase",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/relate-by-neo4j/"
-              }
-            ],
-            "text": "Same software type: Graph Database"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/helixdb/#recommendation-f8ac22b7635a171b651c",
-          "title": "Relate by Neo4j"
         }
       ],
       "releaseDate": "2026-12-09",
@@ -40752,8 +41367,31 @@
           "title": "Apache Jena Fuseki"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/memgraph/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kuzudb/",
           "rank": 3,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/hugegraph/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kuzudb/"
+              }
+            ],
+            "text": "Both classified as: graph database management system"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/hugegraph/#recommendation-b052b7d7147d00b52f08",
+          "title": "KuzuDB"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/memgraph/",
+          "rank": 4,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -40776,7 +41414,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/rdfox/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -40796,29 +41434,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/hugegraph/#recommendation-68fe21fff3c5545c8e45",
           "title": "RDFox"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/sparksee/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/hugegraph/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/sparksee/"
-              }
-            ],
-            "text": "Both classified as: graph database management system"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/hugegraph/#recommendation-3739fc2e7a320007f6e8",
-          "title": "Sparksee"
         }
       ],
       "releaseDate": "2025-11-16",
@@ -49013,6 +49628,123 @@
       "programmingLanguages": [
         "C++"
       ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/arangodb/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kuzudb/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/arangodb/"
+              }
+            ],
+            "text": "Both classified as: graph database management system"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/kuzudb/#recommendation-d37f0f72c2313c133fa1",
+          "title": "ArangoDB"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/hugegraph/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kuzudb/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/hugegraph/"
+              }
+            ],
+            "text": "Both classified as: graph database management system"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/kuzudb/#recommendation-d5505ceb2f28ab0594cb",
+          "title": "HugeGraph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/memgraph/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kuzudb/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/memgraph/"
+              }
+            ],
+            "text": "Both classified as: graph database management system"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/kuzudb/#recommendation-fc2213daf04fab832cb3",
+          "title": "Memgraph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/millenniumdb/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kuzudb/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/millenniumdb/"
+              }
+            ],
+            "text": "Both classified as: graph database management system"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/kuzudb/#recommendation-9cb81760f3cabd354ffe",
+          "title": "MillenniumDB"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/nebulagraph/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kuzudb/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/nebulagraph/"
+              }
+            ],
+            "text": "Both classified as: graph database management system"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/kuzudb/#recommendation-051fd6806a240f356b9e",
+          "title": "NebulaGraph"
+        }
+      ],
       "releaseDate": "2025-10-10",
       "releaseDatePrecision": "day",
       "sharedTags": {
@@ -55860,8 +56592,31 @@
           "title": "HugeGraph"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/nebulagraph/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kuzudb/",
           "rank": 2,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/memgraph/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kuzudb/"
+              }
+            ],
+            "text": "Both classified as: graph database management system"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/memgraph/#recommendation-b052b7d7147d00b52f08",
+          "title": "KuzuDB"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/nebulagraph/",
+          "rank": 3,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -55884,7 +56639,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/rdfox/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -55907,7 +56662,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/sparksee/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -55927,29 +56682,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/memgraph/#recommendation-3739fc2e7a320007f6e8",
           "title": "Sparksee"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/typedb/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/memgraph/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/typedb/"
-              }
-            ],
-            "text": "Both classified as: graph database management system"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/memgraph/#recommendation-acda5d81ab87ef8b8384",
-          "title": "TypeDB"
         }
       ],
       "releaseDate": "2026-10-21",
@@ -57341,8 +58073,31 @@
           "title": "Dgraph"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/nitrosbase/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kuzudb/",
           "rank": 4,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/millenniumdb/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kuzudb/"
+              }
+            ],
+            "text": "Both classified as: graph database management system"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/millenniumdb/#recommendation-b052b7d7147d00b52f08",
+          "title": "KuzuDB"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/nitrosbase/",
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -57362,29 +58117,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/millenniumdb/#recommendation-10b2e3c9cffbb59bc8ba",
           "title": "NitrosBase"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/orientdb/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/millenniumdb/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/orientdb/"
-              }
-            ],
-            "text": "Both classified as: graph database management system"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/millenniumdb/#recommendation-c70e08d1d301c2c41a51",
-          "title": "OrientDB"
         }
       ],
       "releaseDate": "2026-11-14",
@@ -65252,8 +65984,31 @@
           "title": "Neo4j"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/oxigraph/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kuzudb/",
           "rank": 3,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/omnigraph/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kuzudb/"
+              }
+            ],
+            "text": "Both classified as: graph database management system"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/omnigraph/#recommendation-b052b7d7147d00b52f08",
+          "title": "KuzuDB"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/oxigraph/",
+          "rank": 4,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -65276,7 +66031,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/agensgraph/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -65296,29 +66051,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/omnigraph/#recommendation-822f7bf14eb5d8a73b88",
           "title": "AgensGraph"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/allegrograph/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/omnigraph/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/allegrograph/"
-              }
-            ],
-            "text": "Both classified as: graph database management system"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/omnigraph/#recommendation-fba34143ca1989b7a420",
-          "title": "AllegroGraph"
         }
       ],
       "releaseDate": "2026-12-10",
@@ -66141,6 +66873,68 @@
         "https://marketplace.visualstudio.com/items?itemName=SelfResearchInstitute.ontocode-studio"
       ],
       "homepage": "https://ontocode.selfresearch.org/",
+      "latestRelease": {
+        "date": "2026-12-15",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/322115960107f9c283f6f6688bb9ebe4",
+            "precision": 11,
+            "value": "2026-12-15T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-15T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/77c10e07e14859bb1841823a4fbcc045b7b5264f": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 1.2.12",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-16T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/The-Self-Research-Institute/ontocode/releases/tag/v1.2.12"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142440758-4DD24D2C-42FA-41A9-8F84-4BE2555F1AEF",
+        "version": "1.2.12"
+      },
+      "latestVersion": "1.2.12",
       "licenses": [
         "MIT License"
       ],
@@ -66261,6 +67055,8 @@
           "title": "Neologism"
         }
       ],
+      "releaseDate": "2026-12-15",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -67783,8 +68579,31 @@
           "title": "Graphify"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/helix-foundry/",
           "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/ontology-anything/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/helix-foundry/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/ontology-anything/#recommendation-f631ef400324b2f63918",
+          "title": "Helix Foundry"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/",
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -67806,30 +68625,7 @@
           "title": "Unified Knowledge Graph RAG on AWS"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
-          "rank": 4,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/ontology-anything/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/auryn/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/ontology-anything/#recommendation-7f618d185df5018ef301",
-          "title": "Auryn"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/erwin-data-modeler/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -67843,13 +68639,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/erwin-data-modeler/"
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
               }
             ],
             "text": "Same software type: Knowledge Graph Construction"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/ontology-anything/#recommendation-b5fd221b8fa662ded46d",
-          "title": "erwin Data Modeler"
+          "recommendationId": "https://openknowledgegraphs.com/software/ontology-anything/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
         }
       ],
       "releaseDate": "2026-12-13",
@@ -68997,14 +69793,14 @@
       ],
       "homepage": "https://pypi.org/project/ontology-quality-suite/",
       "latestRelease": {
-        "date": "2026-12-10",
+        "date": "2026-12-16",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/33aa849ab827bf840cc8539a83fe62ce",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
             "precision": 11,
-            "value": "2026-12-10T00:00:00Z"
+            "value": "2026-12-16T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -69018,17 +69814,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-10T00:00:00Z"
+              "value": "2026-12-16T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/a1819a3e699068d589c8c8b12badba08aaedd31d": {
+          "http://www.wikidata.org/reference/e636543919480b4ada97b1d11aa67a25238745f6": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.32.1",
+                "value": "Release 0.32.2",
                 "xml:lang": "en"
               }
             ],
@@ -69036,28 +69832,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-10T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-11T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/pwin/consolidated-ontology-quality-suite-python/releases/tag/v0.32.1"
+                "value": "https://github.com/pwin/consolidated-ontology-quality-suite-python/releases/tag/v0.32.2"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q141031254-922ECE94-3102-4659-8322-32867C010196",
-        "version": "0.32.1"
+        "statement": "http://www.wikidata.org/entity/statement/Q141031254-8F15FE61-D173-4EB2-BDBA-BF997E2E590D",
+        "version": "0.32.2"
       },
-      "latestVersion": "0.32.1",
+      "latestVersion": "0.32.2",
       "licenses": [
         "Apache License 2.0",
         "MIT License"
@@ -69195,7 +69991,7 @@
           "title": "onto-tool"
         }
       ],
-      "releaseDate": "2026-12-10",
+      "releaseDate": "2026-12-16",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -72188,14 +72984,14 @@
       ],
       "homepage": "http://lambdamusic.github.io/Ontospy/",
       "latestRelease": {
-        "date": "2026-10-20",
+        "date": "2026-12-15",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/228bee1a0afb1c16a9a46e6bd428573d",
+            "node": "http://www.wikidata.org/value/322115960107f9c283f6f6688bb9ebe4",
             "precision": 11,
-            "value": "2026-10-20T00:00:00Z"
+            "value": "2026-12-15T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -72209,17 +73005,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-10-20T00:00:00Z"
+              "value": "2026-12-15T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/6d54d5868ed85992c041379704a007fa662a2848": {
+          "http://www.wikidata.org/reference/b8377ef62cf0bfa0bea70f131ccc17021d18570e": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 2.7",
+                "value": "Release 2.8",
                 "xml:lang": "en"
               }
             ],
@@ -72227,28 +73023,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-10-20T00:00:00Z"
+                "value": "2026-12-15T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-10-21T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/lambdamusic/Ontospy/releases/tag/v2.7"
+                "value": "https://github.com/lambdamusic/Ontospy/releases/tag/v2.8"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q124653424-B7669FEE-2A76-4064-9006-E69DC77800AD",
-        "version": "2.7"
+        "statement": "http://www.wikidata.org/entity/statement/Q124653424-8818A416-CAAD-48CD-A4E6-A074E0AF38BD",
+        "version": "2.8"
       },
-      "latestVersion": "2.7",
+      "latestVersion": "2.8",
       "licenses": [
         "MIT License"
       ],
@@ -72385,7 +73181,7 @@
           "title": "NEOntometrics"
         }
       ],
-      "releaseDate": "2026-10-20",
+      "releaseDate": "2026-12-15",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -83130,14 +83926,14 @@
       ],
       "homepage": "https://github.com/RDFLib/prez",
       "latestRelease": {
-        "date": "2026-12-03",
+        "date": "2026-12-16",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/e60d5bffd3d182764e09f84fc63e9c5b",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
             "precision": 11,
-            "value": "2026-12-03T00:00:00Z"
+            "value": "2026-12-16T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -83151,17 +83947,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-03T00:00:00Z"
+              "value": "2026-12-16T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/6a25589b473ed3ca85deb70889b328ef38abadbb": {
+          "http://www.wikidata.org/reference/d7c539f05e11261848bf4ffabc0aadfa8fc4c734": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 4.25.3",
+                "value": "Release 4.26.0",
                 "xml:lang": "en"
               }
             ],
@@ -83169,28 +83965,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-03T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-03T00:00:00Z"
+                "value": "2026-12-16T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/RDFLib/prez/releases/tag/v4.25.3"
+                "value": "https://github.com/RDFLib/prez/releases/tag/v4.26.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140705560-FA06CA8E-8A2D-44A4-B679-42C66B789ACC",
-        "version": "4.25.3"
+        "statement": "http://www.wikidata.org/entity/statement/Q140705560-31708F01-926C-4DC3-BCB8-A413AF23A730",
+        "version": "4.26.0"
       },
-      "latestVersion": "4.25.3",
+      "latestVersion": "4.26.0",
       "licenses": [
         "3-clause BSD License"
       ],
@@ -83324,7 +84120,7 @@
           "title": "jsonld.js"
         }
       ],
-      "releaseDate": "2026-12-03",
+      "releaseDate": "2026-12-16",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -97622,8 +98418,31 @@
       ],
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
           "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/relationalai/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/relationalai/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 2,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -97646,7 +98465,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -97669,7 +98488,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/erwin-data-modeler/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -97692,7 +98511,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/fluree-nakaya/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -97712,29 +98531,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/relationalai/#recommendation-60667eb7208fa724f195",
           "title": "Fluree Nakaya"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/relationalai/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/relationalai/#recommendation-067bb65d232261ca8f85",
-          "title": "GoCarbonTracker"
         }
       ],
       "sharedTags": {
@@ -110275,8 +111071,31 @@
           "title": "HugeGraph"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/memgraph/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/kuzudb/",
           "rank": 3,
+          "reason": {
+            "code": "shared_source_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/sparksee/"
+              },
+              {
+                "object": "http://www.wikidata.org/entity/Q137916409",
+                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
+                "subject": "https://openknowledgegraphs.com/software/kuzudb/"
+              }
+            ],
+            "text": "Both classified as: graph database management system"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/sparksee/#recommendation-b052b7d7147d00b52f08",
+          "title": "KuzuDB"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/memgraph/",
+          "rank": 4,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -110299,7 +111118,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/rdfox/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -110319,29 +111138,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/sparksee/#recommendation-68fe21fff3c5545c8e45",
           "title": "RDFox"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/typedb/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/sparksee/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/typedb/"
-              }
-            ],
-            "text": "Both classified as: graph database management system"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/sparksee/#recommendation-acda5d81ab87ef8b8384",
-          "title": "TypeDB"
         }
       ],
       "sharedTags": {
@@ -125885,8 +126681,31 @@
           "title": "Graphify"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
           "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -125909,7 +126728,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -125932,7 +126751,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -125952,29 +126771,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/#recommendation-2368f3d43abb089f6101",
           "title": "edgextract"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/ontology-anything/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/ontology-anything/"
-              }
-            ],
-            "text": "Same software type: Knowledge Graph Construction"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/unified-knowledge-graph-rag-on-aws/#recommendation-011ac56d3e0ce970319c",
-          "title": "Ontology Anything"
         }
       ],
       "releaseDate": "2026-12-02",
