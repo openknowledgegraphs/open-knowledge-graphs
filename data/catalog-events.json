@@ -3,6 +3,20 @@
   "dateSemantics": "Catalog inclusion is not proof of deployment. Release dates are never discovery dates.",
   "events": [
     {
+      "id": "https://openknowledgegraphs.com/catalog-events/e97a49b3683b5336cd36760bd7edb8e9a7440aea84dd0b05db264e89a666dedf",
+      "type": "new-to-okg",
+      "kind": "resource",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/resource/Q142701276",
+      "wikidataId": "http://www.wikidata.org/entity/Q142701276",
+      "title": "Identification of Medicinal Products Ontology",
+      "url": "https://openknowledgegraphs.com/resource/identification-of-medicinal-products-ontology/",
+      "date": "2026-12-17",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T21:21:00Z",
+      "eligible": true,
+      "dateBasis": "catalog-observation"
+    },
+    {
       "id": "https://openknowledgegraphs.com/catalog-events/dde651349f89ca6efd4436ebd9df3d266048353e8d2e9f84adf7339bfc474afb",
       "type": "new-to-okg",
       "kind": "resource",
@@ -111,6 +125,20 @@
       "date": "2026-12-17",
       "datePrecision": "day",
       "discoveredAt": "2026-12-17T06:48:21Z",
+      "eligible": true,
+      "dateBasis": "catalog-observation"
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/5bd6cdd57e50c78960ec6f352865c7f64ee9613ce52b13b74dbd12e634db13d9",
+      "type": "new-to-okg",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q142686668",
+      "wikidataId": "http://www.wikidata.org/entity/Q142686668",
+      "title": "Hindsight",
+      "url": "https://openknowledgegraphs.com/software/hindsight/",
+      "date": "2026-12-17",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T21:21:00Z",
       "eligible": true,
       "dateBasis": "catalog-observation"
     },
@@ -441,6 +469,84 @@
       ]
     },
     {
+      "id": "https://openknowledgegraphs.com/catalog-events/aa619e11e9965e3c34d2063427aa17c61b51b962eaecba2d36c39c1ad82db2ea",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q142266807",
+      "wikidataId": "http://www.wikidata.org/entity/Q142266807",
+      "title": "ohi",
+      "url": "https://openknowledgegraphs.com/software/ohi/",
+      "date": "2026-12-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T21:21:00Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-16",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
+            "precision": 11,
+            "value": "2026-12-16T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-16T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/c3263c5ee15035d46167a5fdeb86feed472a0bee": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.19.2",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-16T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-17T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/NeverBlink-OSS/ohi/releases/tag/v0.19.2"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142266807-A3B6248A-98D4-4A39-A4C6-BD585924ECF2",
+        "version": "0.19.2"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/ce34e74871b8a7ac18685ce4406ea97ea4822fce8b15527dbe244ccfa31c5d8d"
+      ]
+    },
+    {
       "id": "https://openknowledgegraphs.com/catalog-events/9d6e3351bcf11a0024a191b281e1de63d408e331ce9273ccc0132050a2fcd7e6",
       "type": "new-to-okg",
       "kind": "resource",
@@ -533,6 +639,84 @@
       ]
     },
     {
+      "id": "https://openknowledgegraphs.com/catalog-events/9b29efcf70a6af1f86709a60564c675ef5dcf36db883ab26b9de52a2953af65c",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q140621056",
+      "wikidataId": "http://www.wikidata.org/entity/Q140621056",
+      "title": "ohi LinkML",
+      "url": "https://openknowledgegraphs.com/software/linkml-scala/",
+      "date": "2026-12-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T21:21:00Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-16",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
+            "precision": 11,
+            "value": "2026-12-16T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-16T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/c3263c5ee15035d46167a5fdeb86feed472a0bee": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.19.2",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-16T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-17T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/NeverBlink-OSS/ohi/releases/tag/v0.19.2"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q140621056-C111736C-F1B5-4776-912C-4AF725706542",
+        "version": "0.19.2"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/b66ac507b3bed68087816d395a58bd8f93e5fc49314642108b15aac563f8cd02"
+      ]
+    },
+    {
       "id": "https://openknowledgegraphs.com/catalog-events/871b24cf96462137c0790c03e9b184c5e0b9669e57335fb340ba1e77b0b6f01c",
       "type": "new-to-okg",
       "kind": "resource",
@@ -545,6 +729,162 @@
       "discoveredAt": "2026-12-16T06:50:24Z",
       "eligible": true,
       "dateBasis": "catalog-observation"
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/7ab545a196d66d18113101b864f55fc5bc1e982791147135c8bc7a376315c220",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q140646496",
+      "wikidataId": "http://www.wikidata.org/entity/Q140646496",
+      "title": "Morph-KGC",
+      "url": "https://openknowledgegraphs.com/software/morph-kgc/",
+      "date": "2026-12-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T21:21:00Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-16",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
+            "precision": 11,
+            "value": "2026-12-16T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-16T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/87c676a594ac095ea1f6e0ca03b54e0f95b25c7b": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 2.11.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-16T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-17T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/morph-kgc/morph-kgc/releases/tag/2.11.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q140646496-4920AD0B-B3F9-470D-991A-61B20F688513",
+        "version": "2.11.0"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/33e09ab18c60edf223a2e04d21fae265fc1317f6666921b1b5e34f284c905ae3"
+      ]
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/6b94dfd380c668c42dada4edd27487364033a4d1d457f19598fa8f7a7dd48357",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q141668307",
+      "wikidataId": "http://www.wikidata.org/entity/Q141668307",
+      "title": "OpenMetadata",
+      "url": "https://openknowledgegraphs.com/software/openmetadata/",
+      "date": "2026-12-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T21:21:00Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-16",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
+            "precision": 11,
+            "value": "2026-12-16T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-16T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/30c457a878b4bf75d3434923baa68e22d31c5a8b": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 2.1.2",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-16T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-17T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/open-metadata/OpenMetadata/releases/tag/2.1.2-release"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q141668307-C042ED10-180E-45D4-9072-2586983C15B8",
+        "version": "2.1.2"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/cb5536b1bb3b5ae179328b127f68b4e87559cf396613527d1f08334e8d0ad406"
+      ]
     },
     {
       "id": "https://openknowledgegraphs.com/catalog-events/4c28d9db71261ad8eee1415fcb82806bd5f133bf2e70aa01152db50e46dcdac5",
@@ -650,6 +990,84 @@
       },
       "history": [
         "https://openknowledgegraphs.com/release-observations/d5ce2e8e32851eab463f13db8fd8bc902164a35dade803da0614a923dd68abf8"
+      ]
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/353707e452093b2ee36ef814f882bfeed372a1dd3ce1ceae09a945c43b280fbd",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q124653424",
+      "wikidataId": "http://www.wikidata.org/entity/Q124653424",
+      "title": "OntoSpy",
+      "url": "https://openknowledgegraphs.com/software/ontospy/",
+      "date": "2026-12-16",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T21:21:00Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-16",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
+            "precision": 11,
+            "value": "2026-12-16T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-16T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/87d73a7640d9e92d0a1c42986498058797ca5b06": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 2.9",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-16T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-17T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/lambdamusic/Ontospy/releases/tag/v2.9"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q124653424-BFCBDC22-E278-4A6C-A5C7-A7CEF81B0079",
+        "version": "2.9"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/cc3c0d06185d451f123becd974e5cef1412319f6ec8a90b1a30a47254a7c5ffd"
       ]
     },
     {
@@ -1003,7 +1421,7 @@
       "date": "2026-12-15",
       "datePrecision": "day",
       "discoveredAt": "2026-12-17T06:48:21Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-12-15",
@@ -2277,7 +2695,7 @@
       "date": "2026-12-14",
       "datePrecision": "day",
       "discoveredAt": "2026-12-16T06:50:24Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-12-14",
@@ -2369,7 +2787,7 @@
       "date": "2026-12-14",
       "datePrecision": "day",
       "discoveredAt": "2026-12-16T06:50:24Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-12-14",
@@ -3902,6 +4320,64 @@
       "discoveredAt": "2026-12-10T23:10:49Z",
       "eligible": true,
       "dateBasis": "catalog-observation"
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/d14e2fa9ea623c337b4e81a76ade9b96c0c28b1b2e5ef8810422bf476a3dccf7",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q142686668",
+      "wikidataId": "http://www.wikidata.org/entity/Q142686668",
+      "title": "Hindsight",
+      "url": "https://openknowledgegraphs.com/software/hindsight/",
+      "date": "2026-12-10",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T21:21:00Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-10",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/33aa849ab827bf840cc8539a83fe62ce",
+            "precision": 11,
+            "value": "2026-12-10T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-10T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/c7f7e9d018a8d484ee787a80f09dc953b9588c38": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-17T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/hindsightai/hindsight/releases/tag/v1.3.2"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142686668-9B889DA1-65F8-466E-B743-B9A8835D9628",
+        "version": "1.3.2"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/2b8c46345191fd437d23a91e8594bc15c7e688e3961bc57bf3a33e04c296a362"
+      ]
     },
     {
       "id": "https://openknowledgegraphs.com/catalog-events/a69b54290c7f3961bb306d7c68cf483289f18eabe6f57f166556303e74c45c22",
@@ -13150,7 +13626,7 @@
       "date": "2026-11-24",
       "datePrecision": "day",
       "discoveredAt": "2026-11-27T15:32:10Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-11-24",
@@ -18248,7 +18724,7 @@
       "kind": "software",
       "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q142136593",
       "wikidataId": "http://www.wikidata.org/entity/Q142136593",
-      "title": "Genie Ontology",
+      "title": "Unity Ontology",
       "url": "https://openknowledgegraphs.com/software/genie-ontology/",
       "date": "2026-11-13",
       "datePrecision": "day",
@@ -91536,7 +92012,7 @@
       "date": "2026-01-20",
       "datePrecision": "day",
       "discoveredAt": "2026-09-23T04:47:00Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-01-20",
@@ -92029,6 +92505,64 @@
       },
       "history": [
         "https://openknowledgegraphs.com/release-observations/4c71f2d2a97b2c0179aae5a42e6533407df09465ab30137bb575a4bf3f57612b"
+      ]
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/fcacfba4cec5c9470ce23f7cdb53d2b90698f564989d0177c9a0578404b5c67e",
+      "type": "release",
+      "kind": "resource",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/resource/Q142701276",
+      "wikidataId": "http://www.wikidata.org/entity/Q142701276",
+      "title": "Identification of Medicinal Products Ontology",
+      "url": "https://openknowledgegraphs.com/resource/identification-of-medicinal-products-ontology/",
+      "date": "2025-12-12",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-17T21:21:00Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2025-12-12",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/087e891857852fc4a885b1f0a152c396",
+            "precision": 11,
+            "value": "2025-12-12T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2025-12-12T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/4713d21c0008a6d3e947048ab4ced239876eefca": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-17T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-Ontologies/blob/1df32e76f51a098ed2594692503ea1211e5da840/IDMP-O/1.5.0/IdentificationOfMedicinalProductsOntology.rdf"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142701276-70C6F377-2EC4-4633-B343-C44687B57616",
+        "version": "1.5.0"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/e1bab0a070875f126be051b6b9f1a06d6124a4492fe606e0665d5fef05e86c49"
       ]
     },
     {

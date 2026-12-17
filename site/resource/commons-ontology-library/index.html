@@ -50,6 +50,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/identification-of-medicinal-products-ontology/",
+      "name": "Identification of Medicinal Products Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/financial-industry-business-ontology/",
       "name": "Financial Industry Business Ontology"
     },
@@ -67,21 +72,30 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/iof-core/",
       "name": "IOF Core"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/common-core-ontologies/",
-      "name": "Common Core Ontologies"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/commons-ontology-library/#recommendation-7ddf9658f36d37d43fd1",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/identification-of-medicinal-products-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Identification of Medicinal Products Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q141748228\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/identification-of-medicinal-products-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q141748228\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/commons-ontology-library/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q142701276\",\"target\":\"http://www.wikidata.org/entity/Q141748228\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/commons-ontology-library/#recommendation-f23375a4955fb4f314ae",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/financial-industry-business-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Financial Industry Business Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/resource/commons-ontology-library/\"},{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/resource/financial-industry-business-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
@@ -94,7 +108,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/essence/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Essence",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/resource/commons-ontology-library/\"},{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/essence/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
@@ -107,7 +121,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/software-process-engineering-metamodel/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Software Process Engineering Metamodel",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/resource/commons-ontology-library/\"},{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/software-process-engineering-metamodel/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
@@ -120,22 +134,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/iof-core/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "IOF Core",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/commons-ontology-library/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/iof-core/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/commons-ontology-library/#recommendation-b40a89cd8aea92a896cb",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/common-core-ontologies/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Common Core Ontologies",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/commons-ontology-library/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/common-core-ontologies/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
@@ -420,7 +421,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/financial-industry-business-ontology/"><span class="detail-related-reason">Also developed by Object Management Group</span><span class="detail-related-title">Financial Industry Business Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/essence/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">Essence</span><span class="detail-related-context">Object Management Group (this resource: developed by; related resource: published by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/software-process-engineering-metamodel/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">Software Process Engineering Metamodel</span><span class="detail-related-context">Object Management Group (this resource: developed by; related resource: published by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/iof-core/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">IOF Core</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/common-core-ontologies/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Common Core Ontologies</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/identification-of-medicinal-products-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Identification of Medicinal Products Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/financial-industry-business-ontology/"><span class="detail-related-reason">Also developed by Object Management Group</span><span class="detail-related-title">Financial Industry Business Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/essence/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">Essence</span><span class="detail-related-context">Object Management Group (this resource: developed by; related resource: published by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/software-process-engineering-metamodel/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">Software Process Engineering Metamodel</span><span class="detail-related-context">Object Management Group (this resource: developed by; related resource: published by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/iof-core/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">IOF Core</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

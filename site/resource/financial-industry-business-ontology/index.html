@@ -52,6 +52,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/identification-of-medicinal-products-ontology/",
+      "name": "Identification of Medicinal Products Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/bank-ontology/",
       "name": "Bank Ontology"
     },
@@ -69,21 +74,30 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/software-process-engineering-metamodel/",
       "name": "Software Process Engineering Metamodel"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/banks-integrated-reporting-dictionary/",
-      "name": "Banks\u2019 Integrated Reporting Dictionary"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/financial-industry-business-ontology/#recommendation-7ddf9658f36d37d43fd1",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/identification-of-medicinal-products-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Identification of Medicinal Products Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q140909448\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/identification-of-medicinal-products-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q140909448\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/financial-industry-business-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q142701276\",\"target\":\"http://www.wikidata.org/entity/Q140909448\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/financial-industry-business-ontology/#recommendation-f12aced3ca99bdb3de68",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/bank-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Bank Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinancialServices\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/financial-industry-business-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinancialServices\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bank-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -96,7 +110,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/commons-ontology-library/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Commons Ontology Library",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/resource/financial-industry-business-ontology/\"},{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/resource/commons-ontology-library/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
@@ -109,7 +123,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/essence/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Essence",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#creditedCreator\",\"subject\":\"https://openknowledgegraphs.com/resource/financial-industry-business-ontology/\"},{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/essence/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
@@ -122,25 +136,12 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/software-process-engineering-metamodel/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Software Process Engineering Metamodel",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#creditedCreator\",\"subject\":\"https://openknowledgegraphs.com/resource/financial-industry-business-ontology/\"},{\"object\":\"http://www.wikidata.org/entity/Q252733\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/software-process-engineering-metamodel/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Shared organization: Object Management Group (this resource: created by; related resource: published by)"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/financial-industry-business-ontology/#recommendation-85368f2987e2b6b9d971",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/banks-integrated-reporting-dictionary/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Banks\u2019 Integrated Reporting Dictionary",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinancialServices\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/financial-industry-business-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinancialServices\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/banks-integrated-reporting-dictionary/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Financial services"
     }
   ],
   "license": {
@@ -456,7 +457,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bank-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bank Ontology</span><span class="detail-related-context">Financial services</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/commons-ontology-library/"><span class="detail-related-reason">Also developed by Object Management Group</span><span class="detail-related-title">Commons Ontology Library</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/essence/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">Essence</span><span class="detail-related-context">Object Management Group (this resource: created by; related resource: published by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/software-process-engineering-metamodel/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">Software Process Engineering Metamodel</span><span class="detail-related-context">Object Management Group (this resource: created by; related resource: published by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/banks-integrated-reporting-dictionary/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Banks’ Integrated Reporting Dictionary</span><span class="detail-related-context">Financial services</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/identification-of-medicinal-products-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Identification of Medicinal Products Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bank-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bank Ontology</span><span class="detail-related-context">Financial services</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/commons-ontology-library/"><span class="detail-related-reason">Also developed by Object Management Group</span><span class="detail-related-title">Commons Ontology Library</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/essence/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">Essence</span><span class="detail-related-context">Object Management Group (this resource: created by; related resource: published by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/software-process-engineering-metamodel/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">Software Process Engineering Metamodel</span><span class="detail-related-context">Object Management Group (this resource: created by; related resource: published by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
