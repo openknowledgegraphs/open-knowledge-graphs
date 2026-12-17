@@ -553,3 +553,26 @@ selection is unambiguous. It explicitly includes the version scope (for example,
 details. A selected version license takes precedence over flattened license text
 for that summary, but is never emitted as a resource-wide Schema.org license.
 The catalog table's existing flattened license field remains unchanged.
+
+
+### Reviewed graph benchmarks
+
+Model benchmark suites and benchmark datasets accurately on Wikidata, normally
+with `P31 = Q816747` (benchmark). This does not make supporting software, the
+research paper, or the maintaining organization a benchmark. Keep distinct
+projects with the same name separate, and avoid duplicate entries for workloads
+or datasets that are components of a suite.
+
+OKG represents reviewed graph and semantic-technology benchmarks as `okg:Benchmark`
+in the resource dataset. Admission uses evidence-backed, individual
+`SourceInclusion` records; **Q816747 is not a blanket discovery class**. An item
+must have a documented graph-specific evaluation purpose. General RAG evaluation
+or compatibility with a graph-backed application alone does not establish it.
+See the reviewed candidates in [issue #714](https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/714).
+
+Use subject-domain classifications on benchmarks. Do not give a benchmark suite
+a software functional type merely because its distribution includes executable
+code. Separate software tools can be reviewed on their own merits. Keep code,
+dataset and specification licenses scoped to the artifact they cover; leave
+unverified licenses absent. The existing page-quality, source-evidence,
+classification and publication-verification requirements still apply.

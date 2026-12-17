@@ -104,6 +104,7 @@ DATASET_SPECS = {
             OKG.OntologyLanguage,
             OKG.Standard,
             OKG.Schema,
+            OKG.Benchmark,
         },
         "include_software_fields": False,
         "classification_predicate": OKG.category,

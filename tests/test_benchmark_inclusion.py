@@ -1,0 +1,74 @@
+"""Reviewed benchmark artifacts import without opening global benchmark discovery."""
+import sys
+from pathlib import Path
+
+from rdflib import Graph, Literal, Namespace, URIRef
+from rdflib.namespace import RDF, XSD
+from pyshacl import validate
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import fetch_data
+import generate_pages
+import semantic_config
+import validate_catalog
+
+OKG = Namespace('https://openknowledgegraphs.com/ontology#')
+QIDS = {'Q142647092', 'Q142647093', 'Q142647095', 'Q142647096',
+        'Q142647098', 'Q142647099', 'Q142647100'}
+
+
+def test_only_individually_reviewed_benchmarks_are_selected():
+    mappings = semantic_config.load_source_mappings()
+    inclusions = mappings.inclusion_target_map(semantic_config.ONTOLOGIES_DATASET)
+    assert all(inclusions[qid] == OKG.Benchmark for qid in QIDS)
+    assert 'Q816747' not in mappings.class_ids_for(semantic_config.ONTOLOGIES_DATASET)
+    wd = Namespace('http://www.wikidata.org/entity/')
+    wdt = Namespace('http://www.wikidata.org/prop/direct/')
+    graph = Graph()
+    for qid in QIDS | {'Q999999999'}:
+        graph.add((wd[qid], wdt.P31, wd.Q816747))
+    query = fetch_data.build_inclusion_base_query(tuple(QIDS), mappings)
+    assert {str(row.item) for row in graph.query(query)} == {str(wd[q]) for q in QIDS}
+
+
+def test_benchmark_identity_survives_import_and_duplicate_labels():
+    mappings = semantic_config.load_source_mappings()
+    rows = [{'item': {'value': 'http://www.wikidata.org/entity/' + q},
+             'matchedTypeQid': {'value': q}} for q in sorted(QIDS)]
+    labels = {row['item']['value']: 'GraphRAG-Bench' for row in rows}
+    records, _, _ = fetch_data.parse_ontology_rows(
+        rows, labels, {}, {}, mappings.inclusion_target_map(semantic_config.ONTOLOGIES_DATASET))
+    assert len(records) == 7
+    assert all(r.types == {OKG.Benchmark} for r in records.values())
+    registry = {'resource': {}, 'software': {}}
+    fetch_data.assign_slugs(records, 'resource', registry)
+    assert len(set(registry['resource'].values())) == 7
+
+
+def test_benchmark_requires_resource_identity():
+    ontology = Graph().parse(ROOT / 'ontology.ttl')
+    graph = Graph()
+    subject = URIRef('https://openknowledgegraphs.com/resource/example-benchmark/')
+    graph.add((subject, RDF.type, OKG.Benchmark))
+    graph.add((subject, OKG.title, Literal('Example benchmark', datatype=XSD.string)))
+    graph.add((subject, OKG.wikidataId, URIRef('https://www.wikidata.org/wiki/Q142647092')))
+    assert validate(graph, shacl_graph=ontology)[0]
+    for predicate in (OKG.title, OKG.wikidataId):
+        broken = Graph()
+        for triple in graph:
+            if triple[1] != predicate:
+                broken.add(triple)
+        assert not validate(broken, shacl_graph=ontology)[0]
+    assert OKG.Benchmark in validate_catalog.DATASET_SPECS['resource']['allowed_types']
+
+
+def test_benchmark_detail_page_exposes_its_type_and_access_link():
+    item = {'title': 'Example graph benchmark', 'description': 'Evaluates graph systems',
+            'types': ['Benchmark'], 'homepage': 'https://example.org/benchmark/',
+            'canonicalUrl': 'https://openknowledgegraphs.com/resource/example-benchmark/',
+            'wikidataId': 'https://www.wikidata.org/wiki/Q142647092'}
+    page = generate_pages.make_page(item, 'resource', 'example-benchmark')
+    assert '>Benchmark<' in page
+    assert item['homepage'] in page
+    assert item['canonicalUrl'] in page

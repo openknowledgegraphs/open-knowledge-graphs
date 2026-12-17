@@ -56,6 +56,11 @@ okg:Standard a rdfs:Class ;
     rdfs:label "Standard" ;
     rdfs:comment "A standard for describing, structuring, exchanging, validating, integrating, or governing data and knowledge, including metadata and bibliographic standards." .
 
+okg:Benchmark a rdfs:Class ;
+    rdfs:subClassOf okg:Resource ;
+    rdfs:label "Benchmark" ;
+    rdfs:comment "A reusable benchmark suite or benchmark dataset for evaluating graph, knowledge graph or semantic technology systems. Distinct from its paper, supporting software and maintaining organization." .
+
 okg:Software a rdfs:Class ;
     rdfs:subClassOf okg:Resource ;
     rdfs:label "Software" ;
@@ -502,6 +507,10 @@ okg:StandardShape a sh:NodeShape ;
 
 okg:SchemaShape a sh:NodeShape ;
     sh:targetClass okg:Schema ;
+    sh:node okg:ResourceShape .
+
+okg:BenchmarkShape a sh:NodeShape ;
+    sh:targetClass okg:Benchmark ;
     sh:node okg:ResourceShape .
 
 okg:SoftwareShape a sh:NodeShape ;
