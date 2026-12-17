@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:38:18Z",
+  "generatedAt": "2026-12-17T06:34:33Z",
   "items": [
     {
       "aliases": [
@@ -46110,7 +46110,8 @@
     },
     {
       "aliases": [
-        "cosmo"
+        "COSMO",
+        "Common Semantic Model"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/cosmo-ontology/",
       "categories": [],
@@ -68308,6 +68309,18 @@
       "description": "system of plant taxonomy devised by Adolf Engler",
       "detailStatements": [
         {
+          "label": "syllabusderpflan00engluoft",
+          "property": "http://www.wikidata.org/entity/P724",
+          "propertyLabel": "Internet Archive ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q1480083-05518224-6930-402C-99B8-49F3E05D95D7",
+          "value": {
+            "type": "literal",
+            "value": "syllabusderpflan00engluoft"
+          }
+        },
+        {
           "label": "/m/0bcnwl",
           "property": "http://www.wikidata.org/entity/P646",
           "propertyLabel": "Freebase ID",
@@ -68331,9 +68344,6 @@
             "value": "2777335986"
           }
         }
-      ],
-      "documentation": [
-        "https://archive.org/details/syllabusderpflan00engluoft"
       ],
       "homepage": "https://archive.org/details/syllabusderpflan00engluoft",
       "sharedTags": {
@@ -73493,6 +73503,34 @@
         }
       ],
       "wikidataId": "https://www.wikidata.org/wiki/Q28445410"
+    },
+    {
+      "aliases": [
+        "EBMonFHIR"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/evidence-based-medicine-on-fhir-implementation-guide/",
+      "categories": [],
+      "description": "HL7 FHIR implementation guide for machine-interpretable scientific evidence",
+      "documentation": [
+        "https://hl7.org/fhir/uv/ebm/"
+      ],
+      "partOf": "HL7",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "Evidence Based Medicine on FHIR Implementation Guide",
+      "types": [
+        "Standard"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142621312"
     },
     {
       "aliases": [],
@@ -115768,6 +115806,262 @@
     },
     {
       "aliases": [
+        "GraphRAG Benchmark"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/graphrag-bench/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "benchmark for graph retrieval-augmented generation on narrative and medical corpora introduced by Xiang and colleagues",
+      "detailStatements": [
+        {
+          "label": "MIT License",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [
+            {
+              "label": "source code",
+              "property": "http://www.wikidata.org/entity/P518",
+              "propertyLabel": "applies to part",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q128751"
+              }
+            }
+          ],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647092-15FE96C6-10CC-4F35-86E7-47B8A1E67C60",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q334661"
+          }
+        },
+        {
+          "label": "https://graphrag-bench.github.io/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647092-962FFC7A-2ED9-4033-848B-5A1A1D5067AE",
+          "value": {
+            "type": "uri",
+            "value": "https://graphrag-bench.github.io/"
+          }
+        },
+        {
+          "label": "https://github.com/GraphRAG-Bench/GraphRAG-Benchmark",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647092-CE90AAB2-EB39-47BF-BEA8-A1D0F8657065",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/GraphRAG-Bench/GraphRAG-Benchmark"
+          }
+        }
+      ],
+      "documentation": [
+        "https://arxiv.org/abs/2506.05690"
+      ],
+      "downloads": [
+        "https://huggingface.co/datasets/GraphRAG-Bench/GraphRAG-Bench"
+      ],
+      "homepage": "https://graphrag-bench.github.io/",
+      "licenses": [
+        "MIT License"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "benchmark for graph retrieval-augmented generation on narrative and medical corpora introduced by Xiang and colleagues",
+              "reviewState": "reviewed",
+              "source": "https://graphrag-bench.github.io/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "sourceRepo": "https://github.com/GraphRAG-Bench/GraphRAG-Benchmark",
+      "title": "GraphRAG-Bench",
+      "types": [
+        "Benchmark"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142647092"
+    },
+    {
+      "aliases": [
+        "GraphRAG-Bench: Challenging Domain-Specific Reasoning"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/graphrag-bench-q142647093/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "benchmark for graph retrieval-augmented generation across 16 disciplines introduced by Xiao and colleagues",
+      "detailStatements": [
+        {
+          "label": "https://deep-polyu.github.io/RAG/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647093-AE118290-2EFA-4F0B-B4FF-6AAE9D68577C",
+          "value": {
+            "type": "uri",
+            "value": "https://deep-polyu.github.io/RAG/"
+          }
+        },
+        {
+          "label": "https://github.com/jeremycp3/GraphRAG-Bench",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647093-FAC38E4B-CE57-4375-990A-5AB49B6ADB25",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/jeremycp3/GraphRAG-Bench"
+          }
+        }
+      ],
+      "documentation": [
+        "https://arxiv.org/abs/2506.02404"
+      ],
+      "downloads": [
+        "https://huggingface.co/datasets/Awesome-GraphRAG/GraphRAG-Bench"
+      ],
+      "homepage": "https://deep-polyu.github.io/RAG/",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "benchmark for graph retrieval-augmented generation across 16 disciplines introduced by Xiao and colleagues",
+              "reviewState": "reviewed",
+              "source": "https://deep-polyu.github.io/RAG/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "sourceRepo": "https://github.com/jeremycp3/GraphRAG-Bench",
+      "title": "GraphRAG-Bench",
+      "types": [
+        "Benchmark"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142647093"
+    },
+    {
+      "aliases": [
+        "Graph Reasoning Benchmark"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/grbench/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "benchmark dataset for evaluating language-model reasoning over ten text-attributed graphs",
+      "detailStatements": [
+        {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647095-5FB09AF3-9AC7-454D-9A5A-6ADCE1272C1E",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
+        },
+        {
+          "label": "https://huggingface.co/datasets/PeterJinGo/GRBench",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647095-C3078806-0FA3-4F43-9E71-B73021ABF0D0",
+          "value": {
+            "type": "uri",
+            "value": "https://huggingface.co/datasets/PeterJinGo/GRBench"
+          }
+        }
+      ],
+      "documentation": [
+        "https://arxiv.org/abs/2404.07103",
+        "https://github.com/PeterGriffinJin/Graph-CoT"
+      ],
+      "downloads": [
+        "https://huggingface.co/datasets/PeterJinGo/GRBench"
+      ],
+      "homepage": "https://huggingface.co/datasets/PeterJinGo/GRBench",
+      "licenses": [
+        "Apache License 2.0"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "benchmark dataset for evaluating language-model reasoning over ten text-attributed graphs",
+              "reviewState": "reviewed",
+              "source": "https://huggingface.co/datasets/PeterJinGo/GRBench",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "title": "GRBench",
+      "types": [
+        "Benchmark"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142647095"
+    },
+    {
+      "aliases": [
         "GbXML"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/green-building-xml/",
@@ -117746,15 +118040,34 @@
           }
         },
         {
-          "label": "https://github.com/IBM/hspo-ontology",
+          "label": "https://github.com/IBM-Labs/hspo-ontology",
           "property": "http://www.wikidata.org/entity/P1324",
           "propertyLabel": "source code repository URL",
-          "qualifiers": [],
+          "qualifiers": [
+            {
+              "label": "Git",
+              "property": "http://www.wikidata.org/entity/P8423",
+              "propertyLabel": "version control system",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q186055"
+              }
+            },
+            {
+              "label": "GitHub",
+              "property": "http://www.wikidata.org/entity/P10627",
+              "propertyLabel": "web interface software",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q364"
+              }
+            }
+          ],
           "rank": "http://wikiba.se/ontology#NormalRank",
           "statement": "http://www.wikidata.org/entity/statement/Q138493739-AAF147E4-992E-49A5-95D7-9019697AF8FB",
           "value": {
             "type": "uri",
-            "value": "https://github.com/IBM/hspo-ontology"
+            "value": "https://github.com/IBM-Labs/hspo-ontology"
           }
         },
         {
@@ -117768,9 +118081,24 @@
             "type": "uri",
             "value": "http://research.ibm.com/ontologies/hspo/"
           }
+        },
+        {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q138493739-B9DD82A9-2A77-431F-A952-DCD19A9FA3BD",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
         }
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/HSPO",
+      "licenses": [
+        "Apache License 2.0"
+      ],
       "namespaceURI": "http://research.ibm.com/ontologies/hspo/",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
@@ -117800,7 +118128,7 @@
         ],
         "tools": []
       },
-      "sourceRepo": "https://github.com/IBM/hspo-ontology",
+      "sourceRepo": "https://github.com/IBM-Labs/hspo-ontology",
       "title": "Health and Social Person-centric Ontology",
       "types": [
         "KnowledgeGraph",
@@ -124585,6 +124913,34 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q138494668"
+    },
+    {
+      "aliases": [
+        "Humboldt Extension"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/humboldt-extension-for-ecological-inventories/",
+      "categories": [],
+      "description": "Darwin Core extension for describing ecological surveys and monitoring",
+      "documentation": [
+        "https://eco.tdwg.org/"
+      ],
+      "partOf": "Darwin Core",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "Humboldt Extension for Ecological Inventories",
+      "types": [
+        "Standard"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142621320"
     },
     {
       "aliases": [],
@@ -144743,6 +145099,322 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q138494076"
     },
     {
+      "aliases": [
+        "Financial Benchmark",
+        "LDBC Financial Benchmark"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/ldbc-finbench/",
+      "categories": [
+        "Financial services",
+        "Technology & Web"
+      ],
+      "category": "Financial services",
+      "description": "graph database benchmark for financial transaction workloads including fraud detection and risk control",
+      "detailStatements": [
+        {
+          "label": "https://ldbcouncil.org/benchmarks/finbench/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647099-0559819D-CE32-4984-9CFD-7C9156DA594A",
+          "value": {
+            "type": "uri",
+            "value": "https://ldbcouncil.org/benchmarks/finbench/"
+          }
+        },
+        {
+          "label": "https://github.com/ldbc/ldbc_finbench_driver",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647099-B9FC5EA4-897A-4EF9-84DF-E16D8109D590",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/ldbc/ldbc_finbench_driver"
+          }
+        },
+        {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [
+            {
+              "label": "source code",
+              "property": "http://www.wikidata.org/entity/P518",
+              "propertyLabel": "applies to part",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q128751"
+              }
+            }
+          ],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647099-EBE1F73C-14B1-4C07-A434-1F73A04E9AE5",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
+        }
+      ],
+      "documentation": [
+        "https://github.com/ldbc/ldbc_finbench_docs"
+      ],
+      "homepage": "https://ldbcouncil.org/benchmarks/finbench/",
+      "licenses": [
+        "Apache License 2.0"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#FinanceBusiness"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "graph database benchmark for financial transaction workloads including fraud detection and risk control",
+              "reviewState": "reviewed",
+              "source": "https://ldbcouncil.org/benchmarks/finbench/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#FinancialServices",
+            "label": "Financial services"
+          },
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "graph database benchmark for financial transaction workloads including fraud detection and risk control",
+              "reviewState": "reviewed",
+              "source": "https://ldbcouncil.org/benchmarks/finbench/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "sourceRepo": "https://github.com/ldbc/ldbc_finbench_driver",
+      "title": "LDBC FinBench",
+      "types": [
+        "Benchmark"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142647099"
+    },
+    {
+      "aliases": [
+        "Graphalytics",
+        "LDBC Graphalytics Benchmark"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/ldbc-graphalytics/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "benchmark suite for comparing graph analysis platforms using graph algorithms, datasets and reference outputs",
+      "detailStatements": [
+        {
+          "label": "https://github.com/ldbc/ldbc_graphalytics",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647100-087BC371-C0D3-406C-AB3B-E4AC8FA7C227",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/ldbc/ldbc_graphalytics"
+          }
+        },
+        {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [
+            {
+              "label": "source code",
+              "property": "http://www.wikidata.org/entity/P518",
+              "propertyLabel": "applies to part",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q128751"
+              }
+            }
+          ],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647100-4D9AA90D-FC45-49EB-9A49-A8F807015314",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
+        },
+        {
+          "label": "https://ldbcouncil.org/benchmarks/graphalytics/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647100-5C037004-67B4-442B-B35F-CCF7D4EC9176",
+          "value": {
+            "type": "uri",
+            "value": "https://ldbcouncil.org/benchmarks/graphalytics/"
+          }
+        }
+      ],
+      "documentation": [
+        "https://github.com/ldbc/ldbc_graphalytics_docs"
+      ],
+      "homepage": "https://ldbcouncil.org/benchmarks/graphalytics/",
+      "licenses": [
+        "Apache License 2.0"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "benchmark suite for comparing graph analysis platforms using graph algorithms, datasets and reference outputs",
+              "reviewState": "reviewed",
+              "source": "https://ldbcouncil.org/benchmarks/graphalytics/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "sourceRepo": "https://github.com/ldbc/ldbc_graphalytics",
+      "title": "LDBC Graphalytics",
+      "types": [
+        "Benchmark"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142647100"
+    },
+    {
+      "aliases": [
+        "LDBC SNB",
+        "Social Network Benchmark"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/ldbc-social-network-benchmark/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "graph database benchmark suite with interactive and business intelligence workloads on a shared social-network dataset",
+      "detailStatements": [
+        {
+          "label": "https://github.com/ldbc/ldbc_snb_bi",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647098-62BA9D86-DBEF-445E-B15D-B0A8E6A21C68",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/ldbc/ldbc_snb_bi"
+          }
+        },
+        {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [
+            {
+              "label": "source code",
+              "property": "http://www.wikidata.org/entity/P518",
+              "propertyLabel": "applies to part",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q128751"
+              }
+            }
+          ],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647098-AA6CA23D-FCD5-4FDC-9D53-3CC00B6C9123",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
+        },
+        {
+          "label": "https://ldbcouncil.org/benchmarks/snb/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647098-F7B6CB54-7C27-4A1E-9FB3-4EB3A8C785CA",
+          "value": {
+            "type": "uri",
+            "value": "https://ldbcouncil.org/benchmarks/snb/"
+          }
+        }
+      ],
+      "documentation": [
+        "https://github.com/ldbc/ldbc_snb_docs",
+        "https://ldbcouncil.org/benchmarks/snb-bi/",
+        "https://ldbcouncil.org/benchmarks/snb-interactive/"
+      ],
+      "homepage": "https://ldbcouncil.org/benchmarks/snb/",
+      "licenses": [
+        "Apache License 2.0"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "graph database benchmark suite with interactive and business intelligence workloads on a shared social-network dataset",
+              "reviewState": "reviewed",
+              "source": "https://ldbcouncil.org/benchmarks/snb/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "sourceRepo": "https://github.com/ldbc/ldbc_snb_bi",
+      "title": "LDBC Social Network Benchmark",
+      "types": [
+        "Benchmark"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142647098"
+    },
+    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/learning-object-metadata/",
       "categories": [
@@ -160140,6 +160812,18 @@
       "description": "Taxonomic system for plants",
       "detailStatements": [
         {
+          "label": "syllabusderpflan02engl",
+          "property": "http://www.wikidata.org/entity/P724",
+          "propertyLabel": "Internet Archive ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q3506432-004793D1-A001-4171-8681-4AD13347817A",
+          "value": {
+            "type": "literal",
+            "value": "syllabusderpflan02engl"
+          }
+        },
+        {
           "label": "/m/02x4n02",
           "property": "http://www.wikidata.org/entity/P646",
           "propertyLabel": "Freebase ID",
@@ -160151,9 +160835,6 @@
             "value": "/m/02x4n02"
           }
         }
-      ],
-      "documentation": [
-        "https://archive.org/details/syllabusderpflan02engl"
       ],
       "homepage": "https://archive.org/details/syllabusderpflan02engl",
       "sharedTags": {
@@ -239984,6 +240665,33 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q55118599"
     },
     {
+      "aliases": [
+        "SEVCO"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/scientific-evidence-code-system/",
+      "categories": [],
+      "description": "controlled terminology for describing scientific evidence",
+      "documentation": [
+        "https://fevir.net/sevco"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "Scientific Evidence Code System",
+      "types": [
+        "ControlledVocabulary"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142621317"
+    },
+    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138455957/",
       "categories": [],
@@ -243466,9 +244174,73 @@
         "https://zenodo.org/records/20084784"
       ],
       "homepage": "https://semrepo.org/",
+      "latestRelease": {
+        "date": "2026-12-15",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/322115960107f9c283f6f6688bb9ebe4",
+            "precision": 11,
+            "value": "2026-12-15T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-15T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/61a3a6e43adbe8c2200bc5154a92f4d1ac6ac631": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 1.0.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-15T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-16T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/faerber-lab/SemRepo/releases/tag/v1.0.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142136598-38BE758F-AA9C-4504-9A5A-DCE7D9CC8FAB",
+        "version": "1.0.0"
+      },
+      "latestVersion": "1.0.0",
       "licenses": [
         "Creative Commons CC0 License"
       ],
+      "releaseDate": "2026-12-15",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -252204,6 +252976,130 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q114354772"
+    },
+    {
+      "aliases": [
+        "Semi-structured Retrieval Benchmark on Textual and Relational Knowledge Bases"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/stark/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "benchmark for retrieval over textual and relational knowledge bases in product search, academic search and biomedicine",
+      "detailStatements": [
+        {
+          "label": "MIT License",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [
+            {
+              "label": "source code",
+              "property": "http://www.wikidata.org/entity/P518",
+              "propertyLabel": "applies to part",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q128751"
+              }
+            }
+          ],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647096-209ECD1A-659B-4E41-AD59-40084443A769",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q334661"
+          }
+        },
+        {
+          "label": "Creative Commons Attribution 4.0 International",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [
+            {
+              "label": "data set",
+              "property": "http://www.wikidata.org/entity/P518",
+              "propertyLabel": "applies to part",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q1172284"
+              }
+            }
+          ],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647096-31B1C299-456E-419C-A442-C103DDC3175B",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q20007257"
+          }
+        },
+        {
+          "label": "https://github.com/snap-stanford/stark",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647096-7F61F3AB-DB6F-4372-A26D-B70C2D42147C",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/snap-stanford/stark"
+          }
+        },
+        {
+          "label": "https://stark.stanford.edu/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142647096-A85FDB2D-DDB8-4BFF-917F-10812919EF8C",
+          "value": {
+            "type": "uri",
+            "value": "https://stark.stanford.edu/"
+          }
+        }
+      ],
+      "documentation": [
+        "https://arxiv.org/abs/2404.13207"
+      ],
+      "downloads": [
+        "https://huggingface.co/datasets/snap-stanford/stark"
+      ],
+      "homepage": "https://stark.stanford.edu/",
+      "licenses": [
+        "Creative Commons Attribution 4.0 International",
+        "MIT License"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "benchmark for retrieval over textual and relational knowledge bases in product search, academic search and biomedicine",
+              "reviewState": "reviewed",
+              "source": "https://stark.stanford.edu/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "sourceRepo": "https://github.com/snap-stanford/stark",
+      "title": "STaRK",
+      "types": [
+        "Benchmark"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142647096"
     },
     {
       "aliases": [
