@@ -5151,3 +5151,25 @@ orgtype:role-vocabulary-maintainer a owl:Class ;
     dcterms:date "2026-08-31"^^xsd:date ;
     dcterms:description "Oracle's official product documentation describes the Property Graph feature of Oracle AI Database, including graph queries, APIs, analytics, and knowledge-network use cases." ;
     dcterms:source <https://docs.oracle.com/en/database/oracle/property-graph/26.2/spgdg/introduction-property-graphs.html> .
+
+<https://openknowledgegraphs.com/organization/pistoia-alliance/> a prov:Entity,
+        okg:Organization,
+        orgtype:kind-nonprofit-foundation,
+        orgtype:role-vocabulary-maintainer,
+        schema:Organization ;
+    dcterms:description "Nonprofit alliance publishing and maintaining the Identification of Medicinal Products Ontology." ;
+    dcterms:identifier "pistoia-alliance" ;
+    owl:sameAs <http://www.wikidata.org/entity/Q142612677> ;
+    kgjobs:active true ;
+    kgjobs:inclusionEvidence <https://openknowledgegraphs.com/organization/pistoia-alliance/evidence/idmp-ontology> ;
+    kgjobs:lastVerified "2026-12-17"^^xsd:date ;
+    kgjobs:reviewStatus "evidence-reviewed" ;
+    okg:jobsProductionEnabled false ;
+    schema:name "Pistoia Alliance" ;
+    schema:url <https://pistoiaalliance.org/> .
+
+<https://openknowledgegraphs.com/organization/pistoia-alliance/evidence/idmp-ontology> a kgjobs:InclusionEvidence ;
+    dcterms:date "2026-12-17"^^xsd:date ;
+    dcterms:description "Pistoia Alliance's project page links its official MIT-licensed IDMP-O distribution and describes its governance and maintenance. The public ontology identifies Pistoia Alliance in its rights statement." ;
+    dcterms:source <https://pistoiaalliance.org/project/idmp-o/>,
+        <https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-Ontologies/blob/1df32e76f51a098ed2594692503ea1211e5da840/IDMP-O/1.5.0/IdentificationOfMedicinalProductsOntology.rdf> .
