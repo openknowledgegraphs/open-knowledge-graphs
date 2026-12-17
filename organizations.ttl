@@ -5161,7 +5161,8 @@ orgtype:role-vocabulary-maintainer a owl:Class ;
     dcterms:identifier "pistoia-alliance" ;
     owl:sameAs <http://www.wikidata.org/entity/Q142612677> ;
     kgjobs:active true ;
-    kgjobs:inclusionEvidence <https://openknowledgegraphs.com/organization/pistoia-alliance/evidence/idmp-ontology> ;
+    kgjobs:inclusionEvidence <https://openknowledgegraphs.com/organization/pistoia-alliance/evidence/idmp-ontology>,
+        <https://openknowledgegraphs.com/organization/pistoia-alliance/evidence/public-artifact> ;
     kgjobs:lastVerified "2026-12-17"^^xsd:date ;
     kgjobs:reviewStatus "evidence-reviewed" ;
     okg:jobsProductionEnabled false ;
@@ -5171,5 +5172,9 @@ orgtype:role-vocabulary-maintainer a owl:Class ;
 <https://openknowledgegraphs.com/organization/pistoia-alliance/evidence/idmp-ontology> a kgjobs:InclusionEvidence ;
     dcterms:date "2026-12-17"^^xsd:date ;
     dcterms:description "Pistoia Alliance's project page links its official MIT-licensed IDMP-O distribution and describes its governance and maintenance. The public ontology identifies Pistoia Alliance in its rights statement." ;
-    dcterms:source <https://pistoiaalliance.org/project/idmp-o/>,
-        <https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-Ontologies/blob/1df32e76f51a098ed2594692503ea1211e5da840/IDMP-O/1.5.0/IdentificationOfMedicinalProductsOntology.rdf> .
+    dcterms:source <https://pistoiaalliance.org/project/idmp-o/> .
+
+<https://openknowledgegraphs.com/organization/pistoia-alliance/evidence/public-artifact> a kgjobs:InclusionEvidence ;
+    dcterms:date "2026-12-17"^^xsd:date ;
+    dcterms:description "The official public IDMP-O artifact identifies Pistoia Alliance in its rights statement and includes the MIT license for this abridged distribution." ;
+    dcterms:source <https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-Ontologies/blob/1df32e76f51a098ed2594692503ea1211e5da840/IDMP-O/1.5.0/IdentificationOfMedicinalProductsOntology.rdf> .
