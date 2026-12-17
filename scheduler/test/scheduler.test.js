@@ -176,6 +176,7 @@ test('Cloudflare owns the nightly schedule and GitHub remains manually dispatcha
   const workflow = readFileSync(new URL('../../.github/workflows/refresh-catalog-data.yml', import.meta.url), 'utf8');
   assert.match(config, /ENABLED = "true"/); assert.match(config, /crons = \["17,27,37 6 \* \* \*"\]/);
   assert.match(config, /workers_dev = false/); assert.match(config, /new_sqlite_classes = \["RefreshCoordinator"\]/);
+  assert.match(config, /compatibility_flags = \["fetch_redirect_error"\]/);
   assert.doesNotMatch(workflow, /schedule:/);
   assert.match(workflow, /workflow_dispatch:/);
   assert.match(workflow, /scheduler_key:/); assert.match(workflow, /Nightly catalog refresh/);

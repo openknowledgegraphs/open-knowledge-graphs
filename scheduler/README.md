@@ -20,6 +20,11 @@ An independently dispatched manual run can race the scheduler's last read. Exist
 
 ## Local validation
 
+The Worker explicitly enables `fetch_redirect_error`: its GitHub client rejects
+redirects, and the pinned compatibility date does not enable that mode by default.
+Without the flag, Workers rejects the request before contacting GitHub. Node's
+mocked fetch tests alone cannot verify this runtime requirement.
+
 From the repository root:
 
 ```sh
