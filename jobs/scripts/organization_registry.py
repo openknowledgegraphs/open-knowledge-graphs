@@ -90,9 +90,9 @@ def build_projection(
     organization_subjects = sorted(
         set(graph.subjects(RDF.type, OKG.Organization)), key=str
     )
-    if len(organization_subjects) != 152:
+    if len(organization_subjects) != 153:
         raise OrganizationRegistryError(
-            f"expected 152 accepted organizations, found {len(organization_subjects)}"
+            f"expected 153 accepted organizations, found {len(organization_subjects)}"
         )
 
     relationships = defaultdict(list)
