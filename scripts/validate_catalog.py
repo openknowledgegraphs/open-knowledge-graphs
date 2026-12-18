@@ -932,11 +932,11 @@ def validate_page_contracts(
                 f"{relative_page} visible related links differ from final relatedTools projection.",
             )
 
-        from related_resources import recommendation_jsonld
+        from related_resources import recommendation_jsonld, display_reason_text
         expected_reasons = [recommendation_jsonld(e) for e in final_related if 'reason' in e]
         if embedded.get(str(OKG.recommendation), []) != expected_reasons:
             report.error('page-json-ld', f'{relative_page} recommendation evidence differs from JSON.')
-        if visible_reasons != [e['reason']['text'] for e in final_related if 'reason' in e]:
+        if visible_reasons != [display_reason_text(e['reason']) for e in final_related if 'reason' in e]:
             report.error('page-json-ld', f'{relative_page} visible recommendation reasons differ from JSON.')
 
         visible_support = [html_module.unescape(t) for t in re.findall(

@@ -1016,3 +1016,11 @@ def validate_recommendations(graph: Graph, corpus: Graph | None = None, *, compl
             assert pair.qualifies, (subject,'unqualified pair')
             assert entry['reason']==primary_reason(corpus,pair), (subject,'misleading reason')
             assert supporting == (organizations.support(corpus, pair) if entry['reason']['code'] != 'shared_organization' else []), (subject, 'misleading organization support')
+
+
+def display_reason_text(reason: dict) -> str:
+    """Use clearer UI wording while retaining compatible stored evidence text."""
+    text = reason.get('text', '')
+    if reason.get('code') == 'shared_capability' and text.startswith('Both evaluate: '):
+        return 'Tests the same capability: ' + text[len('Both evaluate: '):]
+    return text

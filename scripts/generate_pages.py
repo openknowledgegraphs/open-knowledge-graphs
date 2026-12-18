@@ -637,10 +637,9 @@ def render_resource_links(item):
 
 def related_resource_card(entry):
     """Render a single link with its relationship first; preserve evidence wording."""
-    reason = entry.get('reason', {}).get('text', '')
+    from related_resources import display_reason_text
+    reason = display_reason_text(entry.get('reason', {}))
     label, separator, qualifier = reason.partition(': ')
-    if entry.get('reason', {}).get('code') == 'shared_capability':
-        label = 'Tests the same capability'
     heading = f'<span class="detail-related-reason">{esc(label)}</span>' if reason else ''
     context = f'<span class="detail-related-context">{esc(qualifier)}</span>' if separator else ''
     return (
