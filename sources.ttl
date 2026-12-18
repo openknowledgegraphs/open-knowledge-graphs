@@ -3222,3 +3222,15 @@ src:include-Q142746044 a okg:SourceInclusion ;
     okg:sourceDataset src:WikidataDataset ;
     okg:sourceEntity wd:Q142746044 ;
     okg:targetTerm okg:Benchmark .
+
+# Reviewed conversational-memory comparison benchmark, issue 726.
+src:include-Q142746524 a okg:SourceInclusion ;
+    dcterms:description "LoCoMo is a conversational-memory benchmark dataset used in published comparisons of graph-based Mem0 memory, ordinary memory, retrieval and full-context approaches. Admit this reviewed dataset without asserting a knowledge-graph or RAG main subject or admitting all conversational-memory benchmarks. The original dataset is distinct from LoCoMo-Plus and third-party evaluation software; its noncommercial license is recorded separately from eligibility."@en ;
+    dcterms:source <https://snap-research.github.io/locomo/>,
+        <https://github.com/snap-research/locomo>, <https://arxiv.org/abs/2504.19413>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/726> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142746524 ;
+    okg:targetTerm okg:Benchmark .
