@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('okg-theme') === 'light' ? 'light' : 'dark';
+      } catch (_) {}
+    </script>
+    <meta charset="utf-8">
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5"></script>
+    <script defer src="../../detail-analytics.js?v=dfddebc39539"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GTFS-Madrid-Bench - Open Knowledge Graphs</title>
+    <meta name="description" content="benchmark for virtual knowledge graph access in the transport domain">
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
+    <meta property="og:title" content="GTFS-Madrid-Bench - Open Knowledge Graphs">
+    <meta property="og:description" content="benchmark for virtual knowledge graph access in the transport domain">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://openknowledgegraphs.com/resource/gtfs-madrid-bench/">
+    <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:image:alt" content="Open Knowledge Graphs">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GTFS-Madrid-Bench - Open Knowledge Graphs">
+    <meta name="twitter:description" content="benchmark for virtual knowledge graph access in the transport domain">
+    <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
+    <meta name="twitter:image:alt" content="Open Knowledge Graphs">
+    <link rel="stylesheet" href="../../style.css">
+    <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "@id": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/",
+  "name": "GTFS-Madrid-Bench",
+  "description": "benchmark for virtual knowledge graph access in the transport domain",
+  "url": "https://github.com/oeg-upm/gtfs-bench",
+  "sameAs": "https://www.wikidata.org/wiki/Q140705976",
+  "alternateName": [
+    "GTFS Madrid Bench",
+    "GTFS-Madrid-Benchmark"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Open Knowledge Graphs",
+    "url": "https://openknowledgegraphs.com"
+  },
+  "version": "1.3.2",
+  "mentions": [
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/fedshop/",
+      "name": "FedShop"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/",
+      "name": "KROWN RDF materialization benchmark"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/sp2bench/",
+      "name": "SP2Bench"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/watdiv/",
+      "name": "WatDiv"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/blinkg/",
+      "name": "BLINKG"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#evaluatesCapability": [
+    {
+      "@id": "https://openknowledgegraphs.com/vocabularies/activities/rdf-mapping"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/sparql-execution"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/#recommendation-20503052a5272c71f571",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/fedshop/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "FedShop",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/sparql-execution\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/gtfs-madrid-bench/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/sparql-execution\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/fedshop/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: SPARQL execution"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/#recommendation-6169eb4c3db25926ea8b",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "KROWN RDF materialization benchmark",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/activities/rdf-mapping\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/gtfs-madrid-bench/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/activities/rdf-mapping\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: RDF data mapping"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/#recommendation-ae0d0f7053977215b2d9",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/sp2bench/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "SP2Bench",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/sparql-execution\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/gtfs-madrid-bench/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/sparql-execution\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/sp2bench/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: SPARQL execution"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/#recommendation-008342d562e3ace04572",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/watdiv/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "WatDiv",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/sparql-execution\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/gtfs-madrid-bench/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/sparql-execution\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/watdiv/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: SPARQL execution"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/#recommendation-712fbae3b7d0fd168f1a",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/blinkg/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "BLINKG",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/gtfs-madrid-bench/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/blinkg/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
+    }
+  ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Apache License 2.0",
+    "sameAs": "http://www.wikidata.org/entity/Q13785927"
+  },
+  "releasedEvent": {
+    "@type": "PublicationEvent",
+    "startDate": "2025-02-21",
+    "name": "Release 1.3.2"
+  },
+  "subjectOf": [
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/oeg-upm/gtfs-bench",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "url": "https://github.com/oeg-upm/gtfs-bench",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/oeg-upm/gtfs-bench",
+      "name": "Source repository",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/"
+      }
+    }
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/#webpage",
+    "url": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/",
+    "mainEntity": {
+      "@id": "https://openknowledgegraphs.com/resource/gtfs-madrid-bench/"
+    },
+    "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q140705976-1B1A6731-C9C3-49AA-AC69-600D7BB4B87B",
+        "description": "source code repository URL: https://github.com/oeg-upm/gtfs-bench"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q140705976-7F80C669-504F-4C3E-ACBC-8557C89FF651",
+        "description": "official website: https://github.com/oeg-upm/gtfs-bench"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q140705976-EE571C12-8B10-454F-A526-2E7EE81282F8",
+        "description": "copyright license: Apache License 2.0"
+      }
+    ]
+  }
+}
+    </script>
+    <style>
+      .detail-page {
+        max-width: 880px;
+        margin: 2rem auto;
+        padding: 0 1.5rem;
+      }
+      .detail-back {
+        display: inline-block;
+        margin-bottom: 1.5rem;
+        color: var(--brand);
+        text-decoration: none;
+        font-size: 0.9rem;
+      }
+      .detail-back:hover {
+        text-decoration: underline;
+      }
+      .detail-title {
+        font-size: clamp(2rem, 5vw, 2.65rem);
+        margin: 0 0 0.75rem;
+        line-height: 1.3;
+      }
+      .detail-description {
+        font-size: 1.05rem;
+        line-height: 1.6;
+        color: var(--text-secondary, #555);
+        margin-bottom: 1.5rem;
+      }
+      .detail-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+      }
+      .detail-tag {
+        background: var(--bg-muted, #f0f0f0);
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.85rem;
+      }
+      .detail-category {
+        background: var(--highlight, #f6ca67);
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.85rem;
+        text-decoration: none;
+        color: inherit;
+      }
+      .detail-links {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+        flex-wrap: wrap;
+      }
+      .detail-links a {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.5rem 1rem;
+        border: 1px solid var(--brand);
+        border-radius: 6px;
+        text-decoration: none;
+        color: var(--brand);
+        font-size: 0.9rem;
+        transition: background 0.15s, color 0.15s;
+      }
+      .detail-links a:hover {
+        background: var(--brand);
+        color: #fff;
+      }
+      .detail-field {
+        margin: 0.5rem 0;
+        font-size: 0.95rem;
+      }
+      .detail-field strong {
+        color: var(--text-primary, #333);
+      }
+      .detail-related {
+        margin-top: 2rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--bg-muted, #f0f0f0);
+      }
+      .detail-related-heading {
+        font-size: 1.1rem;
+        margin: 0 0 0.75rem;
+      }
+.detail-related-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+.detail-related-links a.detail-related-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  padding: 13px 16px;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: var(--surface-strong);
+  text-decoration: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+.detail-related-card .detail-related-support {
+    display: block; font-size: 0.85em; font-weight: normal;
+}
+.detail-related-card .detail-related-reason {
+  color: var(--text-muted);
+  font-size: .78rem;
+  font-weight: 400;
+  line-height: 1.35;
+  margin-bottom: 5px;
+}
+.detail-related-card .detail-related-title {
+  color: var(--brand-strong);
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.35;
+  padding-right: 22px;
+  overflow-wrap: anywhere;
+}
+.detail-related-card .detail-related-context {
+  color: var(--text-muted);
+  font-size: .78rem;
+  line-height: 1.4;
+  margin-top: 5px;
+}
+.detail-related-card .detail-related-arrow {
+  position: absolute;
+  right: 15px;
+  top: 37px;
+  color: var(--brand-strong);
+  font-size: 1rem;
+}
+.detail-related-links a.detail-related-card:hover {
+  background: var(--surface-strong);
+  border-color: var(--brand);
+  box-shadow: 0 3px 12px rgba(40,60,80,.07);
+}
+.detail-related-links a.detail-related-card:focus-visible {
+  outline: 2px solid var(--brand-strong);
+  outline-offset: 3px;
+}
+@media (max-width: 740px) {
+  .detail-related-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 460px) {
+  .detail-related-links { grid-template-columns: 1fr; }
+  .detail-related-links a.detail-related-card { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .detail-related-links a.detail-related-card { transition: none; }
+}
+
+      .detail-jobs-link {
+        margin-top: 1.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--bg-muted, #f0f0f0);
+      }
+      .detail-jobs-link a {
+        color: var(--brand);
+        text-decoration: none;
+        font-size: 0.95rem;
+      }
+      .detail-jobs-link a:hover {
+        text-decoration: underline;
+      }
+
+      .detail-facts { display: flex; flex-wrap: wrap; gap: 1.5rem 2rem; margin: 2rem 0; padding: 1.25rem 0; border-block: 1px solid var(--line-soft); }
+      .detail-facts > div { flex: 1 1 160px; min-width: 0; }
+      .detail-facts dt { color: var(--text-muted); font-size: .85rem; margin-bottom: .35rem; }
+      .detail-facts dd { margin: 0; overflow-wrap: anywhere; }
+      .detail-resource-links { margin: 1.75rem 0; overflow-wrap: anywhere; }
+      .detail-resource-links h2, .detail-related-heading { font-family: inherit; font-size: 1.1rem; font-weight: 500; }
+      .detail-resource-links ul { list-style: none; padding: 0; margin: 0; }
+      .detail-resource-links li { margin: .5rem 0; }
+      .detail-resource-links a { color: var(--brand-strong); }
+      .detail-sources { margin-top: 2rem; border-block: 1px solid var(--line-soft); }
+      .detail-sources summary { padding: 1rem 0; cursor: pointer; font-size: .95rem; }
+      .detail-properties { margin: 0 0 1rem; }
+      .detail-property { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--line-soft); font-size: .9rem; }
+      .detail-property dt { color: var(--text-muted); }
+      .detail-property dd { margin: 0; overflow-wrap: anywhere; }
+      .detail-property ul { list-style: none; margin: 0; padding: 0; }
+      .detail-property li + li { margin-top: .85rem; }
+      .detail-property a { color: var(--brand-strong); }
+      .detail-property .detail-qualifiers { margin: .4rem 0; color: var(--text-muted); font-size: .85rem; }
+      .detail-property .detail-qualifiers li + li { margin-top: .25rem; }
+      .detail-statement-source { display: block; margin-top: .4rem; font-size: .8rem; }
+      .detail-related { border: 0; padding-top: 0; }
+      .detail-jobs-link { border: 0; padding-top: 0; }
+      .detail-jobs-link a { display: inline-block; padding: .5rem 0; color: var(--brand-strong); }
+      @media (max-width: 540px) {
+        .detail-property { grid-template-columns: 1fr; gap: .4rem; }
+        .detail-facts { display: block; }
+        .detail-facts > div + div { margin-top: 1rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="GTFS-Madrid-Bench">
+      <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
+      <h1 class="detail-title">GTFS-Madrid-Bench</h1>
+      <p class="detail-field"><strong>Also known as:</strong> GTFS Madrid Bench, GTFS-Madrid-Benchmark</p>
+      <div class="detail-meta">
+        <span class="detail-tag">Benchmark</span>
+
+
+      </div>
+      <p class="detail-description">benchmark for virtual knowledge graph access in the transport domain</p>
+
+
+      <div class="detail-links">
+        <a href="https://github.com/oeg-upm/gtfs-bench" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
+        <a href="https://www.wikidata.org/wiki/Q140705976" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
+        <a href="https://github.com/oeg-upm/gtfs-bench" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
+      </div>
+      <dl class="detail-facts"><div><dt>Latest version</dt><dd>1.3.2</dd></div><div><dt>Released</dt><dd>2025-02-21</dd></div><div><dt>License</dt><dd>Apache License 2.0</dd></div></dl>
+      <section class="detail-related" aria-label="Evaluated capabilities"><h2 class="detail-related-heading">Evaluates</h2><a class="detail-category" href="https://openknowledgegraphs.com/?tab=ontologies&amp;capability=rdf-mapping">RDF data mapping</a> <a class="detail-category" href="https://openknowledgegraphs.com/?tab=ontologies&amp;capability=sparql-execution">SPARQL execution</a></section>
+      <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://github.com/oeg-upm/gtfs-bench" target="_blank" rel="noopener noreferrer">github.com/oeg-upm/gtfs-bench &nearr;</a></li></ul></section>
+
+
+      <div class="detail-related">
+        <h2 class="detail-related-heading">Related resources</h2>
+        <div class="detail-related-links">
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/fedshop/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">FedShop</span><span class="detail-related-context">SPARQL execution</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">KROWN RDF materialization benchmark</span><span class="detail-related-context">RDF data mapping</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/sp2bench/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">SP2Bench</span><span class="detail-related-context">SPARQL execution</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/watdiv/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">WatDiv</span><span class="detail-related-context">SPARQL execution</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/blinkg/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">BLINKG</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="detail-jobs-link">
+        <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=GTFS-Madrid-Bench">See job postings mentioning GTFS-Madrid-Bench &rarr;</a>
+      </div>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q13785927" target="_blank" rel="noopener noreferrer">Apache License 2.0</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q140705976-EE571C12-8B10-454F-A526-2E7EE81282F8">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/oeg-upm/gtfs-bench" target="_blank" rel="noopener noreferrer">https://github.com/oeg-upm/gtfs-bench</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q140705976-7F80C669-504F-4C3E-ACBC-8557C89FF651">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/oeg-upm/gtfs-bench" target="_blank" rel="noopener noreferrer">https://github.com/oeg-upm/gtfs-bench</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q140705976-1B1A6731-C9C3-49AA-AC69-600D7BB4B87B">Wikidata statement</a></li></ul></dd></div></dl></details>
+    </main>
+  </body>
+</html>
