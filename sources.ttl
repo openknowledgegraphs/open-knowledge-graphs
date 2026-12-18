@@ -3167,3 +3167,14 @@ src:include-Q142741760 a okg:SourceInclusion ;
     okg:sourceDataset src:WikidataDataset ;
     okg:sourceEntity wd:Q142741760 ;
     okg:targetTerm okg:Benchmark .
+
+# Reviewed RAG evaluation software, issue 725; not a benchmark dataset.
+src:include-Q142743660 a okg:SourceInclusion ;
+    dcterms:description "BERGEN is a reusable software library for reproducible retrieval-augmented generation evaluation, with configurable retrieval, reranking and generation pipelines. Admit this reviewed evaluation tool as complementary to the expanded RAG benchmark scope. This is not blanket discovery of RAG software or a claim that the library constructs knowledge graphs. Its noncommercial license is recorded independently of catalog eligibility."@en ;
+    dcterms:source <https://github.com/naver/bergen>, <https://arxiv.org/abs/2407.01102>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/725> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142743660 ;
+    okg:targetTerm okg:Software .

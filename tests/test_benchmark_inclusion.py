@@ -94,3 +94,20 @@ def test_reviewed_ir_benchmarks_import_without_false_graph_subjects():
     assert all(r.types == {OKG.Benchmark} for r in records.values())
     classifications = Graph().parse(ROOT / 'curation/classifications.ttl')
     assert all((wd[q], OKG.category, OKG.TechnologyWeb) in classifications for q in qids)
+
+
+def test_bergen_remains_software_not_a_benchmark():
+    mappings = semantic_config.load_source_mappings()
+    software = mappings.inclusion_target_map(semantic_config.SOFTWARE_DATASET)
+    resources = mappings.inclusion_target_map(semantic_config.ONTOLOGIES_DATASET)
+    assert software['Q142743660'] == OKG.Software
+    assert 'Q142743660' not in resources
+    wd = Namespace('http://www.wikidata.org/entity/')
+    wdt = Namespace('http://www.wikidata.org/prop/direct/')
+    graph = Graph()
+    for qid in ('Q142743660', 'Q999999999'):
+        graph.add((wd[qid], wdt.P31, wd.Q188860))
+        graph.add((wd[qid], wdt.P366, wd.Q121362277))
+    query = fetch_data.build_inclusion_base_query(('Q142743660',), mappings)
+    assert {str(row.item) for row in graph.query(query)} == {str(wd.Q142743660)}
+    assert not list(graph.query(fetch_data.build_type_base_query('Q816747', mappings)))
