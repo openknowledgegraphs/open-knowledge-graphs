@@ -72,7 +72,7 @@ def test_shared_capability_recommendation_has_graph_evidence_and_page():
     entries=related.project_recommendations(g,left)
     assert entries[0]['canonicalUrl']==str(right)
     assert entries[0]['reason']['code']=='shared_capability'
-    assert entries[0]['reason']['text']=='Tests the same capability: Ontology alignment'
+    assert entries[0]['reason']['text']=='Both evaluate: Ontology alignment'
     assert all(p['predicate']==str(O.evaluatesCapability) for p in entries[0]['reason']['path'])
     related.validate_recommendations(g)
     items=fetch_data.extract_items_from_graph(g,{O.Benchmark},False,{O.Benchmark:'Benchmark'})
