@@ -41,7 +41,10 @@ def validate(root=ROOT,baseline=None):
             if previous:
                 protected=['id','canonicalUrl','wikidataId','title','description']
                 if kind=='jobs':protected+=['classification','evidence','active','sourceOccurrences','canonicalFingerprint','firstSeenAt','lastSeenAt']
-                for key in protected:assert previous.get(key)==r.get(key),(ident,'protected field changed',key)
+                for key in protected:
+                    old_value = previous.get('sourceTitle', previous.get(key)) if key == 'title' and kind != 'jobs' else previous.get(key)
+                    new_value = r.get('sourceTitle', r.get(key)) if key == 'title' and kind != 'jobs' else r.get(key)
+                    assert old_value == new_value, (ident,'protected field changed',key)
             checked+=1
         if kind!='jobs' and any(g.triples((None,OKG.usesProjectionVersion,None))):
             from catalog_uses import Identities, validate as validate_uses, projection as use_projection

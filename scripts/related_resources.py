@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import display_labels
 import json
 import re
 from collections import Counter
@@ -900,8 +901,8 @@ def write_recommendation(graph, corpus, result, rank):
     graph.add((node,RDF.type,OKG.Recommendation))
     graph.add((node,OKG.recommendationTarget,target))
     graph.add((node,OKG.recommendationRank,Literal(rank,datatype=XSD.integer)))
-    title=corpus.value(target,OKG.title) or corpus.value(target,RDFS.label)
-    if title is None: raise ValueError(f'Recommendation target lacks a title: {target}')
+    title=display_labels.title(corpus,target)
+    if not title: raise ValueError(f'Recommendation target lacks a title: {target}')
     graph.add((node,OKG.targetTitle,Literal(str(title))))
     for key,predicate in RECOMMENDATION_FIELDS.items():graph.add((node,predicate,Literal(reason[key])))
     graph.add((node,OKG.evidencePath,Literal(json.dumps(reason['path'],sort_keys=True,separators=(',',':')))))
@@ -931,7 +932,7 @@ def project_recommendations(graph, subject):
     legacy=[]
     for target in graph.objects(subject,OKG.relatedTo):
         if target in seen:continue
-        title=graph.value(target,OKG.title)
+        title=display_labels.title(graph,target)
         if isinstance(target,URIRef) and title:
             legacy.append({'title':str(title),'canonicalUrl':str(target)})
     return entries+sorted(legacy,key=lambda e:(e['title'].casefold(),e['canonicalUrl']))
@@ -1011,7 +1012,7 @@ def validate_recommendations(graph: Graph, corpus: Graph | None = None, *, compl
                     assert triple in corpus, (subject,'unsupported evidence')
             if partial_target:
                 continue
-            assert entry['title']==str(corpus.value(target,OKG.title) or corpus.value(target,RDFS.label)), (subject,'target title')
+            assert entry['title']==display_labels.title(corpus,target), (subject,'target title')
             pair=score_pair(features_for_resource(corpus,subject),features_for_resource(corpus,target),context=context)
             assert pair.qualifies, (subject,'unqualified pair')
             assert entry['reason']==primary_reason(corpus,pair), (subject,'misleading reason')

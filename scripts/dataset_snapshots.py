@@ -344,6 +344,9 @@ def assemble(repository, root, pinned):
     from related_resources import build_similarity_context, diagnostics_document, write_diagnostics_atomic
     from semantic_config import load_source_mappings, ONTOLOGIES_DATASET, load_controlled_vocabulary, load_curated_assignments, classification_label_projection, controlled_vocabulary_projection, write_curated_assignments_atomic
     graphs = {kind: Graph().parse(root/f'data/{STEMS[kind]}.ttl') for kind in ('resource','software')}
+    from display_labels import apply as apply_display_labels
+    for graph in graphs.values():
+        apply_display_labels(graph, root)
     recommendation_corpus = graphs["resource"] + graphs["software"]
     context = build_similarity_context(graphs.values())
     mappings = load_source_mappings(root/'sources.ttl')
