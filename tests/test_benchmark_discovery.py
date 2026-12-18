@@ -145,3 +145,17 @@ def test_rag_subject_admits_but_use_only_queues_review(registry):
         report = f.fetch_benchmark_review(None, registry, set())
     assert [item['qid'] for item in report['candidates']] == ['Q102']
     assert report['candidates'][0]['purposeIds'] == ['Q121362277']
+
+
+def test_ontology_alignment_benchmark_excludes_papers_and_subject_only_items(registry):
+    graph = Graph().parse(data='''
+      @prefix wd: <http://www.wikidata.org/entity/> .
+      @prefix wdt: <http://www.wikidata.org/prop/direct/> .
+      wd:Q201 wdt:P31 wd:Q816747; wdt:P921 wd:Q1224764 .
+      wd:Q202 wdt:P31 wd:Q13442814; wdt:P921 wd:Q1224764 .
+      wd:Q203 wdt:P921 wd:Q1224764 .
+      wd:Q204 wdt:P31 wd:Q816747; wdt:P2283 wd:Q1224764 .
+      wd:Q205 wdt:P31 wd:Q816747; wdt:P366 wd:Q1224764 .
+    ''', format='turtle')
+    rows = bindings(graph, f.build_type_base_query('Q816747', registry))
+    assert {row['item']['value'].rsplit('/', 1)[-1] for row in rows} == {'Q201'}

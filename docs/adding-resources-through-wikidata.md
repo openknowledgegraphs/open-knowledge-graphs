@@ -569,8 +569,10 @@ in the resource dataset. Discovery has two outcomes, configured in `sources.ttl`
 - **Automatic admission:** direct `P31 = Q816747` AND an exact `P921` (main
   subject) matching knowledge graph (Q33002955), knowledge graph construction
   (Q120971305), RDF (Q54872), SPARQL (Q54871), OWL (Q826165), graph database
-  (Q595971), graph algorithm (Q30503704), GeoSPARQL (Q5533918), or retrieval-augmented
-  generation (RAG, Q121362277). RAG benchmarks need not be graph-exclusive: they
+  (Q595971), graph algorithm (Q30503704), GeoSPARQL (Q5533918), ontology alignment
+  (Q1224764), or retrieval-augmented generation (RAG, Q121362277). Ontology-alignment
+  datasets should use their accurate matching subject, not an artificial KG subject.
+  RAG benchmarks need not be graph-exclusive: they
   support comparisons between graph-based and conventional RAG approaches.
 - **Review only:** direct benchmark membership AND an exact `P366` (has use)
   matching knowledge graph construction (Q120971305), entity linking

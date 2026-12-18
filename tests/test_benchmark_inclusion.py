@@ -111,3 +111,31 @@ def test_bergen_remains_software_not_a_benchmark():
     query = fetch_data.build_inclusion_base_query(('Q142743660',), mappings)
     assert {str(row.item) for row in graph.query(query)} == {str(wd.Q142743660)}
     assert not list(graph.query(fetch_data.build_type_base_query('Q816747', mappings)))
+
+
+def test_memory_benchmark_exception_does_not_admit_generic_benchmarks():
+    mappings = semantic_config.load_source_mappings()
+    resources = mappings.inclusion_target_map(semantic_config.ONTOLOGIES_DATASET)
+    assert resources['Q142745008'] == OKG.Benchmark
+    wd = Namespace('http://www.wikidata.org/entity/')
+    wdt = Namespace('http://www.wikidata.org/prop/direct/')
+    graph = Graph()
+    for qid in ('Q142745008', 'Q999999999'):
+        graph.add((wd[qid], wdt.P31, wd.Q816747))
+    assert not list(graph.query(fetch_data.build_type_base_query('Q816747', mappings)))
+    query = fetch_data.build_inclusion_base_query(('Q142745008',), mappings)
+    assert {str(row.item) for row in graph.query(query)} == {str(wd.Q142745008)}
+
+
+def test_iguana_software_does_not_become_benchmark_resource_from_uses():
+    mappings = semantic_config.load_source_mappings()
+    wd = Namespace('http://www.wikidata.org/entity/')
+    wdt = Namespace('http://www.wikidata.org/prop/direct/')
+    graph = Graph()
+    graph.add((wd.Q140706026, wdt.P31, wd.Q124653107))
+    graph.add((wd.Q140706026, wdt.P31, wd.Q816747))
+    graph.add((wd.Q140706026, wdt.P2283, wd.Q54871))
+    graph.add((wd.Q140706026, wdt.P2283, wd.Q54872))
+    query = fetch_data.build_software_class_query('Q124653107', mappings)
+    assert {str(row.item) for row in graph.query(query)} == {str(wd.Q140706026)}
+    assert not list(graph.query(fetch_data.build_type_base_query('Q816747', mappings)))
