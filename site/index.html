@@ -96,7 +96,7 @@
     }
     </script>
   <link rel="stylesheet" href="./shared-tags.css?v=a323037e901c">
-    <link rel="stylesheet" href="./style.css?v=42827bb8d3a7">
+    <link rel="stylesheet" href="./style.css?v=cab9544b309e">
   </head>
   <body>
     <a class="skip-link" href="#catalog">Skip to catalog</a>
@@ -236,36 +236,19 @@
       </section>
 
       <section id="catalog-results" class="controls" aria-label="Catalog filters and results">
-        <div
-          id="ontology-category-filters"
-          class="category-filters"
-          role="toolbar"
-          aria-label="Filter ontologies by category"
-        >
-          <span class="category-filters-label">Category</span>
-          <div class="category-pill-list">
-            <button class="category-pill is-active" data-category="all" type="button" aria-pressed="true">
-              All
-            </button>
+        <div class="catalog-filter-dropdowns">
+          <div id="ontology-category-filters" class="catalog-filter-field">
+            <label for="catalog-category">Category</label>
+            <select id="catalog-category"><option value="all">All categories</option></select>
           </div>
-        </div>
-        <div
-          id="software-type-filters"
-          class="category-filters"
-          role="toolbar"
-          aria-label="Filter software by type"
-          hidden
-        >
-          <span class="category-filters-label">Type</span>
-          <div class="category-pill-list">
-            <button class="category-pill is-active" data-software-type="all" type="button" aria-pressed="true">
-              All
-            </button>
+          <div id="resource-type-filters" class="catalog-filter-field">
+            <label for="catalog-resource-type">Type</label>
+            <select id="catalog-resource-type"><option value="all">All resource types</option></select>
           </div>
-        </div>
-        <div id="benchmark-capability-filters" class="category-filters" role="toolbar" aria-label="Filter benchmarks by evaluated capability" hidden>
-          <span class="category-filters-label">Evaluates</span>
-          <div class="category-pill-list"></div>
+          <div id="software-type-filters" class="catalog-filter-field" hidden>
+            <label for="catalog-software-type">Type</label>
+            <select id="catalog-software-type"><option value="all">All software types</option></select>
+          </div>
         </div>
         <div id="job-freshness-filters" class="category-filters job-freshness-filters" hidden>
           <span class="category-filters-label">Freshness</span>
@@ -497,6 +480,6 @@
     </script>
     <script src="./contribute.js?v=a5bdfab72db5" defer></script>
     <script src="./shared-tags.js?v=5cc362186aa8" defer></script>
-    <script src="./app.js?v=a3ca18bc2c03" defer></script>
+    <script src="./app.js?v=a92cc8e58c4a" defer></script>
   </body>
 </html>
