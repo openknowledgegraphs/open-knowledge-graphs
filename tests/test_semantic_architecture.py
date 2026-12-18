@@ -447,7 +447,7 @@ class SemanticArchitectureTests(unittest.TestCase):
             fields = set().union(*(item.keys() for item in payload["items"]))
             required = expected_fields | {"categories", "sharedTags", "category"}
             self.assertTrue(required <= fields)
-            optional = {"documentation", "downloads", "detailStatements", "uses"}
+            optional = {"documentation", "downloads", "detailStatements", "uses", "sourceTitle"}
             if dataset == "ontologies":
                 optional.add("evaluatesCapabilities")
             if dataset == "software":
