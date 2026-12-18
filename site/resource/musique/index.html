@@ -66,8 +66,8 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/geoquestions1089/",
-      "name": "GeoQuestions1089"
+      "@id": "https://openknowledgegraphs.com/resource/sciqa/",
+      "name": "SciQA"
     }
   ],
   "https://openknowledgegraphs.com/ontology#evaluatesCapability": [
@@ -129,17 +129,17 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: Multi-hop question answering"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/musique/#recommendation-3972a50fe1ed0b639c23",
+      "@id": "https://openknowledgegraphs.com/resource/musique/#recommendation-782565affac3d6515aeb",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/geoquestions1089/"
+        "@id": "https://openknowledgegraphs.com/resource/sciqa/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "GeoQuestions1089",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/musique/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/geoquestions1089/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "SciQA",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/musique/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/sciqa/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     }
   ],
   "license": {
@@ -161,6 +161,14 @@
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/musique/"
       }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/StonyBrookNLP/musique",
+      "name": "Source repository",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/musique/"
+      }
     }
   ],
   "mainEntityOfPage": {
@@ -171,6 +179,11 @@
       "@id": "https://openknowledgegraphs.com/resource/musique/"
     },
     "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q142746044-C7C0A7C3-9575-4E20-ADA8-AEFCD0F15911",
+        "description": "source code repository URL: https://github.com/StonyBrookNLP/musique"
+      },
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q142746044-DAB5BF3B-7C54-4233-BD9D-43785AE56F15",
@@ -392,7 +405,7 @@
       <p class="detail-field"><strong>Also known as:</strong> MuSiQue benchmark dataset</p>
       <div class="detail-meta">
         <span class="detail-tag">Benchmark</span>
-
+        <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
 
       </div>
       <p class="detail-description">multi-hop question answering benchmark dataset composed from single-hop questions</p>
@@ -401,7 +414,7 @@
       <div class="detail-links">
         <a href="https://github.com/StonyBrookNLP/musique" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q142746044" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
-
+        <a href="https://github.com/StonyBrookNLP/musique" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
       <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons Attribution 4.0 International</dd></div></dl>
       <section class="detail-related" aria-label="Evaluated capabilities"><h2 class="detail-related-heading">Evaluates</h2><a class="detail-category" href="https://openknowledgegraphs.com/?tab=ontologies&amp;capability=multihop-qa">Multi-hop question answering</a></section>
@@ -411,7 +424,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2wikimultihopqa/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">2WikiMultihopQA</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/hotpotqa/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">HotpotQA</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/multihop-rag/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">MultiHop-RAG</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/frames/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">FRAMES</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/geoquestions1089/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">GeoQuestions1089</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2wikimultihopqa/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">2WikiMultihopQA</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/hotpotqa/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">HotpotQA</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/multihop-rag/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">MultiHop-RAG</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/frames/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">FRAMES</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/sciqa/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">SciQA</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -419,7 +432,8 @@
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=MuSiQue">See job postings mentioning MuSiQue &rarr;</a>
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q20007257" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142746044-DAB5BF3B-7C54-4233-BD9D-43785AE56F15">Wikidata statement</a></li></ul></dd></div>
-<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/StonyBrookNLP/musique" target="_blank" rel="noopener noreferrer">https://github.com/StonyBrookNLP/musique</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142746044-EF621F6F-5F14-4AD3-A070-14C73ABEA399">Wikidata statement</a></li></ul></dd></div></dl></details>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/StonyBrookNLP/musique" target="_blank" rel="noopener noreferrer">https://github.com/StonyBrookNLP/musique</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142746044-EF621F6F-5F14-4AD3-A070-14C73ABEA399">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/StonyBrookNLP/musique" target="_blank" rel="noopener noreferrer">https://github.com/StonyBrookNLP/musique</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142746044-C7C0A7C3-9575-4E20-ADA8-AEFCD0F15911">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

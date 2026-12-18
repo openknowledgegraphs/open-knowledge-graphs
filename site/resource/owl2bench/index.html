@@ -145,10 +145,10 @@
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "BLINKG",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/owl2bench/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/blinkg/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/owl2bench/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/blinkg/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     }
   ],
   "license": {
@@ -160,6 +160,14 @@
     {
       "@type": "WebPage",
       "url": "https://github.com/kracr/owl2bench",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/owl2bench/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/kracr/owl2bench",
+      "name": "Source repository",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/owl2bench/"
       }
@@ -177,6 +185,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q142742700-05F8BB6C-169C-475D-98F9-930E246F0B83",
         "description": "copyright license: Apache License 2.0"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q142742700-216037C2-2C44-458E-A760-E9B7E4471CBA",
+        "description": "source code repository URL: https://github.com/kracr/owl2bench"
       }
     ]
   }
@@ -389,7 +402,7 @@
 
       <div class="detail-meta">
         <span class="detail-tag">Benchmark</span>
-
+        <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
 
       </div>
       <p class="detail-description">customizable benchmark suite for OWL 2 reasoner scalability and query performance</p>
@@ -398,7 +411,7 @@
       <div class="detail-links">
 
         <a href="https://www.wikidata.org/wiki/Q142742700" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
-
+        <a href="https://github.com/kracr/owl2bench" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
       <dl class="detail-facts"><div><dt>License</dt><dd>Apache License 2.0</dd></div></dl>
       <section class="detail-related" aria-label="Evaluated capabilities"><h2 class="detail-related-heading">Evaluates</h2><a class="detail-category" href="https://openknowledgegraphs.com/?tab=ontologies&amp;capability=owl-reasoning">OWL reasoning</a></section>
@@ -408,14 +421,15 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/sparql/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">SPARQL</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/web-ontology-language/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Web Ontology Language</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/lubm/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">LUBM</span><span class="detail-related-context">OWL reasoning</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ore-2014-reasoner-competition-dataset/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">ORE 2014 Reasoner Competition Dataset</span><span class="detail-related-context">OWL reasoning</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/blinkg/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">BLINKG</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/sparql/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">SPARQL</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/web-ontology-language/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Web Ontology Language</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/lubm/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">LUBM</span><span class="detail-related-context">OWL reasoning</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ore-2014-reasoner-competition-dataset/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">ORE 2014 Reasoner Competition Dataset</span><span class="detail-related-context">OWL reasoning</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/blinkg/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BLINKG</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=OWL2Bench">See job postings mentioning OWL2Bench &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q13785927" target="_blank" rel="noopener noreferrer">Apache License 2.0</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142742700-05F8BB6C-169C-475D-98F9-930E246F0B83">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q13785927" target="_blank" rel="noopener noreferrer">Apache License 2.0</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142742700-05F8BB6C-169C-475D-98F9-930E246F0B83">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/kracr/owl2bench" target="_blank" rel="noopener noreferrer">https://github.com/kracr/owl2bench</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142742700-216037C2-2C44-458E-A760-E9B7E4471CBA">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

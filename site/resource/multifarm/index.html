@@ -51,13 +51,13 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/oaei-anatomy-benchmark-dataset/",
-      "name": "OAEI Anatomy benchmark dataset"
+      "@id": "https://openknowledgegraphs.com/resource/oaei-llm-t/",
+      "name": "OAEI-LLM-T"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/oaei-llm-t/",
-      "name": "OAEI-LLM-T"
+      "@id": "https://openknowledgegraphs.com/resource/oaei-anatomy-benchmark-dataset/",
+      "name": "OAEI Anatomy benchmark dataset"
     },
     {
       "@type": "DefinedTermSet",
@@ -66,8 +66,8 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/2wikimultihopqa/",
-      "name": "2WikiMultihopQA"
+      "@id": "https://openknowledgegraphs.com/resource/qald-10/",
+      "name": "QALD-10"
     }
   ],
   "https://openknowledgegraphs.com/ontology#evaluatesCapability": [
@@ -90,27 +90,27 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: Ontology alignment"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/multifarm/#recommendation-3d9361c87474aa581513",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/oaei-anatomy-benchmark-dataset/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "OAEI Anatomy benchmark dataset",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/alignment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/multifarm/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/alignment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/oaei-anatomy-benchmark-dataset/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: Ontology alignment"
-    },
-    {
       "@id": "https://openknowledgegraphs.com/resource/multifarm/#recommendation-85807173d71acebc991e",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/oaei-llm-t/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "OAEI-LLM-T",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/alignment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/multifarm/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/alignment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/oaei-llm-t/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: Ontology alignment"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/multifarm/#recommendation-3d9361c87474aa581513",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/oaei-anatomy-benchmark-dataset/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "OAEI Anatomy benchmark dataset",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/alignment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/multifarm/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/alignment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/oaei-anatomy-benchmark-dataset/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: Ontology alignment"
@@ -123,28 +123,35 @@
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ogbl-wikikg2",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/multifarm/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ogbl-wikikg2/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/multifarm/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ogbl-wikikg2/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/multifarm/#recommendation-e5d67c77b36f7d26a787",
+      "@id": "https://openknowledgegraphs.com/resource/multifarm/#recommendation-6928715d0786231d0d28",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/2wikimultihopqa/"
+        "@id": "https://openknowledgegraphs.com/resource/qald-10/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "2WikiMultihopQA",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/multifarm/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/2wikimultihopqa/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "QALD-10",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/multifarm/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/qald-10/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     }
   ],
   "subjectOf": [
     {
       "@type": "WebPage",
+      "url": "https://oaei.ontologymatching.org/2026/multifarm/index.html",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/multifarm/"
+      }
+    },
+    {
+      "@type": "WebSite",
       "url": "https://oaei.ontologymatching.org/2026/multifarm/index.html",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/multifarm/"
@@ -157,7 +164,14 @@
     "url": "https://openknowledgegraphs.com/resource/multifarm/",
     "mainEntity": {
       "@id": "https://openknowledgegraphs.com/resource/multifarm/"
-    }
+    },
+    "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q142745001-06D3F0CE-27DF-409B-AC3D-34F5E32E4343",
+        "description": "official website: https://oaei.ontologymatching.org/2026/multifarm/index.html"
+      }
+    ]
   }
 }
     </script>
@@ -368,14 +382,14 @@
       <p class="detail-field"><strong>Also known as:</strong> MultiFarm benchmark dataset</p>
       <div class="detail-meta">
         <span class="detail-tag">Benchmark</span>
-
+        <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
 
       </div>
       <p class="detail-description">multilingual ontology matching benchmark dataset derived from OntoFarm</p>
 
 
       <div class="detail-links">
-
+        <a href="https://oaei.ontologymatching.org/2026/multifarm/index.html" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q142745001" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
@@ -387,14 +401,14 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/oaei-knowledge-graph-benchmark-dataset/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">OAEI Knowledge Graph benchmark dataset</span><span class="detail-related-context">Ontology alignment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/oaei-anatomy-benchmark-dataset/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">OAEI Anatomy benchmark dataset</span><span class="detail-related-context">Ontology alignment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/oaei-llm-t/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">OAEI-LLM-T</span><span class="detail-related-context">Ontology alignment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ogbl-wikikg2/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">ogbl-wikikg2</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2wikimultihopqa/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">2WikiMultihopQA</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/oaei-knowledge-graph-benchmark-dataset/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">OAEI Knowledge Graph benchmark dataset</span><span class="detail-related-context">Ontology alignment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/oaei-llm-t/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">OAEI-LLM-T</span><span class="detail-related-context">Ontology alignment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/oaei-anatomy-benchmark-dataset/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">OAEI Anatomy benchmark dataset</span><span class="detail-related-context">Ontology alignment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ogbl-wikikg2/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ogbl-wikikg2</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/qald-10/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">QALD-10</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=MultiFarm">See job postings mentioning MultiFarm &rarr;</a>
       </div>
-
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://oaei.ontologymatching.org/2026/multifarm/index.html" target="_blank" rel="noopener noreferrer">https://oaei.ontologymatching.org/2026/multifarm/index.html</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142745001-06D3F0CE-27DF-409B-AC3D-34F5E32E4343">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

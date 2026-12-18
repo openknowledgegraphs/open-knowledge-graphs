@@ -135,10 +135,10 @@
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ClapNQ",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/2wikimultihopqa/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/clapnq/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/2wikimultihopqa/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/clapnq/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     }
   ],
   "license": {
@@ -160,6 +160,14 @@
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/2wikimultihopqa/"
       }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/Alab-NII/2wikimultihop",
+      "name": "Source repository",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/2wikimultihopqa/"
+      }
     }
   ],
   "mainEntityOfPage": {
@@ -170,6 +178,11 @@
       "@id": "https://openknowledgegraphs.com/resource/2wikimultihopqa/"
     },
     "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q136876236-377C9DDE-0E24-45BC-9CDD-03F6EC20A2B6",
+        "description": "source code repository URL: https://github.com/Alab-NII/2wikimultihop"
+      },
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q136876236-A47A1561-C9B8-4DE9-9231-B5D86F3BA953",
@@ -391,7 +404,7 @@
 
       <div class="detail-meta">
         <span class="detail-tag">Benchmark</span>
-
+        <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
 
       </div>
       <p class="detail-description">question-answering dataset</p>
@@ -400,7 +413,7 @@
       <div class="detail-links">
         <a href="https://github.com/Alab-NII/2wikimultihop" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q136876236" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
-
+        <a href="https://github.com/Alab-NII/2wikimultihop" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
       <dl class="detail-facts"><div><dt>License</dt><dd>Apache License</dd></div></dl>
       <section class="detail-related" aria-label="Evaluated capabilities"><h2 class="detail-related-heading">Evaluates</h2><a class="detail-category" href="https://openknowledgegraphs.com/?tab=ontologies&amp;capability=multihop-qa">Multi-hop question answering</a></section>
@@ -410,7 +423,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/hotpotqa/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">HotpotQA</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/multihop-rag/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">MultiHop-RAG</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/musique/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">MuSiQue</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/frames/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">FRAMES</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/clapnq/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">ClapNQ</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/hotpotqa/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">HotpotQA</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/multihop-rag/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">MultiHop-RAG</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/musique/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">MuSiQue</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/frames/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">FRAMES</span><span class="detail-related-context">Multi-hop question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/clapnq/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ClapNQ</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -418,7 +431,8 @@
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=2WikiMultihopQA">See job postings mentioning 2WikiMultihopQA &rarr;</a>
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q616526" target="_blank" rel="noopener noreferrer">Apache License</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q136876236-A47A1561-C9B8-4DE9-9231-B5D86F3BA953">Wikidata statement</a></li></ul></dd></div>
-<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/Alab-NII/2wikimultihop" target="_blank" rel="noopener noreferrer">https://github.com/Alab-NII/2wikimultihop</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q136876236-b9630feb-414e-771a-8149-16fb3b065f4e">Wikidata statement</a></li></ul></dd></div></dl></details>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/Alab-NII/2wikimultihop" target="_blank" rel="noopener noreferrer">https://github.com/Alab-NII/2wikimultihop</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q136876236-b9630feb-414e-771a-8149-16fb3b065f4e">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/Alab-NII/2wikimultihop" target="_blank" rel="noopener noreferrer">https://github.com/Alab-NII/2wikimultihop</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q136876236-377C9DDE-0E24-45BC-9CDD-03F6EC20A2B6">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

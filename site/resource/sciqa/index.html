@@ -45,18 +45,13 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/open-research-knowledge-graph/",
-      "name": "Open Research Knowledge Graph"
-    },
-    {
-      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/sparql/",
       "name": "SPARQL"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/geoquestions1089/",
-      "name": "GeoQuestions1089"
+      "@id": "https://openknowledgegraphs.com/resource/open-research-knowledge-graph/",
+      "name": "Open Research Knowledge Graph"
     },
     {
       "@type": "DefinedTermSet",
@@ -67,6 +62,11 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/grailqa/",
       "name": "GrailQA"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/kqa-pro/",
+      "name": "KQA Pro"
     }
   ],
   "https://openknowledgegraphs.com/ontology#evaluatesCapability": [
@@ -84,26 +84,12 @@
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/sciqa/#recommendation-40b2b0bad9a864cd3978",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/open-research-knowledge-graph/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Open Research Knowledge Graph",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q108127463\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/sciqa/\"},{\"object\":\"https://www.wikidata.org/wiki/Q108127463\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/open-research-knowledge-graph/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q135906394\",\"target\":\"http://www.wikidata.org/entity/Q108127463\"}]"
-    },
-    {
       "@id": "https://openknowledgegraphs.com/resource/sciqa/#recommendation-ac24d1eff26c73778c63",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/sparql/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
       "https://openknowledgegraphs.com/ontology#targetTitle": "SPARQL",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q54871\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/sciqa/\"},{\"object\":\"https://www.wikidata.org/wiki/Q54871\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/sparql/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
@@ -112,17 +98,18 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q135906394\",\"target\":\"http://www.wikidata.org/entity/Q54871\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/sciqa/#recommendation-3972a50fe1ed0b639c23",
+      "@id": "https://openknowledgegraphs.com/resource/sciqa/#recommendation-40b2b0bad9a864cd3978",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/geoquestions1089/"
+        "@id": "https://openknowledgegraphs.com/resource/open-research-knowledge-graph/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "GeoQuestions1089",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/kg-qa\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/sciqa/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/kg-qa\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/geoquestions1089/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: Knowledge graph question answering"
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Open Research Knowledge Graph",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q108127463\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/sciqa/\"},{\"object\":\"https://www.wikidata.org/wiki/Q108127463\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/open-research-knowledge-graph/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q135906394\",\"target\":\"http://www.wikidata.org/entity/Q108127463\"}]"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/sciqa/#recommendation-b468182fc95977a73f66",
@@ -130,7 +117,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/qald-9-plus/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "QALD-9-plus",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/kg-qa\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/sciqa/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/kg-qa\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/qald-9-plus/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
@@ -143,9 +130,22 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/grailqa/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "GrailQA",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/kg-qa\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/sciqa/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/kg-qa\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/grailqa/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: Knowledge graph question answering"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/sciqa/#recommendation-687fbac1208c2d4552a6",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/kqa-pro/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "KQA Pro",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/kg-qa\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/sciqa/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/kg-qa\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/kqa-pro/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: Knowledge graph question answering"
@@ -159,6 +159,13 @@
   "subjectOf": [
     {
       "@type": "WebPage",
+      "url": "https://huggingface.co/datasets/orkg/SciQA",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/sciqa/"
+      }
+    },
+    {
+      "@type": "WebSite",
       "url": "https://huggingface.co/datasets/orkg/SciQA",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/sciqa/"
@@ -185,6 +192,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q135906394-08058dc8-44aa-4bca-a9c5-48da7ae001f2",
         "description": "DOI: 10.5281/ZENODO.5845197"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q135906394-718DEA33-75F9-492E-B629-0DAFE1A3783E",
+        "description": "official website: https://huggingface.co/datasets/orkg/SciQA"
       },
       {
         "@type": "WebPage",
@@ -402,14 +414,14 @@
 
       <div class="detail-meta">
         <span class="detail-tag">Benchmark</span>
-
+        <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
 
       </div>
       <p class="detail-description">question-answering dataset</p>
 
 
       <div class="detail-links">
-
+        <a href="https://huggingface.co/datasets/orkg/SciQA" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q135906394" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
@@ -421,7 +433,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/open-research-knowledge-graph/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Open Research Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/sparql/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">SPARQL</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/geoquestions1089/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">GeoQuestions1089</span><span class="detail-related-context">Knowledge graph question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/qald-9-plus/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">QALD-9-plus</span><span class="detail-related-context">Knowledge graph question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/grailqa/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">GrailQA</span><span class="detail-related-context">Knowledge graph question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/sparql/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">SPARQL</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/open-research-knowledge-graph/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Open Research Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/qald-9-plus/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">QALD-9-plus</span><span class="detail-related-context">Knowledge graph question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/grailqa/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">GrailQA</span><span class="detail-related-context">Knowledge graph question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/kqa-pro/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">KQA Pro</span><span class="detail-related-context">Knowledge graph question answering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -429,7 +441,8 @@
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=SciQA">See job postings mentioning SciQA &rarr;</a>
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Catalog identifiers</dt><dd><ul><li>DOI: 10.5281/ZENODO.5845197 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q135906394-08058dc8-44aa-4bca-a9c5-48da7ae001f2">Wikidata statement</a></li></ul></dd></div>
-<div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q20007257" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q135906394-FB1EE3EE-065C-4724-910A-A146A0842C45">Wikidata statement</a></li></ul></dd></div></dl></details>
+<div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q20007257" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q135906394-FB1EE3EE-065C-4724-910A-A146A0842C45">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://huggingface.co/datasets/orkg/SciQA" target="_blank" rel="noopener noreferrer">https://huggingface.co/datasets/orkg/SciQA</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q135906394-718DEA33-75F9-492E-B629-0DAFE1A3783E">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

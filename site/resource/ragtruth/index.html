@@ -109,10 +109,10 @@
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "CRAG",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ragtruth/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/crag/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ragtruth/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/crag/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/ragtruth/#recommendation-43ac767c3fc3af9cf102",
@@ -122,10 +122,10 @@
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "CRUD-RAG",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ragtruth/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/crud-rag/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ragtruth/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/crud-rag/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/ragtruth/#recommendation-4752ca48395d5e911133",
@@ -135,16 +135,24 @@
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "FRAMES",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ragtruth/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/frames/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ragtruth/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/frames/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     }
   ],
   "subjectOf": [
     {
       "@type": "WebPage",
       "url": "https://github.com/ParticleMedia/RAGTruth",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/ragtruth/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/ParticleMedia/RAGTruth",
+      "name": "Source repository",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/ragtruth/"
       }
@@ -156,7 +164,14 @@
     "url": "https://openknowledgegraphs.com/resource/ragtruth/",
     "mainEntity": {
       "@id": "https://openknowledgegraphs.com/resource/ragtruth/"
-    }
+    },
+    "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q142743628-D3426E75-8AC3-4D89-891E-2FDA2E8FE7B7",
+        "description": "source code repository URL: https://github.com/ParticleMedia/RAGTruth"
+      }
+    ]
   }
 }
     </script>
@@ -367,7 +382,7 @@
 
       <div class="detail-meta">
         <span class="detail-tag">Benchmark</span>
-
+        <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
 
       </div>
       <p class="detail-description">human-annotated benchmark corpus for hallucination assessment in retrieval-augmented generation</p>
@@ -376,7 +391,7 @@
       <div class="detail-links">
 
         <a href="https://www.wikidata.org/wiki/Q142743628" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
-
+        <a href="https://github.com/ParticleMedia/RAGTruth" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
 
       <section class="detail-related" aria-label="Evaluated capabilities"><h2 class="detail-related-heading">Evaluates</h2><a class="detail-category" href="https://openknowledgegraphs.com/?tab=ontologies&amp;capability=faithfulness">Response faithfulness</a></section>
@@ -386,14 +401,14 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/nomiracl/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">NoMIRACL</span><span class="detail-related-context">Response faithfulness</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ragbench/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">RAGBench</span><span class="detail-related-context">Response faithfulness</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/crag/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">CRAG</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/crud-rag/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">CRUD-RAG</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/frames/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">FRAMES</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/nomiracl/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">NoMIRACL</span><span class="detail-related-context">Response faithfulness</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ragbench/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">RAGBench</span><span class="detail-related-context">Response faithfulness</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/crag/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">CRAG</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/crud-rag/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">CRUD-RAG</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/frames/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">FRAMES</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=RAGTruth">See job postings mentioning RAGTruth &rarr;</a>
       </div>
-
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/ParticleMedia/RAGTruth" target="_blank" rel="noopener noreferrer">https://github.com/ParticleMedia/RAGTruth</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142743628-D3426E75-8AC3-4D89-891E-2FDA2E8FE7B7">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

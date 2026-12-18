@@ -61,13 +61,13 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/ogbl-biokg/",
-      "name": "ogbl-biokg"
+      "@id": "https://openknowledgegraphs.com/resource/ogbl-wikikg2/",
+      "name": "ogbl-wikikg2"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/ogbl-wikikg2/",
-      "name": "ogbl-wikikg2"
+      "@id": "https://openknowledgegraphs.com/resource/2wikimultihopqa/",
+      "name": "2WikiMultihopQA"
     }
   ],
   "https://openknowledgegraphs.com/ontology#evaluatesCapability": [
@@ -122,30 +122,30 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: OWL reasoning"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/ore-2014-reasoner-competition-dataset/#recommendation-80fc9602ae11b4695a3d",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/ogbl-biokg/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ogbl-biokg",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ore-2014-reasoner-competition-dataset/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ogbl-biokg/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
-    },
-    {
       "@id": "https://openknowledgegraphs.com/resource/ore-2014-reasoner-competition-dataset/#recommendation-6a257a8e2235603c1177",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/ogbl-wikikg2/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ogbl-wikikg2",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ore-2014-reasoner-competition-dataset/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ogbl-wikikg2/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ore-2014-reasoner-competition-dataset/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ogbl-wikikg2/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/ore-2014-reasoner-competition-dataset/#recommendation-e5d67c77b36f7d26a787",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/2wikimultihopqa/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "2WikiMultihopQA",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ore-2014-reasoner-competition-dataset/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/2wikimultihopqa/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     }
   ],
   "license": {
@@ -156,6 +156,13 @@
   "subjectOf": [
     {
       "@type": "WebPage",
+      "url": "https://zenodo.org/records/10791",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/ore-2014-reasoner-competition-dataset/"
+      }
+    },
+    {
+      "@type": "WebSite",
       "url": "https://zenodo.org/records/10791",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/ore-2014-reasoner-competition-dataset/"
@@ -174,6 +181,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q142742705-7F79E79A-3487-4B78-BADD-F7693AE6C7F5",
         "description": "copyright license: Creative Commons CC0 License"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q142742705-ADA1ADBC-90F8-4B9B-8F83-CABE47D5F53E",
+        "description": "official website: https://zenodo.org/records/10791"
       }
     ]
   }
@@ -386,14 +398,14 @@
       <p class="detail-field"><strong>Also known as:</strong> ORE 2014 dataset</p>
       <div class="detail-meta">
         <span class="detail-tag">Benchmark</span>
-
+        <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
 
       </div>
       <p class="detail-description">curated ontology collection for description logic reasoner benchmarking</p>
 
 
       <div class="detail-links">
-
+        <a href="https://zenodo.org/records/10791" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q142742705" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
@@ -405,14 +417,15 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/web-ontology-language/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Web Ontology Language</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/lubm/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">LUBM</span><span class="detail-related-context">OWL reasoning</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/owl2bench/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">OWL2Bench</span><span class="detail-related-context">OWL reasoning</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ogbl-biokg/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">ogbl-biokg</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ogbl-wikikg2/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">ogbl-wikikg2</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/web-ontology-language/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Web Ontology Language</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/lubm/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">LUBM</span><span class="detail-related-context">OWL reasoning</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/owl2bench/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">OWL2Bench</span><span class="detail-related-context">OWL reasoning</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ogbl-wikikg2/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ogbl-wikikg2</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2wikimultihopqa/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">2WikiMultihopQA</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=ORE%202014%20dataset">See job postings mentioning ORE 2014 Reasoner Competition Dataset &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q6938433" target="_blank" rel="noopener noreferrer">Creative Commons CC0 License</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142742705-7F79E79A-3487-4B78-BADD-F7693AE6C7F5">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q6938433" target="_blank" rel="noopener noreferrer">Creative Commons CC0 License</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142742705-7F79E79A-3487-4B78-BADD-F7693AE6C7F5">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://zenodo.org/records/10791" target="_blank" rel="noopener noreferrer">https://zenodo.org/records/10791</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142742705-ADA1ADBC-90F8-4B9B-8F83-CABE47D5F53E">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

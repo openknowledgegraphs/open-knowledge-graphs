@@ -142,16 +142,24 @@
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "KQA Pro",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/lm-kbc-2023-benchmark-dataset/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Benchmark\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/kqa-pro/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/lm-kbc-2023-benchmark-dataset/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/kqa-pro/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Benchmark"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     }
   ],
   "subjectOf": [
     {
       "@type": "WebPage",
       "url": "https://github.com/lm-kbc/dataset2023",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/lm-kbc-2023-benchmark-dataset/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/lm-kbc/dataset2023",
+      "name": "Source repository",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/lm-kbc-2023-benchmark-dataset/"
       }
@@ -163,7 +171,14 @@
     "url": "https://openknowledgegraphs.com/resource/lm-kbc-2023-benchmark-dataset/",
     "mainEntity": {
       "@id": "https://openknowledgegraphs.com/resource/lm-kbc-2023-benchmark-dataset/"
-    }
+    },
+    "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q142742682-91BF3CF4-CCB1-4918-98D2-0989E3E0C1E3",
+        "description": "source code repository URL: https://github.com/lm-kbc/dataset2023"
+      }
+    ]
   }
 }
     </script>
@@ -374,7 +389,7 @@
       <p class="detail-field"><strong>Also known as:</strong> LM-KBC 2023 dataset</p>
       <div class="detail-meta">
         <span class="detail-tag">Benchmark</span>
-
+        <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
 
       </div>
       <p class="detail-description">benchmark dataset for knowledge base construction from pretrained language models</p>
@@ -383,7 +398,7 @@
       <div class="detail-links">
 
         <a href="https://www.wikidata.org/wiki/Q142742682" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
-
+        <a href="https://github.com/lm-kbc/dataset2023" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
 
       <section class="detail-related" aria-label="Evaluated capabilities"><h2 class="detail-related-heading">Evaluates</h2><a class="detail-category" href="https://openknowledgegraphs.com/?tab=ontologies&amp;capability=knowledge-graph-construction">Knowledge graph construction</a></section>
@@ -393,14 +408,14 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/wikidata/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Wikidata</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/blinkg/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">BLINKG</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/mine/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">MINE</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/text2kgbench/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">Text2KGBench</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/kqa-pro/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">KQA Pro</span><span class="detail-related-context">Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/wikidata/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Wikidata</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/blinkg/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">BLINKG</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/mine/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">MINE</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/text2kgbench/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">Text2KGBench</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/kqa-pro/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">KQA Pro</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=LM-KBC%202023%20dataset">See job postings mentioning LM-KBC 2023 benchmark dataset &rarr;</a>
       </div>
-
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/lm-kbc/dataset2023" target="_blank" rel="noopener noreferrer">https://github.com/lm-kbc/dataset2023</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142742682-91BF3CF4-CCB1-4918-98D2-0989E3E0C1E3">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>
