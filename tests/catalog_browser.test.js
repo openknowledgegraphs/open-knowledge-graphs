@@ -264,9 +264,6 @@ function buildDocument() {
   const body = append(document, document.root, "body");
   append(document, body, "section", { id: "recent-activity" });
   const search = append(document, body, "input", { id: "catalog-search" });
-  append(document, body, "select", { id: "catalog-sort" });
-  append(document, body, "select", { id: "catalog-sort-direction" });
-  append(document, body, "p", { id: "catalog-sort-help" });
   append(document, body, "p", { id: "results-meta" }).textContent = "Loading catalog data...";
 
   const categoryFilters = append(document, body, "div", {
@@ -1471,96 +1468,34 @@ test("cover uses a native catalog link without input focus or preview scaffoldin
   assert.match(enhancement, /IntersectionObserver/);
 });
 
-function chooseSort(app, field, direction) {
-  const select = app.document.getElementById("catalog-sort");
-  select.value = field;
-  select.dispatch("change");
-  if (direction) {
-    const order = app.document.getElementById("catalog-sort-direction");
-    order.value = direction;
-    order.dispatch("change");
-  }
-}
-
-test("tab round trips preserve independent defaults and explicit choices", async () => {
-  const app = await createApp({payloads:defaultPayloads([],[])});
-  const field = () => app.document.getElementById("catalog-sort").value;
-  assert.equal(field(), "documentationScore");
-  app.document.getElementById("tab-software").click();
-  assert.equal(field(), "releaseDate");
-  app.document.getElementById("tab-ontologies").click();
-  assert.equal(field(), "documentationScore");
-  chooseSort(app, "title", "desc");
-  app.document.getElementById("tab-software").click();
-  assert.equal(field(), "releaseDate");
-  chooseSort(app, "licenses", "asc");
-  app.document.getElementById("tab-jobs").click();
-  assert.equal(field(), "firstSeenAt");
-  app.document.getElementById("tab-ontologies").click();
-  assert.equal(field(), "title");
-  assert.equal(app.document.getElementById("catalog-sort-direction").value, "desc");
-  app.document.getElementById("tab-software").click();
-  assert.equal(field(), "licenses");
-  assert.equal(app.document.getElementById("catalog-sort-direction").value, "asc");
-});
-
-test("sort controls follow shared URLs, header clicks and browser history", async () => {
+test("header sorting toggles direction and survives tabs and history without sort dropdowns", async () => {
   const app = await createApp({payloads:defaultPayloads([],[]),search:"?tab=ontologies&sort=title&order=desc"});
-  const field=app.document.getElementById("catalog-sort");
-  const direction=app.document.getElementById("catalog-sort-direction");
-  assert.equal(field.value,"title"); assert.equal(direction.value,"desc");
-  app.document.getElementById("panel-ontologies").querySelector('[data-sort="title"]').click();
-  assert.equal(direction.value,"asc");
+  const header=app.document.getElementById("panel-ontologies").querySelector('[data-sort="title"]');
+  assert.equal(header.dataset.order,"desc");
+  header.click();
+  assert.equal(header.dataset.order,"asc");
   app.document.getElementById("tab-software").click();
-  assert.equal(field.value,"releaseDate");
+  assert.match(app.window.location.search,/sort=releaseDate/);
   app.window.history.back();
-  assert.equal(field.value,"title"); assert.equal(direction.value,"asc");
+  assert.equal(header.dataset.order,"asc");
   app.window.history.back();
-  assert.equal(direction.value,"desc");
+  assert.equal(header.dataset.order,"desc");
   app.window.history.forward();
-  assert.equal(direction.value,"asc");
-  app.document.getElementById("tab-software").click();
-  assert.equal(field.value,"releaseDate");
-  assert.match(app.document.getElementById("results-meta").textContent,/Sorted by latest release, descending/);
+  assert.equal(header.dataset.order,"asc");
+  assert.doesNotMatch(app.document.getElementById("results-meta").textContent,/Sorted by/);
+  assert.doesNotMatch(SITE_SOURCE,/id="catalog-sort|Metadata completeness: homepage/);
 });
 
-test("search relevance never inherits a different tab's sort or reverses its direction", async () => {
-  const app=await createApp({payloads:defaultPayloads([],[])});
-  searchFor(app,"fixture");
-  assert.equal(app.document.getElementById("catalog-sort").value,"relevance");
-  assert.equal(app.document.getElementById("catalog-sort-direction").disabled,true);
-  chooseSort(app,"title","desc");
-  app.document.getElementById("tab-software").click();
-  assert.equal(app.document.getElementById("catalog-sort").value,"relevance");
-  app.document.getElementById("tab-ontologies").click();
-  assert.equal(app.document.getElementById("catalog-sort").value,"title");
-  searchFor(app,"");
-  assert.equal(app.document.getElementById("catalog-sort").value,"documentationScore");
-  assert.equal(app.document.getElementById("catalog-sort-direction").disabled,false);
-  assert.ok(!app.document.getElementById("catalog-sort").children.some(o=>o.value==="relevance"));
-  const linked=await createApp({payloads:defaultPayloads([],[]),search:"?tab=software&q=fixture&sort=relevance&order=asc"});
-  assert.equal(linked.document.getElementById("catalog-sort-direction").value,"desc");
-});
-
-test("mobile controls and desktop headers produce identical date order and stable ties", async () => {
-  const records=[
-    {title:"Undated"}, {title:"Zeta",releaseDate:"2026-01-01"},
-    {title:"Alpha",releaseDate:"2026-01-01"}, {title:"Older",releaseDate:"2020-01-01"},
-  ].map((r,i)=>({...r,wikidataId:"https://www.wikidata.org/wiki/Q"+(900001+i)}));
-  const payloads=defaultPayloads(records,[]);
-  const desktop=await createApp({payloads});
-  const mobile=await createApp({payloads,width:400});
-  chooseSort(mobile,"releaseDate","desc");
-  const header=desktop.document.getElementById("panel-ontologies").querySelector('[data-sort="releaseDate"]');
+test("header sorting orders dated resources with stable ties and undated records last", async () => {
+  const records=[{title:"Undated"},{title:"Zeta",releaseDate:"2026-01-01"},
+    {title:"Alpha",releaseDate:"2026-01-01"},{title:"Older",releaseDate:"2020-01-01"}]
+    .map((r,i)=>({...r,wikidataId:"https://www.wikidata.org/wiki/Q"+(900001+i)}));
+  const app=await createApp({payloads:defaultPayloads(records,[])});
+  const header=app.document.getElementById("panel-ontologies").querySelector('[data-sort="releaseDate"]');
   header.click(); header.click();
-  const titles=desktop.document.getElementById("ontologies-table-body").children.map(r=>r.children[0].textContent);
+  const titles=app.document.getElementById("ontologies-table-body").children.map(r=>r.children[0].textContent);
   assert.deepEqual(titles,["Alpha","Zeta","Older","Undated"]);
-  const cards=mobile.document.getElementById("ontologies-cards").children;
-  titles.forEach((title,i)=>assert.ok(cards[i].textContent.startsWith(title)));
-  assert.equal(desktop.document.getElementById("catalog-sort").value,"releaseDate");
-  assert.equal(desktop.window.location.search,mobile.window.location.search);
 });
-
 
 test("temporary Jooble hold excludes postings from board and highlights without deleting data", async () => {
   const today = new Date().toISOString();
