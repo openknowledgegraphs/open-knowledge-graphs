@@ -159,3 +159,16 @@ def test_ontology_alignment_benchmark_excludes_papers_and_subject_only_items(reg
     ''', format='turtle')
     rows = bindings(graph, f.build_type_base_query('Q816747', registry))
     assert {row['item']['value'].rsplit('/', 1)[-1] for row in rows} == {'Q201'}
+
+
+def test_prepared_batch_has_valid_primary_classifications():
+    from semantic_config import load_controlled_vocabulary, load_curated_assignments
+    root = Path(__file__).resolve().parents[1]
+    curated = load_curated_assignments(root/'curation/classifications.ttl',
+        load_controlled_vocabulary(root/'vocabularies/categories.ttl'),
+        load_controlled_vocabulary(root/'vocabularies/software-types.ttl'))
+    from benchmark_capabilities import assignments
+    reviewed_benchmarks = assignments(root)[1]
+    assert set(reviewed_benchmarks) <= curated.categories.keys()
+    assert str(curated.categories['Q142747297']).endswith('#LifeSciences')
+    assert str(curated.categories['Q142742710']).endswith('#Geospatial')
