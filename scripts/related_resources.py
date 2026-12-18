@@ -850,7 +850,7 @@ def primary_reason(graph: Graph, result: PairScore):
         ('shared_parent', DCTERMS.isPartOf, 'Both part of: '),
         ('same_repository', OKG.sourceRepo, 'Same repository'),
         ('same_namespace_family', OKG.namespaceURI, 'Same namespace family'),
-        ('shared_capability', OKG.evaluatesCapability, 'Both evaluate: '),
+        ('shared_capability', OKG.evaluatesCapability, 'Tests the same capability: '),
         ('shared_source_type', OKG.sourceType, 'Both classified as: '),
         ('shared_software_type', OKG.softwareType, 'Same software type: '),
         ('shared_category', OKG.category, 'Same domain: '),
