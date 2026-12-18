@@ -3189,3 +3189,36 @@ src:include-Q142745008 a okg:SourceInclusion ;
     okg:sourceDataset src:WikidataDataset ;
     okg:sourceEntity wd:Q142745008 ;
     okg:targetTerm okg:Benchmark .
+
+# Reviewed multi-hop question answering comparison benchmark, issue 726.
+src:include-Q85089264 a okg:SourceInclusion ;
+    dcterms:description "HotpotQA is a multi-hop question answering benchmark used in published comparisons of graph-based HippoRAG and conventional retrieval systems. Admit this reviewed dataset for comparative evaluation without asserting a knowledge-graph or RAG main subject or admitting all question-answering datasets."@en ;
+    dcterms:source <https://hotpotqa.github.io/>, <https://arxiv.org/abs/2502.14802>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/726> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q85089264 ;
+    okg:targetTerm okg:Benchmark .
+
+# Reviewed multi-hop question answering comparison benchmark, issue 726.
+src:include-Q136876236 a okg:SourceInclusion ;
+    dcterms:description "2WikiMultihopQA is a multi-hop question answering benchmark used in published comparisons of graph-based HippoRAG and conventional retrieval systems. Admit this reviewed dataset for comparative evaluation without asserting a knowledge-graph or RAG main subject or admitting all question-answering datasets."@en ;
+    dcterms:source <https://github.com/Alab-NII/2wikimultihop>, <https://arxiv.org/abs/2502.14802>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/726> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q136876236 ;
+    okg:targetTerm okg:Benchmark .
+
+# Reviewed multi-hop question answering comparison benchmark, issue 726.
+src:include-Q142746044 a okg:SourceInclusion ;
+    dcterms:description "MuSiQue is a multi-hop question answering benchmark used in published comparisons of graph-based HippoRAG and conventional retrieval systems. Admit this reviewed dataset for comparative evaluation without asserting a knowledge-graph or RAG main subject or admitting all question-answering datasets."@en ;
+    dcterms:source <https://github.com/StonyBrookNLP/musique>, <https://arxiv.org/abs/2502.14802>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/726> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142746044 ;
+    okg:targetTerm okg:Benchmark .
