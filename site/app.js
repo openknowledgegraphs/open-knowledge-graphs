@@ -32,6 +32,7 @@
     q: "",
     category: "all",
     softwareType: "all",
+    resourceType: "all",
     includeUnconfirmed: false,
     page: 1,
   };
@@ -48,6 +49,8 @@
     if (!Number.isFinite(lastSeen)) return false;
     return now.getTime() - lastSeen > JOB_UNCONFIRMED_AFTER_DAYS * 86400000;
   }
+
+  let RESOURCE_TYPE_IDS = new Set(["all"]);
 
   let CATEGORY_OPTIONS = [{ id: "all", label: "All" }];
   let CATEGORY_IDS = new Set(["all"]);
@@ -117,9 +120,6 @@
   const dom = {
     searchInput: document.getElementById("catalog-search"),
     resultsMeta: document.getElementById("results-meta"),
-    sortField: document.getElementById("catalog-sort"),
-    sortDirection: document.getElementById("catalog-sort-direction"),
-    sortHelp: document.getElementById("catalog-sort-help"),
     pagination: document.getElementById("catalog-pagination"),
     previousPage: document.getElementById("previous-page"),
     nextPage: document.getElementById("next-page"),
@@ -131,13 +131,11 @@
     panels: Array.from(document.querySelectorAll('[role="tabpanel"]')),
     sortButtons: Array.from(document.querySelectorAll(".sort-button")),
     categoryFilters: document.getElementById("ontology-category-filters"),
-    categoryButtons: Array.from(
-      document.querySelectorAll("#ontology-category-filters .category-pill")
-    ),
+    categorySelect: document.getElementById("catalog-category"),
+    resourceTypeFilters: document.getElementById("resource-type-filters"),
+    resourceTypeSelect: document.getElementById("catalog-resource-type"),
     softwareTypeFilters: document.getElementById("software-type-filters"),
-    softwareTypeButtons: Array.from(
-      document.querySelectorAll("#software-type-filters .category-pill")
-    ),
+    softwareTypeSelect: document.getElementById("catalog-software-type"),
     jobFreshnessFilters: document.getElementById("job-freshness-filters"),
     includeUnconfirmedJobs: document.getElementById("include-unconfirmed-jobs"),
     unconfirmedJobsNote: document.getElementById("unconfirmed-jobs-note"),
@@ -202,72 +200,43 @@
     return options;
   }
 
-  function renderVocabularyButtons(container, options, dataAttribute) {
-    const list = container?.querySelector(".category-pill-list");
-    if (!list) {
-      return [];
-    }
-    list.replaceChildren();
-    const byIri = new Map(options.filter(entry => entry.iri).map(entry => [entry.iri, entry]));
-    const children = new Map();
+  function renderFilterOptions(select, options, allLabel) {
+    if (!select) return;
+    select.replaceChildren();
     options.forEach(entry => {
-      const parent = entry.broader?.find(iri => byIri.has(iri));
-      if (parent) {
-        if (!children.has(parent)) children.set(parent, []);
-        children.get(parent).push(entry);
-      }
+      const option = document.createElement("option");
+      option.value = entry.id;
+      option.textContent = entry.id === "all" ? allLabel : entry.label;
+      select.appendChild(option);
     });
-    options.forEach(entry => {
-      const descendants = children.get(entry.iri) || [];
-      const parent = byIri.get(entry.broader?.find(iri => byIri.has(iri)));
-      const button = document.createElement("button");
-      button.className = `category-pill${entry.id === "all" ? " is-active" : ""}`;
-      button.type = "button";
-      button.setAttribute("aria-pressed", entry.id === "all" ? "true" : "false");
-      button.dataset[dataAttribute] = entry.id;
-      button.textContent = entry.label;
-      const context = `${entry.label}${descendants.length ? ", including subcategories" : ""}${parent ? `, within ${parent.label}` : ""}`;
-      button.setAttribute("aria-label", context);
-      button.setAttribute("title", context);
-      list.appendChild(button);
-    });
-    return Array.from(list.querySelectorAll(".category-pill"));
+  }
+
+  function configureResourceTypes() {
+    const types = [...new Set(store.ontologies.flatMap(item => item.types))].sort();
+    RESOURCE_TYPE_IDS = new Set(["all", ...types]);
+    renderFilterOptions(dom.resourceTypeSelect,
+      [{ id: "all", label: "All resource types" }, ...types.map(type => ({
+        id: type, label: type.replace(/([a-z])([A-Z])/g, "$1 $2")
+      }))], "All resource types");
+    if (dom.resourceTypeSelect) dom.resourceTypeSelect.disabled = store.loadStatus.ontologies !== "ready";
   }
 
   function configureControlledVocabularies(payload) {
     CATEGORY_OPTIONS = normalizeVocabularyOptions(payload?.categories);
     SOFTWARE_TYPE_OPTIONS = normalizeVocabularyOptions(payload?.softwareTypes);
-
-    CATEGORY_IDS = new Set(CATEGORY_OPTIONS.map((entry) => entry.id));
-    CATEGORY_ID_TO_LABEL = new Map(CATEGORY_OPTIONS.map((entry) => [entry.id, entry.label]));
-    SOFTWARE_TYPE_IDS = new Set(SOFTWARE_TYPE_OPTIONS.map((entry) => entry.id));
-    SOFTWARE_TYPE_ID_TO_LABEL = new Map(
-      SOFTWARE_TYPE_OPTIONS.map((entry) => [entry.id, entry.label])
-    );
-
-    dom.categoryButtons = renderVocabularyButtons(
-      dom.categoryFilters,
-      CATEGORY_OPTIONS,
-      "category"
-    );
-    dom.softwareTypeButtons = renderVocabularyButtons(
-      dom.softwareTypeFilters,
-      SOFTWARE_TYPE_OPTIONS,
-      "softwareType"
-    );
+    CATEGORY_IDS = new Set(CATEGORY_OPTIONS.map(entry => entry.id));
+    CATEGORY_ID_TO_LABEL = new Map(CATEGORY_OPTIONS.map(entry => [entry.id, entry.label]));
+    SOFTWARE_TYPE_IDS = new Set(SOFTWARE_TYPE_OPTIONS.map(entry => entry.id));
+    SOFTWARE_TYPE_ID_TO_LABEL = new Map(SOFTWARE_TYPE_OPTIONS.map(entry => [entry.id, entry.label]));
+    renderFilterOptions(dom.categorySelect, CATEGORY_OPTIONS, "All categories");
+    renderFilterOptions(dom.softwareTypeSelect, SOFTWARE_TYPE_OPTIONS, "All software types");
   }
 
   function setFilterAvailability(available) {
-    [dom.categoryFilters, dom.softwareTypeFilters].forEach((container) => {
-      if (!container) {
-        return;
-      }
-      container.classList.toggle("is-disabled", !available);
-      container.setAttribute("aria-disabled", available ? "false" : "true");
-      container.title = available ? "" : "Filters are unavailable for this catalog generation.";
-    });
-    [...dom.categoryButtons, ...dom.softwareTypeButtons].forEach((button) => {
-      button.disabled = !available;
+    [dom.categorySelect, dom.softwareTypeSelect].forEach(select => {
+      if (!select) return;
+      select.disabled = !available;
+      select.title = available ? "" : "Filters are unavailable for this catalog generation.";
     });
   }
 
@@ -378,6 +347,14 @@
     return typeof softwareTypeId === "string" && SOFTWARE_TYPE_IDS.has(softwareTypeId);
   }
 
+  function clearRetiredCapabilityParameter() {
+    const arrival = new URL(window.location.href);
+    if (arrival.searchParams.has("capability")) {
+      arrival.searchParams.delete("capability");
+      window.history.replaceState(null, "", arrival.pathname + arrival.search + arrival.hash);
+    }
+  }
+
   function parseStateFromUrl() {
     const params = new URLSearchParams(window.location.search);
     return {
@@ -385,6 +362,7 @@
       q: params.get("q"),
       category: params.get("category"),
       softwareType: params.get("softwareType"),
+      resourceType: params.get("resourceType"),
       unconfirmed: params.get("unconfirmed"),
       sort: params.get("sort"),
       order: params.get("order"),
@@ -408,6 +386,7 @@
       softwareType: isValidSoftwareTypeId(rawState.softwareType)
         ? rawState.softwareType
         : DEFAULT_STATE.softwareType,
+      resourceType: RESOURCE_TYPE_IDS.has(rawState.resourceType) ? rawState.resourceType : "all",
       includeUnconfirmed: rawState.includeUnconfirmed === true || rawState.unconfirmed === "include",
       sort: requestedSort,
       order: requestedOrder,
@@ -432,6 +411,7 @@
     params.set("q", state.q);
     params.set("category", state.category);
     params.set("softwareType", state.softwareType);
+    if (state.resourceType !== "all") params.set("resourceType", state.resourceType);
     if (state.includeUnconfirmed) params.set("unconfirmed", "include");
     params.set("sort", state.sort);
     params.set("order", state.order);
@@ -482,6 +462,8 @@
   function normalizeItem(item) {
     const safeItem = { ...item };
     safeItem.types = Array.isArray(item.types) ? item.types : [];
+    safeItem.evaluatesCapabilities = Array.isArray(item.evaluatesCapabilities)
+      ? item.evaluatesCapabilities.filter(c => c && typeof c.id === "string" && typeof c.label === "string") : [];
     safeItem.licenses = Array.isArray(item.licenses) ? item.licenses : [];
     safeItem.programmingLanguages = Array.isArray(item.programmingLanguages)
       ? item.programmingLanguages
@@ -526,6 +508,7 @@
       item.partOf,
       item.category,
       item.softwareType,
+      ...item.evaluatesCapabilities.map(c => c.label),
       item.latestVersion,
       item.releaseDate,
       ...(Array.isArray(item.types) ? item.types : []),
@@ -849,14 +832,17 @@
           )
         : categoryFiltered;
 
+    const resourceTypeFiltered = state.tab === "ontologies" && state.resourceType !== "all"
+      ? softwareTypeFiltered.filter(item => item.types.includes(state.resourceType))
+      : softwareTypeFiltered;
     if (!state.q) {
-      return softwareTypeFiltered;
+      return resourceTypeFiltered;
     }
     const tokens = state.q.toLowerCase().split(/\s+/).filter(Boolean);
     if (!tokens.length) {
-      return softwareTypeFiltered;
+      return resourceTypeFiltered;
     }
-    return softwareTypeFiltered.filter((item) =>
+    return resourceTypeFiltered.filter((item) =>
       tokens.every((token) => item._searchText.includes(token))
     );
   }
@@ -1571,9 +1557,7 @@
         ? ` in ${SOFTWARE_TYPE_ID_TO_LABEL.get(state.softwareType)}`
         : "";
     const catalogText = matchingCount === totalCount ? "" : ` (${totalText} total)`;
-    const rankingText = state.sort === "relevance" ? " Sorted by relevance."
-      : ` Sorted by ${SORT_LABELS[state.sort].toLowerCase()}, ${state.order === "asc" ? "ascending" : "descending"}.`;
-    dom.resultsMeta.textContent = `Showing ${rangeText} of ${matchingText} ${label}${categoryText}${queryText}${catalogText}.${rankingText}`;
+    dom.resultsMeta.textContent = `Showing ${rangeText} of ${matchingText} ${label}${categoryText}${queryText}${catalogText}.`;
   }
 
   function updatePagination(pageInfo, matchingCount) {
@@ -1604,31 +1588,16 @@
   }
 
   function updateCategoryUi() {
-    const isOntologyTab = state.tab === "ontologies";
-    if (dom.categoryFilters) {
-      dom.categoryFilters.hidden = !isOntologyTab;
-    }
-
-    dom.categoryButtons.forEach((button) => {
-      const categoryId = button.dataset.category;
-      const isActive = isOntologyTab && categoryId === state.category;
-      button.classList.toggle("is-active", isActive);
-      button.setAttribute("aria-pressed", isActive ? "true" : "false");
-    });
+    const isResourceTab = state.tab === "ontologies";
+    if (dom.categoryFilters) dom.categoryFilters.hidden = !isResourceTab;
+    if (dom.resourceTypeFilters) dom.resourceTypeFilters.hidden = !isResourceTab;
+    if (dom.categorySelect) dom.categorySelect.value = state.category;
+    if (dom.resourceTypeSelect) dom.resourceTypeSelect.value = state.resourceType;
   }
 
   function updateSoftwareTypeUi() {
-    const isSoftwareTab = state.tab === "software";
-    if (dom.softwareTypeFilters) {
-      dom.softwareTypeFilters.hidden = !isSoftwareTab;
-    }
-
-    dom.softwareTypeButtons.forEach((button) => {
-      const softwareTypeId = button.dataset.softwareType;
-      const isActive = isSoftwareTab && softwareTypeId === state.softwareType;
-      button.classList.toggle("is-active", isActive);
-      button.setAttribute("aria-pressed", isActive ? "true" : "false");
-    });
+    if (dom.softwareTypeFilters) dom.softwareTypeFilters.hidden = state.tab !== "software";
+    if (dom.softwareTypeSelect) dom.softwareTypeSelect.value = state.softwareType;
   }
 
   function updateJobFreshnessUi() {
@@ -1650,22 +1619,6 @@
   }
 
   function updateSortUi() {
-    if (dom.sortField && dom.sortDirection) {
-      clearChildren(dom.sortField);
-      const fields = [...SORT_FIELDS[state.tab]];
-      if (state.q.trim()) fields.unshift("relevance");
-      for (const field of fields) {
-        const option = document.createElement("option");
-        option.value = field;
-        option.textContent = SORT_LABELS[field];
-        dom.sortField.appendChild(option);
-      }
-      dom.sortField.value = state.sort;
-      dom.sortDirection.value = state.order;
-      dom.sortDirection.disabled = state.sort === "relevance";
-      if (dom.sortHelp) dom.sortHelp.hidden = state.sort !== "documentationScore";
-    }
-
     dom.sortButtons.forEach((button) => {
       const panel = button.closest("[data-panel]");
       if (!panel) {
@@ -1876,50 +1829,25 @@
       });
     });
 
-    if (dom.sortField && dom.sortDirection) {
-      const selectSort = () => {
-        const sort = dom.sortField.value;
-        if (!isSortAllowed(state.tab, sort)) return;
-        applyState({ ...state, sort, order: dom.sortDirection.value, page: 1 });
-      };
-      dom.sortField.addEventListener("change", selectSort);
-      dom.sortDirection.addEventListener("change", selectSort);
-    }
-
-    dom.categoryButtons.forEach((button) => {
-      button.addEventListener("click", () => {
-        const categoryId = button.dataset.category;
-        if (!isValidCategoryId(categoryId)) {
-          return;
-        }
-        if (categoryId === state.category) {
-          return;
-        }
-        applyState({ ...state, category: categoryId, page: 1 });
-        trackAnalyticsEvent("category_filter", {
-          tab: state.tab,
-          category: categoryId,
-          categoryLabel: CATEGORY_ID_TO_LABEL.get(categoryId) || "Unknown",
-        });
-      });
+    dom.categorySelect?.addEventListener("change", () => {
+      const category = dom.categorySelect.value;
+      if (!isValidCategoryId(category)) return;
+      applyState({ ...state, category, page: 1 });
+      trackAnalyticsEvent("category_filter", { tab: state.tab, category,
+        categoryLabel: CATEGORY_ID_TO_LABEL.get(category) || "Unknown" });
     });
-
-    dom.softwareTypeButtons.forEach((button) => {
-      button.addEventListener("click", () => {
-        const softwareTypeId = button.dataset.softwareType;
-        if (!isValidSoftwareTypeId(softwareTypeId)) {
-          return;
-        }
-        if (softwareTypeId === state.softwareType) {
-          return;
-        }
-        applyState({ ...state, softwareType: softwareTypeId, page: 1 });
-        trackAnalyticsEvent("software_type_filter", {
-          tab: state.tab,
-          softwareType: softwareTypeId,
-          softwareTypeLabel: SOFTWARE_TYPE_ID_TO_LABEL.get(softwareTypeId) || "Unknown",
-        });
-      });
+    dom.resourceTypeSelect?.addEventListener("change", () => {
+      const resourceType = dom.resourceTypeSelect.value;
+      if (!RESOURCE_TYPE_IDS.has(resourceType)) return;
+      applyState({ ...state, resourceType, page: 1 });
+      trackAnalyticsEvent("resource_type_filter", { tab: state.tab, resourceType });
+    });
+    dom.softwareTypeSelect?.addEventListener("change", () => {
+      const softwareType = dom.softwareTypeSelect.value;
+      if (!isValidSoftwareTypeId(softwareType)) return;
+      applyState({ ...state, softwareType, page: 1 });
+      trackAnalyticsEvent("software_type_filter", { tab: state.tab, softwareType,
+        softwareTypeLabel: SOFTWARE_TYPE_ID_TO_LABEL.get(softwareType) || "Unknown" });
     });
 
     if (dom.includeUnconfirmedJobs) {
@@ -2006,6 +1934,7 @@
         }
       }
       applyState(parseStateFromUrl(), "none");
+      clearRetiredCapabilityParameter();
     });
 
     const rebuildResponsivePresentation = () => render();
@@ -2266,6 +2195,8 @@
       }
     }
 
+    configureResourceTypes();
+
     const pathSource =
       ontologyResult.status === "fulfilled"
         ? ontologyResult.value.path
@@ -2322,6 +2253,7 @@
     // Render without rewriting the arrival URL: Umami counts history changes
     // as pageviews. User interactions still update the URL normally.
     applyState(state, "none");
+    clearRetiredCapabilityParameter();
   }
 
   init();

@@ -371,6 +371,8 @@ def validate_vocabularies_and_curation(
     semantic_config.SourceMappings | None,
 ]:
     try:
+        from benchmark_capabilities import assignments
+        assignments(root)
         categories = semantic_config.load_controlled_vocabulary(
             root / "vocabularies/categories.ttl"
         )
@@ -485,6 +487,11 @@ def validate_json_contract_and_projection(
             validate_release_graph(graph)
         except Exception as exc:
             report.error("release-evidence", f"{dataset}: {exc}")
+        try:
+            from benchmark_capabilities import validate_graph as validate_capabilities
+            validate_capabilities(graph)
+        except Exception as exc:
+            report.error("capability-evidence", f"{dataset}: {exc}")
         actual = payload_items(payload)
         if actual != expected:
             expected_ids = {

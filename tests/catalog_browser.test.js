@@ -264,27 +264,16 @@ function buildDocument() {
   const body = append(document, document.root, "body");
   append(document, body, "section", { id: "recent-activity" });
   const search = append(document, body, "input", { id: "catalog-search" });
-  append(document, body, "select", { id: "catalog-sort" });
-  append(document, body, "select", { id: "catalog-sort-direction" });
-  append(document, body, "p", { id: "catalog-sort-help" });
   append(document, body, "p", { id: "results-meta" }).textContent = "Loading catalog data...";
 
   const categoryFilters = append(document, body, "div", {
     id: "ontology-category-filters",
   });
-  const categoryList = append(document, categoryFilters, "div", {
-    className: "category-pill-list",
-  });
-  append(document, categoryList, "button", { className: "category-pill" }).dataset.category = "all";
-
-  const softwareFilters = append(document, body, "div", {
-    id: "software-type-filters",
-    hidden: true,
-  });
-  const softwareList = append(document, softwareFilters, "div", {
-    className: "category-pill-list",
-  });
-  append(document, softwareList, "button", { className: "category-pill" }).dataset.softwareType = "all";
+  append(document, categoryFilters, "select", {id: "catalog-category"});
+  const resourceFilters = append(document, body, "div", {id: "resource-type-filters"});
+  append(document, resourceFilters, "select", {id: "catalog-resource-type"});
+  const softwareFilters = append(document, body, "div", {id: "software-type-filters", hidden: true});
+  append(document, softwareFilters, "select", {id: "catalog-software-type"});
 
   const jobFreshness = append(document, body, "div", { id: "job-freshness-filters", hidden: true });
   append(document, jobFreshness, "input", { id: "include-unconfirmed-jobs" }).checked = false;
@@ -556,10 +545,9 @@ test("10,000-record catalogs render one accessible 50-record presentation and pa
   assert.equal(recordCount(ontologyRows), 50);
   assert.equal(new URLSearchParams(app.window.location.search).get("page"), "2");
 
-  const scienceFilter = app.document
-    .querySelectorAll("#ontology-category-filters .category-pill")
-    .find((button) => button.dataset.category === "science");
-  scienceFilter.click();
+  const scienceFilter = app.document.getElementById("catalog-category");
+  scienceFilter.value = "science";
+  scienceFilter.dispatch("change");
   assert.equal(new URLSearchParams(app.window.location.search).get("page"), "1");
   app.document.getElementById("next-page").click();
 
@@ -575,10 +563,9 @@ test("10,000-record catalogs render one accessible 50-record presentation and pa
   assert.equal(recordCount(softwareCards), 0);
 
   app.document.getElementById("next-page").click();
-  const libraryFilter = app.document
-    .querySelectorAll("#software-type-filters .category-pill")
-    .find((button) => button.dataset.softwareType === "library");
-  libraryFilter.click();
+  const libraryFilter = app.document.getElementById("catalog-software-type");
+  libraryFilter.value = "library";
+  libraryFilter.dispatch("change");
   assert.equal(new URLSearchParams(app.window.location.search).get("page"), "1");
 
   app.media.setWidth(760);
@@ -789,12 +776,9 @@ test("artifact failures degrade independently and freshness is shared from the m
 
   const filters = await createApp({ payloads, failures: ["controlled_vocabularies"] });
   assert.equal(recordCount(filters.document.getElementById("ontologies-table-body")), 50);
-  assert.equal(
-    filters.document.getElementById("ontology-category-filters").getAttribute("aria-disabled"),
-    "true"
-  );
-  assert.equal(filters.document.querySelector("#ontology-category-filters .category-pill").disabled, true);
-  assert.equal(filters.document.querySelector("#software-type-filters .category-pill").disabled, true);
+  assert.equal(filters.document.getElementById("catalog-resource-type").disabled, false);
+  assert.equal(filters.document.getElementById("catalog-category").disabled, true);
+  assert.equal(filters.document.getElementById("catalog-software-type").disabled, true);
 
   const qids = await createApp({ payloads, failures: ["page_qids"] });
   const firstTitleCell = qids.document.getElementById("ontologies-table-body").children[0].children[0];
@@ -1484,96 +1468,34 @@ test("cover uses a native catalog link without input focus or preview scaffoldin
   assert.match(enhancement, /IntersectionObserver/);
 });
 
-function chooseSort(app, field, direction) {
-  const select = app.document.getElementById("catalog-sort");
-  select.value = field;
-  select.dispatch("change");
-  if (direction) {
-    const order = app.document.getElementById("catalog-sort-direction");
-    order.value = direction;
-    order.dispatch("change");
-  }
-}
-
-test("tab round trips preserve independent defaults and explicit choices", async () => {
-  const app = await createApp({payloads:defaultPayloads([],[])});
-  const field = () => app.document.getElementById("catalog-sort").value;
-  assert.equal(field(), "documentationScore");
-  app.document.getElementById("tab-software").click();
-  assert.equal(field(), "releaseDate");
-  app.document.getElementById("tab-ontologies").click();
-  assert.equal(field(), "documentationScore");
-  chooseSort(app, "title", "desc");
-  app.document.getElementById("tab-software").click();
-  assert.equal(field(), "releaseDate");
-  chooseSort(app, "licenses", "asc");
-  app.document.getElementById("tab-jobs").click();
-  assert.equal(field(), "firstSeenAt");
-  app.document.getElementById("tab-ontologies").click();
-  assert.equal(field(), "title");
-  assert.equal(app.document.getElementById("catalog-sort-direction").value, "desc");
-  app.document.getElementById("tab-software").click();
-  assert.equal(field(), "licenses");
-  assert.equal(app.document.getElementById("catalog-sort-direction").value, "asc");
-});
-
-test("sort controls follow shared URLs, header clicks and browser history", async () => {
+test("header sorting toggles direction and survives tabs and history without sort dropdowns", async () => {
   const app = await createApp({payloads:defaultPayloads([],[]),search:"?tab=ontologies&sort=title&order=desc"});
-  const field=app.document.getElementById("catalog-sort");
-  const direction=app.document.getElementById("catalog-sort-direction");
-  assert.equal(field.value,"title"); assert.equal(direction.value,"desc");
-  app.document.getElementById("panel-ontologies").querySelector('[data-sort="title"]').click();
-  assert.equal(direction.value,"asc");
+  const header=app.document.getElementById("panel-ontologies").querySelector('[data-sort="title"]');
+  assert.equal(header.dataset.order,"desc");
+  header.click();
+  assert.equal(header.dataset.order,"asc");
   app.document.getElementById("tab-software").click();
-  assert.equal(field.value,"releaseDate");
+  assert.match(app.window.location.search,/sort=releaseDate/);
   app.window.history.back();
-  assert.equal(field.value,"title"); assert.equal(direction.value,"asc");
+  assert.equal(header.dataset.order,"asc");
   app.window.history.back();
-  assert.equal(direction.value,"desc");
+  assert.equal(header.dataset.order,"desc");
   app.window.history.forward();
-  assert.equal(direction.value,"asc");
-  app.document.getElementById("tab-software").click();
-  assert.equal(field.value,"releaseDate");
-  assert.match(app.document.getElementById("results-meta").textContent,/Sorted by latest release, descending/);
+  assert.equal(header.dataset.order,"asc");
+  assert.doesNotMatch(app.document.getElementById("results-meta").textContent,/Sorted by/);
+  assert.doesNotMatch(SITE_SOURCE,/id="catalog-sort|Metadata completeness: homepage/);
 });
 
-test("search relevance never inherits a different tab's sort or reverses its direction", async () => {
-  const app=await createApp({payloads:defaultPayloads([],[])});
-  searchFor(app,"fixture");
-  assert.equal(app.document.getElementById("catalog-sort").value,"relevance");
-  assert.equal(app.document.getElementById("catalog-sort-direction").disabled,true);
-  chooseSort(app,"title","desc");
-  app.document.getElementById("tab-software").click();
-  assert.equal(app.document.getElementById("catalog-sort").value,"relevance");
-  app.document.getElementById("tab-ontologies").click();
-  assert.equal(app.document.getElementById("catalog-sort").value,"title");
-  searchFor(app,"");
-  assert.equal(app.document.getElementById("catalog-sort").value,"documentationScore");
-  assert.equal(app.document.getElementById("catalog-sort-direction").disabled,false);
-  assert.ok(!app.document.getElementById("catalog-sort").children.some(o=>o.value==="relevance"));
-  const linked=await createApp({payloads:defaultPayloads([],[]),search:"?tab=software&q=fixture&sort=relevance&order=asc"});
-  assert.equal(linked.document.getElementById("catalog-sort-direction").value,"desc");
-});
-
-test("mobile controls and desktop headers produce identical date order and stable ties", async () => {
-  const records=[
-    {title:"Undated"}, {title:"Zeta",releaseDate:"2026-01-01"},
-    {title:"Alpha",releaseDate:"2026-01-01"}, {title:"Older",releaseDate:"2020-01-01"},
-  ].map((r,i)=>({...r,wikidataId:"https://www.wikidata.org/wiki/Q"+(900001+i)}));
-  const payloads=defaultPayloads(records,[]);
-  const desktop=await createApp({payloads});
-  const mobile=await createApp({payloads,width:400});
-  chooseSort(mobile,"releaseDate","desc");
-  const header=desktop.document.getElementById("panel-ontologies").querySelector('[data-sort="releaseDate"]');
+test("header sorting orders dated resources with stable ties and undated records last", async () => {
+  const records=[{title:"Undated"},{title:"Zeta",releaseDate:"2026-01-01"},
+    {title:"Alpha",releaseDate:"2026-01-01"},{title:"Older",releaseDate:"2020-01-01"}]
+    .map((r,i)=>({...r,wikidataId:"https://www.wikidata.org/wiki/Q"+(900001+i)}));
+  const app=await createApp({payloads:defaultPayloads(records,[])});
+  const header=app.document.getElementById("panel-ontologies").querySelector('[data-sort="releaseDate"]');
   header.click(); header.click();
-  const titles=desktop.document.getElementById("ontologies-table-body").children.map(r=>r.children[0].textContent);
+  const titles=app.document.getElementById("ontologies-table-body").children.map(r=>r.children[0].textContent);
   assert.deepEqual(titles,["Alpha","Zeta","Older","Undated"]);
-  const cards=mobile.document.getElementById("ontologies-cards").children;
-  titles.forEach((title,i)=>assert.ok(cards[i].textContent.startsWith(title)));
-  assert.equal(desktop.document.getElementById("catalog-sort").value,"releaseDate");
-  assert.equal(desktop.window.location.search,mobile.window.location.search);
 });
-
 
 test("temporary Jooble hold excludes postings from board and highlights without deleting data", async () => {
   const today = new Date().toISOString();
@@ -1598,4 +1520,54 @@ test("temporary Jooble hold excludes postings from board and highlights without 
   }
   assert.equal(app.document.getElementById("jobs-table-body").children.length, 1);
   assert.equal(JSON.stringify(payloads.jobs), before);
+});
+
+
+test("resource types intersect category and search, preserve multi-types, and restore navigation", async () => {
+  const items = syntheticItems(3, "Resource");
+  items[0].types = ["Benchmark", "Ontology"];
+  items[1].types = ["Benchmark"];
+  items[2].types = ["Ontology"];
+  items[0].category = "Science";
+  items[1].category = "Technology";
+  items[2].category = "Science";
+  const payloads = defaultPayloads(items, syntheticItems(2, "Software"));
+  const app = await createApp({payloads, search:"?tab=ontologies&resourceType=Benchmark&capability=alignment"});
+  const rows = app.document.getElementById("ontologies-table-body");
+  const type = app.document.getElementById("catalog-resource-type");
+  const category = app.document.getElementById("catalog-category");
+  assert.equal(recordCount(rows), 2);
+  assert.equal(type.value, "Benchmark");
+  assert.equal(new URLSearchParams(app.window.location.search).has("capability"), false);
+  category.value = "science";
+  category.dispatch("change");
+  assert.equal(recordCount(rows), 1);
+  type.value = "Ontology";
+  type.dispatch("change");
+  assert.equal(recordCount(rows), 2);
+  assert.equal(new URLSearchParams(app.window.location.search).get("resourceType"), "Ontology");
+  app.window.history.back();
+  assert.equal(type.value, "Benchmark");
+  assert.equal(recordCount(rows), 1);
+  app.window.history.forward();
+  assert.equal(type.value, "Ontology");
+  app.document.getElementById("tab-software").click();
+  assert.equal(app.document.getElementById("resource-type-filters").hidden, true);
+  assert.equal(recordCount(app.document.getElementById("software-table-body")), 2);
+  app.document.getElementById("tab-ontologies").click();
+  type.value = "all";
+  type.dispatch("change");
+  category.value = "all";
+  category.dispatch("change");
+  assert.equal(recordCount(rows), 3);
+  assert.equal(new URLSearchParams(app.window.location.search).has("resourceType"), false);
+  assert.doesNotMatch(SITE_SOURCE, /benchmark-capability-filters|category-pill-list/);
+});
+
+test("unknown resource types and legacy capability links cannot hide resources", async () => {
+  const payloads = defaultPayloads(syntheticItems(3,"Resource"), []);
+  const app = await createApp({payloads, search:"?tab=ontologies&resourceType=Unknown&capability=sparql-execution"});
+  assert.equal(recordCount(app.document.getElementById("ontologies-table-body")), 3);
+  assert.equal(app.document.getElementById("catalog-resource-type").value, "all");
+  assert.equal(new URLSearchParams(app.window.location.search).has("capability"), false);
 });

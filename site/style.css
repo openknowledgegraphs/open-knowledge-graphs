@@ -899,12 +899,47 @@ a, a:hover, .activity-title, .resource-table td:first-child>a, .job-title-text, 
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
 
-/* Shared sort controls remain available in both table and card layouts. */
-.catalog-sorting { display:flex; align-items:center; flex-wrap:wrap; gap:.65rem; padding:1rem; }
-.catalog-sorting select { max-width:100%; min-width:0; font:inherit; color:inherit; background:var(--surface, #242925); border:1px solid #68776e; border-radius:.4rem; padding:.45rem .65rem; }
-.catalog-sorting select:focus-visible { outline:2px solid #b9d4e6; outline-offset:3px; }
-.catalog-sorting p { flex-basis:100%; margin:0; font-size:.9rem; }
-@media(max-width:760px) {
-  .catalog-sorting { display:grid; grid-template-columns:auto minmax(0,1fr); }
-  .catalog-sorting p { grid-column:1 / -1; }
+/* Compact catalog facets: category and resource type, with no capability constraint. */
+.catalog-filter-dropdowns { display:flex; flex-wrap:wrap; gap:1.5rem; padding:1.5rem; }
+.catalog-filter-dropdowns:not(:has(.catalog-filter-field:not([hidden]))) { display:none; }
+.catalog-filter-field { flex:1 1 18rem; min-width:0; }
+.catalog-filter-field[hidden] { display:none; }
+.catalog-filter-field label { display:block; margin-bottom:.6rem; font-size:.85rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; }
+.catalog-filter-field select { width:100%; min-width:0; font:inherit; color:inherit; background:var(--surface,#242925); border:1px solid #68776e; border-radius:.5rem; padding:.8rem 1rem; }
+.catalog-filter-field select:focus-visible { outline:2px solid #b9d4e6; outline-offset:3px; }
+.catalog-filter-field select:disabled { opacity:.55; }
+@media(max-width:640px) { .catalog-filter-dropdowns { gap:1rem; padding:1rem; } .catalog-filter-field { flex-basis:100%; } }
+
+/* Reserve an arrow lane so native select chrome never crowds the border or text. */
+.catalog-filter-field select {
+  -webkit-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding-inline: 1rem 3rem;
+  border-color: var(--line-soft);
+  border-radius: .5rem;
+  background-color: var(--surface);
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%),
+                    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: calc(100% - 1.2rem) center, calc(100% - .9rem) center;
+  background-size: .3rem .3rem;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+.catalog-filter-field select:hover:not(:disabled) {
+  border-color: var(--text-muted);
+  background-color: var(--surface-strong);
+}
+.catalog-filter-field select:focus-visible {
+  outline: 2px solid var(--text-main);
+  outline-offset: 3px;
+}
+.catalog-filter-field select:disabled { cursor: not-allowed; }
+@media (forced-colors: active) {
+  .catalog-filter-field select {
+    -webkit-appearance: auto;
+    appearance: auto;
+    background-image: none;
+  }
 }

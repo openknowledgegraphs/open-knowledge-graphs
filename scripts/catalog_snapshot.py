@@ -60,6 +60,7 @@ STAGING_SUPPORT_FILES = (
     "validation/uri-migrations.json",
     "scripts/category_classifier.py",
     "scripts/related_resources.py",
+    "scripts/benchmark_capabilities.py",
     "scripts/recommendation_coverage.py",
     "scripts/wikidata_relationship_audit.py",
     "validation/known_records.json",

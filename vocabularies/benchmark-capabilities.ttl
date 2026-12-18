@@ -1,0 +1,190 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix okg: <https://openknowledgegraphs.com/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/collection-answer> a skos:Collection ;
+    skos:member <https://openknowledgegraphs.com/vocabularies/activities/graphrag>,
+        <https://openknowledgegraphs.com/vocabularies/activities/rag>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/faithfulness>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/multihop-qa>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/rag-assessment> ;
+    skos:prefLabel "Answer with evidence"@en .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/collection-build> a skos:Collection ;
+    skos:member <https://openknowledgegraphs.com/vocabularies/activities/knowledge-graph-construction>,
+        <https://openknowledgegraphs.com/vocabularies/activities/rdf-mapping>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/table-annotation> ;
+    skos:prefLabel "Build the graph"@en .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/collection-check> a skos:Collection ;
+    skos:member <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/alignment>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/conformance>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/owl-reasoning> ;
+    skos:prefLabel "Check ontologies and standards"@en .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/collection-find> a skos:Collection ;
+    skos:member <https://openknowledgegraphs.com/vocabularies/activities/information-retrieval> ;
+    skos:prefLabel "Find the evidence"@en .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/collection-infrastructure> a skos:Collection ;
+    skos:member <https://openknowledgegraphs.com/vocabularies/activities/rdf-mapping>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/graph-algorithms>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/graph-database>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/owl-reasoning>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/rdf-library>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/rdf-streams>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/sparql-execution> ;
+    skos:prefLabel "Test graph infrastructure"@en .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/collection-query> a skos:Collection ;
+    skos:member <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/kg-qa>,
+        <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/link-prediction> ;
+    skos:prefLabel "Query and complete the graph"@en .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/collection-remember> a skos:Collection ;
+    skos:member <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/conversation-memory> ;
+    skos:prefLabel "Remember over time"@en .
+
+<https://openknowledgegraphs.com/vocabularies/activities/graphrag> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Using graph structure or graph-derived context in retrieval-augmented generation."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "GraphRAG"@en ;
+    okg:urlSlug "graphrag" .
+
+<https://openknowledgegraphs.com/vocabularies/activities/information-retrieval> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Finding information relevant to a query or information need."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Information retrieval"@en ;
+    okg:urlSlug "information-retrieval" .
+
+<https://openknowledgegraphs.com/vocabularies/activities/knowledge-graph-construction> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Building or populating a knowledge graph as a dataset from source information."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Knowledge graph construction"@en ;
+    okg:urlSlug "knowledge-graph-construction" .
+
+<https://openknowledgegraphs.com/vocabularies/activities/rag> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Grounding generated responses in information retrieved from an external corpus."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Retrieval-augmented generation"@en ;
+    okg:urlSlug "rag" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/alignment> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Identifying correspondences between concepts or entities across ontologies and knowledge graphs."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Ontology alignment"@en ;
+    okg:urlSlug "alignment" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/conformance> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Checking implementation behavior against GeoSPARQL requirements."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "GeoSPARQL conformance"@en ;
+    okg:urlSlug "conformance" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/conversation-memory> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Retaining and using information across conversations, including temporal reasoning and knowledge updates."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Conversational memory"@en ;
+    okg:urlSlug "conversation-memory" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/faithfulness> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Assessing whether generated claims are supported by the supplied evidence, including hallucination detection."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Response faithfulness"@en ;
+    okg:urlSlug "faithfulness" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/graph-algorithms> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Executing graph algorithms at varying graph sizes and workloads."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Graph algorithm execution"@en ;
+    okg:urlSlug "graph-algorithms" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/graph-database> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Executing graph database workloads, including transactional and analytical queries."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Graph database workloads"@en ;
+    okg:urlSlug "graph-database" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/kg-qa> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Answering questions over structured graph relationships, including natural-language query generation."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Knowledge graph question answering"@en ;
+    okg:urlSlug "kg-qa" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/link-prediction> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Predicting missing entities or relationships in a knowledge graph."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Knowledge graph completion"@en ;
+    okg:urlSlug "link-prediction" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/multihop-qa> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Answering questions by combining evidence across multiple facts or sources."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Multi-hop question answering"@en ;
+    okg:urlSlug "multihop-qa" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/rag-assessment> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Assessing evaluation methods for retrieval context relevance, answer quality and faithfulness."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "RAG quality assessment"@en ;
+    okg:urlSlug "rag-assessment" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/rdf-library> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Parsing, serializing and manipulating RDF using software libraries."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "RDF library operations"@en ;
+    okg:urlSlug "rdf-library" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/rdf-streams> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Processing and serializing streams of RDF data."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "RDF stream processing"@en ;
+    okg:urlSlug "rdf-streams" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/sparql-execution> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Executing SPARQL query workloads, including federated workloads."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "SPARQL execution"@en ;
+    okg:urlSlug "sparql-execution" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/table-annotation> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Assigning semantic types or properties to table columns."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "Semantic table annotation"@en ;
+    okg:urlSlug "table-annotation" .
+
+<https://openknowledgegraphs.com/vocabularies/activities/rdf-mapping> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Converting or virtualizing non-RDF source data into RDF using explicit mappings."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "RDF data mapping"@en ;
+    okg:urlSlug "rdf-mapping" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/owl-reasoning> a skos:Concept,
+        okg:BenchmarkCapability ;
+    skos:definition "Computing logical consequences of OWL axioms and answering queries requiring those consequences."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> ;
+    skos:prefLabel "OWL reasoning"@en ;
+    okg:urlSlug "owl-reasoning" .
+
+<https://openknowledgegraphs.com/vocabularies/benchmark-capabilities> a skos:ConceptScheme ;
+    dcterms:title "Benchmark capabilities" .
+
