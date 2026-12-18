@@ -122,3 +122,16 @@ def test_stored_benchmark_classification_input_is_unchanged():
         assert projected[key]['canonicalUrl'] == original[key]['canonicalUrl']
         assert projected[key].get('category') == original[key].get('category')
         assert projected[key].get('evaluatesCapabilities') == original[key].get('evaluatesCapabilities')
+
+
+def test_emitted_display_property_passes_catalog_schema_validation():
+    from validate_catalog import ValidationReport, validate_declared_schema_terms
+    graph = fixture()
+    labels.apply(graph)
+    # Isolate the new predicate; the fixture uses a simplified benchmark class.
+    emitted = Graph()
+    for triple in graph.triples((None, OKG.displayTitle, None)):
+        emitted.add(triple)
+    report = ValidationReport()
+    validate_declared_schema_terms(Graph().parse(ROOT / 'ontology.ttl'), [emitted], report)
+    assert not report.errors
