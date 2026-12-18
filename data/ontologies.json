@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:45:48Z",
+  "generatedAt": "2026-12-18T20:53:56Z",
   "items": [
     {
       "aliases": [
@@ -54129,7 +54129,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/dblp-quad/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "benchmark dataset of scholarly questions paired with SPARQL queries over the DBLP knowledge graph",
       "detailStatements": [
         {
@@ -54177,7 +54180,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "benchmark dataset of scholarly questions paired with SPARQL queries over the DBLP knowledge graph",
+              "reviewState": "reviewed",
+              "source": "https://huggingface.co/datasets/awalesushil/DBLP-QuAD",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "sourceRepo": "https://github.com/awalesushil/DBLP-QuAD",
@@ -90187,6 +90205,64 @@
     },
     {
       "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/geo/",
+      "categories": [
+        "General / Cross-domain"
+      ],
+      "category": "General / Cross-domain",
+      "description": "community-governed public knowledge graph spanning multiple subject domains",
+      "detailStatements": [
+        {
+          "label": "https://www.geobrowser.io/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142814309-851400B2-A610-4BB2-9C42-98245ED4FCAD",
+          "value": {
+            "type": "uri",
+            "value": "https://www.geobrowser.io/"
+          }
+        }
+      ],
+      "documentation": [
+        "https://www.geobrowser.io/docs/"
+      ],
+      "homepage": "https://www.geobrowser.io/",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "community-governed public knowledge graph spanning multiple subject domains",
+              "reviewState": "reviewed",
+              "source": "https://www.geobrowser.io/docs/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#GeneralCrossDomain",
+            "label": "General / Cross-domain"
+          }
+        ],
+        "tools": []
+      },
+      "title": "Geo",
+      "types": [
+        "KnowledgeGraph"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142814309"
+    },
+    {
+      "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/geocore-ontology/",
       "categories": [
         "Physical Sciences & Mathematics"
@@ -117093,7 +117169,8 @@
     },
     {
       "aliases": [
-        "GraphRAG Benchmark"
+        "GraphRAG Benchmark",
+        "GraphRAG-Bench"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/graphrag-bench/",
       "categories": [
@@ -117192,7 +117269,8 @@
         "tools": []
       },
       "sourceRepo": "https://github.com/GraphRAG-Bench/GraphRAG-Benchmark",
-      "title": "GraphRAG-Bench",
+      "sourceTitle": "GraphRAG-Bench",
+      "title": "GraphRAG-Bench (Xiang et al.)",
       "types": [
         "Benchmark"
       ],
@@ -117201,6 +117279,7 @@
     },
     {
       "aliases": [
+        "GraphRAG-Bench",
         "GraphRAG-Bench: Challenging Domain-Specific Reasoning"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/graphrag-bench-q142647093/",
@@ -117275,7 +117354,8 @@
         "tools": []
       },
       "sourceRepo": "https://github.com/jeremycp3/GraphRAG-Bench",
-      "title": "GraphRAG-Bench",
+      "sourceTitle": "GraphRAG-Bench",
+      "title": "GraphRAG-Bench (Xiao et al.)",
       "types": [
         "Benchmark"
       ],
@@ -147035,7 +147115,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/lc-quad/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "benchmark dataset of natural-language questions paired with SPARQL queries over DBpedia",
       "detailStatements": [
         {
@@ -147081,7 +147164,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "benchmark dataset of natural-language questions paired with SPARQL queries over DBpedia",
+              "reviewState": "reviewed",
+              "source": "http://lc-quad.sda.tech/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "title": "LC-QuAD",
@@ -147096,7 +147194,10 @@
         "LC-QuAD2.0"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/lc-quad-2-0/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "benchmark dataset of natural-language questions paired with SPARQL queries over Wikidata and DBpedia",
       "detailStatements": [
         {
@@ -147153,7 +147254,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "benchmark dataset of natural-language questions paired with SPARQL queries over Wikidata and DBpedia",
+              "reviewState": "reviewed",
+              "source": "http://lc-quad.sda.tech/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "title": "LC-QuAD 2.0",
@@ -219279,7 +219395,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/qald-10/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "multilingual benchmark dataset for question answering over Wikidata",
       "detailStatements": [
         {
@@ -219340,7 +219459,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "multilingual benchmark dataset for question answering over Wikidata",
+              "reviewState": "reviewed",
+              "source": "https://github.com/KGQA/QALD-10",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "sourceRepo": "https://github.com/KGQA/QALD-10",
@@ -291443,7 +291577,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/98cd84cd2b019e83ad0e5b488a9512558908688496a5215ad311f8d0bc510bf7",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/d57968f202670b207b0a71cb7216afd50c6e2def2954d872ed4bca2a0e8911ef",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v1:claude-sonnet-4-6:source-boundaries-4",
