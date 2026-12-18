@@ -272,22 +272,11 @@ function buildDocument() {
   const categoryFilters = append(document, body, "div", {
     id: "ontology-category-filters",
   });
-  const categoryList = append(document, categoryFilters, "div", {
-    className: "category-pill-list",
-  });
-  append(document, categoryList, "button", { className: "category-pill" }).dataset.category = "all";
-
-  const softwareFilters = append(document, body, "div", {
-    id: "software-type-filters",
-    hidden: true,
-  });
-  const softwareList = append(document, softwareFilters, "div", {
-    className: "category-pill-list",
-  });
-  append(document, softwareList, "button", { className: "category-pill" }).dataset.softwareType = "all";
-
-  const capabilities = append(document, body, "div", {id: "benchmark-capability-filters", hidden: true});
-  append(document, capabilities, "div", {className: "category-pill-list"});
+  append(document, categoryFilters, "select", {id: "catalog-category"});
+  const resourceFilters = append(document, body, "div", {id: "resource-type-filters"});
+  append(document, resourceFilters, "select", {id: "catalog-resource-type"});
+  const softwareFilters = append(document, body, "div", {id: "software-type-filters", hidden: true});
+  append(document, softwareFilters, "select", {id: "catalog-software-type"});
 
   const jobFreshness = append(document, body, "div", { id: "job-freshness-filters", hidden: true });
   append(document, jobFreshness, "input", { id: "include-unconfirmed-jobs" }).checked = false;
@@ -559,10 +548,9 @@ test("10,000-record catalogs render one accessible 50-record presentation and pa
   assert.equal(recordCount(ontologyRows), 50);
   assert.equal(new URLSearchParams(app.window.location.search).get("page"), "2");
 
-  const scienceFilter = app.document
-    .querySelectorAll("#ontology-category-filters .category-pill")
-    .find((button) => button.dataset.category === "science");
-  scienceFilter.click();
+  const scienceFilter = app.document.getElementById("catalog-category");
+  scienceFilter.value = "science";
+  scienceFilter.dispatch("change");
   assert.equal(new URLSearchParams(app.window.location.search).get("page"), "1");
   app.document.getElementById("next-page").click();
 
@@ -578,10 +566,9 @@ test("10,000-record catalogs render one accessible 50-record presentation and pa
   assert.equal(recordCount(softwareCards), 0);
 
   app.document.getElementById("next-page").click();
-  const libraryFilter = app.document
-    .querySelectorAll("#software-type-filters .category-pill")
-    .find((button) => button.dataset.softwareType === "library");
-  libraryFilter.click();
+  const libraryFilter = app.document.getElementById("catalog-software-type");
+  libraryFilter.value = "library";
+  libraryFilter.dispatch("change");
   assert.equal(new URLSearchParams(app.window.location.search).get("page"), "1");
 
   app.media.setWidth(760);
@@ -792,12 +779,9 @@ test("artifact failures degrade independently and freshness is shared from the m
 
   const filters = await createApp({ payloads, failures: ["controlled_vocabularies"] });
   assert.equal(recordCount(filters.document.getElementById("ontologies-table-body")), 50);
-  assert.equal(
-    filters.document.getElementById("ontology-category-filters").getAttribute("aria-disabled"),
-    "true"
-  );
-  assert.equal(filters.document.querySelector("#ontology-category-filters .category-pill").disabled, true);
-  assert.equal(filters.document.querySelector("#software-type-filters .category-pill").disabled, true);
+  assert.equal(filters.document.getElementById("catalog-resource-type").disabled, false);
+  assert.equal(filters.document.getElementById("catalog-category").disabled, true);
+  assert.equal(filters.document.getElementById("catalog-software-type").disabled, true);
 
   const qids = await createApp({ payloads, failures: ["page_qids"] });
   const firstTitleCell = qids.document.getElementById("ontologies-table-body").children[0].children[0];
@@ -1604,25 +1588,51 @@ test("temporary Jooble hold excludes postings from board and highlights without 
 });
 
 
-test("benchmark capabilities support deep links, intersections, reset, and tab isolation", async () => {
+test("resource types intersect category and search, preserve multi-types, and restore navigation", async () => {
   const items = syntheticItems(3, "Resource");
-  items[0].evaluatesCapabilities = [{id: "alignment", label: "Ontology alignment"}, {id:"retrieval", label:"Information retrieval"}];
-  items[1].evaluatesCapabilities = [{id:"retrieval", label:"Information retrieval"}];
+  items[0].types = ["Benchmark", "Ontology"];
+  items[1].types = ["Benchmark"];
+  items[2].types = ["Ontology"];
+  items[0].category = "Science";
+  items[1].category = "Technology";
+  items[2].category = "Science";
   const payloads = defaultPayloads(items, syntheticItems(2, "Software"));
-  payloads.controlled_vocabularies.benchmarkCapabilities = [
-    {id:"alignment",label:"Ontology alignment"}, {id:"retrieval",label:"Information retrieval"}];
-  const app = await createApp({payloads, search:"?tab=ontologies&capability=alignment"});
+  const app = await createApp({payloads, search:"?tab=ontologies&resourceType=Benchmark&capability=alignment"});
   const rows = app.document.getElementById("ontologies-table-body");
-  assert.equal(recordCount(rows), 1);
-  const buttons=app.document.querySelectorAll("#benchmark-capability-filters .category-pill");
-  buttons.find(b=>b.dataset.capability==="retrieval").click();
+  const type = app.document.getElementById("catalog-resource-type");
+  const category = app.document.getElementById("catalog-category");
   assert.equal(recordCount(rows), 2);
-  assert.equal(new URLSearchParams(app.window.location.search).get("capability"), "retrieval");
+  assert.equal(type.value, "Benchmark");
+  assert.equal(new URLSearchParams(app.window.location.search).has("capability"), false);
+  category.value = "science";
+  category.dispatch("change");
+  assert.equal(recordCount(rows), 1);
+  type.value = "Ontology";
+  type.dispatch("change");
+  assert.equal(recordCount(rows), 2);
+  assert.equal(new URLSearchParams(app.window.location.search).get("resourceType"), "Ontology");
+  app.window.history.back();
+  assert.equal(type.value, "Benchmark");
+  assert.equal(recordCount(rows), 1);
+  app.window.history.forward();
+  assert.equal(type.value, "Ontology");
   app.document.getElementById("tab-software").click();
-  assert.equal(app.document.getElementById("benchmark-capability-filters").hidden, true);
+  assert.equal(app.document.getElementById("resource-type-filters").hidden, true);
   assert.equal(recordCount(app.document.getElementById("software-table-body")), 2);
   app.document.getElementById("tab-ontologies").click();
-  buttons.find(b=>b.dataset.capability==="all").click();
+  type.value = "all";
+  type.dispatch("change");
+  category.value = "all";
+  category.dispatch("change");
   assert.equal(recordCount(rows), 3);
+  assert.equal(new URLSearchParams(app.window.location.search).has("resourceType"), false);
+  assert.doesNotMatch(SITE_SOURCE, /benchmark-capability-filters|category-pill-list/);
+});
+
+test("unknown resource types and legacy capability links cannot hide resources", async () => {
+  const payloads = defaultPayloads(syntheticItems(3,"Resource"), []);
+  const app = await createApp({payloads, search:"?tab=ontologies&resourceType=Unknown&capability=sparql-execution"});
+  assert.equal(recordCount(app.document.getElementById("ontologies-table-body")), 3);
+  assert.equal(app.document.getElementById("catalog-resource-type").value, "all");
   assert.equal(new URLSearchParams(app.window.location.search).has("capability"), false);
 });
