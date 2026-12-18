@@ -122,3 +122,26 @@ def test_invalid_configuration_rejected(tmp_path, change):
     path.write_text(prefix + 'src:class-Q816747' + rule)
     with pytest.raises(sc.SemanticConfigError):
         sc.load_source_mappings(path)
+
+
+def test_rag_subject_admits_but_use_only_queues_review(registry):
+    graph = Graph().parse(data='''
+      @prefix wd: <http://www.wikidata.org/entity/> .
+      @prefix wdt: <http://www.wikidata.org/prop/direct/> .
+      wd:Q101 wdt:P31 wd:Q816747; wdt:P921 wd:Q121362277 .
+      wd:Q102 wdt:P31 wd:Q816747; wdt:P366 wd:Q121362277 .
+      wd:Q103 wdt:P31 wd:Q13442814; wdt:P921 wd:Q121362277 .
+      wd:Q104 wdt:P31 wd:Q816747; wdt:P921 wd:Q11660 .
+      wd:Q105 wdt:P31 wd:Q816747; wdt:P921 wd:Q816826 .
+      wd:Q106 wdt:P31 wd:Q816747; wdt:P2283 wd:Q121362277 .
+      wd:Q107 wdt:P31 wd:Q816747; wdt:P921 wd:Q121362277;
+              wdt:P366 wd:Q121362277 .
+    ''', format='turtle')
+    rows = bindings(graph, f.build_type_base_query('Q816747', registry))
+    assert {row['item']['value'].rsplit('/', 1)[-1] for row in rows} == {'Q101', 'Q107'}
+    def execute(session, query, label):
+        return bindings(graph, query)
+    with patch.object(f, 'run_wdqs_query', side_effect=execute):
+        report = f.fetch_benchmark_review(None, registry, set())
+    assert [item['qid'] for item in report['candidates']] == ['Q102']
+    assert report['candidates'][0]['purposeIds'] == ['Q121362277']

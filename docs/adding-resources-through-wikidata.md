@@ -569,10 +569,12 @@ in the resource dataset. Discovery has two outcomes, configured in `sources.ttl`
 - **Automatic admission:** direct `P31 = Q816747` AND an exact `P921` (main
   subject) matching knowledge graph (Q33002955), knowledge graph construction
   (Q120971305), RDF (Q54872), SPARQL (Q54871), OWL (Q826165), graph database
-  (Q595971), graph algorithm (Q30503704), or GeoSPARQL (Q5533918).
+  (Q595971), graph algorithm (Q30503704), GeoSPARQL (Q5533918), or retrieval-augmented
+  generation (RAG, Q121362277). RAG benchmarks need not be graph-exclusive: they
+  support comparisons between graph-based and conventional RAG approaches.
 - **Review only:** direct benchmark membership AND an exact `P366` (has use)
-  matching knowledge graph construction (Q120971305) or entity linking
-  (Q17012245), without a qualifying main subject. This never imports the item.
+  matching knowledge graph construction (Q120971305), entity linking
+  (Q17012245), or RAG (Q121362277), without a qualifying main subject. This never imports the item.
   These uses suggest possible graph relevance, not proof of graph-specific
   evaluation. Extend this concept list only after reviewing the intended use.
 
@@ -581,8 +583,11 @@ use Wikidata's truthy, best-ranked nondeprecated values; they do **not** validat
 references. Supply primary-source references when adding factual statements.
 `P921` describes what is evaluated; `P366` describes an actual use. Do not assign
 construction as a use to a benchmark merely because it evaluates construction.
-A relationship using RDF internally (`P2283`), a generic AI/RAG subject, or
-benchmark membership alone is insufficient.
+A relationship using RDF internally (`P2283`), a generic AI or information-retrieval
+subject, or benchmark membership alone is insufficient. A RAG subject qualifies;
+a RAG use alone only queues review. Do not infer either statement merely because
+someone could use a benchmark with a RAG system. Broader retrieval benchmarks
+can still qualify through evidence-backed individual inclusion.
 
 Resource refreshes write review candidates to `build/benchmark-review.json`
 (override with `OKG_BENCHMARK_REVIEW_PATH`) and log their Wikidata links. The
