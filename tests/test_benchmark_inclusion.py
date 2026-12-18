@@ -72,3 +72,25 @@ def test_benchmark_detail_page_exposes_its_type_and_access_link():
     assert '>Benchmark<' in page
     assert item['homepage'] in page
     assert item['canonicalUrl'] in page
+
+
+def test_reviewed_ir_benchmarks_import_without_false_graph_subjects():
+    mappings = semantic_config.load_source_mappings()
+    inclusions = mappings.inclusion_target_map(semantic_config.ONTOLOGIES_DATASET)
+    qids = {'Q142741756', 'Q142741760'}
+    assert all(inclusions[q] == OKG.Benchmark for q in qids)
+    wd = Namespace('http://www.wikidata.org/entity/')
+    wdt = Namespace('http://www.wikidata.org/prop/direct/')
+    graph = Graph()
+    for q in qids | {'Q999999999'}:
+        graph.add((wd[q], wdt.P31, wd.Q816747))
+        graph.add((wd[q], wdt.P921, wd.Q816826))
+    graph.add((wd.Q120759105, wdt.P31, wd.Q29642950))
+    query = fetch_data.build_inclusion_base_query(tuple(qids), mappings)
+    assert {str(row.item) for row in graph.query(query)} == {str(wd[q]) for q in qids}
+    rows = [{'item': {'value': str(wd[q])}, 'matchedTypeQid': {'value': q}} for q in qids]
+    records, _, _ = fetch_data.parse_ontology_rows(rows, {str(wd[q]): q for q in qids}, {}, {}, inclusions)
+    assert len(records) == 2
+    assert all(r.types == {OKG.Benchmark} for r in records.values())
+    classifications = Graph().parse(ROOT / 'curation/classifications.ttl')
+    assert all((wd[q], OKG.category, OKG.TechnologyWeb) in classifications for q in qids)

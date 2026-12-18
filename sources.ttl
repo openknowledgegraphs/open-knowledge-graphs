@@ -3144,3 +3144,26 @@ src:class-Q816747 a okg:SourceClassMapping ;
         "Q826165", "Q595971", "Q30503704", "Q5533918", "Q121362277" ;
     # KG construction, entity linking and RAG uses are review signals only.
     okg:reviewPurposeId "Q120971305", "Q17012245", "Q121362277" .
+
+# Reviewed information-retrieval benchmarks, issue 722. Neither requires a KG main-subject claim.
+src:include-Q142741756 a okg:SourceInclusion ;
+    dcterms:description "BRIGHT is a reasoning-intensive information-retrieval benchmark used to evaluate graph-based adaptive reranking. Admit the reviewed benchmark artifact without treating all information-retrieval benchmarks as graph-specific or assigning a false knowledge-graph main subject."@en ;
+    dcterms:source <https://brightbenchmark.github.io/>,
+        <https://arxiv.org/abs/2604.27577>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/722> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142741756 ;
+    okg:targetTerm okg:Benchmark .
+
+src:include-Q142741760 a okg:SourceInclusion ;
+    dcterms:description "BEIR is a heterogeneous information-retrieval benchmark suite, distinct from Python package Q120759105. MUVERA evaluates graph-based approximate-nearest-neighbor retrieval on six BEIR datasets; this supports a reviewed retrieval-comparison inclusion, not a claim that every component benchmarks an end-to-end GraphRAG system. Component dataset licenses remain separate from the package license."@en ;
+    dcterms:source <https://github.com/beir-cellar/beir>,
+        <https://papers.nips.cc/paper_files/paper/2024/file/b71cfefae46909178603b5bc6c11d3ae-Paper-Conference.pdf>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/722> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142741760 ;
+    okg:targetTerm okg:Benchmark .
