@@ -281,6 +281,8 @@ def reproject(root, old_vocabularies):
             graph.set((URIRef(tags.subject(row,'jobs')),Namespace('https://openknowledgegraphs.com/jobs/ontology#').active,Literal(False)))
     tags.write_json(root/'data/jobs/jobs.json',rows);tags.write_rdf(root/'data/jobs/jobs.ttl',graph)
     tags.run(root)
+    from benchmark_capabilities import refresh
+    refresh(root)
 
 
 def code_digest(repository):
@@ -299,7 +301,7 @@ def page_code_digest(repository):
     """
     repository = Path(repository)
     paths = git(repository, 'ls-files', 'scripts', 'vocabularies', 'validation',
-                'ontology.ttl', 'sources.ttl', 'site/detail-analytics.js').splitlines()
+                'ontology.ttl', 'sources.ttl', 'curation/benchmark-capabilities.ttl', 'site/detail-analytics.js').splitlines()
     return tags.digest({p: catalog.sha256_file(repository/p) for p in paths
                         if (repository/p).is_file()})
 

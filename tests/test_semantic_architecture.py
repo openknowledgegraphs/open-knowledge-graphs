@@ -162,6 +162,8 @@ class SemanticArchitectureTests(unittest.TestCase):
                     or (subject in date_values and str(predicate).startswith("http://wikiba.se/ontology#"))
                     or predicate == DCTERMS.isPartOf
                     or (predicate == DCTERMS.source and (subject, RDF.type, OKG.TagAssignment) in graph)
+                    or ((subject, RDF.type, OKG.BenchmarkCapabilityReview) in graph
+                        and predicate in {DCTERMS.source, DCTERMS.description, DCTERMS.date, PROV.wasAttributedTo})
                     or str(predicate).startswith(allowed_predicate_namespaces)
                     for subject, predicate, _ in graph
                 )
@@ -446,6 +448,8 @@ class SemanticArchitectureTests(unittest.TestCase):
             required = expected_fields | {"categories", "sharedTags", "category"}
             self.assertTrue(required <= fields)
             optional = {"documentation", "downloads", "detailStatements", "uses"}
+            if dataset == "ontologies":
+                optional.add("evaluatesCapabilities")
             if dataset == "software":
                 optional.add("releaseStatus")
             self.assertTrue(fields <= required | optional)

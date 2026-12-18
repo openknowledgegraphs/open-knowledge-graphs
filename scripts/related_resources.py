@@ -90,6 +90,7 @@ class SimilarityConfig:
     shared_organization: int = 60
     supporting_organization: int = 6
     shared_category: int = 60
+    shared_capability: int = 80
     shared_software_type: int = 60
     shared_resource_type: int = 60
     shared_rdf_type: int = 3
@@ -136,6 +137,7 @@ class ResourceFeatures:
     programming_languages: frozenset[str]
     licenses: frozenset[str]
     text_tokens: frozenset[str]
+    capabilities: frozenset[str] = frozenset()
     organizations: frozenset[str] = frozenset()
     organization_creators: frozenset[str] = frozenset()
 
@@ -343,6 +345,7 @@ def features_for_resource(graph: Graph, subject: URIRef) -> ResourceFeatures:
         namespace_families=namespace_families,
         categories=_iri_values(graph, subject, OKG.category),
         software_types=_iri_values(graph, subject, OKG.softwareType),
+        capabilities=_iri_values(graph, subject, OKG.evaluatesCapability) if str(subject).startswith('https://openknowledgegraphs.com/resource/') else frozenset(),
         rdf_types=_iri_values(graph, subject, RDF.type),
         programming_languages=_literal_values(graph, subject, OKG.programmingLanguage),
         licenses=_iri_values(graph, subject, OKG.hasLicense),
@@ -474,6 +477,11 @@ def score_pair(
             ScoreComponent("direct_uses", config.direct_uses, tuple(sorted(uses_evidence)))
         )
         qualifying_reasons.append("direct_uses")
+
+    shared_capabilities = _intersection(left.capabilities, right.capabilities)
+    if shared_capabilities:
+        components.append(ScoreComponent('shared_capability', config.shared_capability, shared_capabilities))
+        qualifying_reasons.append('shared_capability')
 
     shared_parents = _intersection(left.parents, right.parents)
     if context is not None:
@@ -626,6 +634,7 @@ def add_related_resources(
             "source_types",
             "categories",
             "software_types",
+            "capabilities",
             "rdf_types",
             "repositories",
             "organizations",
@@ -672,7 +681,7 @@ def add_related_resources(
     for subject in subjects:
         features = feature_map[subject]
         candidates: set[URIRef] = set()
-        for attribute in ("repositories", "namespace_families", "organizations"):
+        for attribute in ("repositories", "namespace_families", "organizations", "capabilities"):
             for value in getattr(features, attribute):
                 candidates.update(indexes[attribute].get(value, set()))
         for feature, attribute in (('shared_category', 'categories'), ('shared_software_type', 'software_types'), ('shared_resource_type', 'rdf_types')):
@@ -841,6 +850,7 @@ def primary_reason(graph: Graph, result: PairScore):
         ('shared_parent', DCTERMS.isPartOf, 'Both part of: '),
         ('same_repository', OKG.sourceRepo, 'Same repository'),
         ('same_namespace_family', OKG.namespaceURI, 'Same namespace family'),
+        ('shared_capability', OKG.evaluatesCapability, 'Both evaluate: '),
         ('shared_source_type', OKG.sourceType, 'Both classified as: '),
         ('shared_software_type', OKG.softwareType, 'Same software type: '),
         ('shared_category', OKG.category, 'Same domain: '),
@@ -858,7 +868,9 @@ def primary_reason(graph: Graph, result: PairScore):
                        if isinstance(v,URIRef) and normalizer(str(v))==evidence)
             path.append(triple(subject,predicate,value))
         text = prefix
-        if feature=='shared_source_type':
+        if feature == 'shared_capability':
+            text += _label(graph, evidence)
+        elif feature=='shared_source_type':
             text += APPROVED_SHARED_CLASSES[evidence.rsplit('/',1)[-1]]
         elif feature in ('shared_category', 'shared_software_type', 'shared_resource_type'):
             text += discovery_classifications()[feature][evidence]
@@ -949,6 +961,8 @@ def refresh_recommendations(root: Path, eligible_urls: set[str] | None = None):
     graphs={k:Graph().parse(root/f'data/{v}.ttl') for k,v in stems.items()}
     from catalog_uses import normalize_catalogs
     graphs,_=normalize_catalogs(root,graphs)
+    from benchmark_capabilities import apply as apply_capabilities, projection as capability_projection
+    apply_capabilities(graphs['resource'], root)
     corpus=Graph()
     for graph in graphs.values():corpus+=graph
     context=build_similarity_context(graphs.values());diagnostics=[]
@@ -958,6 +972,9 @@ def refresh_recommendations(root: Path, eligible_urls: set[str] | None = None):
         for item in payload['items']:
             from catalog_uses import projection as use_projection
             item['uses']=use_projection(graph,URIRef(item['canonicalUrl']))
+            capabilities = capability_projection(graph, URIRef(item['canonicalUrl']))
+            if capabilities: item['evaluatesCapabilities'] = capabilities
+            else: item.pop('evaluatesCapabilities', None)
             related=project_recommendations(graph,URIRef(item['canonicalUrl']))
             if related:item['relatedTools']=related
             else:item.pop('relatedTools',None)

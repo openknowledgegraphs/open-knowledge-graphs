@@ -581,6 +581,8 @@ def make_json_ld(item, dataset):
             for entry in related_tools
         ]
     from related_resources import recommendation_jsonld, OKG
+    if item.get('evaluatesCapabilities'):
+        ld[str(OKG.evaluatesCapability)] = [{'@id':c['iri']} for c in item['evaluatesCapabilities']]
     if item.get('uses'):
         ld[str(OKG.uses)] = [{'@id':edge['id']} for edge in item['uses']]
     explanations = [recommendation_jsonld(e) for e in related_tools if 'reason' in e]
@@ -684,6 +686,13 @@ def make_page(item, dataset, slug, *, page_urls=()):
             f'<a href="{BASE_URL}/?tab=software&softwareType={software_type_slug}" '
             f'class="detail-category">{esc(software_type)}</a>'
         )
+
+    capabilities_html = ""
+    if item.get("evaluatesCapabilities"):
+        links = " ".join(
+            f'<a class="detail-category" href="{BASE_URL}/?tab=ontologies&amp;capability={urllib.parse.quote(c["id"], safe="")}">{esc(c["label"])}</a>'
+            for c in item["evaluatesCapabilities"])
+        capabilities_html = f'<section class="detail-related" aria-label="Evaluated capabilities"><h2 class="detail-related-heading">Evaluates</h2>{links}</section>'
 
     facts = []
     if item.get("latestVersion"):
@@ -981,6 +990,7 @@ def make_page(item, dataset, slug, *, page_urls=()):
         {"" if not source_url else f'<a href="{source_url}" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>'}
       </div>
       {facts_html}
+      {capabilities_html}
       {resource_links_html}
       {related_tools_html}
       {jobs_link_html}
