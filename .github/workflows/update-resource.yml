@@ -43,6 +43,14 @@ jobs:
           OKG_CATALOG_ROOT: ${{ runner.temp }}/dataset-staging
           WDQS_URL: ${{ vars.WDQS_URL }}  # Empty keeps the WDQS v1 default.
         run: python scripts/fetch_data.py --dataset resource
+      - name: Retain benchmark discovery review queue
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-discovery-review
+          path: ${{ runner.temp }}/dataset-staging/build/benchmark-review.json
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Reuse supported assignments and queue pending resource review
         run: python scripts/shared_tags.py --root "$RUNNER_TEMP/dataset-staging" --only resource
       - name: Seal validated dataset output

@@ -3124,3 +3124,113 @@ src:include-Q142647100 a okg:SourceInclusion ;
     okg:sourceDataset src:WikidataDataset ;
     okg:sourceEntity wd:Q142647100 ;
     okg:targetTerm okg:Benchmark .
+
+# Issue 724: exact subject discovery; use signals only create review candidates.
+src:class-Q816747 a okg:SourceClassMapping ;
+    dcterms:description "Benchmark artifacts with an explicit graph, semantic-technology, or retrieval-augmented generation main subject. Has-use signals require review."@en ;
+    dcterms:source <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/724> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:sourceClassId "Q816747" ;
+    okg:targetTerm okg:Benchmark ;
+    okg:projectionValue "Benchmark" ;
+    okg:sortOrder 125 ;
+    okg:includeSubclasses false ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:requiredSourcePropertyId "P921" ;
+    okg:reviewSourcePropertyId "P366" ;
+    # Knowledge graph, KG construction, RDF, SPARQL, OWL, graph database,
+    # graph algorithm, GeoSPARQL, RAG, ontology alignment. Exact subjects only.
+    okg:requiredSubjectId "Q33002955", "Q120971305", "Q54872", "Q54871",
+        "Q826165", "Q595971", "Q30503704", "Q5533918", "Q121362277", "Q1224764" ;
+    # KG construction, entity linking and RAG uses are review signals only.
+    okg:reviewPurposeId "Q120971305", "Q17012245", "Q121362277" .
+
+# Reviewed information-retrieval benchmarks, issue 722. Neither requires a KG main-subject claim.
+src:include-Q142741756 a okg:SourceInclusion ;
+    dcterms:description "BRIGHT is a reasoning-intensive information-retrieval benchmark used to evaluate graph-based adaptive reranking. Admit the reviewed benchmark artifact without treating all information-retrieval benchmarks as graph-specific or assigning a false knowledge-graph main subject."@en ;
+    dcterms:source <https://brightbenchmark.github.io/>,
+        <https://arxiv.org/abs/2604.27577>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/722> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142741756 ;
+    okg:targetTerm okg:Benchmark .
+
+src:include-Q142741760 a okg:SourceInclusion ;
+    dcterms:description "BEIR is a heterogeneous information-retrieval benchmark suite, distinct from Python package Q120759105. MUVERA evaluates graph-based approximate-nearest-neighbor retrieval on six BEIR datasets; this supports a reviewed retrieval-comparison inclusion, not a claim that every component benchmarks an end-to-end GraphRAG system. Component dataset licenses remain separate from the package license."@en ;
+    dcterms:source <https://github.com/beir-cellar/beir>,
+        <https://papers.nips.cc/paper_files/paper/2024/file/b71cfefae46909178603b5bc6c11d3ae-Paper-Conference.pdf>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/722> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142741760 ;
+    okg:targetTerm okg:Benchmark .
+
+# Reviewed RAG evaluation software, issue 725; not a benchmark dataset.
+src:include-Q142743660 a okg:SourceInclusion ;
+    dcterms:description "BERGEN is a reusable software library for reproducible retrieval-augmented generation evaluation, with configurable retrieval, reranking and generation pipelines. Admit this reviewed evaluation tool as complementary to the expanded RAG benchmark scope. This is not blanket discovery of RAG software or a claim that the library constructs knowledge graphs. Its noncommercial license is recorded independently of catalog eligibility."@en ;
+    dcterms:source <https://github.com/naver/bergen>, <https://arxiv.org/abs/2407.01102>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/725> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142743660 ;
+    okg:targetTerm okg:Software .
+
+# Reviewed long-term memory evaluation dataset; graph use does not change its main subject.
+src:include-Q142745008 a okg:SourceInclusion ;
+    dcterms:description "LongMemEval evaluates long-term interactive memory in conversational assistants. Published controlled experiments use it to compare graph-based and non-graph memory representations and retrieval. Admit this specific comparison benchmark without classifying all conversational-memory benchmarks as graph-specific or inventing a knowledge-graph main subject. Distinct from LongMemEval-V2 and supporting evaluation software."@en ;
+    dcterms:source <https://github.com/xiaowu0162/LongMemEval>,
+        <https://arxiv.org/abs/2410.10813>, <https://arxiv.org/abs/2601.01280> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142745008 ;
+    okg:targetTerm okg:Benchmark .
+
+# Reviewed multi-hop question answering comparison benchmark, issue 726.
+src:include-Q85089264 a okg:SourceInclusion ;
+    dcterms:description "HotpotQA is a multi-hop question answering benchmark used in published comparisons of graph-based HippoRAG and conventional retrieval systems. Admit this reviewed dataset for comparative evaluation without asserting a knowledge-graph or RAG main subject or admitting all question-answering datasets."@en ;
+    dcterms:source <https://hotpotqa.github.io/>, <https://arxiv.org/abs/2502.14802>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/726> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q85089264 ;
+    okg:targetTerm okg:Benchmark .
+
+# Reviewed multi-hop question answering comparison benchmark, issue 726.
+src:include-Q136876236 a okg:SourceInclusion ;
+    dcterms:description "2WikiMultihopQA is a multi-hop question answering benchmark used in published comparisons of graph-based HippoRAG and conventional retrieval systems. Admit this reviewed dataset for comparative evaluation without asserting a knowledge-graph or RAG main subject or admitting all question-answering datasets."@en ;
+    dcterms:source <https://github.com/Alab-NII/2wikimultihop>, <https://arxiv.org/abs/2502.14802>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/726> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q136876236 ;
+    okg:targetTerm okg:Benchmark .
+
+# Reviewed multi-hop question answering comparison benchmark, issue 726.
+src:include-Q142746044 a okg:SourceInclusion ;
+    dcterms:description "MuSiQue is a multi-hop question answering benchmark used in published comparisons of graph-based HippoRAG and conventional retrieval systems. Admit this reviewed dataset for comparative evaluation without asserting a knowledge-graph or RAG main subject or admitting all question-answering datasets."@en ;
+    dcterms:source <https://github.com/StonyBrookNLP/musique>, <https://arxiv.org/abs/2502.14802>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/726> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142746044 ;
+    okg:targetTerm okg:Benchmark .
+
+# Reviewed conversational-memory comparison benchmark, issue 726.
+src:include-Q142746524 a okg:SourceInclusion ;
+    dcterms:description "LoCoMo is a conversational-memory benchmark dataset used in published comparisons of graph-based Mem0 memory, ordinary memory, retrieval and full-context approaches. Admit this reviewed dataset without asserting a knowledge-graph or RAG main subject or admitting all conversational-memory benchmarks. The original dataset is distinct from LoCoMo-Plus and third-party evaluation software; its noncommercial license is recorded separately from eligibility."@en ;
+    dcterms:source <https://snap-research.github.io/locomo/>,
+        <https://github.com/snap-research/locomo>, <https://arxiv.org/abs/2504.19413>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/726> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Benchmark" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142746524 ;
+    okg:targetTerm okg:Benchmark .

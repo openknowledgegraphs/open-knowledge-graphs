@@ -221,8 +221,75 @@ def optional_union_clause(
     return f"  OPTIONAL {{\n    {branches}\n  }}"
 
 
+def subject_admission_clause(mapping) -> str:
+    if not mapping.required_subject_ids:
+        return ""
+    values = " ".join(f"wd:{qid}" for qid in mapping.required_subject_ids)
+    return f"?item wdt:{mapping.required_source_property_id} ?admissionSubject . VALUES ?admissionSubject {{ {values} }}"
+
+
+def build_benchmark_review_query(mapping, mappings: SourceMappings) -> str:
+    """Review signals never join the resource admission query."""
+    if not mapping.review_purpose_ids:
+        raise SemanticConfigError("Review discovery requires configured purposes.")
+    values = " ".join(f"wd:{qid}" for qid in mapping.review_purpose_ids)
+    membership = wikidata_class_membership(mappings, ONTOLOGIES_DATASET, mapping.source_class_id)
+    return f"""
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT DISTINCT ?item ?reviewPurpose WHERE {{
+  {membership}
+  ?item wdt:{mapping.review_source_property_id} ?reviewPurpose . VALUES ?reviewPurpose {{ {values} }}
+  FILTER NOT EXISTS {{ {subject_admission_clause(mapping)} }}
+}}
+"""
+
+
+def fetch_benchmark_review(session, mappings: SourceMappings, captured_qids: set[str]) -> dict:
+    """Produce a review-only report, excluding captured items and explicit exclusions."""
+    excluded = mappings.eligibility_policy_for(ONTOLOGIES_DATASET).exclusions
+    candidates = {}
+    for mapping in mappings.class_mappings_for(ONTOLOGIES_DATASET):
+        if not mapping.review_purpose_ids:
+            continue
+        rows = run_wdqs_query(session, build_benchmark_review_query(mapping, mappings),
+                              "benchmark use review query")
+        for row in rows:
+            qid = qid_from_wikidata_iri(binding_value(row, "item"))
+            if qid in captured_qids or qid in excluded:
+                continue
+            purpose = qid_from_wikidata_iri(binding_value(row, "reviewPurpose"))
+            candidates.setdefault(qid, set()).add(purpose)
+    return {"status": "complete", "candidates": [
+        {"qid": qid, "wikidataUrl": f"https://www.wikidata.org/wiki/{qid}",
+         "reason": "benchmark-has-use", "purposeIds": sorted(purposes),
+         "decision": "needs-review"}
+        for qid, purposes in sorted(candidates.items())]}
+
+
+def write_benchmark_review(session, mappings, captured_qids):
+    # An auxiliary review service failure must neither abort acquisition nor look
+    # like an empty successful queue. Replace any stale report with explicit status.
+    try:
+        report = fetch_benchmark_review(session, mappings, captured_qids)
+    except WDQSError as exc:
+        report = {"status": "unavailable", "error": str(exc), "candidates": []}
+        logging.warning("Benchmark review discovery unavailable: %s", exc)
+    report["retrievedAt"] = datetime.now(timezone.utc).isoformat()
+    destination = Path(os.getenv("OKG_BENCHMARK_REVIEW_PATH", ROOT_DIR / "build/benchmark-review.json"))
+    write_projection_json_atomic(report, destination)
+    logging.info("Benchmark review: %s; %d candidates; report %s",
+                 report["status"], len(report["candidates"]), destination)
+    for item in report["candidates"]:
+        logging.info("Benchmark needs review: %s (has use: %s)", item["wikidataUrl"],
+                     ", ".join(item["purposeIds"]))
+
+
 def build_type_base_query(type_qid: str, mappings: SourceMappings) -> str:
     membership = wikidata_class_membership(mappings, ONTOLOGIES_DATASET, type_qid)
+    mapping = next(m for m in mappings.class_mappings_for(ONTOLOGIES_DATASET)
+                   if m.source_class_id == type_qid)
+    membership += " " + subject_admission_clause(mapping)
     direct_type_property = wikidata_property(mappings, "instanceOf", ONTOLOGIES_DATASET, "iri")
     clauses = [
         optional_direct_clause(mappings, "officialWebsite", "officialWebsite", ONTOLOGIES_DATASET, "iri"),
@@ -244,7 +311,7 @@ def build_type_base_query(type_qid: str, mappings: SourceMappings) -> str:
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 
-SELECT DISTINCT ?item ?directType ?officialWebsite ?sourceCodeRepo ?documentation ?downloads ?namespaceURI ?license ?partOfEntity ?creator ?creditedCreator ?developer ?publisher ?maintainer ?standardsBody
+SELECT DISTINCT ?item ?admissionSubject ?directType ?officialWebsite ?sourceCodeRepo ?documentation ?downloads ?namespaceURI ?license ?partOfEntity ?creator ?creditedCreator ?developer ?publisher ?maintainer ?standardsBody
 WHERE {{
   {membership}
   OPTIONAL {{ ?item wdt:{direct_type_property} ?directType . }}
@@ -1930,6 +1997,9 @@ def run(dataset="all") -> int:
             len(eligibility.declared_exclusion_qids),
             len(eligibility.rule_exclusion_qids),
         )
+
+        if dataset != "software":
+            write_benchmark_review(session, source_mappings, raw_ontology_qids)
 
         raw_software_qids = fetch_software_qids(session, source_mappings) if dataset != "resource" else set()
         if dataset != "resource":

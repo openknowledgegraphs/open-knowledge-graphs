@@ -771,7 +771,7 @@ okg:requiredSourcePropertyId a rdf:Property ;
     rdfs:domain okg:SourceClassMapping ;
     rdfs:range xsd:string ;
     rdfs:label "required source relationship property" ;
-    rdfs:comment "Wikidata property required in addition to a software class match; its target must either satisfy requiredTargetType in the pinned resource snapshot or equal requiredPurposeId." .
+    rdfs:comment "Wikidata property required in addition to a class match: software targets satisfy requiredTargetType or requiredPurposeId; resource targets satisfy requiredSubjectId." .
 
 okg:requiredTargetType a rdf:Property ;
     rdfs:domain okg:SourceClassMapping ;
@@ -808,6 +808,21 @@ okg:maintainer a rdf:Property ; rdfs:label "maintainer"@en ; rdfs:comment "Role-
 okg:standardsBody a rdf:Property ; rdfs:label "standardsBody"@en ; rdfs:comment "Role-specific Wikidata relationship; preserves the source role and entity identity."@en ; rdfs:range rdfs:Resource .
 
 okg:supportingReasons a rdf:Property ; rdfs:label "supporting reasons"@en ; rdfs:comment "JSON array of verified supplementary organization evidence; additional to the primary recommendation reason."@en ; rdfs:domain okg:Recommendation ; rdfs:range xsd:string .
+
+okg:requiredSubjectId a rdf:Property ;
+    rdfs:domain okg:SourceClassMapping ; rdfs:range xsd:string ;
+    rdfs:label "required Wikidata main subject identifier" ;
+    rdfs:comment "Require one exact truthy P921 value from these alternatives in addition to direct class membership for resource discovery. No subject subclass traversal or reference validation is implied." .
+
+okg:reviewPurposeId a rdf:Property ;
+    rdfs:domain okg:SourceClassMapping ; rdfs:range xsd:string ;
+    rdfs:label "review-only Wikidata purpose identifier" ;
+    rdfs:comment "Exact truthy P366 value that flags a class member for review when it lacks a qualifying main subject. Does not admit the item to any catalog." .
+
+okg:reviewSourcePropertyId a rdf:Property ;
+    rdfs:domain okg:SourceClassMapping ; rdfs:range xsd:string ;
+    rdfs:label "review-only source relationship property" ;
+    rdfs:comment "Relationship used with reviewPurposeId for candidate review, separate from the required admission relationship." .
 
 # Benchmark evaluation is distinct from performing an activity.
 okg:BenchmarkCapability a rdfs:Class ; rdfs:subClassOf skos:Concept ;
