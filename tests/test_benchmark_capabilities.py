@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 from rdflib import Graph, Literal, URIRef
-from rdflib.namespace import RDF, DCTERMS
+from rdflib.namespace import RDF, DCTERMS, SKOS
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -102,6 +102,8 @@ def test_full_batch_projection_and_schema_contract():
         record(g,qid,qid.lower())
     caps.apply(g)
     caps.validate_graph(g)
+    assert not list(g.triples((None, SKOS.definition, None)))
+    assert not list(g.triples((None, SKOS.inScheme, None)))
     report=validate_catalog.ValidationReport()
     validate_catalog.validate_declared_schema_terms(Graph().parse(ROOT/'ontology.ttl'),[g],report)
     assert not report.errors

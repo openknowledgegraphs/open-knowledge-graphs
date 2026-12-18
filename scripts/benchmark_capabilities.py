@@ -80,8 +80,10 @@ def apply(graph, root=ROOT):
                 graph.add(triple)
             for target in targets:
                 graph.add((subject, OKG.evaluatesCapability, target))
-                for triple in vocab.triples((target, None, None)):
-                    graph.add(triple)
+                # Instance graphs carry only projection fields. SKOS definitions
+                # and collection memberships remain in the vocabulary layer.
+                graph.add((target, RDF.type, OKG.BenchmarkCapability))
+                graph.set((target, OKG.urlSlug, vocab.value(target, OKG.urlSlug)))
                 graph.set((target, RDFS.label, vocab.value(target, SKOS.prefLabel)))
     return graph
 
@@ -89,7 +91,7 @@ def apply(graph, root=ROOT):
 def projection(graph, subject):
     values = []
     for target in set(graph.objects(subject, OKG.evaluatesCapability)):
-        label = graph.value(target, SKOS.prefLabel)
+        label = graph.value(target, RDFS.label)
         slug = graph.value(target, OKG.urlSlug)
         if not label or not slug:
             raise ValueError(f'Capability missing public label/slug: {target}')
