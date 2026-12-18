@@ -22,6 +22,7 @@ from rdflib.namespace import DCTERMS, RDF, RDFS, XSD
 
 import release_metadata
 import detail_metadata
+import display_labels
 
 from category_classifier import (
     DEFAULT_BATCH_SIZE,
@@ -1601,7 +1602,7 @@ def extract_items_from_graph(
             continue
 
         item: dict[str, object] = {
-            "title": title,
+            "title": display_labels.title(graph, subject),
             "wikidataId": wikidata_id,
             "types": type_labels,
             "canonicalUrl": str(subject),
@@ -1611,6 +1612,9 @@ def extract_items_from_graph(
             item["description"] = description
 
         item["aliases"] = all_literal_values(graph, subject, OKG.alias)
+        if item["title"] != title:
+            item["sourceTitle"] = title
+            item["aliases"] = sorted(set(item["aliases"]) | {title})
 
         category_iri = first_iri_value(graph, subject, OKG.category)
         if category_iri:
@@ -2180,6 +2184,8 @@ def run(dataset="all") -> int:
         )
         from benchmark_capabilities import apply as apply_capabilities
         apply_capabilities(ontology_graph, ROOT_DIR)
+        display_labels.apply(ontology_graph, ROOT_DIR)
+        display_labels.apply(software_graph, ROOT_DIR)
         if dataset == "all":
             recommendation_corpus = ontology_graph + software_graph
             similarity_context = build_similarity_context((ontology_graph, software_graph))

@@ -834,3 +834,9 @@ okg:evaluatesCapability a rdf:Property ; rdfs:range okg:BenchmarkCapability ;
 okg:BenchmarkCapabilityReview a rdfs:Class ; rdfs:label "Benchmark capability review" .
 okg:capabilityReview a rdf:Property ; rdfs:range okg:BenchmarkCapabilityReview ;
     rdfs:label "capability review" .
+
+# Reviewed OKG presentation metadata; not an upstream project rename.
+okg:displayTitle a rdf:Property, owl:DatatypeProperty ;
+    rdfs:label "reviewed display title"@en ;
+    rdfs:comment "Optional OKG presentation name. The upstream name remains in okg:title for provenance and classification evidence."@en ;
+    rdfs:range xsd:string .

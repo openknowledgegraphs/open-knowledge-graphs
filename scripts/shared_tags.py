@@ -85,6 +85,8 @@ def evidence_matches(quote_text, normalized_source):
     return bool(literal and literal in normalized_source) or bool(normalized and normalized in normalized_source)
 
 def fields(record,kind):
+    if kind != 'jobs' and record.get('sourceTitle'):
+        record = dict(record, title=record['sourceTitle'])
     keys=('title','description','qualifications','responsibilities') if kind=='jobs' else ('title','description','programmingLanguages')
     return {k:normalize_evidence(', '.join(record[k]) if isinstance(record.get(k),list) else record.get(k)) for k in keys if record.get(k)}
 

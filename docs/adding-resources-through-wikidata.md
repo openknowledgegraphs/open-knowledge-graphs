@@ -614,3 +614,20 @@ code. Separate software tools can be reviewed on their own merits. Keep code,
 dataset and specification licenses scoped to the artifact they cover; leave
 unverified licenses absent. The existing page-quality, source-evidence,
 classification and publication-verification requirements still apply.
+
+## Reviewed display-name disambiguation
+
+For distinct projects sharing a name, reviewed OKG-only labels can be maintained
+in `curation/display-labels.json`, keyed by Wikidata QID, with the expected source
+name and a primary attribution source. These are presentation labels, not official
+renames or Wikidata label changes. Initially this covers only the two GraphRAG-Bench
+projects (Xiang et al. and Xiao et al.; issue #738).
+
+Acquisition and publication replay the reviews as `okg:displayTitle`. RDF keeps the
+upstream `okg:title`; JSON exposes the display name as `title`, the original as
+`sourceTitle`, and retains the original as a searchable alias. Classification
+fingerprints and title evidence use the source title. Slug assignment, canonical
+URLs, and catalog history identity still use the original stable identities and
+URI registry. An upstream rename stops applying the old review until re-reviewed.
+Existing snapshots without display metadata retain their original projection for
+validation; publication applies current reviews before regenerating projections.
