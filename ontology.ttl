@@ -808,3 +808,14 @@ okg:maintainer a rdf:Property ; rdfs:label "maintainer"@en ; rdfs:comment "Role-
 okg:standardsBody a rdf:Property ; rdfs:label "standardsBody"@en ; rdfs:comment "Role-specific Wikidata relationship; preserves the source role and entity identity."@en ; rdfs:range rdfs:Resource .
 
 okg:supportingReasons a rdf:Property ; rdfs:label "supporting reasons"@en ; rdfs:comment "JSON array of verified supplementary organization evidence; additional to the primary recommendation reason."@en ; rdfs:domain okg:Recommendation ; rdfs:range xsd:string .
+
+# Benchmark evaluation is distinct from performing an activity.
+okg:BenchmarkCapability a rdfs:Class ; rdfs:subClassOf skos:Concept ;
+    rdfs:label "Benchmark capability" ;
+    rdfs:comment "A controlled capability evaluated by a benchmark." .
+okg:evaluatesCapability a rdf:Property ; rdfs:range okg:BenchmarkCapability ;
+    rdfs:label "evaluates capability" ;
+    rdfs:comment "A reviewed capability measured by a benchmark; not an admission rule or performed activity." .
+okg:BenchmarkCapabilityReview a rdfs:Class ; rdfs:label "Benchmark capability review" .
+okg:capabilityReview a rdf:Property ; rdfs:range okg:BenchmarkCapabilityReview ;
+    rdfs:label "capability review" .

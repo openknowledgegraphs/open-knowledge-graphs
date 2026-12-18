@@ -286,6 +286,9 @@ function buildDocument() {
   });
   append(document, softwareList, "button", { className: "category-pill" }).dataset.softwareType = "all";
 
+  const capabilities = append(document, body, "div", {id: "benchmark-capability-filters", hidden: true});
+  append(document, capabilities, "div", {className: "category-pill-list"});
+
   const jobFreshness = append(document, body, "div", { id: "job-freshness-filters", hidden: true });
   append(document, jobFreshness, "input", { id: "include-unconfirmed-jobs" }).checked = false;
   append(document, jobFreshness, "span", { id: "unconfirmed-jobs-note" });
@@ -1598,4 +1601,28 @@ test("temporary Jooble hold excludes postings from board and highlights without 
   }
   assert.equal(app.document.getElementById("jobs-table-body").children.length, 1);
   assert.equal(JSON.stringify(payloads.jobs), before);
+});
+
+
+test("benchmark capabilities support deep links, intersections, reset, and tab isolation", async () => {
+  const items = syntheticItems(3, "Resource");
+  items[0].evaluatesCapabilities = [{id: "alignment", label: "Ontology alignment"}, {id:"retrieval", label:"Information retrieval"}];
+  items[1].evaluatesCapabilities = [{id:"retrieval", label:"Information retrieval"}];
+  const payloads = defaultPayloads(items, syntheticItems(2, "Software"));
+  payloads.controlled_vocabularies.benchmarkCapabilities = [
+    {id:"alignment",label:"Ontology alignment"}, {id:"retrieval",label:"Information retrieval"}];
+  const app = await createApp({payloads, search:"?tab=ontologies&capability=alignment"});
+  const rows = app.document.getElementById("ontologies-table-body");
+  assert.equal(recordCount(rows), 1);
+  const buttons=app.document.querySelectorAll("#benchmark-capability-filters .category-pill");
+  buttons.find(b=>b.dataset.capability==="retrieval").click();
+  assert.equal(recordCount(rows), 2);
+  assert.equal(new URLSearchParams(app.window.location.search).get("capability"), "retrieval");
+  app.document.getElementById("tab-software").click();
+  assert.equal(app.document.getElementById("benchmark-capability-filters").hidden, true);
+  assert.equal(recordCount(app.document.getElementById("software-table-body")), 2);
+  app.document.getElementById("tab-ontologies").click();
+  buttons.find(b=>b.dataset.capability==="all").click();
+  assert.equal(recordCount(rows), 3);
+  assert.equal(new URLSearchParams(app.window.location.search).has("capability"), false);
 });

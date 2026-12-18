@@ -32,6 +32,7 @@
     q: "",
     category: "all",
     softwareType: "all",
+    capability: "all",
     includeUnconfirmed: false,
     page: 1,
   };
@@ -48,6 +49,9 @@
     if (!Number.isFinite(lastSeen)) return false;
     return now.getTime() - lastSeen > JOB_UNCONFIRMED_AFTER_DAYS * 86400000;
   }
+
+  let CAPABILITY_OPTIONS = [{ id: "all", label: "All" }];
+  let CAPABILITY_IDS = new Set(["all"]);
 
   let CATEGORY_OPTIONS = [{ id: "all", label: "All" }];
   let CATEGORY_IDS = new Set(["all"]);
@@ -130,6 +134,8 @@
     tabs: Array.from(document.querySelectorAll('[role="tab"]')),
     panels: Array.from(document.querySelectorAll('[role="tabpanel"]')),
     sortButtons: Array.from(document.querySelectorAll(".sort-button")),
+    capabilityFilters: document.getElementById("benchmark-capability-filters"),
+    capabilityButtons: [],
     categoryFilters: document.getElementById("ontology-category-filters"),
     categoryButtons: Array.from(
       document.querySelectorAll("#ontology-category-filters .category-pill")
@@ -235,6 +241,9 @@
   }
 
   function configureControlledVocabularies(payload) {
+    CAPABILITY_OPTIONS = normalizeVocabularyOptions(payload?.benchmarkCapabilities);
+    CAPABILITY_IDS = new Set(CAPABILITY_OPTIONS.map(entry => entry.id));
+    dom.capabilityButtons = renderVocabularyButtons(dom.capabilityFilters, CAPABILITY_OPTIONS, "capability");
     CATEGORY_OPTIONS = normalizeVocabularyOptions(payload?.categories);
     SOFTWARE_TYPE_OPTIONS = normalizeVocabularyOptions(payload?.softwareTypes);
 
@@ -258,7 +267,7 @@
   }
 
   function setFilterAvailability(available) {
-    [dom.categoryFilters, dom.softwareTypeFilters].forEach((container) => {
+    [dom.categoryFilters, dom.softwareTypeFilters, dom.capabilityFilters].forEach((container) => {
       if (!container) {
         return;
       }
@@ -266,7 +275,7 @@
       container.setAttribute("aria-disabled", available ? "false" : "true");
       container.title = available ? "" : "Filters are unavailable for this catalog generation.";
     });
-    [...dom.categoryButtons, ...dom.softwareTypeButtons].forEach((button) => {
+    [...dom.categoryButtons, ...dom.softwareTypeButtons, ...dom.capabilityButtons].forEach((button) => {
       button.disabled = !available;
     });
   }
@@ -385,6 +394,7 @@
       q: params.get("q"),
       category: params.get("category"),
       softwareType: params.get("softwareType"),
+      capability: params.get("capability"),
       unconfirmed: params.get("unconfirmed"),
       sort: params.get("sort"),
       order: params.get("order"),
@@ -408,6 +418,7 @@
       softwareType: isValidSoftwareTypeId(rawState.softwareType)
         ? rawState.softwareType
         : DEFAULT_STATE.softwareType,
+      capability: CAPABILITY_IDS.has(rawState.capability) ? rawState.capability : "all",
       includeUnconfirmed: rawState.includeUnconfirmed === true || rawState.unconfirmed === "include",
       sort: requestedSort,
       order: requestedOrder,
@@ -432,6 +443,7 @@
     params.set("q", state.q);
     params.set("category", state.category);
     params.set("softwareType", state.softwareType);
+    if (state.capability !== "all") params.set("capability", state.capability);
     if (state.includeUnconfirmed) params.set("unconfirmed", "include");
     params.set("sort", state.sort);
     params.set("order", state.order);
@@ -482,6 +494,8 @@
   function normalizeItem(item) {
     const safeItem = { ...item };
     safeItem.types = Array.isArray(item.types) ? item.types : [];
+    safeItem.evaluatesCapabilities = Array.isArray(item.evaluatesCapabilities)
+      ? item.evaluatesCapabilities.filter(c => c && typeof c.id === "string" && typeof c.label === "string") : [];
     safeItem.licenses = Array.isArray(item.licenses) ? item.licenses : [];
     safeItem.programmingLanguages = Array.isArray(item.programmingLanguages)
       ? item.programmingLanguages
@@ -526,6 +540,7 @@
       item.partOf,
       item.category,
       item.softwareType,
+      ...item.evaluatesCapabilities.map(c => c.label),
       item.latestVersion,
       item.releaseDate,
       ...(Array.isArray(item.types) ? item.types : []),
@@ -849,14 +864,17 @@
           )
         : categoryFiltered;
 
+    const capabilityFiltered = state.tab === "ontologies" && state.capability !== "all"
+      ? softwareTypeFiltered.filter(item => item.evaluatesCapabilities.some(c => c.id === state.capability))
+      : softwareTypeFiltered;
     if (!state.q) {
-      return softwareTypeFiltered;
+      return capabilityFiltered;
     }
     const tokens = state.q.toLowerCase().split(/\s+/).filter(Boolean);
     if (!tokens.length) {
-      return softwareTypeFiltered;
+      return capabilityFiltered;
     }
-    return softwareTypeFiltered.filter((item) =>
+    return capabilityFiltered.filter((item) =>
       tokens.every((token) => item._searchText.includes(token))
     );
   }
@@ -1605,6 +1623,12 @@
 
   function updateCategoryUi() {
     const isOntologyTab = state.tab === "ontologies";
+    if (dom.capabilityFilters) dom.capabilityFilters.hidden = !isOntologyTab || CAPABILITY_OPTIONS.length < 2;
+    dom.capabilityButtons.forEach(button => {
+      const active = isOntologyTab && button.dataset.capability === state.capability;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
     if (dom.categoryFilters) {
       dom.categoryFilters.hidden = !isOntologyTab;
     }
@@ -1886,6 +1910,12 @@
       dom.sortDirection.addEventListener("change", selectSort);
     }
 
+    dom.capabilityButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        const capability = button.dataset.capability;
+        if (CAPABILITY_IDS.has(capability)) applyState({ ...state, capability, page: 1 });
+      });
+    });
     dom.categoryButtons.forEach((button) => {
       button.addEventListener("click", () => {
         const categoryId = button.dataset.category;

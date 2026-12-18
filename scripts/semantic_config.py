@@ -710,7 +710,9 @@ def controlled_vocabulary_projection(
             for concept in vocabulary.concepts
         ]
 
+    from benchmark_capabilities import options as capability_options
     return {
         "categories": entries(category_vocab),
         "softwareTypes": entries(software_type_vocab),
+        "benchmarkCapabilities": capability_options(category_vocab.path.parent.parent),
     }

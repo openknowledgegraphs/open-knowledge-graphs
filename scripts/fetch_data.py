@@ -1626,6 +1626,10 @@ def extract_items_from_graph(
         uses = use_projection(graph, subject)
         if uses is not None: item["uses"] = uses
 
+        from benchmark_capabilities import projection as capability_projection
+        capabilities = capability_projection(graph, subject)
+        if capabilities:
+            item["evaluatesCapabilities"] = capabilities
         items.append(item)
 
     items.sort(key=lambda value: (str(value["title"]).casefold(), str(value["wikidataId"])))
@@ -2104,6 +2108,8 @@ def run(dataset="all") -> int:
             programming_language_labels=software_programming_language_labels,
             software_type_vocabulary=software_type_vocabulary,
         )
+        from benchmark_capabilities import apply as apply_capabilities
+        apply_capabilities(ontology_graph, ROOT_DIR)
         if dataset == "all":
             recommendation_corpus = ontology_graph + software_graph
             similarity_context = build_similarity_context((ontology_graph, software_graph))
