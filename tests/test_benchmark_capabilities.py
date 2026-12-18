@@ -126,3 +126,24 @@ def test_no_topic_only_or_software_capability_match():
         assert 'shared_capability' not in result.qualifying_reasons
     with pytest.raises(ValueError,match='projection'):
         caps.validate_graph(g)
+
+
+def test_generated_recommendations_conform_to_published_shacl():
+    from pyshacl import validate
+    g=Graph()
+    left=record(g,'Q142744996','anatomy')
+    right=record(g,'Q142745001','multifarm')
+    caps.apply(g)
+    related.add_related_resources(g,'resource',eligible_urls={str(left),str(right)})
+    assert set(g.objects(None,O.reasonCode)) == {Literal('shared_capability')}
+    # Validate generated recommendation nodes with the real published shape.
+    schema=Graph().parse(ROOT/'ontology.ttl')
+    conforms, _, report = validate(g, shacl_graph=schema,
+                                  use_shapes=[str(O.RecommendationShape)])
+    assert conforms, report
+    # Unknown reason codes must still fail the allowlist.
+    node=next(g.subjects(RDF.type,O.Recommendation))
+    g.set((node,O.reasonCode,Literal('unrecognized_reason')))
+    conforms, _, _ = validate(g, shacl_graph=schema,
+                             use_shapes=[str(O.RecommendationShape)])
+    assert not conforms
