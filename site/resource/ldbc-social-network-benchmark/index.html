@@ -49,13 +49,13 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/grbench/",
-      "name": "GRBench"
+      "@id": "https://openknowledgegraphs.com/resource/ldbc-finbench/",
+      "name": "LDBC FinBench"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/ldbc-finbench/",
-      "name": "LDBC FinBench"
+      "@id": "https://openknowledgegraphs.com/resource/grbench/",
+      "name": "GRBench"
     },
     {
       "@type": "DefinedTermSet",
@@ -73,29 +73,34 @@
       "name": "GraphRAG-Bench"
     }
   ],
-  "https://openknowledgegraphs.com/ontology#recommendation": [
+  "https://openknowledgegraphs.com/ontology#evaluatesCapability": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/ldbc-social-network-benchmark/#recommendation-f34e9b459c0ef4a05e78",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/grbench/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "GRBench",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-social-network-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/grbench/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
-    },
+      "@id": "https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/graph-database"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#recommendation": [
     {
       "@id": "https://openknowledgegraphs.com/resource/ldbc-social-network-benchmark/#recommendation-af01e73f030d0ed82766",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/ldbc-finbench/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
       "https://openknowledgegraphs.com/ontology#targetTitle": "LDBC FinBench",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-social-network-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-finbench/\"}]",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/graph-database\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-social-network-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/vocabularies/benchmark-capabilities/graph-database\",\"predicate\":\"https://openknowledgegraphs.com/ontology#evaluatesCapability\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-finbench/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_capability",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: Graph database workloads"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/ldbc-social-network-benchmark/#recommendation-f34e9b459c0ef4a05e78",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/grbench/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "GRBench",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-social-network-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/grbench/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
@@ -424,13 +429,14 @@
         <a href="https://github.com/ldbc/ldbc_snb_bi" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
       <dl class="detail-facts"><div><dt>License</dt><dd>See Sources and details</dd></div></dl>
+      <section class="detail-related" aria-label="Evaluated capabilities"><h2 class="detail-related-heading">Evaluates</h2><a class="detail-category" href="https://openknowledgegraphs.com/?tab=ontologies&amp;capability=graph-database">Graph database workloads</a></section>
       <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://github.com/ldbc/ldbc_snb_docs" target="_blank" rel="noopener noreferrer">github.com/ldbc/ldbc_snb_docs &nearr;</a></li><li><a href="https://ldbcouncil.org/benchmarks/snb-bi/" target="_blank" rel="noopener noreferrer">ldbcouncil.org/benchmarks/snb-bi &nearr;</a></li><li><a href="https://ldbcouncil.org/benchmarks/snb-interactive/" target="_blank" rel="noopener noreferrer">ldbcouncil.org/benchmarks/snb-interactive &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/grbench/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GRBench</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ldbc-finbench/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">LDBC FinBench</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ldbc-graphalytics/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">LDBC Graphalytics</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/graphrag-bench-q142647093/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GraphRAG-Bench</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/graphrag-bench/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GraphRAG-Bench</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ldbc-finbench/"><span class="detail-related-reason">Both evaluate</span><span class="detail-related-title">LDBC FinBench</span><span class="detail-related-context">Graph database workloads</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/grbench/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GRBench</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ldbc-graphalytics/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">LDBC Graphalytics</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/graphrag-bench-q142647093/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GraphRAG-Bench</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/graphrag-bench/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GraphRAG-Bench</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
