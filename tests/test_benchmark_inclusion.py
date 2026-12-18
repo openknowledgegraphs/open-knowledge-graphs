@@ -18,11 +18,11 @@ QIDS = {'Q142647092', 'Q142647093', 'Q142647095', 'Q142647096',
         'Q142647098', 'Q142647099', 'Q142647100'}
 
 
-def test_only_individually_reviewed_benchmarks_are_selected():
+def test_existing_reviewed_benchmarks_remain_selected():
     mappings = semantic_config.load_source_mappings()
     inclusions = mappings.inclusion_target_map(semantic_config.ONTOLOGIES_DATASET)
     assert all(inclusions[qid] == OKG.Benchmark for qid in QIDS)
-    assert 'Q816747' not in mappings.class_ids_for(semantic_config.ONTOLOGIES_DATASET)
+    assert next(m for m in mappings.class_mappings if m.source_class_id == 'Q816747').required_subject_ids
     wd = Namespace('http://www.wikidata.org/entity/')
     wdt = Namespace('http://www.wikidata.org/prop/direct/')
     graph = Graph()

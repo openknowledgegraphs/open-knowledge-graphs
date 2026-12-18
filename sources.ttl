@@ -3124,3 +3124,23 @@ src:include-Q142647100 a okg:SourceInclusion ;
     okg:sourceDataset src:WikidataDataset ;
     okg:sourceEntity wd:Q142647100 ;
     okg:targetTerm okg:Benchmark .
+
+# Issue 724: exact subject discovery; use signals only create review candidates.
+src:class-Q816747 a okg:SourceClassMapping ;
+    dcterms:description "Benchmark artifacts with an explicit graph or semantic-technology main subject. Has-use signals require review."@en ;
+    dcterms:source <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/724> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:sourceClassId "Q816747" ;
+    okg:targetTerm okg:Benchmark ;
+    okg:projectionValue "Benchmark" ;
+    okg:sortOrder 125 ;
+    okg:includeSubclasses false ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:requiredSourcePropertyId "P921" ;
+    okg:reviewSourcePropertyId "P366" ;
+    # Knowledge graph, KG construction, RDF, SPARQL, OWL, graph database,
+    # graph algorithm, GeoSPARQL. Exact subjects, without subclass expansion.
+    okg:requiredSubjectId "Q33002955", "Q120971305", "Q54872", "Q54871",
+        "Q826165", "Q595971", "Q30503704", "Q5533918" ;
+    # KG construction and entity linking are review signals, not automatic admission.
+    okg:reviewPurposeId "Q120971305", "Q17012245" .

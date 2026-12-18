@@ -563,12 +563,43 @@ research paper, or the maintaining organization a benchmark. Keep distinct
 projects with the same name separate, and avoid duplicate entries for workloads
 or datasets that are components of a suite.
 
-OKG represents reviewed graph and semantic-technology benchmarks as `okg:Benchmark`
-in the resource dataset. Admission uses evidence-backed, individual
-`SourceInclusion` records; **Q816747 is not a blanket discovery class**. An item
-must have a documented graph-specific evaluation purpose. General RAG evaluation
-or compatibility with a graph-backed application alone does not establish it.
-See the reviewed candidates in [issue #714](https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/714).
+OKG represents graph and semantic-technology benchmarks as `okg:Benchmark`
+in the resource dataset. Discovery has two outcomes, configured in `sources.ttl`:
+
+- **Automatic admission:** direct `P31 = Q816747` AND an exact `P921` (main
+  subject) matching knowledge graph (Q33002955), knowledge graph construction
+  (Q120971305), RDF (Q54872), SPARQL (Q54871), OWL (Q826165), graph database
+  (Q595971), graph algorithm (Q30503704), or GeoSPARQL (Q5533918).
+- **Review only:** direct benchmark membership AND an exact `P366` (has use)
+  matching knowledge graph construction (Q120971305) or entity linking
+  (Q17012245), without a qualifying main subject. This never imports the item.
+  These uses suggest possible graph relevance, not proof of graph-specific
+  evaluation. Extend this concept list only after reviewing the intended use.
+
+Neither rule follows class or target subclass paths. The SPARQL `wdt:` queries
+use Wikidata's truthy, best-ranked nondeprecated values; they do **not** validate
+references. Supply primary-source references when adding factual statements.
+`P921` describes what is evaluated; `P366` describes an actual use. Do not assign
+construction as a use to a benchmark merely because it evaluates construction.
+A relationship using RDF internally (`P2283`), a generic AI/RAG subject, or
+benchmark membership alone is insufficient.
+
+Resource refreshes write review candidates to `build/benchmark-review.json`
+(override with `OKG_BENCHMARK_REVIEW_PATH`) and log their Wikidata links. The
+resource-refresh workflow retains the report as the `benchmark-discovery-review`
+artifact for 14 days. The report excludes already captured resources and explicit source exclusions;
+it is a candidate queue, not an eligibility decision. A failed review query is
+reported as `unavailable`, replacing stale results, without preventing normal
+resource acquisition. Review identity, primary evidence, eligibility, metadata,
+and subject-domain classifications before approving an inclusion. No issues or
+Wikidata edits are created automatically.
+
+Evidence-backed individual `SourceInclusion` records remain supported. Keep the
+seven [#714](https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/714)
+inclusions until their discovery through the new rule and published coverage
+are verified. Older benchmarks with missing subjects need sourced enrichment;
+the query change alone cannot recover them. See
+[#724](https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/724).
 
 Use subject-domain classifications on benchmarks. Do not give a benchmark suite
 a software functional type merely because its distribution includes executable

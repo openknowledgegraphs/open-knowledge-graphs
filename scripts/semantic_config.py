@@ -185,6 +185,9 @@ class SourceClassMapping:
     required_target_types: frozenset[URIRef] = frozenset()
     required_purpose_id: str | None = None
     excluded_subclass_ids: tuple[str, ...] = ()
+    required_subject_ids: tuple[str, ...] = ()
+    review_purpose_ids: tuple[str, ...] = ()
+    review_source_property_id: str | None = None
 
 
 @dataclass(frozen=True)
@@ -398,13 +401,16 @@ def load_source_mappings(path: Path = SOURCES_PATH) -> SourceMappings:
             or not all(QID_RE.fullmatch(value) for value in excluded_subclasses)
         ):
             raise SemanticConfigError(f"Invalid excludedSubclassId for {source_class_id}: {excluded_subclasses}")
+        subjects = tuple(sorted(str(value) for value in graph.objects(subject, OKG.requiredSubjectId)))
+        review_purposes = tuple(sorted(str(value) for value in graph.objects(subject, OKG.reviewPurposeId)))
+        review_property = _optional_literal(graph, subject, OKG.reviewSourcePropertyId)
         purpose = _optional_literal(graph, subject, OKG.requiredPurposeId)
         if purpose is not None and (not re.fullmatch(r"Q[1-9][0-9]*", purpose)
                 or catalogs != frozenset({SOFTWARE_DATASET})):
             raise SemanticConfigError(f"Invalid purpose-constrained class mapping: {subject}")
         relationship = _optional_literal(graph, subject, OKG.requiredSourcePropertyId)
         target_types = frozenset(graph.objects(subject, OKG.requiredTargetType))
-        if relationship is not None or target_types or purpose:
+        if (relationship is not None or target_types or purpose) and not subjects:
             resource_types = {value for node in graph.subjects(RDF.type, OKG.SourceClassMapping)
                               if ONTOLOGIES_DATASET in graph.objects(node, OKG.catalogDataset)
                               for value in graph.objects(node, OKG.targetTerm)}
@@ -414,6 +420,17 @@ def load_source_mappings(path: Path = SOURCES_PATH) -> SourceMappings:
                     or catalogs != frozenset({SOFTWARE_DATASET})
                     or (target_types and traversal not in ("false", "0"))):
                 raise SemanticConfigError(f"Invalid relationship-constrained class mapping: {subject}")
+        if subjects or review_purposes or review_property:
+            if (not subjects or catalogs != frozenset({ONTOLOGIES_DATASET})
+                    or traversal not in ("false", "0")
+                    or relationship != "P921" or target_types or purpose
+                    or (bool(review_purposes) != bool(review_property))
+                    or (review_property is not None and review_property != "P366")
+                    or not all(re.fullmatch(r"Q[1-9][0-9]*", value) for value in subjects + review_purposes)):
+                raise SemanticConfigError(f"Invalid subject-constrained class mapping: {subject}")
+        # Benchmark discovery must never silently become an unrestricted class import.
+        if source_class_id == "Q816747" and not subjects:
+            raise SemanticConfigError("Benchmark class discovery requires exact subjects.")
         class_mappings.append(
             SourceClassMapping(
                 iri=subject,
@@ -427,6 +444,9 @@ def load_source_mappings(path: Path = SOURCES_PATH) -> SourceMappings:
                 required_target_types=target_types,
                 required_purpose_id=purpose,
                 excluded_subclass_ids=excluded_subclasses,
+                required_subject_ids=subjects,
+                review_purpose_ids=review_purposes,
+                review_source_property_id=review_property,
             )
         )
 
