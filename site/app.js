@@ -120,9 +120,6 @@
   const dom = {
     searchInput: document.getElementById("catalog-search"),
     resultsMeta: document.getElementById("results-meta"),
-    sortField: document.getElementById("catalog-sort"),
-    sortDirection: document.getElementById("catalog-sort-direction"),
-    sortHelp: document.getElementById("catalog-sort-help"),
     pagination: document.getElementById("catalog-pagination"),
     previousPage: document.getElementById("previous-page"),
     nextPage: document.getElementById("next-page"),
@@ -1560,9 +1557,7 @@
         ? ` in ${SOFTWARE_TYPE_ID_TO_LABEL.get(state.softwareType)}`
         : "";
     const catalogText = matchingCount === totalCount ? "" : ` (${totalText} total)`;
-    const rankingText = state.sort === "relevance" ? " Sorted by relevance."
-      : ` Sorted by ${SORT_LABELS[state.sort].toLowerCase()}, ${state.order === "asc" ? "ascending" : "descending"}.`;
-    dom.resultsMeta.textContent = `Showing ${rangeText} of ${matchingText} ${label}${categoryText}${queryText}${catalogText}.${rankingText}`;
+    dom.resultsMeta.textContent = `Showing ${rangeText} of ${matchingText} ${label}${categoryText}${queryText}${catalogText}.`;
   }
 
   function updatePagination(pageInfo, matchingCount) {
@@ -1624,22 +1619,6 @@
   }
 
   function updateSortUi() {
-    if (dom.sortField && dom.sortDirection) {
-      clearChildren(dom.sortField);
-      const fields = [...SORT_FIELDS[state.tab]];
-      if (state.q.trim()) fields.unshift("relevance");
-      for (const field of fields) {
-        const option = document.createElement("option");
-        option.value = field;
-        option.textContent = SORT_LABELS[field];
-        dom.sortField.appendChild(option);
-      }
-      dom.sortField.value = state.sort;
-      dom.sortDirection.value = state.order;
-      dom.sortDirection.disabled = state.sort === "relevance";
-      if (dom.sortHelp) dom.sortHelp.hidden = state.sort !== "documentationScore";
-    }
-
     dom.sortButtons.forEach((button) => {
       const panel = button.closest("[data-panel]");
       if (!panel) {
@@ -1849,16 +1828,6 @@
         toggleSort(sortKey);
       });
     });
-
-    if (dom.sortField && dom.sortDirection) {
-      const selectSort = () => {
-        const sort = dom.sortField.value;
-        if (!isSortAllowed(state.tab, sort)) return;
-        applyState({ ...state, sort, order: dom.sortDirection.value, page: 1 });
-      };
-      dom.sortField.addEventListener("change", selectSort);
-      dom.sortDirection.addEventListener("change", selectSort);
-    }
 
     dom.categorySelect?.addEventListener("change", () => {
       const category = dom.categorySelect.value;
