@@ -92,8 +92,14 @@ def test_reviewed_ir_benchmarks_import_without_false_graph_subjects():
     records, _, _ = fetch_data.parse_ontology_rows(rows, {str(wd[q]): q for q in qids}, {}, {}, inclusions)
     assert len(records) == 2
     assert all(r.types == {OKG.Benchmark} for r in records.values())
-    classifications = Graph().parse(ROOT / 'curation/classifications.ttl')
-    assert all((wd[q], OKG.category, OKG.TechnologyWeb) in classifications for q in qids)
+    # Domain review is maintained as source-bound decisions, not the generated
+    # classifications projection (which may use an older published snapshot).
+    import shared_tags
+    decisions = shared_tags.load_overrides(ROOT)
+    for slug in ('bright-q142741756', 'beir-benchmark-suite'):
+        key = ('https://openknowledgegraphs.com/resource/' + slug + '/', str(OKG.TechnologyWeb))
+        assert key in decisions
+
 
 
 def test_bergen_remains_software_not_a_benchmark():

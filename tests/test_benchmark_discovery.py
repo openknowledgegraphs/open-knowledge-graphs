@@ -161,14 +161,30 @@ def test_ontology_alignment_benchmark_excludes_papers_and_subject_only_items(reg
     assert {row['item']['value'].rsplit('/', 1)[-1] for row in rows} == {'Q201'}
 
 
-def test_prepared_batch_has_valid_primary_classifications():
-    from semantic_config import load_controlled_vocabulary, load_curated_assignments
-    root = Path(__file__).resolve().parents[1]
-    curated = load_curated_assignments(root/'curation/classifications.ttl',
-        load_controlled_vocabulary(root/'vocabularies/categories.ttl'),
-        load_controlled_vocabulary(root/'vocabularies/software-types.ttl'))
+def test_prepared_batch_has_source_bound_domain_reviews():
+    import shared_tags as tags
+    import classification_review as review
     from benchmark_capabilities import assignments
-    reviewed_benchmarks = assignments(root)[1]
-    assert set(reviewed_benchmarks) <= curated.categories.keys()
-    assert str(curated.categories['Q142747297']).endswith('#LifeSciences')
-    assert str(curated.categories['Q142742710']).endswith('#Geospatial')
+    root = Path(__file__).resolve().parents[1]
+    registry = json.loads((root/'data/uri_registry.json').read_text())['resource']
+    decisions = tags.load_overrides(root)
+    bindings = review.correction_bindings(root, 'resource')
+    terms = tags.load_vocabulary(root)[0]
+    reviewed = set(assignments(root)[1])
+    # These seven precede the recovered batch and retain their existing reviews.
+    earlier = {'Q142647092', 'Q142647093', 'Q142647095', 'Q142647096',
+               'Q142647098', 'Q142647099', 'Q142647100'}
+    for qid in reviewed - earlier:
+        owner = tags.BASE + 'resource/' + registry[qid] + '/'
+        rows = [(key, value) for key, value in decisions.items()
+                if key[0] == owner and key[1] in terms
+                and terms[key[1]]['dimension'] == 'domains']
+        assert len(rows) == 1, qid
+        key, value = rows[0]
+        binding = bindings[tags.digest([key, value])]
+        assert binding['owner'] == owner
+        assert binding['fieldHashes'][value['sourceField']] == tags.digest(
+            tags.normalize_evidence(value['supportingText']))
+    for qid, suffix in [('Q142747297', 'LifeSciences'), ('Q142742710', 'Geospatial')]:
+        key = (tags.BASE + 'resource/' + registry[qid] + '/', str(tags.OKG) + suffix)
+        assert key in decisions

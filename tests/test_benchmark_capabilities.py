@@ -80,6 +80,8 @@ def test_shared_capability_recommendation_has_graph_evidence_and_page():
     assert item['evaluatesCapabilities'][0]['id']=='alignment'
     html=generate_pages.make_page(item,'resource','anatomy')
     assert '>Evaluates</h2>' in html
+    assert '>Tests the same capability</span>' in html
+    assert '>Ontology alignment</span>' in html
     assert 'capability=alignment' in html
     assert str(O.evaluatesCapability) in html
 
