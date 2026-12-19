@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:53:56Z",
+  "generatedAt": "2026-12-19T07:15:45Z",
   "items": [
     {
       "aliases": [
@@ -5671,8 +5671,31 @@
           "title": "AI Risk Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/bibliographic-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/",
           "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/agent-contract-ontology/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/"
+              }
+            ],
+            "text": "Same resource type: Ontology"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/agent-contract-ontology/#recommendation-277aeb48dc381270957c",
+          "title": "asset-knowledge ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bibliographic-ontology/",
+          "rank": 4,
           "reason": {
             "code": "shared_resource_type",
             "direction": "shared",
@@ -5695,7 +5718,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/bibliographic-reference-ontology/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_resource_type",
             "direction": "shared",
@@ -5715,29 +5738,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/agent-contract-ontology/#recommendation-1f84c18c30705ec1563f",
           "title": "Bibliographic Reference Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/bimerr-occupancy-profile-ontology/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_resource_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#Ontology",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/agent-contract-ontology/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#Ontology",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/bimerr-occupancy-profile-ontology/"
-              }
-            ],
-            "text": "Same resource type: Ontology"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/agent-contract-ontology/#recommendation-f42ffc6e31a41e14a8a6",
-          "title": "BIMERR Occupancy Profile ontology"
         }
       ],
       "sharedTags": {
@@ -10205,7 +10205,7 @@
         ],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -23258,6 +23258,254 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q4808788"
     },
     {
+      "aliases": [
+        "asset-knowledge vocabulary"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/",
+      "categories": [],
+      "description": "ontology for impact-investment reporting requirements, alignments and derived results",
+      "detailStatements": [
+        {
+          "label": "https://w3id.org/asset-knowledge/ns",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142825337-76405E10-B8E7-40E0-9D2D-D5B37A98BD0E",
+          "value": {
+            "type": "uri",
+            "value": "https://w3id.org/asset-knowledge/ns"
+          }
+        },
+        {
+          "label": "Creative Commons Attribution 4.0 International",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142825337-8EF6DED6-7D68-421E-A5EA-3271836DBD4C",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q20007257"
+          }
+        },
+        {
+          "label": "https://github.com/mrgarth/asset-knowledge-engine",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142825337-A0E6F5A5-24D4-4687-A013-BAF2CDCB3D18",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/mrgarth/asset-knowledge-engine"
+          }
+        },
+        {
+          "label": "https://w3id.org/asset-knowledge/ns#",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142825337-A21323EA-DE52-4A89-8146-53DC076D75EE",
+          "value": {
+            "type": "uri",
+            "value": "https://w3id.org/asset-knowledge/ns#"
+          }
+        }
+      ],
+      "documentation": [
+        "https://github.com/mrgarth/asset-knowledge-engine/blob/ontology-v1.0.0/app/ontology/README.md"
+      ],
+      "downloads": [
+        "https://raw.githubusercontent.com/mrgarth/asset-knowledge-engine/ontology-v1.0.0/app/ontology/asset-knowledge.ttl"
+      ],
+      "homepage": "https://w3id.org/asset-knowledge/ns",
+      "latestRelease": {
+        "date": "2026-12-15",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/322115960107f9c283f6f6688bb9ebe4",
+            "precision": 11,
+            "value": "2026-12-15T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-15T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/736e95dfc47a3dcc9a908d3e83bae4b8550dedca": {
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/mrgarth/asset-knowledge-engine/blob/ontology-v1.0.0/app/ontology/CHANGELOG.md"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142825337-2C03B225-F1A8-426F-BBC8-DAF29BB3C51F",
+        "version": "1.0.0"
+      },
+      "latestVersion": "1.0.0",
+      "licenses": [
+        "Creative Commons Attribution 4.0 International"
+      ],
+      "namespaceURI": "https://w3id.org/asset-knowledge/ns#",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/asset-knowledge-engine/",
+          "rank": 1,
+          "reason": {
+            "code": "used_by",
+            "direction": "reverse",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q142825337",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/asset-knowledge-engine/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q142825337",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142825281",
+                "target": "http://www.wikidata.org/entity/Q142825337"
+              }
+            ],
+            "text": "Used by"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/#recommendation-00e5b2501d6421bfa9aa",
+          "title": "Asset Knowledge Engine"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/agent-contract-ontology/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/agent-contract-ontology/"
+              }
+            ],
+            "text": "Same resource type: Ontology"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/#recommendation-11bc5042074ecee7687b",
+          "title": "Agent Contract Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/"
+              }
+            ],
+            "text": "Same resource type: Ontology"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/#recommendation-982c89cce58be1e18ceb",
+          "title": "Agriculture Product Types Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/ai-risk-ontology/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/ai-risk-ontology/"
+              }
+            ],
+            "text": "Same resource type: Ontology"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/#recommendation-f5845183dcda63afa7c9",
+          "title": "AI Risk Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bibliographic-ontology/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bibliographic-ontology/"
+              }
+            ],
+            "text": "Same resource type: Ontology"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/#recommendation-9e6288792621beb61052",
+          "title": "Bibliographic Ontology"
+        }
+      ],
+      "releaseDate": "2026-12-15",
+      "releaseDatePrecision": "day",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "sourceRepo": "https://github.com/mrgarth/asset-knowledge-engine",
+      "title": "asset-knowledge ontology",
+      "types": [
+        "Ontology"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142825337"
+    },
+    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/association-football-lexicon/",
       "categories": [
@@ -34219,6 +34467,18 @@
       "description": "benchmark suite for evaluating RDF stores and SPARQL endpoints",
       "detailStatements": [
         {
+          "label": "https://sourceforge.net/p/bsbmtools/code/HEAD/tree/",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q140705951-74A972AA-8145-4B5A-9108-6DC4F3CDCEB2",
+          "value": {
+            "type": "uri",
+            "value": "https://sourceforge.net/p/bsbmtools/code/HEAD/tree/"
+          }
+        },
+        {
           "label": "http://wifo5-03.informatik.uni-mannheim.de/bizer/berlinsparqlbenchmark/",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
@@ -34267,6 +34527,7 @@
         ],
         "tools": []
       },
+      "sourceRepo": "https://sourceforge.net/p/bsbmtools/code/HEAD/tree/",
       "title": "Berlin SPARQL Benchmark",
       "types": [
         "Benchmark"
@@ -113266,7 +113527,7 @@
           "title": "AI Risk Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/bibliographic-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/",
           "rank": 5,
           "reason": {
             "code": "shared_resource_type",
@@ -113280,13 +113541,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#Ontology",
                 "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/bibliographic-ontology/"
+                "subject": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/"
               }
             ],
             "text": "Same resource type: Ontology"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/decision-ontology/#recommendation-9e6288792621beb61052",
-          "title": "Bibliographic Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/decision-ontology/#recommendation-277aeb48dc381270957c",
+          "title": "asset-knowledge ontology"
         }
       ],
       "sharedTags": {
@@ -138028,8 +138289,31 @@
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138362306/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494245/",
           "rank": 1,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494682/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494245/"
+              }
+            ],
+            "text": "Same domain: Environment & Agriculture"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494682/#recommendation-912576322efe21bf5705",
+          "title": "XEML Environment Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138362306/",
+          "rank": 2,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -138052,7 +138336,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138455979/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -138075,7 +138359,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494068/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -138098,7 +138382,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494072/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -138118,29 +138402,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494682/#recommendation-59c5395757bff3759016",
           "title": "ecosim ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494107/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138494682/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/en-q138494107/"
-              }
-            ],
-            "text": "Same domain: Environment & Agriculture"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494682/#recommendation-acf10707a77676ce5505",
-          "title": "EXTeRnAl Conditions Taxonomy (EXTRACT)"
         }
       ],
       "sharedTags": {
@@ -175911,7 +176172,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -329613,8 +329874,31 @@
           "title": "AI Risk Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/bibliographic-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/",
           "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/ontology-for-biomarkers-of-clinical-interest/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Ontology",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/"
+              }
+            ],
+            "text": "Same resource type: Ontology"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/ontology-for-biomarkers-of-clinical-interest/#recommendation-277aeb48dc381270957c",
+          "title": "asset-knowledge ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bibliographic-ontology/",
+          "rank": 5,
           "reason": {
             "code": "shared_resource_type",
             "direction": "shared",
@@ -329634,29 +329918,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/ontology-for-biomarkers-of-clinical-interest/#recommendation-9e6288792621beb61052",
           "title": "Bibliographic Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/bibliographic-reference-ontology/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_resource_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#Ontology",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/ontology-for-biomarkers-of-clinical-interest/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#Ontology",
-                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/bibliographic-reference-ontology/"
-              }
-            ],
-            "text": "Same resource type: Ontology"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/ontology-for-biomarkers-of-clinical-interest/#recommendation-1f84c18c30705ec1563f",
-          "title": "Bibliographic Reference Ontology"
         }
       ],
       "sharedTags": {
@@ -430406,7 +430667,7 @@
           "title": "AI Risk Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/bibliographic-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/",
           "rank": 5,
           "reason": {
             "code": "shared_resource_type",
@@ -430420,13 +430681,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#Ontology",
                 "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/bibliographic-ontology/"
+                "subject": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/"
               }
             ],
             "text": "Same resource type: Ontology"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/simple-standard-name-ontology/#recommendation-9e6288792621beb61052",
-          "title": "Bibliographic Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/simple-standard-name-ontology/#recommendation-277aeb48dc381270957c",
+          "title": "asset-knowledge ontology"
         }
       ],
       "releaseDate": "2025-11-26",
@@ -432063,7 +432324,7 @@
           "title": "AI Risk Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/bibliographic-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/",
           "rank": 5,
           "reason": {
             "code": "shared_resource_type",
@@ -432077,13 +432338,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#Ontology",
                 "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
-                "subject": "https://openknowledgegraphs.com/resource/bibliographic-ontology/"
+                "subject": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/"
               }
             ],
             "text": "Same resource type: Ontology"
           },
-          "recommendationId": "https://openknowledgegraphs.com/resource/smart-protocols-semantic-representation-for-experimental-protocols/#recommendation-9e6288792621beb61052",
-          "title": "Bibliographic Ontology"
+          "recommendationId": "https://openknowledgegraphs.com/resource/smart-protocols-semantic-representation-for-experimental-protocols/#recommendation-277aeb48dc381270957c",
+          "title": "asset-knowledge ontology"
         }
       ],
       "sharedTags": {
@@ -489841,6 +490102,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494360/",
       "categories": [],
+      "description": "vocabulary for migrant research data in the VODANA project",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/MNV",
@@ -489857,6 +490119,123 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/MNV",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494109/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494360/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494109/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494360/#recommendation-7f1695cc2f87bbfa368b",
+          "title": "VODANA-MIGRANTS-PRESS ARTICLES"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494634/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494360/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494634/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494360/#recommendation-638e0f93b27c604bdf53",
+          "title": "VODANA MIGRANTS VOCABULARY"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494926/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494360/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494926/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494360/#recommendation-089af189691f620871fe",
+          "title": "VODANA-MIGRANTS-INTERVIEWS"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494360/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494360/#recommendation-74f6de9e5d533364fe85",
+          "title": "Addgene RDF dataset"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494360/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494360/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -489878,6 +490257,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494634/",
       "categories": [],
+      "description": "vocabulary for research on COVID-19 impacts on sub-Saharan African migrants in Tunisia",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANA-MIGRANTS",
@@ -489894,10 +490274,127 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/VODANA-MIGRANTS",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494109/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494634/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494109/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494634/#recommendation-7f1695cc2f87bbfa368b",
+          "title": "VODANA-MIGRANTS-PRESS ARTICLES"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494360/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494634/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494360/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494634/#recommendation-d41ebc6523df03b9a558",
+          "title": "VODANA Migrants"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494926/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494634/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494926/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494634/#recommendation-089af189691f620871fe",
+          "title": "VODANA-MIGRANTS-INTERVIEWS"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494634/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494634/#recommendation-74f6de9e5d533364fe85",
+          "title": "Addgene RDF dataset"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494634/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494634/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -489972,6 +490469,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494926/",
       "categories": [],
+      "description": "vocabulary for data from interviews with sub-Saharan African migrants in the VODANA project",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANA-MI",
@@ -489988,10 +490486,127 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/VODANA-MI",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494109/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494926/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494109/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494926/#recommendation-7f1695cc2f87bbfa368b",
+          "title": "VODANA-MIGRANTS-PRESS ARTICLES"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494360/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494926/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494360/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494926/#recommendation-d41ebc6523df03b9a558",
+          "title": "VODANA Migrants"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494634/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494926/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494634/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494926/#recommendation-638e0f93b27c604bdf53",
+          "title": "VODANA MIGRANTS VOCABULARY"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494926/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494926/#recommendation-74f6de9e5d533364fe85",
+          "title": "Addgene RDF dataset"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494926/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494926/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -490009,6 +490624,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494109/",
       "categories": [],
+      "description": "vocabulary for data from press articles about sub-Saharan African migrants in the VODANA project",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANA-MPA",
@@ -490025,10 +490641,127 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/VODANA-MPA",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494360/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494109/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494360/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494109/#recommendation-d41ebc6523df03b9a558",
+          "title": "VODANA Migrants"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494634/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494109/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494634/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494109/#recommendation-638e0f93b27c604bdf53",
+          "title": "VODANA MIGRANTS VOCABULARY"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494926/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494109/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494926/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494109/#recommendation-089af189691f620871fe",
+          "title": "VODANA-MIGRANTS-INTERVIEWS"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494109/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494109/#recommendation-74f6de9e5d533364fe85",
+          "title": "Addgene RDF dataset"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494109/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494109/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -490103,6 +490836,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494120/",
       "categories": [],
+      "description": "vocabulary of health-facility codes and names used by the VODANA project in Africa",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANAMFLCODE",
@@ -490119,10 +490853,127 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/VODANAMFLCODE",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494992/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494120/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494992/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494120/#recommendation-b867aed41d06dc124bea",
+          "title": "VODANAINSNAMES"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494120/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494120/#recommendation-74f6de9e5d533364fe85",
+          "title": "Addgene RDF dataset"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494120/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494120/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/babelnet/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494120/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/babelnet/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494120/#recommendation-f1c42bfa80da6b41405e",
+          "title": "BabelNet"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494120/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494120/#recommendation-853d62165ab45824f953",
+          "title": "Bio2RDF::Chembl"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -490140,6 +490991,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494992/",
       "categories": [],
+      "description": "vocabulary of institution names participating in the VODANA project",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/INSNAME",
@@ -490156,6 +491008,123 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/INSNAME",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494120/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494992/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494120/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494992/#recommendation-da9b7e1c63eaf8a80767",
+          "title": "VODANAFACILITIESLIST"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494992/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494992/#recommendation-74f6de9e5d533364fe85",
+          "title": "Addgene RDF dataset"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494992/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494992/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/babelnet/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494992/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/babelnet/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494992/#recommendation-f1c42bfa80da6b41405e",
+          "title": "BabelNet"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494992/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494992/#recommendation-853d62165ab45824f953",
+          "title": "Bio2RDF::Chembl"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -490177,6 +491146,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494798/",
       "categories": [],
+      "description": "controlled vocabulary of terms and semantic properties used in VODANA data-collection templates",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANA-GENERAL",
@@ -490193,10 +491163,127 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/VODANA-GENERAL",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494798/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494798/#recommendation-74f6de9e5d533364fe85",
+          "title": "Addgene RDF dataset"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494798/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494798/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/babelnet/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494798/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/babelnet/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494798/#recommendation-f1c42bfa80da6b41405e",
+          "title": "BabelNet"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494798/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494798/#recommendation-853d62165ab45824f953",
+          "title": "Bio2RDF::Chembl"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-goa/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494798/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-goa/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494798/#recommendation-babea6aef08dbff52401",
+          "title": "Bio2RDF::Goa"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -490214,6 +491301,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495032/",
       "categories": [],
+      "description": "controlled vocabulary for data collected using Uganda’s outpatient register",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANAUGANDA",
@@ -490230,6 +491318,123 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/VODANAUGANDA",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495032/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495032/#recommendation-74f6de9e5d533364fe85",
+          "title": "Addgene RDF dataset"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495032/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495032/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/babelnet/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495032/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/babelnet/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495032/#recommendation-f1c42bfa80da6b41405e",
+          "title": "BabelNet"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495032/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495032/#recommendation-853d62165ab45824f953",
+          "title": "Bio2RDF::Chembl"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-goa/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495032/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-goa/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495032/#recommendation-babea6aef08dbff52401",
+          "title": "Bio2RDF::Goa"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -493046,6 +494251,7 @@
         "Technology & Web"
       ],
       "category": "Technology & Web",
+      "description": "ontology for describing and automating interactions with web services and batch execution engines",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/WSIO",
@@ -493062,11 +494268,128 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/WSIO",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494897/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494897/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138362425/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494897/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138362425/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494897/#recommendation-70ba187970ce11fb6ccb",
+          "title": "Cocoon Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138362426/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494897/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138362426/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494897/#recommendation-46e1153acc4eb86f8efd",
+          "title": "DataID Core Vocabulary"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138362438/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494897/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138362438/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494897/#recommendation-6f8938422b33b5b713dd",
+          "title": "PHDD Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138493742/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494897/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138493742/"
+              }
+            ],
+            "text": "Same domain: Technology & Web"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494897/#recommendation-9eb76697802539478228",
+          "title": "Genealogical Trees"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -493725,6 +495048,7 @@
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "semantic data model for questions and answers in the WHO COVID-19 rapid case-report form",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/COVIDCRFRAPID",
@@ -493741,11 +495065,128 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/COVIDCRFRAPID",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-mesh/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494061/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-mesh/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494061/#recommendation-5f0adbb8258927163d87",
+          "title": "Bio2RDF::Mesh"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-ndc/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494061/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-ndc/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494061/#recommendation-a9cbd9c8d86c4f0b4eda",
+          "title": "Bio2RDF::Ndc"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-sider/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494061/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-sider/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494061/#recommendation-b141168ba15fca4160e4",
+          "title": "Bio2RDF::Sider"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/clinicaltrials-gov/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494061/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/clinicaltrials-gov/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494061/#recommendation-e54d8fe714ecc9d93d73",
+          "title": "ClinicalTrials.gov"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/digital-health-and-medical-technologies/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494061/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/digital-health-and-medical-technologies/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494061/#recommendation-e882dd3343f0c0444394",
+          "title": "digital health and medical technologies"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -496451,7 +497892,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -496540,7 +497981,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -496575,34 +498016,16 @@
         "Wikidata graph"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/wikidata-query-service-database/",
-      "categories": [
-        "Technology & Web"
-      ],
-      "category": "Technology & Web",
-      "description": "Bazegraph graph database that powers the Wikidata Query Service",
+      "categories": [],
+      "description": "RDF database providing Wikidata data for querying through the Wikidata Query Service",
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
-              "phrase": "Bazegraph graph database that powers the Wikidata Query Service",
-              "reviewState": "automated",
-              "source": "https://openknowledgegraphs.com/resource/wikidata-query-service-database/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-            "label": "Technology & Web"
-          }
-        ],
+        "domains": [],
         "tools": []
       },
       "title": "Wikidata query service database",
@@ -496627,7 +498050,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -496840,6 +498263,7 @@
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "ontology for representing knowledge about epilepsy management in women of childbearing age",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/WWECA",
@@ -496856,11 +498280,128 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/WWECA",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-mesh/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495134/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-mesh/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495134/#recommendation-5f0adbb8258927163d87",
+          "title": "Bio2RDF::Mesh"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-ndc/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495134/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-ndc/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495134/#recommendation-a9cbd9c8d86c4f0b4eda",
+          "title": "Bio2RDF::Ndc"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-sider/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495134/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-sider/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495134/#recommendation-b141168ba15fca4160e4",
+          "title": "Bio2RDF::Sider"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/clinicaltrials-gov/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495134/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/clinicaltrials-gov/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495134/#recommendation-e54d8fe714ecc9d93d73",
+          "title": "ClinicalTrials.gov"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/digital-health-and-medical-technologies/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138495134/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/digital-health-and-medical-technologies/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138495134/#recommendation-e882dd3343f0c0444394",
+          "title": "digital health and medical technologies"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -497480,11 +499021,8 @@
         "XA"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/xa-extended-authorities/",
-      "categories": [
-        "Library & Cultural Heritage"
-      ],
-      "category": "Library & Cultural Heritage",
-      "description": "part of VIAF",
+      "categories": [],
+      "description": "OCLC extended authority file used to correct automatic clustering in VIAF",
       "documentation": [
         "http://viaf.org/viaf/partnerpages/XA.html"
       ],
@@ -497492,25 +499030,10 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "human-review",
-              "phrase": "part of VIAF",
-              "reviewState": "reviewed",
-              "source": "https://openknowledgegraphs.com/resource/xa-extended-authorities/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
-            "label": "Library & Cultural Heritage"
-          }
-        ],
+        "domains": [],
         "tools": []
       },
       "title": "xA Extended Authorities",
@@ -497722,6 +499245,7 @@
         "Environment & Agriculture"
       ],
       "category": "Environment & Agriculture",
+      "description": "ontology for describing abiotic environmental conditions in plant experiments",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/XEO",
@@ -497738,11 +499262,128 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/XEO",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494682/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494245/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494682/"
+              }
+            ],
+            "text": "Same domain: Environment & Agriculture"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494245/#recommendation-3c78983564235cead261",
+          "title": "Environment Ontology for Livestock"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138362306/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494245/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138362306/"
+              }
+            ],
+            "text": "Same domain: Environment & Agriculture"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494245/#recommendation-7b0d4329ada7a6b6a263",
+          "title": "Cereal Plant Development"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138455979/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494245/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138455979/"
+              }
+            ],
+            "text": "Same domain: Environment & Agriculture"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494245/#recommendation-93e38cddbfe498f5df49",
+          "title": "Environmental Exposure Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494068/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494245/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494068/"
+              }
+            ],
+            "text": "Same domain: Environment & Agriculture"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494245/#recommendation-10152e53ce832bd39fa6",
+          "title": "InfraRisk Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494072/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494245/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494072/"
+              }
+            ],
+            "text": "Same domain: Environment & Agriculture"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494245/#recommendation-59c5395757bff3759016",
+          "title": "ecosim ontology"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -497776,11 +499417,8 @@
         "Xenopus Anatomy Ontology"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/",
-      "categories": [
-        "Life sciences"
-      ],
-      "category": "Life sciences",
-      "description": "Ontology of the anatomy of the African clawed frog (Xenopus laevis).",
+      "categories": [],
+      "description": "ontology of the anatomy and development of Xenopus laevis and Xenopus tropicalis",
       "detailStatements": [
         {
           "label": "Creative Commons Attribution 3.0 Unported",
@@ -497943,96 +499581,96 @@
           "title": "Basic Formal Ontology"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/biological-spatial-ontology/",
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/amphioxus-development-and-anatomy-ontology/",
           "rank": 2,
           "reason": {
-            "code": "shared_category",
+            "code": "shared_resource_type",
             "direction": "shared",
             "path": [
               {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
                 "subject": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/"
               },
               {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/amphioxus-development-and-anatomy-ontology/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/#recommendation-c35da11a7b1381ee4267",
+          "title": "Amphioxus Development and Anatomy Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/zebrafish-anatomical-ontology/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/zebrafish-anatomical-ontology/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/#recommendation-e3c1f8001124ec8b055a",
+          "title": "Zebrafish Anatomical Ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/#recommendation-6ab1f5da1b40d4cc0e4d",
+          "title": "An ontology of core ecological entities"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/biological-spatial-ontology/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
                 "subject": "https://openknowledgegraphs.com/resource/biological-spatial-ontology/"
               }
             ],
-            "text": "Same domain: Life sciences"
+            "text": "Same resource type: Knowledge Graph"
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/#recommendation-0bc68bdf4d60cfeb7ef5",
           "title": "Biological Spatial Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/ctenophore-ontology/",
-          "rank": 3,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/ctenophore-ontology/"
-              }
-            ],
-            "text": "Same domain: Life sciences"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/#recommendation-f898b1f45a8482370c7b",
-          "title": "Ctenophore Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/hupo-psi-cross-linking-and-derivatization-reagents-controlled-vocabulary/",
-          "rank": 4,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/hupo-psi-cross-linking-and-derivatization-reagents-controlled-vocabulary/"
-              }
-            ],
-            "text": "Same domain: Life sciences"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/#recommendation-d1e65120ab62f7a360a3",
-          "title": "HUPO-PSI cross-linking and derivatization reagents controlled vocabulary"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/interaction-network-ontology/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/interaction-network-ontology/"
-              }
-            ],
-            "text": "Same domain: Life sciences"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/#recommendation-7ef37d15d36105733c97",
-          "title": "Interaction Network Ontology"
         }
       ],
       "releaseDate": "2024-09-03",
@@ -498040,28 +499678,11 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [
-          {
-            "broader": [
-              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
-            ],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
-              "phrase": "Ontology of the anatomy of the African clawed frog (Xenopus laevis).",
-              "reviewState": "automated",
-              "source": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
-            "label": "Life sciences"
-          }
-        ],
+        "domains": [],
         "tools": []
       },
       "sourceRepo": "https://github.com/xenopus-anatomy/xao",
@@ -498230,7 +499851,7 @@
         "activities": [],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -500147,10 +501768,131 @@
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/",
       "categories": [],
+      "description": "knowledge graph supporting Yahoo products and services, including web search and commerce",
+      "documentation": [
+        "https://www.yahooinc.com/research/research-areas/knowledge-graphs"
+      ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/#recommendation-74f6de9e5d533364fe85",
+          "title": "Addgene RDF dataset"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/babelnet/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/babelnet/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/#recommendation-f1c42bfa80da6b41405e",
+          "title": "BabelNet"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/#recommendation-853d62165ab45824f953",
+          "title": "Bio2RDF::Chembl"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-goa/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-goa/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/#recommendation-babea6aef08dbff52401",
+          "title": "Bio2RDF::Goa"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -500448,6 +502190,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138362280/",
       "categories": [],
+      "description": "RDF/OWL representation of SenseLab neuroscience databases",
       "detailStatements": [
         {
           "label": "http://neuroweb.med.yale.edu/senselab/",
@@ -500461,6 +502204,9 @@
             "value": "http://neuroweb.med.yale.edu/senselab/"
           }
         }
+      ],
+      "documentation": [
+        "https://www.w3.org/TR/hcls-senselab/"
       ],
       "homepage": "http://neuroweb.med.yale.edu/senselab/",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
@@ -501192,21 +502938,9 @@
       ],
       "category": "Life sciences",
       "description": "ontology-driven knowledge base for yeast biology research",
-      "detailStatements": [
-        {
-          "label": "http://www2007.org/workshops/paper_130.pdf",
-          "property": "http://www.wikidata.org/entity/P856",
-          "propertyLabel": "official website",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q55118654-0B03BCCA-8397-42DB-9184-8CA9C726A264",
-          "value": {
-            "type": "uri",
-            "value": "http://www2007.org/workshops/paper_130.pdf"
-          }
-        }
+      "documentation": [
+        "https://archives.iw3c2.org/www2007/workshops/paper_130.pdf"
       ],
-      "homepage": "http://www2007.org/workshops/paper_130.pdf",
       "relatedTools": [
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/basic-formal-ontology/",
@@ -501389,6 +503123,7 @@
         "Library & Cultural Heritage"
       ],
       "category": "General / Cross-domain",
+      "description": "Finnish general thesaurus for indexing and information retrieval, maintained until 2019",
       "detailStatements": [
         {
           "label": "Creative Commons CC0 License",
@@ -501509,8 +503244,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -503479,6 +505214,7 @@
         "General / Cross-domain"
       ],
       "category": "General / Cross-domain",
+      "description": "vocabulary for administrative metadata about ZonMw-funded research projects",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/ZONMW-ADMIN-MD",
@@ -503495,11 +505231,128 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/ZONMW-ADMIN-MD",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494912/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494912/#recommendation-74f6de9e5d533364fe85",
+          "title": "Addgene RDF dataset"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494912/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494912/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/babelnet/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494912/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/babelnet/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494912/#recommendation-f1c42bfa80da6b41405e",
+          "title": "BabelNet"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494912/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494912/#recommendation-853d62165ab45824f953",
+          "title": "Bio2RDF::Chembl"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-goa/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494912/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-goa/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494912/#recommendation-babea6aef08dbff52401",
+          "title": "Bio2RDF::Goa"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -503528,12 +505381,15 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q138494912"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "ZonMW Project Content Vocabulary"
+      ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494600/",
       "categories": [
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "controlled vocabulary for ZonMw COVID-19 project content metadata",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/ZONMW-CONTENT",
@@ -503550,11 +505406,128 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/ZONMW-CONTENT",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-mesh/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494600/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-mesh/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494600/#recommendation-5f0adbb8258927163d87",
+          "title": "Bio2RDF::Mesh"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-ndc/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494600/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-ndc/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494600/#recommendation-a9cbd9c8d86c4f0b4eda",
+          "title": "Bio2RDF::Ndc"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-sider/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494600/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-sider/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494600/#recommendation-b141168ba15fca4160e4",
+          "title": "Bio2RDF::Sider"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/clinicaltrials-gov/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494600/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/clinicaltrials-gov/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494600/#recommendation-e54d8fe714ecc9d93d73",
+          "title": "ClinicalTrials.gov"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/digital-health-and-medical-technologies/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_category",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494600/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#Healthcare",
+                "predicate": "https://openknowledgegraphs.com/ontology#category",
+                "subject": "https://openknowledgegraphs.com/resource/digital-health-and-medical-technologies/"
+              }
+            ],
+            "text": "Same domain: Healthcare"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494600/#recommendation-e882dd3343f0c0444394",
+          "title": "digital health and medical technologies"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -503585,9 +505558,12 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q138494600"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "ZonMW Generic Vocabulary"
+      ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494106/",
       "categories": [],
+      "description": "controlled vocabulary of generic terms for ZonMw project content metadata",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/ZONMW-GENERIC",
@@ -503604,6 +505580,123 @@
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/ZONMW-GENERIC",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494600/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494106/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494600/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494106/#recommendation-829fea51af84a698e937",
+          "title": "ZonMW COVID-19"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494106/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494106/#recommendation-74f6de9e5d533364fe85",
+          "title": "Addgene RDF dataset"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494106/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494106/#recommendation-6a899e91f4f1e0c31fd4",
+          "title": "Artificial Intelligence Knowledge Graph"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/babelnet/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494106/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/babelnet/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494106/#recommendation-f1c42bfa80da6b41405e",
+          "title": "BabelNet"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_resource_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/en-q138494106/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraph",
+                "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+                "subject": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/"
+              }
+            ],
+            "text": "Same resource type: Knowledge Graph"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/en-q138494106/#recommendation-853d62165ab45824f953",
+          "title": "Bio2RDF::Chembl"
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:52:51Z",
+  "generatedAt": "2026-12-19T06:33:39Z",
   "items": [
     {
       "aliases": [],
@@ -7087,6 +7087,223 @@
         }
       ],
       "wikidataId": "https://www.wikidata.org/wiki/Q124653432"
+    },
+    {
+      "aliases": [
+        "asset-knowledge",
+        "asset-knowledge-engine"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/asset-knowledge-engine/",
+      "categories": [],
+      "description": "prototype software for constructing knowledge graphs for impact-investment reporting",
+      "detailStatements": [
+        {
+          "label": "https://github.com/mrgarth/asset-knowledge-engine",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142825281-21816EE6-92D9-4475-A8CA-744905C330E2",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/mrgarth/asset-knowledge-engine"
+          }
+        },
+        {
+          "label": "Apache License 2.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142825281-AFF688C9-BED3-4181-9CB1-419A18DD992E",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13785927"
+          }
+        },
+        {
+          "label": "https://github.com/mrgarth/asset-knowledge-engine",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142825281-BAEE9F04-AA26-4823-93A2-6D2811151FC1",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/mrgarth/asset-knowledge-engine"
+          }
+        }
+      ],
+      "documentation": [
+        "https://github.com/mrgarth/asset-knowledge-engine/blob/main/app/README.md"
+      ],
+      "homepage": "https://github.com/mrgarth/asset-knowledge-engine",
+      "latestRelease": {
+        "date": "2026-12-15",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/322115960107f9c283f6f6688bb9ebe4",
+            "precision": 11,
+            "value": "2026-12-15T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-15T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/87c472ee9c272ffc5ff36d7be2243bf4104186bf": {
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/mrgarth/asset-knowledge-engine/blob/v0.2.0/CHANGELOG.md"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142825281-42AF561E-4DA0-436A-A4D6-E5C27830909A",
+        "version": "0.2.0"
+      },
+      "latestVersion": "0.2.0",
+      "licenses": [
+        "Apache License 2.0"
+      ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/",
+          "rank": 1,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q142825337",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/asset-knowledge-engine/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q142825337",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142825281",
+                "target": "http://www.wikidata.org/entity/Q142825337"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/asset-knowledge-engine/#recommendation-277aeb48dc381270957c",
+          "title": "asset-knowledge ontology"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/shacl/",
+          "rank": 2,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q29377821",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/asset-knowledge-engine/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q29377821",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/shacl/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142825281",
+                "target": "http://www.wikidata.org/entity/Q29377821"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/asset-knowledge-engine/#recommendation-40d4aaff01f90f8ff136",
+          "title": "SHACL"
+        }
+      ],
+      "releaseDate": "2026-12-15",
+      "releaseDatePrecision": "day",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "sourceRepo": "https://github.com/mrgarth/asset-knowledge-engine",
+      "title": "Asset Knowledge Engine",
+      "types": [
+        "Software"
+      ],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q109734057",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142825281",
+              "target": "http://www.wikidata.org/entity/Q109734057"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q142825337",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142825281",
+              "target": "http://www.wikidata.org/entity/Q142825337"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q2288360",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142825281",
+              "target": "http://www.wikidata.org/entity/Q2288360"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q29377821",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142825281",
+              "target": "http://www.wikidata.org/entity/Q29377821"
+            }
+          ]
+        }
+      ],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142825281"
     },
     {
       "aliases": [
@@ -34139,6 +34356,233 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q142241936"
     },
     {
+      "aliases": [
+        "Graph.Build"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/graph-build/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "description": "no-code software platform for ontology modeling, RDF data mapping and knowledge graph construction",
+      "detailStatements": [
+        {
+          "label": "https://graph.build/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142815694-23A01EB2-ACBC-4B8D-98C3-8F42434034C1",
+          "value": {
+            "type": "uri",
+            "value": "https://graph.build/"
+          }
+        }
+      ],
+      "documentation": [
+        "https://graph.build/platform-architecture"
+      ],
+      "homepage": "https://graph.build/",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
+          "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graph-build/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/graph-build/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graph-build/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/auryn/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/graph-build/#recommendation-7f618d185df5018ef301",
+          "title": "Auryn"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/edgextract/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graph-build/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/edgextract/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/graph-build/#recommendation-2368f3d43abb089f6101",
+          "title": "edgextract"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/erwin-data-modeler/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graph-build/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/erwin-data-modeler/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/graph-build/#recommendation-b5fd221b8fa662ded46d",
+          "title": "erwin Data Modeler"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/fluree-nakaya/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graph-build/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/fluree-nakaya/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/graph-build/#recommendation-60667eb7208fa724f195",
+          "title": "Fluree Nakaya"
+        }
+      ],
+      "sharedTags": {
+        "activities": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/vocabularies/activities/knowledge-modeling"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "no-code software platform for ontology modeling, RDF data mapping and knowledge graph construction",
+              "reviewState": "reviewed",
+              "source": "https://graph.build/platform-architecture",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/vocabularies/activities/knowledge-graph-construction",
+            "label": "Knowledge graph construction"
+          },
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/vocabularies/activities/knowledge-modeling"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "no-code software platform for ontology modeling, RDF data mapping and knowledge graph construction",
+              "reviewState": "reviewed",
+              "source": "https://graph.build/platform-architecture",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/vocabularies/activities/ontology-engineering",
+            "label": "Ontology engineering"
+          },
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/jobs/vocab/activity-semantic-integration"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "no-code software platform for ontology modeling, RDF data mapping and knowledge graph construction",
+              "reviewState": "reviewed",
+              "source": "https://graph.build/platform-architecture",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/vocabularies/activities/rdf-mapping",
+            "label": "RDF data mapping"
+          }
+        ],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "no-code software platform for ontology modeling, RDF data mapping and knowledge graph construction",
+              "reviewState": "reviewed",
+              "source": "https://graph.build/platform-architecture",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "softwareType": "Knowledge Graph Construction",
+      "title": "graph.build",
+      "types": [
+        "Software"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142815694"
+    },
+    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/graphameleon-web-extension/",
       "categories": [
@@ -40028,7 +40472,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/35d1deacea3dc6006d0c76f433bb8103accfcf6ba6ed7c010431bc6e1f35adf0",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/5a863cdfb29530a40727c769fd5c54f80f41f18ea7b4356a6025528bede79a96",
                 "field": "description",
                 "kind": "classification",
                 "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -40162,7 +40606,7 @@
         ],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [],
@@ -40209,7 +40653,7 @@
           "id": "http://www.wikidata.org/entity/Q2013",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/35d1deacea3dc6006d0c76f433bb8103accfcf6ba6ed7c010431bc6e1f35adf0",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/5a863cdfb29530a40727c769fd5c54f80f41f18ea7b4356a6025528bede79a96",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -40242,7 +40686,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/673c9d962abefc90716608257060c646fcef52cfe12a414c71cf6410227e5cf8",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/2fd15013fc8571a921ffb4a11a01c559f39fb893d882b74e4ee95a353afc4ed6",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -62624,8 +63068,39 @@
           "title": "neosemantics"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/open-research-knowledge-graph/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/weknora/",
           "rank": 3,
+          "reason": {
+            "code": "used_by",
+            "direction": "reverse",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q1628290",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/weknora/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q1628290",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/software/neo4j/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142815217",
+                "target": "http://www.wikidata.org/entity/Q1628290"
+              }
+            ],
+            "text": "Used by"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/neo4j/#recommendation-d54ea1063354a7e0e1c0",
+          "title": "WeKnora"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/open-research-knowledge-graph/",
+          "rank": 4,
           "reason": {
             "code": "used_by",
             "direction": "reverse",
@@ -62656,7 +63131,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/orientdb/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -62676,29 +63151,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/neo4j/#recommendation-c70e08d1d301c2c41a51",
           "title": "OrientDB"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/blazegraph/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/neo4j/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/blazegraph/"
-              }
-            ],
-            "text": "Both classified as: graph database management system"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/neo4j/#recommendation-507f8630092786051b3a",
-          "title": "Blazegraph"
         }
       ],
       "releaseDate": "2026-11-06",
@@ -123849,7 +124301,7 @@
         "activities": [],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -123911,7 +124363,7 @@
           "id": "http://www.wikidata.org/entity/Q2013",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/a384c7f393bfafffbd20f45a8d47d27d18ba72bfd91ef853f59403c19b3c79e0",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/8690b2f2f6a8d5d67de31c550ad0da93bd34e64b738a855802ec069abf211386",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -123927,7 +124379,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/9beda08eb3a4385470e03476496131c675a29adffff968f4a0b8e3b6bef0e723",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/a892debc1da449f9693fdc69b943a49e46bc5eb9bc6a34674a195cc0ec3f1303",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -132245,6 +132697,254 @@
     },
     {
       "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/weknora/",
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
+      "creators": [
+        {
+          "name": "Tencent",
+          "type": "Organization",
+          "wikidataId": "https://www.wikidata.org/wiki/Q860580"
+        }
+      ],
+      "description": "software for document understanding, knowledge graph construction and retrieval-augmented generation",
+      "detailStatements": [
+        {
+          "label": "https://github.com/Tencent/WeKnora",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142815217-633B08F9-1289-4FD1-99B6-6D89E697AFE9",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/Tencent/WeKnora"
+          }
+        },
+        {
+          "label": "MIT License",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142815217-BF18743B-8F67-481B-9F87-61AF8638CB7C",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q334661"
+          }
+        },
+        {
+          "label": "https://weknora.weixin.qq.com/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142815217-D1B4F5AC-64B9-4F2B-80EB-C1E96305A405",
+          "value": {
+            "type": "uri",
+            "value": "https://weknora.weixin.qq.com/"
+          }
+        }
+      ],
+      "documentation": [
+        "https://weknora.weixin.qq.com/docs/03-features/09-knowledge-graph"
+      ],
+      "homepage": "https://weknora.weixin.qq.com/",
+      "licenses": [
+        "MIT License"
+      ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/neo4j/",
+          "rank": 1,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q1628290",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/weknora/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q1628290",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/software/neo4j/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q142815217",
+                "target": "http://www.wikidata.org/entity/Q1628290"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/weknora/#recommendation-1b3f9094e39237e2e85f",
+          "title": "Neo4j"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/weknora/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/auryn/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/weknora/#recommendation-7f618d185df5018ef301",
+          "title": "Auryn"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/gocarbontracker/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/weknora/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/gocarbontracker/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/weknora/#recommendation-067bb65d232261ca8f85",
+          "title": "GoCarbonTracker"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphrag/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/weknora/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphrag/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/weknora/#recommendation-dccc4275417d788c56c8",
+          "title": "GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/aryx/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/weknora/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#KnowledgeGraphConstruction",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/aryx/"
+              }
+            ],
+            "text": "Same software type: Knowledge Graph Construction"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/weknora/#recommendation-d3c34d22ff78c76f1e50",
+          "title": "Aryx"
+        }
+      ],
+      "sharedTags": {
+        "activities": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/vocabularies/activities/knowledge-modeling"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software for document understanding, knowledge graph construction and retrieval-augmented generation",
+              "reviewState": "reviewed",
+              "source": "https://github.com/Tencent/WeKnora/blob/main/website-docs/03-features/09-knowledge-graph.md",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/vocabularies/activities/knowledge-graph-construction",
+            "label": "Knowledge graph construction"
+          }
+        ],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software for document understanding, knowledge graph construction and retrieval-augmented generation",
+              "reviewState": "reviewed",
+              "source": "https://github.com/Tencent/WeKnora/blob/main/website-docs/03-features/09-knowledge-graph.md",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
+        "tools": []
+      },
+      "softwareType": "Knowledge Graph Construction",
+      "sourceRepo": "https://github.com/Tencent/WeKnora",
+      "title": "WeKnora",
+      "types": [
+        "Software"
+      ],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q1628290",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142815217",
+              "target": "http://www.wikidata.org/entity/Q1628290"
+            }
+          ]
+        }
+      ],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142815217"
+    },
+    {
+      "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/whelk-reasoner/",
       "categories": [
         "Technology & Web"
@@ -133891,7 +134591,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/8f42947a0afa2a94034c69acfae2bc30ca35f7b4e89afc38d68be3c87191a7eb",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/49d9aab0afc6cf442679d0c838b98096ec22a09d3b8e51663b433b0802900885",
                 "field": "programmingLanguages",
                 "kind": "classification",
                 "method": "human-review",
@@ -133927,7 +134627,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/f16104c9e585475a7bd46b8a666239b808dee9aa1fc5c39cea6d3d33c03d86d2",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/c7fa51c3fd9997e1450ee4f97ebc5d36c4f72eaea26e857f1144e6d029f7e0c8",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -134025,7 +134725,7 @@
         "activities": [],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -134118,7 +134818,7 @@
           "id": "http://www.wikidata.org/entity/Q2013",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/f16104c9e585475a7bd46b8a666239b808dee9aa1fc5c39cea6d3d33c03d86d2",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/c7fa51c3fd9997e1450ee4f97ebc5d36c4f72eaea26e857f1144e6d029f7e0c8",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -134151,7 +134851,7 @@
           "id": "http://www.wikidata.org/entity/Q54871",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/8f42947a0afa2a94034c69acfae2bc30ca35f7b4e89afc38d68be3c87191a7eb",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/49d9aab0afc6cf442679d0c838b98096ec22a09d3b8e51663b433b0802900885",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -134167,7 +134867,7 @@
           "id": "https://openknowledgegraphs.com/entities/javascript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/4ec59a1e3c579891ea3cfcd2cc19c3963b36e6690f3eb7674c4fa1b60bfcf617",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/93edaf3b43c71d1794a22e6e15c896a372b5e63f266a45bb0c623d55df2185e5",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -134183,7 +134883,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/856b39457abb4bf687014ec8a09da702bad82c9f5cbeda94d936c8b073563e68",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/85913dd388a905a88ec61969dd6245b7531cec99fb01eaf06fa7e6b04a3e4570",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
