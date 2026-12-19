@@ -12,7 +12,9 @@ from rdflib import Literal, URIRef
 from rdflib.namespace import RDF
 from semantic_config import OKG
 
-FIELDS = {'P348': 'Versions', 'P275': 'Licenses', 'P155': 'Predecessors', 'P156': 'Successors',
+STATUS_CLASSES = {'http://www.wikidata.org/entity/Q281039': 'abandonware'}
+
+FIELDS = {'P31': 'Software status', 'P348': 'Versions', 'P275': 'Licenses', 'P155': 'Predecessors', 'P156': 'Successors',
           'P1365': 'Replaces', 'P1366': 'Replaced by', 'P2669': 'Discontinued', 'P629': 'Edition of',
           'P6216': 'Copyright status', 'P7510': 'Namespace identifiers',
           'P856': 'Official websites', 'P1324': 'Source repositories'}
@@ -49,10 +51,19 @@ _MAIN_VALUE = ("   " + " UNION ".join(
 
 def _statements(qids):
     values = ' '.join('wd:' + q for q in qids)
+    statuses = ' '.join('<' + iri + '>' for iri in STATUS_CLASSES)
     return f''' VALUES ?item {{ {values} }}
  {{ VALUES ?property {{ wd:P275 wd:P155 wd:P156 wd:P1365 wd:P1366 wd:P2669 wd:P629 wd:P6216 wd:P7510 wd:P856 wd:P1324 }} }}
  UNION {{ ?property wikibase:propertyType wikibase:ExternalId . }}
  UNION {{ BIND(wd:P348 AS ?property) }}
+ UNION {{
+   BIND(wd:P31 AS ?property)
+   VALUES ?value {{ {statuses} }}
+   ?item <http://www.wikidata.org/prop/P31> ?statement .
+   ?statement <http://www.wikidata.org/prop/statement/P31> ?value ;
+              <http://www.w3.org/ns/prov#wasDerivedFrom> ?statusReference .
+   ?statusReference ?statusReferenceProperty ?statusReferenceValue .
+ }}
  ?property wikibase:claim ?claim ; wikibase:statementProperty ?statementProperty .
  ?item ?claim ?statement .
  ?statement ?statementProperty ?value ; wikibase:rank ?rank .
@@ -64,7 +75,7 @@ def _statements(qids):
 
 
 def query(qids):
-    return (_HEAD + """SELECT DISTINCT ?item ?statement ?property ?propertyLabel ?value ?valueLabel ?rank
+    return (_HEAD + """SELECT DISTINCT ?item ?statement ?property ?propertyLabel ?value ?valueLabel ?rank ?statusReference
                 ?qualifier ?qualifierLabel ?qualifierValue ?qualifierValueLabel
                 ?precision ?calendar ?valuePrecision ?valueCalendar
 WHERE {
@@ -83,14 +94,14 @@ def queries(qids):
     """
     statements = _statements(qids)
     return [
-        _HEAD + "SELECT DISTINCT ?item ?statement ?property ?propertyLabel ?value ?valueLabel ?rank\nWHERE {\n"
+        _HEAD + "SELECT DISTINCT ?item ?statement ?property ?propertyLabel ?value ?valueLabel ?rank ?statusReference\nWHERE {\n"
         + statements + _LABELS + "}",
-        _HEAD + """SELECT DISTINCT ?item ?statement ?property ?value ?rank
+        _HEAD + """SELECT DISTINCT ?item ?statement ?property ?value ?rank ?statusReference
                 ?qualifier ?qualifierLabel ?qualifierValue ?qualifierValueLabel
                 ?precision ?calendar
 WHERE {
 """ + statements + _QUALIFIERS + "}",
-        _HEAD + "SELECT DISTINCT ?item ?statement ?property ?value ?rank ?valuePrecision ?valueCalendar\nWHERE {\n"
+        _HEAD + "SELECT DISTINCT ?item ?statement ?property ?value ?rank ?statusReference ?valuePrecision ?valueCalendar\nWHERE {\n"
         + statements + _MAIN_VALUE + "}",
     ]
 
@@ -101,6 +112,8 @@ def parse(rows):
         v = lambda k: row.get(k, {}).get('value')
         if not all(v(k) for k in ('item', 'statement', 'property', 'value', 'rank')):
             raise ValueError('Incomplete detail metadata statement')
+        if v('property').endswith('/P31') and (v('value') not in STATUS_CLASSES or not v('statusReference')):
+            continue
         if v('rank') == WB + 'DeprecatedRank':
             continue
         entry = grouped.setdefault((v('item'), v('statement')), {
@@ -108,6 +121,11 @@ def parse(rows):
             'propertyLabel': v('propertyLabel') or v('property').rsplit('/', 1)[-1],
             'value': dict(row['value']), 'label': v('valueLabel') or v('value'),
             'rank': v('rank'), 'qualifiers': []})
+        if v('property').endswith('/P31'):
+            refs = entry.setdefault('references', [])
+            if v('statusReference') not in refs:
+                refs.append(v('statusReference'))
+                refs.sort()
         if v('valuePrecision'):
             entry.update(precision=int(v('valuePrecision')), calendar=v('valueCalendar'))
         if v('qualifier') and v('qualifierValue'):
@@ -186,7 +204,11 @@ def display_value(entry, unavailable_urls=()):
 def render(entries, primary_urls=(), unavailable_urls=()):
     groups = defaultdict(list)
     for entry in entries:
+        if entry['rank'] == WB + 'DeprecatedRank':
+            continue
         prop = entry['property'].rsplit('/', 1)[-1]
+        if prop == 'P31' and (entry['value']['value'] not in STATUS_CLASSES or not entry.get('references')):
+            continue
         if prop in ('P856', 'P1324') and entry['value']['value'] in primary_urls and not entry['qualifiers']:
             continue
         heading = FIELDS.get(prop, 'Catalog identifiers')

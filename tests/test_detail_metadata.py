@@ -388,3 +388,58 @@ def test_ending_precision_survives_rdf_round_trip():
     details.add_to_graph(graph, subject, [entry])
     restored = Graph().parse(data=graph.serialize(format='turtle'), format='turtle')
     assert details.display_value(details.projection(restored, subject)[0]) == '2020-11'
+
+
+def test_status_allowlist_references_and_rank_in_single_and_split_queries():
+    graph = Graph().parse(data='''
+      @prefix wd: <http://www.wikidata.org/entity/> .
+      @prefix p: <http://www.wikidata.org/prop/> .
+      @prefix ps: <http://www.wikidata.org/prop/statement/> .
+      @prefix wb: <http://wikiba.se/ontology#> .
+      @prefix prov: <http://www.w3.org/ns/prov#> .
+      @prefix pr: <http://www.wikidata.org/prop/reference/> .
+      @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+      wd:P31 wb:claim p:P31 ; wb:statementProperty ps:P31 .
+      wd:Q281039 rdfs:label "abandonware"@en .
+      wd:Q123 p:P31 wd:status, wd:unreferenced, wd:emptyref, wd:deprecated, wd:unrelated .
+      wd:status ps:P31 wd:Q281039 ; wb:rank wb:NormalRank ; prov:wasDerivedFrom wd:ref1, wd:ref2 .
+      wd:unreferenced ps:P31 wd:Q281039 ; wb:rank wb:NormalRank .
+      wd:emptyref ps:P31 wd:Q281039 ; wb:rank wb:NormalRank ; prov:wasDerivedFrom wd:empty .
+      wd:deprecated ps:P31 wd:Q281039 ; wb:rank wb:DeprecatedRank ; prov:wasDerivedFrom wd:ref1 .
+      wd:unrelated ps:P31 wd:Q7397 ; wb:rank wb:NormalRank ; prov:wasDerivedFrom wd:ref1 .
+      wd:ref1 pr:P854 <https://example.org/maintainer> .
+      wd:ref2 pr:P854 <https://example.org/other> .
+    ''', format='turtle')
+    def execute(query):
+        return json.loads(graph.query(query).serialize(format='json'))['results']['bindings']
+    single = details.parse(execute(details.query(['Q123'])))
+    split = details.parse([row for query in details.queries(['Q123']) for row in execute(query)])
+    assert split == single
+    entries = single[WD + 'Q123']
+    assert len(entries) == 1
+    entry = entries[0]
+    assert entry['statement'] == WD + 'status'
+    assert entry['references'] == [WD + 'ref1', WD + 'ref2']
+    rdf = Graph(); subject = URIRef('https://openknowledgegraphs.com/software/example/')
+    details.add_to_graph(rdf, subject, entries)
+    projected = details.projection(Graph().parse(data=rdf.serialize(format='turtle')), subject)
+    assert projected == entries
+    html = details.render(projected)
+    assert '<dt>Software status</dt>' in html and 'abandonware' in html
+    assert 'href="' + WD + 'status"' in html
+    assert 'Discontinued' not in html and 'Replaced by' not in html
+    for changed in [dict(entry, references=[]), dict(entry, rank=details.WB + 'DeprecatedRank'),
+                    dict(entry, value=binding(WD + 'Q7397'))]:
+        assert details.render([changed]) == ''
+    # A subsequent acquisition after removal/reclassification must not retain status.
+    graph.remove((URIRef(WD + 'status'), URIRef('http://www.wikidata.org/prop/statement/P31'), None))
+    assert details.parse(execute(details.query(['Q123']))) == {}
+
+
+def test_parser_does_not_accept_unsupported_or_unreferenced_status_rows():
+    row = rows()[0]
+    row.update(property=binding(WD + 'P31'), value=binding(WD + 'Q281039'))
+    assert details.parse([row]) == {}
+    row['statusReference'] = binding(WD + 'ref')
+    row['value'] = binding(WD + 'Q7397')
+    assert details.parse([row]) == {}
