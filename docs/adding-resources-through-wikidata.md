@@ -631,3 +631,20 @@ URLs, and catalog history identity still use the original stable identities and
 URI registry. An upstream rename stops applying the old review until re-reviewed.
 Existing snapshots without display metadata retain their original projection for
 validation; publication applies current reviews before regenerating projections.
+
+
+### Sourced software status classes
+
+Detail metadata admits only the explicitly reviewed P31 status class abandonware
+(Q281039). A non-deprecated statement must have a reference node containing at
+least one reference triple. Its source label appears under **Software status**,
+with a link to the Wikidata statement. This is a structural reference check,
+not an automatic assessment of reference quality; OntoWiki's maintainer discussion
+provided the evidence for reviewing this class (issue #746).
+
+Other instance-of values, unreferenced status claims and deprecated statements
+are not displayed as statuses. A status does not supply a discontinuation date
+or successor, and a GitHub archive flag is not status evidence. Removed or
+changed statements are reflected after a successful metadata refresh; publishing
+an older snapshot alone cannot discover upstream changes. This does not alter
+catalog inclusion or the resource/software type classification.
