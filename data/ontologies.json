@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:53:56Z",
+  "generatedAt": "2026-12-19T07:15:45Z",
   "items": [
     {
       "aliases": [
@@ -5578,7 +5578,7 @@
         ],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -12121,6 +12121,129 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q4808788"
     },
     {
+      "aliases": [
+        "asset-knowledge vocabulary"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/",
+      "categories": [],
+      "description": "ontology for impact-investment reporting requirements, alignments and derived results",
+      "detailStatements": [
+        {
+          "label": "https://w3id.org/asset-knowledge/ns",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142825337-76405E10-B8E7-40E0-9D2D-D5B37A98BD0E",
+          "value": {
+            "type": "uri",
+            "value": "https://w3id.org/asset-knowledge/ns"
+          }
+        },
+        {
+          "label": "Creative Commons Attribution 4.0 International",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142825337-8EF6DED6-7D68-421E-A5EA-3271836DBD4C",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q20007257"
+          }
+        },
+        {
+          "label": "https://github.com/mrgarth/asset-knowledge-engine",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142825337-A0E6F5A5-24D4-4687-A013-BAF2CDCB3D18",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/mrgarth/asset-knowledge-engine"
+          }
+        },
+        {
+          "label": "https://w3id.org/asset-knowledge/ns#",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142825337-A21323EA-DE52-4A89-8146-53DC076D75EE",
+          "value": {
+            "type": "uri",
+            "value": "https://w3id.org/asset-knowledge/ns#"
+          }
+        }
+      ],
+      "documentation": [
+        "https://github.com/mrgarth/asset-knowledge-engine/blob/ontology-v1.0.0/app/ontology/README.md"
+      ],
+      "downloads": [
+        "https://raw.githubusercontent.com/mrgarth/asset-knowledge-engine/ontology-v1.0.0/app/ontology/asset-knowledge.ttl"
+      ],
+      "homepage": "https://w3id.org/asset-knowledge/ns",
+      "latestRelease": {
+        "date": "2026-12-15",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/322115960107f9c283f6f6688bb9ebe4",
+            "precision": 11,
+            "value": "2026-12-15T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-15T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/736e95dfc47a3dcc9a908d3e83bae4b8550dedca": {
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/mrgarth/asset-knowledge-engine/blob/ontology-v1.0.0/app/ontology/CHANGELOG.md"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142825337-2C03B225-F1A8-426F-BBC8-DAF29BB3C51F",
+        "version": "1.0.0"
+      },
+      "latestVersion": "1.0.0",
+      "licenses": [
+        "Creative Commons Attribution 4.0 International"
+      ],
+      "namespaceURI": "https://w3id.org/asset-knowledge/ns#",
+      "releaseDate": "2026-12-15",
+      "releaseDatePrecision": "day",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "sourceRepo": "https://github.com/mrgarth/asset-knowledge-engine",
+      "title": "asset-knowledge ontology",
+      "types": [
+        "Ontology"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142825337"
+    },
+    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/association-football-lexicon/",
       "categories": [
@@ -17662,6 +17785,18 @@
       "description": "benchmark suite for evaluating RDF stores and SPARQL endpoints",
       "detailStatements": [
         {
+          "label": "https://sourceforge.net/p/bsbmtools/code/HEAD/tree/",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q140705951-74A972AA-8145-4B5A-9108-6DC4F3CDCEB2",
+          "value": {
+            "type": "uri",
+            "value": "https://sourceforge.net/p/bsbmtools/code/HEAD/tree/"
+          }
+        },
+        {
           "label": "http://wifo5-03.informatik.uni-mannheim.de/bizer/berlinsparqlbenchmark/",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
@@ -17710,6 +17845,7 @@
         ],
         "tools": []
       },
+      "sourceRepo": "https://sourceforge.net/p/bsbmtools/code/HEAD/tree/",
       "title": "Berlin SPARQL Benchmark",
       "types": [
         "Benchmark"
@@ -88879,7 +89015,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -289314,6 +289450,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494360/",
       "categories": [],
+      "description": "vocabulary for migrant research data in the VODANA project",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/MNV",
@@ -289351,6 +289488,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494634/",
       "categories": [],
+      "description": "vocabulary for research on COVID-19 impacts on sub-Saharan African migrants in Tunisia",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANA-MIGRANTS",
@@ -289370,7 +289508,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -289445,6 +289583,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494926/",
       "categories": [],
+      "description": "vocabulary for data from interviews with sub-Saharan African migrants in the VODANA project",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANA-MI",
@@ -289464,7 +289603,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -289482,6 +289621,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494109/",
       "categories": [],
+      "description": "vocabulary for data from press articles about sub-Saharan African migrants in the VODANA project",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANA-MPA",
@@ -289501,7 +289641,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -289576,6 +289716,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494120/",
       "categories": [],
+      "description": "vocabulary of health-facility codes and names used by the VODANA project in Africa",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANAMFLCODE",
@@ -289595,7 +289736,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -289613,6 +289754,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494992/",
       "categories": [],
+      "description": "vocabulary of institution names participating in the VODANA project",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/INSNAME",
@@ -289650,6 +289792,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494798/",
       "categories": [],
+      "description": "controlled vocabulary of terms and semantic properties used in VODANA data-collection templates",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANA-GENERAL",
@@ -289669,7 +289812,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -289687,6 +289830,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495032/",
       "categories": [],
+      "description": "controlled vocabulary for data collected using Uganda’s outpatient register",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/VODANAUGANDA",
@@ -291369,6 +291513,7 @@
         "Technology & Web"
       ],
       "category": "Technology & Web",
+      "description": "ontology for describing and automating interactions with web services and batch execution engines",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/WSIO",
@@ -291388,8 +291533,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -291676,6 +291821,7 @@
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "semantic data model for questions and answers in the WHO COVID-19 rapid case-report form",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/COVIDCRFRAPID",
@@ -291695,8 +291841,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -293874,7 +294020,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -293963,7 +294109,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -293998,34 +294144,16 @@
         "Wikidata graph"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/wikidata-query-service-database/",
-      "categories": [
-        "Technology & Web"
-      ],
-      "category": "Technology & Web",
-      "description": "Bazegraph graph database that powers the Wikidata Query Service",
+      "categories": [],
+      "description": "RDF database providing Wikidata data for querying through the Wikidata Query Service",
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
-              "phrase": "Bazegraph graph database that powers the Wikidata Query Service",
-              "reviewState": "automated",
-              "source": "https://openknowledgegraphs.com/resource/wikidata-query-service-database/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-            "label": "Technology & Web"
-          }
-        ],
+        "domains": [],
         "tools": []
       },
       "title": "Wikidata query service database",
@@ -294050,7 +294178,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -294263,6 +294391,7 @@
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "ontology for representing knowledge about epilepsy management in women of childbearing age",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/WWECA",
@@ -294282,8 +294411,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -294669,11 +294798,8 @@
         "XA"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/xa-extended-authorities/",
-      "categories": [
-        "Library & Cultural Heritage"
-      ],
-      "category": "Library & Cultural Heritage",
-      "description": "part of VIAF",
+      "categories": [],
+      "description": "OCLC extended authority file used to correct automatic clustering in VIAF",
       "documentation": [
         "http://viaf.org/viaf/partnerpages/XA.html"
       ],
@@ -294681,25 +294807,10 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "human-review",
-              "phrase": "part of VIAF",
-              "reviewState": "reviewed",
-              "source": "https://openknowledgegraphs.com/resource/xa-extended-authorities/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
-            "label": "Library & Cultural Heritage"
-          }
-        ],
+        "domains": [],
         "tools": []
       },
       "title": "xA Extended Authorities",
@@ -294794,6 +294905,7 @@
         "Environment & Agriculture"
       ],
       "category": "Environment & Agriculture",
+      "description": "ontology for describing abiotic environmental conditions in plant experiments",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/XEO",
@@ -294814,7 +294926,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -294848,11 +294960,8 @@
         "Xenopus Anatomy Ontology"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/",
-      "categories": [
-        "Life sciences"
-      ],
-      "category": "Life sciences",
-      "description": "Ontology of the anatomy of the African clawed frog (Xenopus laevis).",
+      "categories": [],
+      "description": "ontology of the anatomy and development of Xenopus laevis and Xenopus tropicalis",
       "detailStatements": [
         {
           "label": "Creative Commons Attribution 3.0 Unported",
@@ -294987,28 +295096,11 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [
-          {
-            "broader": [
-              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
-            ],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
-              "phrase": "Ontology of the anatomy of the African clawed frog (Xenopus laevis).",
-              "reviewState": "automated",
-              "source": "https://openknowledgegraphs.com/resource/xenopus-anatomical-ontology/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
-            "label": "Life sciences"
-          }
-        ],
+        "domains": [],
         "tools": []
       },
       "sourceRepo": "https://github.com/xenopus-anatomy/xao",
@@ -295060,7 +295152,7 @@
         "activities": [],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -296310,10 +296402,14 @@
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/yahoo-knowledge-graph/",
       "categories": [],
+      "description": "knowledge graph supporting Yahoo products and services, including web search and commerce",
+      "documentation": [
+        "https://www.yahooinc.com/research/research-areas/knowledge-graphs"
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -296494,6 +296590,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138362280/",
       "categories": [],
+      "description": "RDF/OWL representation of SenseLab neuroscience databases",
       "detailStatements": [
         {
           "label": "http://neuroweb.med.yale.edu/senselab/",
@@ -296507,6 +296604,9 @@
             "value": "http://neuroweb.med.yale.edu/senselab/"
           }
         }
+      ],
+      "documentation": [
+        "https://www.w3.org/TR/hcls-senselab/"
       ],
       "homepage": "http://neuroweb.med.yale.edu/senselab/",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
@@ -296972,21 +297072,9 @@
       ],
       "category": "Life sciences",
       "description": "ontology-driven knowledge base for yeast biology research",
-      "detailStatements": [
-        {
-          "label": "http://www2007.org/workshops/paper_130.pdf",
-          "property": "http://www.wikidata.org/entity/P856",
-          "propertyLabel": "official website",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q55118654-0B03BCCA-8397-42DB-9184-8CA9C726A264",
-          "value": {
-            "type": "uri",
-            "value": "http://www2007.org/workshops/paper_130.pdf"
-          }
-        }
+      "documentation": [
+        "https://archives.iw3c2.org/www2007/workshops/paper_130.pdf"
       ],
-      "homepage": "http://www2007.org/workshops/paper_130.pdf",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -297044,6 +297132,7 @@
         "Library & Cultural Heritage"
       ],
       "category": "General / Cross-domain",
+      "description": "Finnish general thesaurus for indexing and information retrieval, maintained until 2019",
       "detailStatements": [
         {
           "label": "Creative Commons CC0 License",
@@ -297164,8 +297253,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -298307,6 +298396,7 @@
         "General / Cross-domain"
       ],
       "category": "General / Cross-domain",
+      "description": "vocabulary for administrative metadata about ZonMw-funded research projects",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/ZONMW-ADMIN-MD",
@@ -298327,7 +298417,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -298356,12 +298446,15 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q138494912"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "ZonMW Project Content Vocabulary"
+      ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494600/",
       "categories": [
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "controlled vocabulary for ZonMw COVID-19 project content metadata",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/ZONMW-CONTENT",
@@ -298382,7 +298475,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -298413,9 +298506,12 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q138494600"
     },
     {
-      "aliases": [],
+      "aliases": [
+        "ZonMW Generic Vocabulary"
+      ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494106/",
       "categories": [],
+      "description": "controlled vocabulary of generic terms for ZonMw project content metadata",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/ZONMW-GENERIC",
