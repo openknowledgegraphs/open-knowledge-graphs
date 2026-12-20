@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:15:45Z",
+  "generatedAt": "2026-12-20T06:26:43Z",
   "items": [
     {
       "aliases": [
@@ -12125,7 +12125,10 @@
         "asset-knowledge vocabulary"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/asset-knowledge-ontology/",
-      "categories": [],
+      "categories": [
+        "Financial services"
+      ],
+      "category": "Financial services",
       "description": "ontology for impact-investment reporting requirements, alignments and derived results",
       "detailStatements": [
         {
@@ -12232,7 +12235,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#FinanceBusiness"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "ontology for impact-investment reporting requirements, alignments and derived results",
+              "reviewState": "reviewed",
+              "source": "https://github.com/mrgarth/asset-knowledge-engine/blob/ontology-v1.0.0/app/ontology/README.md",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#FinancialServices",
+            "label": "Financial services"
+          }
+        ],
         "tools": []
       },
       "sourceRepo": "https://github.com/mrgarth/asset-knowledge-engine",
@@ -153378,14 +153398,14 @@
       ],
       "homepage": "https://linkml.io/",
       "latestRelease": {
-        "date": "2026-10-13",
+        "date": "2026-12-18",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/460aa31644509f46381e85c57f678b5f",
+            "node": "http://www.wikidata.org/value/75e5d4fdebbae37bccb2f9c6f366a0ff",
             "precision": 11,
-            "value": "2026-10-13T00:00:00Z"
+            "value": "2026-12-18T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -153399,17 +153419,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-10-13T00:00:00Z"
+              "value": "2026-12-18T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/8c793120b5cec08f55d89c1ebd428a8bd9e99f47": {
+          "http://www.wikidata.org/reference/39b1863cf6bc1bdc14f383802156c405fe78449b": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 1.12.1",
+                "value": "Release 1.12.2",
                 "xml:lang": "en"
               }
             ],
@@ -153417,33 +153437,33 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-10-13T00:00:00Z"
+                "value": "2026-12-18T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-10-14T00:00:00Z"
+                "value": "2026-12-19T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/linkml/linkml/releases/tag/v1.12.1"
+                "value": "https://github.com/linkml/linkml/releases/tag/v1.12.2"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q108911530-22C13A25-E47B-494D-98EE-98A6A3B2C59A",
-        "version": "1.12.1"
+        "statement": "http://www.wikidata.org/entity/statement/Q108911530-3AB347C1-4E3A-40E3-B7E5-ECF18B7B4BC5",
+        "version": "1.12.2"
       },
-      "latestVersion": "1.12.1",
+      "latestVersion": "1.12.2",
       "licenses": [
         "Apache License 2.0"
       ],
       "namespaceURI": "https://w3id.org/linkml/",
-      "releaseDate": "2026-10-13",
+      "releaseDate": "2026-12-18",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -188708,6 +188728,67 @@
     },
     {
       "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/ontoclean/",
+      "categories": [],
+      "description": "philosophical methodology",
+      "detailStatements": [
+        {
+          "label": "/m/0c1q_k",
+          "property": "http://www.wikidata.org/entity/P646",
+          "propertyLabel": "Freebase ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q3352833-0AAC8EF7-0BE9-434D-A010-575172070CC6",
+          "value": {
+            "type": "literal",
+            "value": "/m/0c1q_k"
+          }
+        },
+        {
+          "label": "http://www.meteck.org/teaching/ontologies/ontoclean-dl.owl#",
+          "property": "http://www.wikidata.org/entity/P7510",
+          "propertyLabel": "XML namespace URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q3352833-1f5d4217-42cb-7883-dfe8-f703b49cfed1",
+          "value": {
+            "type": "uri",
+            "value": "http://www.meteck.org/teaching/ontologies/ontoclean-dl.owl#"
+          }
+        },
+        {
+          "label": "2779706140",
+          "property": "http://www.wikidata.org/entity/P6366",
+          "propertyLabel": "Microsoft Academic ID (discontinued)",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q3352833-9C181656-3FEB-4BA1-8E8C-CE172D0E4226",
+          "value": {
+            "type": "literal",
+            "value": "2779706140"
+          }
+        }
+      ],
+      "namespaceURI": "http://www.meteck.org/teaching/ontologies/ontoclean-dl.owl#",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "OntoClean",
+      "types": [
+        "Ontology"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q3352833"
+    },
+    {
+      "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494487/",
       "categories": [
         "Technology & Web"
@@ -198709,14 +198790,14 @@
       ],
       "homepage": "https://github.com/WebDecoy/open-bot-ontology",
       "latestRelease": {
-        "date": "2026-12-12",
+        "date": "2026-12-18",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/e02fbcefff693ced7f8dde91c06017a9",
+            "node": "http://www.wikidata.org/value/75e5d4fdebbae37bccb2f9c6f366a0ff",
             "precision": 11,
-            "value": "2026-12-12T00:00:00Z"
+            "value": "2026-12-18T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -198730,17 +198811,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-12T00:00:00Z"
+              "value": "2026-12-18T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/2c35ee2a78d52065766579300e7984d476c743d0": {
+          "http://www.wikidata.org/reference/a4332963fa9a935cbba4c6c1728c957824affc2a": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.5.0",
+                "value": "Release 0.6.0",
                 "xml:lang": "en"
               }
             ],
@@ -198748,33 +198829,33 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-12T00:00:00Z"
+                "value": "2026-12-18T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-13T00:00:00Z"
+                "value": "2026-12-19T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/WebDecoy/open-bot-ontology/releases/tag/v0.5.0"
+                "value": "https://github.com/WebDecoy/open-bot-ontology/releases/tag/v0.6.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142336047-C192711A-4520-4D01-AB2F-4157863E13BE",
-        "version": "0.5.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142336047-5EA555EB-C75E-429B-96D4-90C012B2553C",
+        "version": "0.6.0"
       },
-      "latestVersion": "0.5.0",
+      "latestVersion": "0.6.0",
       "licenses": [
         "Creative Commons Attribution 4.0 International"
       ],
       "namespaceURI": "https://raw.githubusercontent.com/WebDecoy/open-bot-ontology/main/ontology/open-bot-ontology.owl#",
-      "releaseDate": "2026-12-12",
+      "releaseDate": "2026-12-18",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -279595,7 +279676,26 @@
           "label": "https://github.com/Washingtonwei/uml-ontology",
           "property": "http://www.wikidata.org/entity/P1324",
           "propertyLabel": "source code repository URL",
-          "qualifiers": [],
+          "qualifiers": [
+            {
+              "label": "Git",
+              "property": "http://www.wikidata.org/entity/P8423",
+              "propertyLabel": "version control system",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q186055"
+              }
+            },
+            {
+              "label": "GitHub",
+              "property": "http://www.wikidata.org/entity/P10627",
+              "propertyLabel": "web interface software",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q364"
+              }
+            }
+          ],
           "rank": "http://wikiba.se/ontology#NormalRank",
           "statement": "http://www.wikidata.org/entity/statement/Q142534603-C7FD247D-A7A8-4006-986B-11293AF09D66",
           "value": {
