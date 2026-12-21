@@ -48,6 +48,7 @@
     "url": "https://openknowledgegraphs.com"
   },
   "softwareVersion": "6.0.3",
+  "applicationCategory": "Linked Data Publishing & Applications",
   "programmingLanguage": "TypeScript",
   "creator": {
     "@type": "Organization",
@@ -67,6 +68,11 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://openknowledgegraphs.com/software/pubby/",
+      "name": "Pubby"
+    },
+    {
+      "@type": "SoftwareApplication",
       "@id": "https://openknowledgegraphs.com/software/rdf-validate-shacl/",
       "name": "rdf-validate-shacl"
     },
@@ -74,11 +80,6 @@
       "@type": "SoftwareApplication",
       "@id": "https://openknowledgegraphs.com/software/yasgui/",
       "name": "Yasgui"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/shacl-playground/",
-      "name": "SHACL Playground"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -105,7 +106,7 @@
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
       "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"assignment\":\"https://openknowledgegraphs.com/tag-assignments/5ccced90be2f72cc44fe06391e8dd1b3e906995c2cf3935102bc5a769031545c\",\"field\":\"description\",\"kind\":\"classification\",\"method\":\"human-review\",\"quote\":\"Linked Data server and web interface for publishing RDF from SPARQL endpoints\",\"relation\":\"supports\",\"reviewState\":\"reviewed\",\"source\":\"https://openknowledgegraphs.com/software/zazuko-trifid/\",\"target\":\"https://openknowledgegraphs.com/resource/resource-description-framework/\"}]"
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"assignment\":\"https://openknowledgegraphs.com/tag-assignments/66021be40cc3a94c8aa6991387eecf7f2ce0e254ba5a7f52200d241d2b689623\",\"field\":\"description\",\"kind\":\"classification\",\"method\":\"human-review\",\"quote\":\"Linked Data server and web interface for publishing RDF from SPARQL endpoints\",\"relation\":\"supports\",\"reviewState\":\"reviewed\",\"source\":\"https://openknowledgegraphs.com/software/zazuko-trifid/\",\"target\":\"https://openknowledgegraphs.com/resource/resource-description-framework/\"}]"
     },
     {
       "@id": "https://openknowledgegraphs.com/software/zazuko-trifid/#recommendation-ac24d1eff26c73778c63",
@@ -119,7 +120,20 @@
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
       "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"assignment\":\"https://openknowledgegraphs.com/tag-assignments/df737171af15df518b23e69acbdacdd4775c189e1fe96c6ec2f4d0dd36d6bb45\",\"field\":\"description\",\"kind\":\"classification\",\"method\":\"human-review\",\"quote\":\"Linked Data server and web interface for publishing RDF from SPARQL endpoints\",\"relation\":\"supports\",\"reviewState\":\"reviewed\",\"source\":\"https://openknowledgegraphs.com/software/zazuko-trifid/\",\"target\":\"https://openknowledgegraphs.com/entities/sparql\"}]"
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"assignment\":\"https://openknowledgegraphs.com/tag-assignments/7ecb5d8e584a67bde7693110e7023c9afb790ab2c4fd6a43774f8a8151325c0c\",\"field\":\"description\",\"kind\":\"classification\",\"method\":\"human-review\",\"quote\":\"Linked Data server and web interface for publishing RDF from SPARQL endpoints\",\"relation\":\"supports\",\"reviewState\":\"reviewed\",\"source\":\"https://openknowledgegraphs.com/software/zazuko-trifid/\",\"target\":\"https://openknowledgegraphs.com/entities/sparql\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/software/zazuko-trifid/#recommendation-1880237299841d035aea",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/software/pubby/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Pubby",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LinkedDataPublishing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/zazuko-trifid/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LinkedDataPublishing\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/pubby/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Linked Data Publishing & Applications"
     },
     {
       "@id": "https://openknowledgegraphs.com/software/zazuko-trifid/#recommendation-2afd8b4cf58813f514fc",
@@ -127,7 +141,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/software/rdf-validate-shacl/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "rdf-validate-shacl",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q93230157\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/software/zazuko-trifid/\"},{\"object\":\"http://www.wikidata.org/entity/Q93230157\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/software/rdf-validate-shacl/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
@@ -140,22 +154,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/software/yasgui/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Yasgui",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q93230157\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/software/zazuko-trifid/\"},{\"object\":\"http://www.wikidata.org/entity/Q93230157\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/software/yasgui/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Also developed by Zazuko"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/software/zazuko-trifid/#recommendation-4ce65fb32863473de3e9",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/shacl-playground/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "SHACL Playground",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q93230157\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/software/zazuko-trifid/\"},{\"object\":\"http://www.wikidata.org/entity/Q93230157\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/software/shacl-playground/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Also developed by Zazuko"
@@ -421,7 +422,7 @@
       <div class="detail-meta">
         <span class="detail-tag">Software</span>
         <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
-
+        <a href="https://openknowledgegraphs.com/?tab=software&softwareType=linked-data-publishing" class="detail-category">Linked Data Publishing &amp; Applications</a>
       </div>
       <p class="detail-description">Linked Data server and web interface for publishing RDF from SPARQL endpoints</p>
 
@@ -438,7 +439,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/resource-description-framework/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Resource Description Framework</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/sparql/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">SPARQL</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/rdf-validate-shacl/"><span class="detail-related-reason">Also developed by Zazuko</span><span class="detail-related-title">rdf-validate-shacl</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/yasgui/"><span class="detail-related-reason">Also developed by Zazuko</span><span class="detail-related-title">Yasgui</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/shacl-playground/"><span class="detail-related-reason">Also developed by Zazuko</span><span class="detail-related-title">SHACL Playground</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/resource-description-framework/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Resource Description Framework</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/sparql/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">SPARQL</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/pubby/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">Pubby</span><span class="detail-related-context">Linked Data Publishing &amp; Applications</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/rdf-validate-shacl/"><span class="detail-related-reason">Also developed by Zazuko</span><span class="detail-related-title">rdf-validate-shacl</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/yasgui/"><span class="detail-related-reason">Also developed by Zazuko</span><span class="detail-related-title">Yasgui</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

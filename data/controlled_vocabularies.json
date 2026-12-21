@@ -384,11 +384,11 @@
     },
     {
       "broader": [],
-      "definition": "End-user applications whose primary function is checking data conformance against schemas, shapes or constraints.",
+      "definition": "Software whose primary function is assessing data quality against explicit metrics or constraints, checking data conformance, or deriving and refining constraints for data-quality workflows.",
       "id": "data-validation",
       "iri": "https://openknowledgegraphs.com/ontology#DataValidation",
-      "label": "Data Validation",
-      "scopeNote": "Use for checking instance data against schemas, shapes or constraints. Ontology model quality checking belongs under Ontology Engineering. Excludes reusable libraries and general reasoning engines."
+      "label": "Data Quality & Validation",
+      "scopeNote": "Includes applications for checking instance data against schemas or shapes, metric-based dataset quality and FAIRness assessment, and extracting or refining validating shapes to detect and correct data errors. Ontology model quality checking belongs under Ontology Engineering; system-performance evaluation belongs under Benchmarking & Evaluation. Excludes reusable libraries and general reasoning engines."
     },
     {
       "broader": [],
@@ -397,6 +397,30 @@
       "iri": "https://openknowledgegraphs.com/ontology#MetadataManagement",
       "label": "Metadata Management",
       "scopeNote": "Use for metadata catalogs and platforms centered on discovering and managing data assets. Exclude graph databases merely storing metadata, ontology editors primarily authoring conceptual models, and generic search engines. A metadata feature alone is insufficient."
+    },
+    {
+      "broader": [],
+      "definition": "Software whose primary function is publishing RDF as dereferenceable Web resources or providing Linked Data APIs and configurable applications over RDF stores.",
+      "id": "linked-data-publishing",
+      "iri": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+      "label": "Linked Data Publishing & Applications",
+      "scopeNote": "Includes Linked Data publishers, servers, middleware and application builders. Excludes the underlying storage engine, standalone query clients, RDF mapping engines, ontology-only publishing tools and generic Web frameworks. Supporting SPARQL or visualization features do not determine the primary type."
+    },
+    {
+      "broader": [],
+      "definition": "Executable software frameworks whose primary function is orchestrating evaluations and reporting metrics for graph, semantic-technology or retrieval-augmented generation systems.",
+      "id": "benchmark-evaluation",
+      "iri": "https://openknowledgegraphs.com/ontology#BenchmarkEvaluation",
+      "label": "Benchmarking & Evaluation",
+      "scopeNote": "Includes benchmark runners and reproducible evaluation frameworks. Excludes benchmark datasets and suites themselves, which are resources of type Benchmark, and data-quality assessment or conformance tools. This software type does not establish catalog admission."
+    },
+    {
+      "broader": [],
+      "definition": "Software whose primary function is computing graph algorithms or learning representations and predictions from graph or ontology structure.",
+      "id": "graph-analytics",
+      "iri": "https://openknowledgegraphs.com/ontology#GraphAnalytics",
+      "label": "Graph Analytics & Machine Learning",
+      "scopeNote": "Includes integrated graph-computing platforms, graph analytics engines, graph learning systems and ontology embedding tools. Excludes logical entailment, graph visualization, agent runtime memory and storage engines whose primary purpose is persistence and querying."
     }
   ]
 }

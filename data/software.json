@@ -3219,7 +3219,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "reviewed-empty",
+          "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -3829,7 +3829,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/6df9ba6ab3d1bb8bb43dde77571a1cfbe4c0e23615649d33c0216778ecf71c44",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/44511754924b1a69f0849537878ab9f9bf0b20ee43774cc10295426b9408485b",
                 "field": "description",
                 "kind": "classification",
                 "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -10047,6 +10047,7 @@
         ],
         "tools": []
       },
+      "softwareType": "Benchmarking & Evaluation",
       "sourceRepo": "https://github.com/naver/bergen",
       "title": "BERGEN",
       "types": [
@@ -22989,7 +22990,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "reviewed-empty",
+          "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -25541,6 +25542,100 @@
       "programmingLanguages": [
         "Python"
       ],
+      "relatedTools": [
+        {
+          "title": "ontogate",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/ontogate/",
+          "recommendationId": "https://openknowledgegraphs.com/software/f-uji/#recommendation-d1f2131950ad8a83cd9f",
+          "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/f-uji/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/ontogate/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "SHACL Play!",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/shacl-play/",
+          "recommendationId": "https://openknowledgegraphs.com/software/f-uji/#recommendation-d52178211765d37ae193",
+          "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/f-uji/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shacl-play/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "SHACL Playground",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/shacl-playground/",
+          "recommendationId": "https://openknowledgegraphs.com/software/f-uji/#recommendation-4ce65fb32863473de3e9",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/f-uji/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shacl-playground/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "SHACTOR",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/shactor/",
+          "recommendationId": "https://openknowledgegraphs.com/software/f-uji/#recommendation-17c6789c45b2f1376d30",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/f-uji/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shactor/"
+              }
+            ]
+          }
+        }
+      ],
       "releaseDate": "2026-09-24",
       "releaseDatePrecision": "day",
       "sharedTags": {
@@ -25583,6 +25678,7 @@
           }
         ]
       },
+      "softwareType": "Data Quality & Validation",
       "sourceRepo": "https://github.com/pangaea-data-publisher/fuji",
       "title": "F-UJI",
       "types": [
@@ -25615,7 +25711,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/82287b1053bfabc491ce6a701414f34b6d7fdddc5aa2b1d7933353bd84955880",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/ba0354cd778aa82f22b5ec9b07dee667aabca5a12289d52fb9e9a86578d95e04",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -25822,7 +25918,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "reviewed-empty",
+          "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -30483,7 +30579,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "reviewed-empty",
+          "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -30851,7 +30947,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/8a78d581fcd147acab6d81256b3d319f6c00a843474b031e6382818505323d97",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/2fe24c9b929ddf189b9dd808ab733ec33a975d9d6d699a3dc28861fb93b070d3",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -35764,7 +35860,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "reviewed-empty",
+          "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -37240,6 +37336,31 @@
       "licenses": [
         "Apache License 2.0"
       ],
+      "relatedTools": [
+        {
+          "title": "OWL2Vec*",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/owl2vec/",
+          "recommendationId": "https://openknowledgegraphs.com/software/graphscope/#recommendation-89ca817a2619300488b7",
+          "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Graph Analytics & Machine Learning",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#GraphAnalytics",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphscope/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#GraphAnalytics",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/owl2vec/"
+              }
+            ]
+          }
+        }
+      ],
       "releaseDate": "2025-01-27",
       "releaseDatePrecision": "day",
       "sharedTags": {
@@ -37282,6 +37403,7 @@
         ],
         "tools": []
       },
+      "softwareType": "Graph Analytics & Machine Learning",
       "sourceRepo": "https://github.com/alibaba/GraphScope",
       "title": "GraphScope",
       "types": [
@@ -48193,7 +48315,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/3f94567d9ed5f1a59029525aaf4e4fdaa92f3342e6723bb3c61e9357d50d25fd",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/1b262bd1a2fd90b5d7c6fa15c97fee3a0a058b522a791d88d7030c89246835df",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -53411,7 +53533,7 @@
           "id": "https://openknowledgegraphs.com/entities/javascript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/febed1e7bf18c2c4e5faa539a74bf487b67cb6fbe8d899e8acde9713735f75ff",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/b17543f9a683f1d3065b199c95b86c1873ce0cec4d9730de8435ac88f5d32ad0",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -69451,14 +69573,37 @@
           }
         },
         {
-          "title": "SHACL Play!",
-          "canonicalUrl": "https://openknowledgegraphs.com/software/shacl-play/",
-          "recommendationId": "https://openknowledgegraphs.com/software/ontogate/#recommendation-d52178211765d37ae193",
+          "title": "F-UJI",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/f-uji/",
+          "recommendationId": "https://openknowledgegraphs.com/software/ontogate/#recommendation-09f4b60bc3b61e7dc490",
           "rank": 2,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
-            "text": "Same software type: Data Validation",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/ontogate/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/f-uji/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "SHACL Play!",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/shacl-play/",
+          "recommendationId": "https://openknowledgegraphs.com/software/ontogate/#recommendation-d52178211765d37ae193",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
             "path": [
               {
                 "object": "https://openknowledgegraphs.com/ontology#DataValidation",
@@ -69477,11 +69622,11 @@
           "title": "SHACL Playground",
           "canonicalUrl": "https://openknowledgegraphs.com/software/shacl-playground/",
           "recommendationId": "https://openknowledgegraphs.com/software/ontogate/#recommendation-4ce65fb32863473de3e9",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
-            "text": "Same software type: Data Validation",
+            "text": "Same software type: Data Quality & Validation",
             "path": [
               {
                 "object": "https://openknowledgegraphs.com/ontology#DataValidation",
@@ -69492,6 +69637,29 @@
                 "object": "https://openknowledgegraphs.com/ontology#DataValidation",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
                 "subject": "https://openknowledgegraphs.com/software/shacl-playground/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "SHACTOR",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/shactor/",
+          "recommendationId": "https://openknowledgegraphs.com/software/ontogate/#recommendation-17c6789c45b2f1376d30",
+          "rank": 5,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/ontogate/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shactor/"
               }
             ]
           }
@@ -69518,7 +69686,7 @@
         ],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -69539,7 +69707,7 @@
         ],
         "tools": []
       },
-      "softwareType": "Data Validation",
+      "softwareType": "Data Quality & Validation",
       "title": "ontogate",
       "types": [
         "Software"
@@ -72891,7 +73059,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/eb372bba14aa951416dcc9595e641efe3f22d9612ed97d12fd565c47c24b09fd",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/b3542dc8231aaee0141676c6c62d3efc9efc8c5377a5d4950b740d4e7ebad76b",
                 "field": "description",
                 "kind": "classification",
                 "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -74046,7 +74214,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/eb372bba14aa951416dcc9595e641efe3f22d9612ed97d12fd565c47c24b09fd",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/b3542dc8231aaee0141676c6c62d3efc9efc8c5377a5d4950b740d4e7ebad76b",
                 "field": "description",
                 "kind": "classification",
                 "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -74221,7 +74389,7 @@
           "id": "http://www.wikidata.org/entity/Q56861590",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/eb372bba14aa951416dcc9595e641efe3f22d9612ed97d12fd565c47c24b09fd",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/b3542dc8231aaee0141676c6c62d3efc9efc8c5377a5d4950b740d4e7ebad76b",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -74237,7 +74405,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/d67becbc6edc7116351666afdc8aeb59ca0e0d44edcb6630b08ceb2e93913d61",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/a2d97ce53e9c2c2217d12a4e71b3fdb4a08ef02f2c13b96d8ad92c0ea72244ee",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -76712,6 +76880,7 @@
           }
         ]
       },
+      "softwareType": "Linked Data Publishing & Applications",
       "sourceRepo": "https://github.com/structureddynamics/OSF-Web-Services",
       "title": "Open Semantic Framework",
       "types": [
@@ -76722,7 +76891,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/e7f0bb558e77783b014853907cde485284372acd76d493534fccd126f5f37cbd",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/c64c610e6183f6fa636a90ef3a89ef39854cc627ba373f0bd37407d8cb44f37d",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -79432,7 +79601,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/09b66c914b27c2128218cdc027c9f3b3cd7b8010820b7a413e9ba142812e672a",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/56d365cffda76c3750e5bfd9f2c52a10642e8132aa299fd55cc6f00161042e6d",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -81539,7 +81708,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/75dd3ae771aa302fafb02a4d8561616753f891b0f5a36aa28092c453e50d072e",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/392906b9d16a84ce5cdee9f8aa2ced5bc80cfc699463b5e2aa2d0535de8911bd",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -81548,6 +81717,29 @@
                 "reviewState": "reviewed",
                 "source": "https://openknowledgegraphs.com/software/owl2vec/",
                 "target": "https://openknowledgegraphs.com/resource/web-ontology-language/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "GraphScope",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphscope/",
+          "recommendationId": "https://openknowledgegraphs.com/software/owl2vec/#recommendation-58c02541c2623a74a8c4",
+          "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Graph Analytics & Machine Learning",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#GraphAnalytics",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/owl2vec/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#GraphAnalytics",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphscope/"
               }
             ]
           }
@@ -81611,6 +81803,7 @@
           }
         ]
       },
+      "softwareType": "Graph Analytics & Machine Learning",
       "sourceRepo": "https://github.com/KRR-Oxford/OWL2Vec-Star",
       "title": "OWL2Vec*",
       "types": [
@@ -81621,7 +81814,7 @@
           "id": "http://www.wikidata.org/entity/Q826165",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/75dd3ae771aa302fafb02a4d8561616753f891b0f5a36aa28092c453e50d072e",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/392906b9d16a84ce5cdee9f8aa2ced5bc80cfc699463b5e2aa2d0535de8911bd",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -81637,7 +81830,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/9e9d3c4dd1b2ee07f6de88510bab17f5c8f057d9877f59947c756ef3e4f4d794",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/726218fa614c3a0b39512f6ecb0328b85bcc4100f7493e61c2da38434636d81c",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -86048,6 +86241,100 @@
       "programmingLanguages": [
         "Java"
       ],
+      "relatedTools": [
+        {
+          "title": "Pubby",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/pubby/",
+          "recommendationId": "https://openknowledgegraphs.com/software/processor/#recommendation-1880237299841d035aea",
+          "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Linked Data Publishing & Applications",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/processor/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/pubby/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Zazuko Trifid",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/zazuko-trifid/",
+          "recommendationId": "https://openknowledgegraphs.com/software/processor/#recommendation-b6e96003bdc7a5e5fab0",
+          "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Linked Data Publishing & Applications",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/processor/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/zazuko-trifid/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Open Semantic Framework",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/open-semantic-framework/",
+          "recommendationId": "https://openknowledgegraphs.com/software/processor/#recommendation-09fb729e1f521b3c80d3",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Linked Data Publishing & Applications",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/processor/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/open-semantic-framework/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Wistor",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/wistor/",
+          "recommendationId": "https://openknowledgegraphs.com/software/processor/#recommendation-9d3c9dc63d5f05b4df1c",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Linked Data Publishing & Applications",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/processor/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/wistor/"
+              }
+            ]
+          }
+        }
+      ],
       "releaseDate": "2023-07-10",
       "releaseDatePrecision": "day",
       "sharedTags": {
@@ -86106,6 +86393,7 @@
           }
         ]
       },
+      "softwareType": "Linked Data Publishing & Applications",
       "sourceRepo": "https://github.com/AtomGraph/Processor",
       "title": "Processor",
       "types": [
@@ -86116,7 +86404,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/ce213533632989598e1ffe9d8dc1eda475f38c10e865a2aa595b716822eddf39",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/48be9d891330529eccea012646544b08c91818c606f84badd9627f1a0b2e997b",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -86806,6 +87094,100 @@
       "programmingLanguages": [
         "Java"
       ],
+      "relatedTools": [
+        {
+          "title": "Processor",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/processor/",
+          "recommendationId": "https://openknowledgegraphs.com/software/pubby/#recommendation-99b2778c3b0341a52f6c",
+          "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Linked Data Publishing & Applications",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/pubby/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/processor/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Zazuko Trifid",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/zazuko-trifid/",
+          "recommendationId": "https://openknowledgegraphs.com/software/pubby/#recommendation-b6e96003bdc7a5e5fab0",
+          "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Linked Data Publishing & Applications",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/pubby/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/zazuko-trifid/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Open Semantic Framework",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/open-semantic-framework/",
+          "recommendationId": "https://openknowledgegraphs.com/software/pubby/#recommendation-09fb729e1f521b3c80d3",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Linked Data Publishing & Applications",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/pubby/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/open-semantic-framework/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Wistor",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/wistor/",
+          "recommendationId": "https://openknowledgegraphs.com/software/pubby/#recommendation-9d3c9dc63d5f05b4df1c",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Linked Data Publishing & Applications",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/pubby/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/wistor/"
+              }
+            ]
+          }
+        }
+      ],
       "releaseDate": "2011-01-26",
       "releaseDatePrecision": "day",
       "sharedTags": {
@@ -86864,6 +87246,7 @@
           }
         ]
       },
+      "softwareType": "Linked Data Publishing & Applications",
       "sourceRepo": "https://github.com/cygri/pubby",
       "title": "Pubby",
       "types": [
@@ -86874,7 +87257,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/8c4c92ccbf3393d05fc75b7672d0c8153d52a9c4e4d793569b18ce2dd1b1551b",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/044d2ae8a96713eaa5da6669c4dcd42ec4d2cbc363e942e73f7eeb5385e4cd6e",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -90938,7 +91321,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/eeba6a03e36e51f7a5facee99bfd54a57df9f64c7bfbba9a285d02e67ba6e375",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/892393042f3a1855a65c39918509e9c25b280c78e765a22cb7052cccb703ba8f",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -91238,7 +91621,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/e61b3d544f296170e7c0086903b2929664a5f429a55b5656bcc5acbee006075d",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/0355644bfda5e9b4866056202587794883f111e3a6eb24a271d1e9f9fab71f6e",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -95696,7 +96079,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/731ebd49ef5645deaa6e2675359bcbb5635b8f7e41db43855c366c43701685c8",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/018550532cd69fa9b5eb44f5d1ec3ad61e10707aec5eadbcbc649d0febcd1358",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -103242,7 +103625,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/d5ddaafcdb1cd8087c0f8366ddb1cb1111e5d387bafc8619657ac05a6bb07f42",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/f4bc363f30b2b716eecef401b559178715b02673228b92a1b8f5fb1ef2a27605",
                 "field": "description",
                 "kind": "classification",
                 "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -103417,7 +103800,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/d5ddaafcdb1cd8087c0f8366ddb1cb1111e5d387bafc8619657ac05a6bb07f42",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/f4bc363f30b2b716eecef401b559178715b02673228b92a1b8f5fb1ef2a27605",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -103433,7 +103816,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/6f77913a3be2866261a52e801beb942cd6074c1f4d727b2fea6bc2f666a895ba",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/734fa1848f80fdba0f93e8c764cb4297e7a1d1dfddcfa63f4813bf7e9d476177",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -104530,7 +104913,7 @@
           "id": "https://openknowledgegraphs.com/entities/javascript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/fe8882429996b494050b6118c53c517a89e9088326f2f9d4f014582d241124fe",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/f1de47551d7bf4496f53170373e956841fe1ff93d384a963e1fdfad6defc4866",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -104793,7 +105176,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/6df9ba6ab3d1bb8bb43dde77571a1cfbe4c0e23615649d33c0216778ecf71c44",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/44511754924b1a69f0849537878ab9f9bf0b20ee43774cc10295426b9408485b",
                 "field": "description",
                 "kind": "classification",
                 "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -104829,7 +105212,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/5c118bd66071d892bce1a2505dd7af449fd732344052407cd7c0a16fd175ed90",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/cc6a39b823823cd644ff0d4213a8037eea3eeffd4609642f733b64338f2aad35",
                 "field": "description",
                 "kind": "classification",
                 "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -104983,7 +105366,7 @@
           "id": "http://www.wikidata.org/entity/Q1686799",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/6df9ba6ab3d1bb8bb43dde77571a1cfbe4c0e23615649d33c0216778ecf71c44",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/44511754924b1a69f0849537878ab9f9bf0b20ee43774cc10295426b9408485b",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -104999,7 +105382,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/5c118bd66071d892bce1a2505dd7af449fd732344052407cd7c0a16fd175ed90",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/cc6a39b823823cd644ff0d4213a8037eea3eeffd4609642f733b64338f2aad35",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -108129,7 +108512,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/e1af10a2ccacb7de434b226fa72a07bc5278402c3a2d958512195887e4081808",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/41f4695a677a15eb97d7417ae6ceefedc486c9fe54d25cd149f39a9970f5956c",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -108165,7 +108548,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/32075276b8b9d87355621123694a84f41e92c21e45b2b3cdd4759a2377e6769d",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/2b13e769cc060aeac578c59b4e992a9c903d6c850c06007d19bab20833d7739a",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -108202,10 +108585,33 @@
           }
         },
         {
+          "title": "SHACTOR",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/shactor/",
+          "recommendationId": "https://openknowledgegraphs.com/software/shacl-play/#recommendation-17c6789c45b2f1376d30",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shacl-play/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shactor/"
+              }
+            ]
+          }
+        },
+        {
           "title": "Sparnatural",
           "canonicalUrl": "https://openknowledgegraphs.com/software/sparnatural/",
           "recommendationId": "https://openknowledgegraphs.com/software/shacl-play/#recommendation-eb0af0d7c0b4435322f0",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_organization",
             "direction": "shared",
@@ -108220,29 +108626,6 @@
                 "object": "http://www.wikidata.org/entity/Q117319690",
                 "predicate": "https://openknowledgegraphs.com/ontology#developer",
                 "subject": "https://openknowledgegraphs.com/software/sparnatural/"
-              }
-            ]
-          }
-        },
-        {
-          "title": "ontogate",
-          "canonicalUrl": "https://openknowledgegraphs.com/software/ontogate/",
-          "recommendationId": "https://openknowledgegraphs.com/software/shacl-play/#recommendation-d1f2131950ad8a83cd9f",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "text": "Same software type: Data Validation",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/shacl-play/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/ontogate/"
               }
             ]
           }
@@ -108269,7 +108652,7 @@
         ],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -108337,7 +108720,7 @@
           }
         ]
       },
-      "softwareType": "Data Validation",
+      "softwareType": "Data Quality & Validation",
       "sourceRepo": "https://github.com/sparna-git/shacl-play",
       "title": "SHACL Play!",
       "types": [
@@ -108348,7 +108731,7 @@
           "id": "http://www.wikidata.org/entity/Q29377821",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/32075276b8b9d87355621123694a84f41e92c21e45b2b3cdd4759a2377e6769d",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/2b13e769cc060aeac578c59b4e992a9c903d6c850c06007d19bab20833d7739a",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -108364,7 +108747,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/e1af10a2ccacb7de434b226fa72a07bc5278402c3a2d958512195887e4081808",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/41f4695a677a15eb97d7417ae6ceefedc486c9fe54d25cd149f39a9970f5956c",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -108380,7 +108763,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/4f15a01504ecc08bbb2a132e86b4ecd019df73d4bcf378585b66d260bb67df69",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/cf733cd22ef1503704a1558fa66c2db5f5909ef372649713d6f7f69de715534c",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -108523,7 +108906,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/03bcdab8ec97985d777c540803a7e5ea3f77371a2695ed3aa1995d2f78eb390c",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/42f957a26f282fc502d177d466186310cfcfac33c12b0ef593bcd2332cf22c49",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -108559,7 +108942,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/d71bb344c160a9ecb4866321b6d2009cc5c49db553c2c27065dce604e18e77e7",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/fa63ce6f63c8185d1162872e87155d2942cf1495cc2ba71073edaacb430c9bed",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -108602,14 +108985,37 @@
           }
         },
         {
-          "title": "ontogate",
-          "canonicalUrl": "https://openknowledgegraphs.com/software/ontogate/",
-          "recommendationId": "https://openknowledgegraphs.com/software/shacl-playground/#recommendation-d1f2131950ad8a83cd9f",
+          "title": "F-UJI",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/f-uji/",
+          "recommendationId": "https://openknowledgegraphs.com/software/shacl-playground/#recommendation-09f4b60bc3b61e7dc490",
           "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
-            "text": "Same software type: Data Validation",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shacl-playground/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/f-uji/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "ontogate",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/ontogate/",
+          "recommendationId": "https://openknowledgegraphs.com/software/shacl-playground/#recommendation-d1f2131950ad8a83cd9f",
+          "rank": 5,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
             "path": [
               {
                 "object": "https://openknowledgegraphs.com/ontology#DataValidation",
@@ -108620,29 +109026,6 @@
                 "object": "https://openknowledgegraphs.com/ontology#DataValidation",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
                 "subject": "https://openknowledgegraphs.com/software/ontogate/"
-              }
-            ]
-          }
-        },
-        {
-          "title": "rdf-validate-shacl",
-          "canonicalUrl": "https://openknowledgegraphs.com/software/rdf-validate-shacl/",
-          "recommendationId": "https://openknowledgegraphs.com/software/shacl-playground/#recommendation-2afd8b4cf58813f514fc",
-          "rank": 5,
-          "reason": {
-            "code": "shared_organization",
-            "direction": "shared",
-            "text": "Also developed by Zazuko",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q93230157",
-                "predicate": "https://openknowledgegraphs.com/ontology#developer",
-                "subject": "https://openknowledgegraphs.com/software/shacl-playground/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q93230157",
-                "predicate": "https://openknowledgegraphs.com/ontology#developer",
-                "subject": "https://openknowledgegraphs.com/software/rdf-validate-shacl/"
               }
             ]
           }
@@ -108669,7 +109052,7 @@
         ],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -108737,7 +109120,7 @@
           }
         ]
       },
-      "softwareType": "Data Validation",
+      "softwareType": "Data Quality & Validation",
       "sourceRepo": "https://github.com/zazuko/shacl-playground",
       "title": "SHACL Playground",
       "types": [
@@ -108748,7 +109131,7 @@
           "id": "http://www.wikidata.org/entity/Q29377821",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/d71bb344c160a9ecb4866321b6d2009cc5c49db553c2c27065dce604e18e77e7",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/fa63ce6f63c8185d1162872e87155d2942cf1495cc2ba71073edaacb430c9bed",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -108770,7 +109153,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/03bcdab8ec97985d777c540803a7e5ea3f77371a2695ed3aa1995d2f78eb390c",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/42f957a26f282fc502d177d466186310cfcfac33c12b0ef593bcd2332cf22c49",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -108786,7 +109169,7 @@
           "id": "https://openknowledgegraphs.com/entities/javascript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/444f023b81112e106d6df3e0988e66f7de84fc430b5149ace3fbb51b3149931c",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/d6d0a4798b43123157b936a0f467a2b02271094381ac9ab1ca97448ebef6ee75",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -109329,6 +109712,100 @@
       "programmingLanguages": [
         "Java"
       ],
+      "relatedTools": [
+        {
+          "title": "SHACL Play!",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/shacl-play/",
+          "recommendationId": "https://openknowledgegraphs.com/software/shactor/#recommendation-d52178211765d37ae193",
+          "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shactor/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shacl-play/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "F-UJI",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/f-uji/",
+          "recommendationId": "https://openknowledgegraphs.com/software/shactor/#recommendation-09f4b60bc3b61e7dc490",
+          "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shactor/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/f-uji/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "ontogate",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/ontogate/",
+          "recommendationId": "https://openknowledgegraphs.com/software/shactor/#recommendation-d1f2131950ad8a83cd9f",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shactor/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/ontogate/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "SHACL Playground",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/shacl-playground/",
+          "recommendationId": "https://openknowledgegraphs.com/software/shactor/#recommendation-4ce65fb32863473de3e9",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Data Quality & Validation",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shactor/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DataValidation",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/shacl-playground/"
+              }
+            ]
+          }
+        }
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -109369,6 +109846,7 @@
           }
         ]
       },
+      "softwareType": "Data Quality & Validation",
       "sourceRepo": "https://github.com/dkw-aau/demo-shactor",
       "title": "SHACTOR",
       "types": [
@@ -109379,7 +109857,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/44cbe8866eb145ad54153217bd7a0b01b8f2d57dcc078f82380f2c776768be8e",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/1a6319e144140188a84c314a32a885a10fa946bd26ab419c122baa26b1220111",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -121165,7 +121643,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/c4c06c660d714b517e1cd68c321f2e8768d71cf9c6162b5d9898afac13b37736",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/7e72504ddb2f34d4f4b13dec72a72fccc65a0322d88fd6fa7c11a14a0bc1441c",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -136012,7 +136490,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/9944d7b34244ac95f135b7feace1920ee923c8acc9876604a074a64fe7acdfa2",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/3b0e52d27ded557e3d97884e23cb9d2b655c5ad979248c2d56b1a3c6671e53af",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -136048,7 +136526,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/089765898a82da0a3bd7c41f2f45b204edbc10b785bf37ead44b719cc7cb2ba5",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/f8238b2503831b5c1228da34359aaecd81304cd6fd10fd6c24f8e97499b3fbb6",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -136084,7 +136562,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/39395f696907e77ae7202722055798742b69db618da9d19a8aba5f7990a75030",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/d2d7ace5524164800183db908e14685a7ec3932eb84a9e18baf96759a6813397",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -136120,7 +136598,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/ff3321e9a3afb733ba6f87dd06cc9c438ffa22b5e6febf97e746ffdaa7f48bbe",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/60c818761924c6992a8f0cea54da88c1571926cede34fe03f0d3872f2908531f",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -136129,6 +136607,29 @@
                 "reviewState": "reviewed",
                 "source": "https://openknowledgegraphs.com/software/wistor/",
                 "target": "https://openknowledgegraphs.com/resource/web-ontology-language/"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Processor",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/processor/",
+          "recommendationId": "https://openknowledgegraphs.com/software/wistor/#recommendation-99b2778c3b0341a52f6c",
+          "rank": 5,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Linked Data Publishing & Applications",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/wistor/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/processor/"
               }
             ]
           }
@@ -136224,6 +136725,7 @@
           }
         ]
       },
+      "softwareType": "Linked Data Publishing & Applications",
       "title": "Wistor",
       "types": [
         "Software"
@@ -136233,7 +136735,7 @@
           "id": "http://www.wikidata.org/entity/Q29377821",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/089765898a82da0a3bd7c41f2f45b204edbc10b785bf37ead44b719cc7cb2ba5",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/f8238b2503831b5c1228da34359aaecd81304cd6fd10fd6c24f8e97499b3fbb6",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -136249,7 +136751,7 @@
           "id": "http://www.wikidata.org/entity/Q54871",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/39395f696907e77ae7202722055798742b69db618da9d19a8aba5f7990a75030",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/d2d7ace5524164800183db908e14685a7ec3932eb84a9e18baf96759a6813397",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -136265,7 +136767,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/9944d7b34244ac95f135b7feace1920ee923c8acc9876604a074a64fe7acdfa2",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/3b0e52d27ded557e3d97884e23cb9d2b655c5ad979248c2d56b1a3c6671e53af",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -136281,7 +136783,7 @@
           "id": "http://www.wikidata.org/entity/Q826165",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/ff3321e9a3afb733ba6f87dd06cc9c438ffa22b5e6febf97e746ffdaa7f48bbe",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/60c818761924c6992a8f0cea54da88c1571926cede34fe03f0d3872f2908531f",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -138776,7 +139278,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/5ccced90be2f72cc44fe06391e8dd1b3e906995c2cf3935102bc5a769031545c",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/66021be40cc3a94c8aa6991387eecf7f2ce0e254ba5a7f52200d241d2b689623",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -138812,7 +139314,7 @@
             ],
             "sources": [
               {
-                "assignment": "https://openknowledgegraphs.com/tag-assignments/df737171af15df518b23e69acbdacdd4775c189e1fe96c6ec2f4d0dd36d6bb45",
+                "assignment": "https://openknowledgegraphs.com/tag-assignments/7ecb5d8e584a67bde7693110e7023c9afb790ab2c4fd6a43774f8a8151325c0c",
                 "field": "description",
                 "kind": "classification",
                 "method": "human-review",
@@ -138826,10 +139328,33 @@
           }
         },
         {
+          "title": "Pubby",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/pubby/",
+          "recommendationId": "https://openknowledgegraphs.com/software/zazuko-trifid/#recommendation-1880237299841d035aea",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "text": "Same software type: Linked Data Publishing & Applications",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/zazuko-trifid/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#LinkedDataPublishing",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/pubby/"
+              }
+            ]
+          }
+        },
+        {
           "title": "rdf-validate-shacl",
           "canonicalUrl": "https://openknowledgegraphs.com/software/rdf-validate-shacl/",
           "recommendationId": "https://openknowledgegraphs.com/software/zazuko-trifid/#recommendation-2afd8b4cf58813f514fc",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_organization",
             "direction": "shared",
@@ -138852,29 +139377,6 @@
           "title": "Yasgui",
           "canonicalUrl": "https://openknowledgegraphs.com/software/yasgui/",
           "recommendationId": "https://openknowledgegraphs.com/software/zazuko-trifid/#recommendation-a9c11d80283842bf28fa",
-          "rank": 4,
-          "reason": {
-            "code": "shared_organization",
-            "direction": "shared",
-            "text": "Also developed by Zazuko",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q93230157",
-                "predicate": "https://openknowledgegraphs.com/ontology#developer",
-                "subject": "https://openknowledgegraphs.com/software/zazuko-trifid/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q93230157",
-                "predicate": "https://openknowledgegraphs.com/ontology#developer",
-                "subject": "https://openknowledgegraphs.com/software/yasgui/"
-              }
-            ]
-          }
-        },
-        {
-          "title": "SHACL Playground",
-          "canonicalUrl": "https://openknowledgegraphs.com/software/shacl-playground/",
-          "recommendationId": "https://openknowledgegraphs.com/software/zazuko-trifid/#recommendation-4ce65fb32863473de3e9",
           "rank": 5,
           "reason": {
             "code": "shared_organization",
@@ -138889,7 +139391,7 @@
               {
                 "object": "http://www.wikidata.org/entity/Q93230157",
                 "predicate": "https://openknowledgegraphs.com/ontology#developer",
-                "subject": "https://openknowledgegraphs.com/software/shacl-playground/"
+                "subject": "https://openknowledgegraphs.com/software/yasgui/"
               }
             ]
           }
@@ -138969,6 +139471,7 @@
           }
         ]
       },
+      "softwareType": "Linked Data Publishing & Applications",
       "sourceRepo": "https://github.com/zazuko/trifid",
       "title": "Zazuko Trifid",
       "types": [
@@ -138979,7 +139482,7 @@
           "id": "http://www.wikidata.org/entity/Q54871",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/df737171af15df518b23e69acbdacdd4775c189e1fe96c6ec2f4d0dd36d6bb45",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/7ecb5d8e584a67bde7693110e7023c9afb790ab2c4fd6a43774f8a8151325c0c",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -138995,7 +139498,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/5ccced90be2f72cc44fe06391e8dd1b3e906995c2cf3935102bc5a769031545c",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/66021be40cc3a94c8aa6991387eecf7f2ce0e254ba5a7f52200d241d2b689623",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -139011,7 +139514,7 @@
           "id": "https://openknowledgegraphs.com/entities/typescript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/d7a548eb0de3a76c5a79d23f9681c24aa62048e4f16506c8ad60b0801c8fed61",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/962133a1333478bc31f1f9a4e59e89493ecaf3bab15f9fb164d8b55298e1dd97",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
