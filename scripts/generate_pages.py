@@ -663,6 +663,35 @@ def related_resource_card(entry):
     )
 
 
+# Presentation only: category order is preserved; no metadata is reclassified.
+CATEGORY_COLOR_FAMILIES = {
+    **dict.fromkeys(['Life Sciences & Healthcare', 'Healthcare', 'Life sciences',
+                     'Government & Public Sector', 'International Development'], 'cream'),
+    **dict.fromkeys(['Technology & Web', 'Education & Training',
+                     'Physical Sciences & Mathematics', 'Language & Linguistics',
+                     'Library & Cultural Heritage'], 'blue'),
+    **dict.fromkeys(['Finance & Business', 'Financial services',
+                     'Supply chain and commerce'], 'black'),
+    **dict.fromkeys(['Engineering & Built Environment', 'Energy & Utilities',
+                     'Transport & Mobility', 'Sports & Recreation'], 'red'),
+    **dict.fromkeys(['Environment & Agriculture', 'Geospatial',
+                     'Social & Behavioral Sciences'], 'green'),
+}
+
+
+def first_display_category(item):
+    categories = item.get('categories')
+    if isinstance(categories, list):
+        return categories[0] if categories else ''
+    return item.get('category', '')  # Older catalog records.
+
+
+def resource_color_family(item, dataset):
+    if dataset == 'software':
+        return 'artifact'
+    return CATEGORY_COLOR_FAMILIES.get(first_display_category(item), 'neutral')
+
+
 def make_page(item, dataset, slug, *, page_urls=()):
     title = esc(item["title"])
     desc = esc(item.get("description", ""))
@@ -671,7 +700,7 @@ def make_page(item, dataset, slug, *, page_urls=()):
     namespace_uri = esc(item.get("namespaceURI", ""))
     source_url = source_repo or namespace_uri
     wikidata_url = esc(item.get("wikidataId", ""))
-    category = item.get("category", "")
+    category = first_display_category(item)
     types = item.get("types", [])
     licenses = item.get("licenses", [])
     aliases = [a for a in item.get("aliases", []) if is_non_empty_string(a)]
@@ -753,9 +782,10 @@ def make_page(item, dataset, slug, *, page_urls=()):
 
     analytics_version = _site_asset_version("detail-analytics.js")
     shared_analytics_version = _site_asset_version("analytics.js")
+    theme_version = _site_asset_version("detail-theme.js")
     catalog_tab = "software" if dataset == "software" else "ontologies"
     page = f"""<!doctype html>
-<html lang="en">
+<html lang="en" data-color-family="{resource_color_family(item, dataset)}">
   <head>
     <script>
       try {{
@@ -763,6 +793,7 @@ def make_page(item, dataset, slug, *, page_urls=()):
       }} catch (_) {{}}
     </script>
     <meta charset="utf-8">
+    <script defer src="../../detail-theme.js?v={theme_version}"></script>
     <script defer src="../../analytics.js?v={shared_analytics_version}"></script>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
     <script defer src="../../detail-analytics.js?v={analytics_version}"></script>
@@ -990,7 +1021,10 @@ def make_page(item, dataset, slug, *, page_urls=()):
   </head>
   <body>
     <main class="detail-page" data-catalog-tab="{catalog_tab}" data-resource-title="{title}" data-qid="{esc(extract_qid(item.get("wikidataId", "")))}">
-      <a href="{BASE_URL}/" class="detail-back">&larr; Browse all resources</a>
+      <nav class="detail-navigation" aria-label="Resource navigation">
+        <a href="{BASE_URL}/" class="detail-back">&larr; Browse all resources</a>
+        <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+      </nav>
       <h1 class="detail-title">{title}</h1>
       {aliases_html}
       <div class="detail-meta">

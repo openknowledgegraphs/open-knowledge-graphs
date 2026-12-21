@@ -943,3 +943,23 @@ a, a:hover, .activity-title, .resource-table td:first-child>a, .job-title-text, 
     background-image: none;
   }
 }
+
+/* Resource color families: first category; software uses the artifact family. */
+html[data-color-family] { --resource-accent: var(--line-soft); }
+html[data-color-family="cream"] { --resource-accent: #F1EFE7; }
+html[data-color-family="blue"] { --resource-accent: #527C91; }
+html[data-color-family="black"] { --resource-accent: #68685F; }
+html[data-color-family="red"] { --resource-accent: #B26449; }
+html[data-color-family="green"] { --resource-accent: #36563D; }
+html[data-color-family="artifact"] { --resource-accent: #E8C58E; }
+html[data-theme="light"][data-color-family="cream"] { --resource-accent: #68685F; }
+html[data-theme="light"][data-color-family="black"] { --resource-accent: #242B27; }
+html[data-theme="light"][data-color-family="artifact"] { --resource-accent: #8A6A32; }
+.detail-page .detail-navigation { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; margin-bottom:1.5rem; }
+.detail-page .detail-navigation .detail-back { margin-bottom:0; }
+html[data-color-family]:not([data-color-family="neutral"]) .detail-page .detail-title { border-left:4px solid var(--resource-accent); padding-left:20px; }
+html[data-color-family] .detail-page .detail-category { background:transparent; color:var(--text-main); border-color:var(--resource-accent); }
+html[data-color-family] .detail-page .detail-category:hover { background:var(--hover); color:var(--text-main); }
+html[data-color-family]:not([data-color-family="neutral"]) .detail-related-links a.detail-related-card { border-top:3px solid var(--resource-accent); }
+html[data-color-family] .detail-related-links a.detail-related-card:hover { background:var(--hover); border-color:var(--resource-accent); }
+html[data-color-family="artifact"] .detail-page .detail-category { background:rgba(138,106,50,.12); }
