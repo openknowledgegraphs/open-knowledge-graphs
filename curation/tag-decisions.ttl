@@ -4332,3 +4332,151 @@
     okg:tagDimension "domains" ;
     okg:tagSubject <https://openknowledgegraphs.com/resource/en-q138455950/> ;
     okg:tagTarget okg:LanguageLinguistics .
+
+# Software taxonomy gap review and validation-type compatibility, 2026-12-21.
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix okg: <https://openknowledgegraphs.com/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://openknowledgegraphs.com/tag-decisions/0496fb25cff379fbbce128f41fccc5bbe10a1fe9aa75b7f55a8dbdaf16b2238e> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://shacl-play.sparna.fr/play/> ;
+    okg:decisionReason "Re-reviewed existing instance-data validation function against the expanded data-quality scope; preserve its existing type and stable concept identity." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "Free online SHACL tool suite : RDF data validation, documentation generation, and more." ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/shacl-play/> ;
+    okg:tagTarget okg:DataValidation .
+
+<https://openknowledgegraphs.com/tag-decisions/0905d910f2ff9451934c65b43003fd17a5f49ce41e3612aee0eed31597ddb878> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://relweb.cs.aau.dk/qse/shactor/> ;
+    okg:decisionReason "Extracts, analyzes and cleans SHACL constraints and helps find/correct graph errors. Include constraint-generation workflows explicitly before assigning." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "software for improving the quality of large-scale knowledge graphs" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/shactor/> ;
+    okg:tagTarget okg:DataValidation .
+
+<https://openknowledgegraphs.com/tag-decisions/31e2b589ddaa72a21b5b43043e74561ab16a029a7bd179349c0398e450a11bfb> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://github.com/structureddynamics/OSF-Web-Services> ;
+    okg:decisionReason "RDF web-service middleware for exposing and managing datasets over existing stores." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "integrated software stack using semantic technologies for knowledge management" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/open-semantic-framework/> ;
+    okg:tagTarget okg:LinkedDataPublishing .
+
+<https://openknowledgegraphs.com/tag-decisions/43be5f8763f38f8b5bc5bcdf58f2dbe22adc7c9dad3193334ce10b5751db5476> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://github.com/naver/bergen> ;
+    okg:decisionReason "Reproducible RAG evaluation framework, not a benchmark dataset or agent runtime." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "software library for reproducible retrieval-augmented generation benchmarking" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/bergen/> ;
+    okg:tagTarget okg:BenchmarkEvaluation .
+
+<https://openknowledgegraphs.com/tag-decisions/5778047f3867c255aee0b2790a8384ac29bd193e78bc13e6a3f5bb134f955b59> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://graphscope.io/> ;
+    okg:decisionReason "Unified graph analytics, queries and learning platform. Its umbrella identity is broader than a storage engine." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "distributed graph computing platform from Alibaba for analytics, interactive queries and machine learning" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/graphscope/> ;
+    okg:tagTarget okg:GraphAnalytics .
+
+<https://openknowledgegraphs.com/tag-decisions/84cc143897981a80cc574691b7c2d5d2247b3085746c5757992241efa63dba73> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://wistor.nl/> ;
+    okg:decisionReason "Builds interactive CRUD applications and APIs over existing RDF/SPARQL data; broader than query clients or visualization." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "commercial no-code platform for building applications and APIs on RDF, OWL, SHACL, and SPARQL data" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/wistor/> ;
+    okg:tagTarget okg:LinkedDataPublishing .
+
+<https://openknowledgegraphs.com/tag-decisions/876a67b07560f8fcb37046b72be9b75a632810b95b43c3a55041d1d97b764936> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://github.com/zazuko/shacl-playground> ;
+    okg:decisionReason "Re-reviewed existing instance-data validation function against the expanded data-quality scope; preserve its existing type and stable concept identity." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "client-side web application for validating RDF data with SHACL" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/shacl-playground/> ;
+    okg:tagTarget okg:DataValidation .
+
+<https://openknowledgegraphs.com/tag-decisions/8cdd36745ebc244b4d6f3e94a7fc04bf05f694dd459370f423e294b071d01aa2> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://github.com/cygri/pubby> ;
+    okg:decisionReason "Publishes dereferenceable URLs and HTML views over a SPARQL store. Archived status does not change the function." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "Linked Data frontend for SPARQL endpoints" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/pubby/> ;
+    okg:tagTarget okg:LinkedDataPublishing .
+
+<https://openknowledgegraphs.com/tag-decisions/b31665f040118579cdbc144fa7a0b4ef7f4914005aad73a4853996d7b6e8aaaa> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://zazuko.com/products/trifid/> ;
+    okg:decisionReason "Publishes HTTP Linked Data interfaces, content negotiation and customizable HTML. Store/proxy features support that function." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "Linked Data server and web interface for publishing RDF from SPARQL endpoints" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/zazuko-trifid/> ;
+    okg:tagTarget okg:LinkedDataPublishing .
+
+<https://openknowledgegraphs.com/tag-decisions/b82b8770354cad58116e57874a3031b023a0eaee96a1153f3ed0bb8c2eb45d28> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://ontoshire.com/docs/client> ;
+    okg:decisionReason "Re-reviewed existing instance-data validation function against the expanded data-quality scope; preserve its existing type and stable concept identity." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "Python command-line tool and SDK for validating RDF data against versioned ontologies and SHACL shapes" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/ontogate/> ;
+    okg:tagTarget okg:DataValidation .
+
+<https://openknowledgegraphs.com/tag-decisions/dca761258837305ca26c92d21a52759bdeb5bc8ce60fc5bb00f55d3c6724b38e> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://github.com/KRR-Oxford/OWL2Vec-Star> ;
+    okg:decisionReason "Learns embeddings from OWL ontologies; logical entailment or ontology authoring is not its primary purpose." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "Embedding OWL ontologies" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/owl2vec/> ;
+    okg:tagTarget okg:GraphAnalytics .
+
+<https://openknowledgegraphs.com/tag-decisions/ed9d25bafc0afc85cdd53f98553c0752af00c85e4f8b7b4d4161910b13c097c3> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://github.com/AtomGraph/Processor> ;
+    okg:decisionReason "Ontology-driven Linked Data server over SPARQL backends." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "Ontology-driven Linked Data processor and server for SPARQL backends. Apache License." ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/processor/> ;
+    okg:tagTarget okg:LinkedDataPublishing .
+
+<https://openknowledgegraphs.com/tag-decisions/f04ec8f3d49404b6e1397664333eebc71af3f379238d105d2943f0b98fde02c7> a okg:TagDecision ;
+    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:source <https://www.f-uji.net/> ;
+    okg:decisionReason "Assesses dataset FAIRness against metrics. Current conformance-only definition is too narrow." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "FAIRsFAIR Research Data Object Assessment Service" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/f-uji/> ;
+    okg:tagTarget okg:DataValidation .
