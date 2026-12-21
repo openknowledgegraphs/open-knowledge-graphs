@@ -87,14 +87,16 @@ class PublicationReuseTests(unittest.TestCase):
     def test_page_digest_ignores_homepage_api_and_workflow_but_tracks_renderer(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            paths = ['scripts/generate_pages.py','site/detail-analytics.js','site/featured.json','api/src/index.js','.github/workflows/validate.yml']
+            paths = ['scripts/generate_pages.py','site/detail-analytics.js','site/analytics.js','site/featured.json','api/src/index.js','.github/workflows/validate.yml']
             for name in paths:
                 p=root/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text('before')
             subprocess.run(['git','init','-q',str(root)],check=True)
             subprocess.run(['git','-C',str(root),'add','.'],check=True)
             first=datasets.page_code_digest(root)
-            for name in paths[2:]:
+            for name in paths[3:]:
                 (root/name).write_text('after')
                 self.assertEqual(datasets.page_code_digest(root),first)
-            (root/paths[0]).write_text('after')
-            self.assertNotEqual(datasets.page_code_digest(root),first)
+            for name in paths[:3]:
+                (root/name).write_text('after')
+                self.assertNotEqual(datasets.page_code_digest(root),first)
+                (root/name).write_text('before')
