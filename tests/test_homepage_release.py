@@ -142,6 +142,7 @@ class IsolationTests(unittest.TestCase):
         for name in release.ASSETS:
             if not (self.baseline / 'site' / name).exists():
                 write(self.baseline / 'site' / name, '{}')
+        write(self.baseline / 'site/analytics.js', '// deployed shared analytics')
         finalize(self.baseline)
         subprocess.run(['git', 'init', '-q', str(self.baseline)], check=True)
         subprocess.run(['git', 'add', '.'], cwd=self.baseline, check=True)
@@ -182,6 +183,24 @@ class IsolationTests(unittest.TestCase):
         write(self.dest / 'site/about.html', 'tampered')
         with self.assertRaises(catalog.SnapshotError):
             catalog.verify_all_manifests(self.dest)
+
+    def test_shared_analytics_reference_follows_the_deployed_copy(self):
+        write(self.source / 'site/analytics.js', '// unpublished change')
+        write(self.source / 'site/index.html', '<script src="./analytics.js?v=source"></script><link href="./style.css"><script src="./app.js"></script><script src="./contribute.js"></script>')
+        write(self.source / 'site/about.html', '<script src="./analytics.js?v=source"></script><h1>About</h1>')
+        release.stage(self.source, self.baseline, self.dest)
+        digest = catalog.sha256_file(self.baseline / 'site/analytics.js')[:12]
+        self.assertEqual((self.dest / 'site/analytics.js').read_bytes(), (self.baseline / 'site/analytics.js').read_bytes())
+        for name in ('index.html', 'about.html'):
+            self.assertIn(f'./analytics.js?v={digest}"', (self.dest / 'site' / name).read_text())
+        catalog.verify_all_manifests(self.dest)
+
+    def test_shared_analytics_reference_requires_a_deployed_copy(self):
+        (self.baseline / 'site/analytics.js').unlink()
+        write(self.source / 'site/about.html', '<script src="./analytics.js?v=source"></script>')
+        with patch.object(release, 'verify_baseline'), patch.object(release, 'protected', return_value={}):
+            with self.assertRaisesRegex(ValueError, 'not deployed in the baseline'):
+                release.stage(self.source, self.baseline, self.dest)
 
     def test_social_image_is_verified_without_changing_catalog(self):
         write(self.source / 'site/og-image.png', 'new social image')

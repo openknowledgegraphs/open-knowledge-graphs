@@ -63,7 +63,7 @@ jobs:
 
       - name: Test homepage behavior and publication isolation
         run: |
-          node --test tests/catalog_browser.test.js
+          node --test tests/catalog_browser.test.js tests/analytics.test.js
           python -m unittest discover -s tests -p test_homepage_release.py -v
 
       - name: Verify baseline is still live
