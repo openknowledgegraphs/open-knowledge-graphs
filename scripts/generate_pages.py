@@ -96,11 +96,8 @@ def _site_asset_version(name):
 
 
 def access_url_candidates(item):
-    """Ordered access URLs for an item: the homepage, else the source repository,
-    else every valid documentation URL in recorded order."""
+    """Try the homepage, then its source repository; without either, try docs."""
     homepage = (item.get("homepage") or "").strip()
-    if homepage:
-        return [homepage]
     documentation = item.get("documentation") or []
     if isinstance(documentation, str):
         documentation = [documentation]
@@ -116,6 +113,8 @@ def access_url_candidates(item):
         return url if parsed.scheme in {"http", "https"} and parsed.netloc else ""
 
     repository = valid(item.get("sourceRepo"))
+    if homepage:
+        return list(dict.fromkeys(url for url in (homepage, repository) if url))
     if repository:
         return [repository]  # A recorded repository keeps precedence over documentation.
     candidates = []
@@ -129,8 +128,8 @@ def access_url_candidates(item):
 def publication_access_url(item, health=None):
     """Select an access URL without changing the imported homepage metadata.
 
-    A supplied homepage keeps precedence (including its existing health policy).
-    Repository/documentation fallbacks only apply when no homepage is recorded.
+    Prefer a working homepage, falling back to a checked source repository.
+    Documentation fallbacks apply only without a homepage or repository.
     Several documentation links are tried in order; with `health`, prefer the
     first successfully checked or access-restricted URL. Unknown or inconclusive
     URLs are only fallbacks when none has passed verification.
@@ -173,7 +172,7 @@ def page_display_item(item, health):
     hidden = sorted(url for url in statement_urls(item) if health.get(url, {}).get("status") == "unavailable")
     if hidden:
         display_item = {**display_item, "unavailableUrls": hidden}
-    if not item.get("homepage"):
+    if not item.get("homepage") or display_item.get("homepageUnavailable"):
         display_item = {**display_item, "accessUrl": publication_access_url(item, health)}
     return display_item
 
@@ -295,12 +294,17 @@ def homepage_check_due(finding, today=None):
     return not 0 <= (today - checked).days < interval
 
 
+def access_check_due(item, health):
+    # Retry the preferred URL on its schedule, and expire the selected fallback
+    # independently so a dead homepage cannot hide a stale repository check.
+    urls = {publication_access_url(item), publication_access_url(item, health)}
+    return any(homepage_check_due(health.get(url, {})) for url in urls if url)
+
+
 def cached_homepages_fresh(root, health):
     for dataset in ("ontologies", "software"):
         for item in _read_json(root / "data" / f"{dataset}.json")["items"]:
-            if passes_content_filter(item) and not historical_record(item) and homepage_check_due(
-                health.get(publication_access_url(item), {})
-            ):
+            if passes_content_filter(item) and not historical_record(item) and access_check_due(item, health):
                 return False
     return True
 
@@ -329,6 +333,8 @@ async def check_links(items, health=None):
 
     async def check(session, url):
         reason = "unverified"
+        if health.get(url, {}).get("status") == "unavailable" and not homepage_check_due(health[url]):
+            return None  # Preserve failed-URL backoff while allowing the next candidate.
         if is_unrelated_content(health.get(url)):
             print(f"    Reviewed as unrelated content, not requested: {url}")
             return None
@@ -399,7 +405,7 @@ async def check_links(items, health=None):
     async with aiohttp.ClientSession(headers=headers, max_field_size=65536, connector=connector) as session:
         good = set()
         tried = set()
-        # Documentation fallbacks: try the next link only while the earlier ones failed.
+        # Try the next access link only while the earlier ones failed.
         for position in range(max(map(len, chains), default=0)):
             round_urls = sorted({chain[position] for chain in chains
                                  if len(chain) > position
@@ -1124,6 +1130,7 @@ def load_verified_page_membership(baseline_root):
                 raise ValueError(f"Baseline page {dataset} {qid} has no publication access URL.")
             membership[(dataset, qid)] = {
                 "homepage": homepage,
+                "accessCandidates": access_url_candidates(item),
                 "slug": str(slug),
             }
     return membership
@@ -1141,6 +1148,7 @@ def split_membership_candidates(candidates, baseline_membership):
         if (
             baseline is not None
             and baseline["homepage"] == homepage
+            and baseline.get("accessCandidates", [baseline["homepage"]]) == access_url_candidates(item)
             and baseline["slug"] == slug
         ):
             unchanged.add((dataset, qid))
@@ -1217,7 +1225,7 @@ def main(argv=None):
             if historical_record(item):
                 continue
             url = publication_access_url(item)
-            if homepage_check_due(health.get(url, {})) and url not in scheduled:
+            if access_check_due(item, health) and url not in scheduled:
                 needs_check.append(item)
                 scheduled.add(url)
         print(

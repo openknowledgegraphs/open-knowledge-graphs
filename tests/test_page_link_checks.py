@@ -82,6 +82,44 @@ class HomepageExpiryTests(unittest.TestCase):
 
 
 class HomepageHeaderTests(unittest.IsolatedAsyncioTestCase):
+    async def test_failed_homepage_tries_repository_and_keeps_link_roles(self):
+        requests = []
+        async def respond(reader, writer):
+            request = await reader.readuntil(b"\r\n\r\n")
+            path = request.split(b" ")[1].decode()
+            requests.append(path)
+            status = b"404 Not Found" if path == "/dead" else b"200 OK"
+            body = b"Project source code and benchmark documentation. " * 20
+            writer.write(b"HTTP/1.1 " + status + b"\r\nContent-Type: text/html\r\nContent-Length: "
+                         + str(len(body)).encode() + b"\r\nConnection: close\r\n\r\n" + body)
+            await writer.drain()
+            writer.close()
+            await writer.wait_closed()
+
+        server = await asyncio.start_server(respond, "127.0.0.1", 0)
+        async with server:
+            base = f"http://127.0.0.1:{server.sockets[0].getsockname()[1]}"
+            record = {"homepage": base + "/dead", "sourceRepo": base + "/repo"}
+            health = {}
+            with mock.patch.object(generate_pages, "LINK_TIMEOUTS", (1,)):
+                good = await generate_pages.check_links([record], health)
+            self.assertEqual(good, {record["sourceRepo"]})
+            self.assertEqual(requests, ["/dead", "/repo"])
+            display = generate_pages.page_display_item(record, health)
+            self.assertTrue(display["homepageUnavailable"])
+            self.assertEqual(display["accessUrl"], record["sourceRepo"])
+            self.assertEqual(display["homepage"], record["homepage"])
+            # Do not repeatedly request the failed homepage during its backoff.
+            requests.clear()
+            await generate_pages.check_links([record], health)
+            self.assertEqual(requests, ["/repo"])
+            # A working homepage wins, without requesting the repository.
+            requests.clear()
+            record["homepage"] = base + "/working"
+            good = await generate_pages.check_links([record], health)
+            self.assertEqual(good, {record["homepage"]})
+            self.assertEqual(requests, ["/working"])
+
     async def test_large_headers_preserve_content_checks_and_bounded_limit(self):
         async def respond(reader, writer):
             request = await reader.readuntil(b"\r\n\r\n")

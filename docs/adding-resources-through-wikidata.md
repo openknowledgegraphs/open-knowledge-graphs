@@ -468,7 +468,10 @@ A meaningful label and description plus a verified access page are sufficient
 for a detail page. When Wikidata has no homepage, publication checks the source
 repository, or the first valid documentation URL if no repository is recorded.
 The same content, availability and recheck rules apply. A download alone does
-not satisfy this HTML-page check. Existing homepage values retain precedence.
+not satisfy this HTML-page check. A working homepage retains precedence. If its
+check fails, a verified source repository can qualify the page instead; the
+homepage metadata is preserved and an unavailable Homepage button stays hidden.
+Documentation is not used as a fallback when a homepage is recorded.
 
 This selection does not create a homepage claim or relabel a repository as a
 Homepage button. Source and documentation links retain their original roles.
@@ -502,7 +505,9 @@ error does not outrank a fallback that passed verification, even if an earlier
 check marked that link available. The last availability observation is preserved;
 `verificationError` and `lastAttempted` record the inconclusive attempt and trigger
 a recheck. A later successful check clears those fields. A recorded repository
-still takes precedence over documentation links.
+still takes precedence over documentation links. Repository checks expire
+independently of a failed homepage's retry schedule, and changing an access URL
+requires verification before a new page is admitted.
 
 A successful response does not show that a URL is still the resource's website.
 A reviewed finding with the reason `unrelated content` (for example, a lapsed
