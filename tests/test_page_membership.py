@@ -157,6 +157,45 @@ class PageMembershipBaselineTests(unittest.TestCase):
                 self.assertNotIn('data-link-type="homepage"', rendered)
                 self.assertNotIn("homepage", record)
 
+    def test_dead_homepage_repository_admission_and_changed_repository(self):
+        record = item("Q1", "benchmark", "https://example.test/dead")
+        record["sourceRepo"] = "https://example.test/source"
+        self.write_candidate([record])
+        self.write_baseline([record], {})
+        registry = self.baseline / "data/page_qids.json"
+        data = json.loads(registry.read_text())
+        data["homepageHealth"] = {record["homepage"]: {"status": "unavailable"}}
+        write_json(registry, data)
+        self.run_generator("--membership-baseline", str(self.baseline), good_urls=[record["sourceRepo"]])
+        self.assertEqual(self.page_registry()["resource"], {"Q1": "benchmark"})
+        rendered = (self.candidate / "site/resource/benchmark/index.html").read_text()
+        self.assertNotIn('data-link-type="homepage"', rendered)
+        self.assertIn('data-link-type="source"', rendered)
+        self.assertIn(record["sourceRepo"], rendered)
+        self.write_baseline([record], {"Q1": "benchmark"})
+        membership = generate_pages.load_verified_page_membership(self.baseline)
+        changed = {**record, "sourceRepo": "https://example.test/new-source"}
+        unchanged, pending = generate_pages.split_membership_candidates([("resource", changed)], membership)
+        self.assertFalse(unchanged)
+        self.assertEqual(pending, [changed])
+        self.write_candidate([changed])
+        self.run_generator("--membership-baseline", str(self.baseline), "--skip-link-check")
+        self.assertEqual(self.page_registry()["resource"], {})
+        # Neither a dead homepage nor an unchecked repository admits a new page.
+        self.write_candidate([record])
+        self.run_generator()
+        self.assertEqual(self.page_registry()["resource"], {})
+
+    def test_repository_health_expires_independently_of_dead_homepage(self):
+        record = item("Q1", "benchmark", "https://example.test/dead")
+        record["sourceRepo"] = "https://example.test/source"
+        today = generate_pages.datetime.now(generate_pages.timezone.utc).date().isoformat()
+        health = {record["homepage"]: {"status": "unavailable", "checkedAt": today},
+                  record["sourceRepo"]: {"status": "available", "checkedAt": "2000-01-01"}}
+        self.assertTrue(generate_pages.access_check_due(record, health))
+        health[record["sourceRepo"]]["checkedAt"] = today
+        self.assertFalse(generate_pages.access_check_due(record, health))
+
     def test_unverified_fallback_does_not_generate_page(self):
         record = item("Q1", "unverified", "")
         record["sourceRepo"] = "https://example.test/repository"
