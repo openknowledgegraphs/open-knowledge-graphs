@@ -7,8 +7,9 @@
       } catch (_) {}
     </script>
     <meta charset="utf-8">
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5"></script>
-    <script defer src="../../detail-analytics.js?v=dfddebc39539"></script>
+    <script defer src="../../analytics.js?v=67baae9eddef"></script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
+    <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Document Act Ontology - Open Knowledge Graphs</title>
     <meta name="description" content="ontology of document acts, social acts, and legal entities">
@@ -51,6 +52,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/niem-statistics/",
+      "name": "NIEM statistics"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/airs-linked-open-vocabulary/",
       "name": "AIRS Linked Open Vocabulary"
     },
@@ -63,11 +69,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/gconsent/",
       "name": "GConsent"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/military-scenario-ontology/",
-      "name": "Military Scenario Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -91,12 +92,25 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118354\",\"target\":\"http://www.wikidata.org/entity/Q4866972\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/document-act-ontology/#recommendation-ab1ad6966f70a21aa596",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/niem-statistics/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "NIEM statistics",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/document-act-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/niem-statistics/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Government & Public Sector"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/document-act-ontology/#recommendation-946a4ced511d0cda5fc6",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/airs-linked-open-vocabulary/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "AIRS Linked Open Vocabulary",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/document-act-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/airs-linked-open-vocabulary/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -109,7 +123,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/battle-management-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Battle Management Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/document-act-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/battle-management-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -122,22 +136,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/gconsent/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "GConsent",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/document-act-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/gconsent/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Government & Public Sector"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/document-act-ontology/#recommendation-a04fe36bde2dd991aeae",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/military-scenario-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Military Scenario Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/document-act-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/military-scenario-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Government & Public Sector"
@@ -411,7 +412,7 @@
     </style>
   </head>
   <body>
-    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="Document Act Ontology">
+    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="Document Act Ontology" data-qid="Q55118354">
       <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
       <h1 class="detail-title">Document Act Ontology</h1>
       <p class="detail-field"><strong>Also known as:</strong> D-Acts</p>
@@ -435,7 +436,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/airs-linked-open-vocabulary/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">AIRS Linked Open Vocabulary</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/battle-management-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Battle Management Ontology</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/gconsent/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GConsent</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/military-scenario-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Military Scenario Ontology</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/niem-statistics/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">NIEM statistics</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/airs-linked-open-vocabulary/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">AIRS Linked Open Vocabulary</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/battle-management-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Battle Management Ontology</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/gconsent/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GConsent</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

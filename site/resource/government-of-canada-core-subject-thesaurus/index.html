@@ -7,8 +7,9 @@
       } catch (_) {}
     </script>
     <meta charset="utf-8">
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5"></script>
-    <script defer src="../../detail-analytics.js?v=dfddebc39539"></script>
+    <script defer src="../../analytics.js?v=67baae9eddef"></script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
+    <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Government of Canada Core Subject Thesaurus - Open Knowledge Graphs</title>
     <meta name="description" content="bilingual thesaurus consisting of terminology which represents all the fields treated in information resources of the Government of Canada">
@@ -60,6 +61,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/eurovoc/",
+      "name": "EuroVoc"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/thesaurus-of-australian-government-subjects/",
       "name": "Thesaurus of Australian Government Subjects"
     },
@@ -67,11 +73,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/uk-parliament-thesaurus/",
       "name": "UK Parliament thesaurus"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/central-archive-module/",
-      "name": "Central Archive Module"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -102,12 +103,25 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Government & Public Sector"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/government-of-canada-core-subject-thesaurus/#recommendation-d37dddb10b5e8fc21ce4",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/eurovoc/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "EuroVoc",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/government-of-canada-core-subject-thesaurus/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/eurovoc/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Government & Public Sector"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/government-of-canada-core-subject-thesaurus/#recommendation-b9b9c30d65d68a7cf853",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/thesaurus-of-australian-government-subjects/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Thesaurus of Australian Government Subjects",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/government-of-canada-core-subject-thesaurus/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/thesaurus-of-australian-government-subjects/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -120,22 +134,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/uk-parliament-thesaurus/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "UK Parliament thesaurus",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/government-of-canada-core-subject-thesaurus/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/uk-parliament-thesaurus/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Government & Public Sector"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/government-of-canada-core-subject-thesaurus/#recommendation-48c5c1065c2939ad2b56",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/central-archive-module/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Central Archive Module",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/government-of-canada-core-subject-thesaurus/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#GovernmentPublicSector\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/central-archive-module/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Government & Public Sector"
@@ -459,7 +460,7 @@
     </style>
   </head>
   <body>
-    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="Government of Canada Core Subject Thesaurus">
+    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="Government of Canada Core Subject Thesaurus" data-qid="Q106065339">
       <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
       <h1 class="detail-title">Government of Canada Core Subject Thesaurus</h1>
       <p class="detail-field"><strong>Also known as:</strong> CST, Canada Core Subject Thesaurus, Core Subject Thesaurus</p>
@@ -485,7 +486,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/australian-governments-interactive-functions-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Australian Governments&#x27; Interactive Functions Thesaurus</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/common-procurement-vocabulary/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Common Procurement Vocabulary</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/thesaurus-of-australian-government-subjects/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Thesaurus of Australian Government Subjects</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/uk-parliament-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">UK Parliament thesaurus</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/central-archive-module/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Central Archive Module</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/australian-governments-interactive-functions-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Australian Governments&#x27; Interactive Functions Thesaurus</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/common-procurement-vocabulary/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Common Procurement Vocabulary</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/eurovoc/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">EuroVoc</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/thesaurus-of-australian-government-subjects/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Thesaurus of Australian Government Subjects</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/uk-parliament-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">UK Parliament thesaurus</span><span class="detail-related-context">Government &amp; Public Sector</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

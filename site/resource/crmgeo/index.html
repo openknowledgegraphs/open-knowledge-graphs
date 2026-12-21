@@ -7,8 +7,9 @@
       } catch (_) {}
     </script>
     <meta charset="utf-8">
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5"></script>
-    <script defer src="../../detail-analytics.js?v=dfddebc39539"></script>
+    <script defer src="../../analytics.js?v=67baae9eddef"></script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
+    <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>CRMgeo - Open Knowledge Graphs</title>
     <meta name="description" content="extension to CIDOC CRM defining spatiotemporal entities">
@@ -61,13 +62,13 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/cell-markers-ontology/",
-      "name": "Cell Markers Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/relative-location-ontology/",
+      "name": "Relative Location Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/chebi/",
-      "name": "ChEBI"
+      "@id": "https://openknowledgegraphs.com/resource/geographical-entity-ontology/",
+      "name": "Geographical Entity Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -125,30 +126,30 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q142415618\",\"target\":\"http://www.wikidata.org/entity/Q5533918\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/crmgeo/#recommendation-1b9259eafc6a93127dbf",
+      "@id": "https://openknowledgegraphs.com/resource/crmgeo/#recommendation-4e16f8ec52dae64d2131",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/cell-markers-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/relative-location-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Cell Markers Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/crmgeo/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-markers-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Relative Location Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Geospatial\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/crmgeo/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Geospatial\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/relative-location-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Geospatial"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/crmgeo/#recommendation-cd8453a1bc1b4dc26c76",
+      "@id": "https://openknowledgegraphs.com/resource/crmgeo/#recommendation-4940d80d1c8cfa3a064e",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/chebi/"
+        "@id": "https://openknowledgegraphs.com/resource/geographical-entity-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ChEBI",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/crmgeo/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/chebi/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Geographical Entity Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Geospatial\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/crmgeo/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Geospatial\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/geographical-entity-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Geospatial"
     }
   ],
   "license": {
@@ -408,13 +409,13 @@
     </style>
   </head>
   <body>
-    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="CRMgeo">
+    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="CRMgeo" data-qid="Q142415618">
       <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
       <h1 class="detail-title">CRMgeo</h1>
       <p class="detail-field"><strong>Also known as:</strong> Spatiotemporal Model</p>
       <div class="detail-meta">
         <span class="detail-tag">Ontology</span>
-
+        <a href="https://openknowledgegraphs.com/?category=geospatial" class="detail-category">Geospatial</a>
 
       </div>
       <p class="detail-description">extension to CIDOC CRM defining spatiotemporal entities</p>
@@ -432,7 +433,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-geo-wgs84-lat-long-vocabulary/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">WGS84 Geo Positioning: an RDF vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cidoc-conceptual-reference-model/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">CIDOC Conceptual Reference Model</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/geosparql/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">GeoSPARQL</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cell-markers-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Cell Markers Ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/chebi/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">ChEBI</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-geo-wgs84-lat-long-vocabulary/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">WGS84 Geo Positioning: an RDF vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cidoc-conceptual-reference-model/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">CIDOC Conceptual Reference Model</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/geosparql/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">GeoSPARQL</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/relative-location-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Relative Location Ontology</span><span class="detail-related-context">Geospatial</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/geographical-entity-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Geographical Entity Ontology</span><span class="detail-related-context">Geospatial</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

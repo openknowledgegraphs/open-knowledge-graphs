@@ -7,8 +7,9 @@
       } catch (_) {}
     </script>
     <meta charset="utf-8">
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5"></script>
-    <script defer src="../../detail-analytics.js?v=dfddebc39539"></script>
+    <script defer src="../../analytics.js?v=67baae9eddef"></script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
+    <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>MetaSat - Open Knowledge Graphs</title>
     <meta name="description" content="an open metadata vocabulary used to describe space missions">
@@ -50,6 +51,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/geologic-unit-type/",
+      "name": "Geologic Unit Type"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/omniclass/",
       "name": "OmniClass"
     },
@@ -62,11 +68,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/art-architecture-thesaurus/",
       "name": "Art & Architecture Thesaurus"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/ashrae-terminology/",
-      "name": "ASHRAE Terminology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -84,12 +85,25 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Engineering & Built Environment"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/metasat/#recommendation-d81924fa7fb74e69369b",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/geologic-unit-type/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Geologic Unit Type",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/metasat/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/geologic-unit-type/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/metasat/#recommendation-61039a5bd7adbfea8168",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/omniclass/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "OmniClass",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/metasat/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/omniclass/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -102,7 +116,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/vocabulary-of-technical-terms-fabric/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Vocabulary of Technical Terms: Fabric",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/metasat/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/vocabulary-of-technical-terms-fabric/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -115,22 +129,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/art-architecture-thesaurus/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Art & Architecture Thesaurus",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/metasat/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/art-architecture-thesaurus/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Engineering & Built Environment"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/metasat/#recommendation-5b736daba1ec54ea9f02",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/ashrae-terminology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ASHRAE Terminology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/metasat/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ashrae-terminology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Engineering & Built Environment"
@@ -386,7 +387,7 @@
     </style>
   </head>
   <body>
-    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="MetaSat">
+    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="MetaSat" data-qid="Q101095843">
       <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
       <h1 class="detail-title">MetaSat</h1>
 
@@ -410,7 +411,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/csi-uniformat/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">CSI UniFormat</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/omniclass/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">OmniClass</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vocabulary-of-technical-terms-fabric/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Vocabulary of Technical Terms: Fabric</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/art-architecture-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Art &amp; Architecture Thesaurus</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ashrae-terminology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ASHRAE Terminology</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/csi-uniformat/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">CSI UniFormat</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/geologic-unit-type/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Geologic Unit Type</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/omniclass/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">OmniClass</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vocabulary-of-technical-terms-fabric/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Vocabulary of Technical Terms: Fabric</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/art-architecture-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Art &amp; Architecture Thesaurus</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
