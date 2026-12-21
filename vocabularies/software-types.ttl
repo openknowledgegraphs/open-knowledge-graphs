@@ -11,8 +11,8 @@
     dcterms:title "OKG Software Types"@en ;
     dcterms:description "Functional categories used to classify semantic-web and knowledge-graph software in Open Knowledge Graphs."@en ;
     dcterms:issued "2026-08-13"^^xsd:date ;
-    dcterms:modified "2026-12-14"^^xsd:date ;
-    owl:versionInfo "0.3.0" ;
+    dcterms:modified "2026-12-21"^^xsd:date ;
+    owl:versionInfo "0.4.0" ;
     vann:preferredNamespacePrefix "okg" ;
     vann:preferredNamespaceUri "https://openknowledgegraphs.com/ontology#" ;
     okg:conceptClass okg:SoftwareType ;
@@ -29,7 +29,10 @@
         okg:Visualization,
         okg:StreamProcessing,
         okg:DataValidation,
-        okg:MetadataManagement .
+        okg:MetadataManagement,
+        okg:LinkedDataPublishing,
+        okg:BenchmarkEvaluation,
+        okg:GraphAnalytics .
 
 okg:GraphDatabase
     a skos:Concept, okg:SoftwareType ;
@@ -134,10 +137,11 @@ okg:StreamProcessing
 
 okg:DataValidation
     a skos:Concept, okg:SoftwareType ;
-    rdfs:label "Data Validation" ;
-    skos:prefLabel "Data Validation"@en ;
-    skos:definition "End-user applications whose primary function is checking data conformance against schemas, shapes or constraints."@en ;
-    skos:scopeNote "Use for checking instance data against schemas, shapes or constraints. Ontology model quality checking belongs under Ontology Engineering. Excludes reusable libraries and general reasoning engines."@en ;
+    rdfs:label "Data Quality & Validation" ;
+    skos:prefLabel "Data Quality & Validation"@en ;
+    skos:altLabel "Data Validation"@en ;
+    skos:definition "Software whose primary function is assessing data quality against explicit metrics or constraints, checking data conformance, or deriving and refining constraints for data-quality workflows."@en ;
+    skos:scopeNote "Includes applications for checking instance data against schemas or shapes, metric-based dataset quality and FAIRness assessment, and extracting or refining validating shapes to detect and correct data errors. Ontology model quality checking belongs under Ontology Engineering; system-performance evaluation belongs under Benchmarking & Evaluation. Excludes reusable libraries and general reasoning engines."@en ;
     skos:inScheme <https://openknowledgegraphs.com/vocabularies/software-types> ;
     okg:urlSlug "data-validation" ;
     okg:sortOrder 11 .
@@ -152,3 +156,36 @@ okg:MetadataManagement
     skos:inScheme <https://openknowledgegraphs.com/vocabularies/software-types> ;
     okg:urlSlug "metadata-management" ;
     okg:sortOrder 12 .
+
+
+okg:LinkedDataPublishing
+    a skos:Concept, okg:SoftwareType ;
+    rdfs:label "Linked Data Publishing & Applications" ;
+    skos:prefLabel "Linked Data Publishing & Applications"@en ;
+    skos:definition "Software whose primary function is publishing RDF as dereferenceable Web resources or providing Linked Data APIs and configurable applications over RDF stores."@en ;
+    skos:scopeNote "Includes Linked Data publishers, servers, middleware and application builders. Excludes the underlying storage engine, standalone query clients, RDF mapping engines, ontology-only publishing tools and generic Web frameworks. Supporting SPARQL or visualization features do not determine the primary type."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/software-types> ;
+    okg:urlSlug "linked-data-publishing" ;
+    okg:sortOrder 13 .
+
+
+okg:BenchmarkEvaluation
+    a skos:Concept, okg:SoftwareType ;
+    rdfs:label "Benchmarking & Evaluation" ;
+    skos:prefLabel "Benchmarking & Evaluation"@en ;
+    skos:definition "Executable software frameworks whose primary function is orchestrating evaluations and reporting metrics for graph, semantic-technology or retrieval-augmented generation systems."@en ;
+    skos:scopeNote "Includes benchmark runners and reproducible evaluation frameworks. Excludes benchmark datasets and suites themselves, which are resources of type Benchmark, and data-quality assessment or conformance tools. This software type does not establish catalog admission."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/software-types> ;
+    okg:urlSlug "benchmark-evaluation" ;
+    okg:sortOrder 14 .
+
+
+okg:GraphAnalytics
+    a skos:Concept, okg:SoftwareType ;
+    rdfs:label "Graph Analytics & Machine Learning" ;
+    skos:prefLabel "Graph Analytics & Machine Learning"@en ;
+    skos:definition "Software whose primary function is computing graph algorithms or learning representations and predictions from graph or ontology structure."@en ;
+    skos:scopeNote "Includes integrated graph-computing platforms, graph analytics engines, graph learning systems and ontology embedding tools. Excludes logical entailment, graph visualization, agent runtime memory and storage engines whose primary purpose is persistence and querying."@en ;
+    skos:inScheme <https://openknowledgegraphs.com/vocabularies/software-types> ;
+    okg:urlSlug "graph-analytics" ;
+    okg:sortOrder 15 .

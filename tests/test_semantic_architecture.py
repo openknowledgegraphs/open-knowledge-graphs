@@ -231,6 +231,9 @@ class SemanticArchitectureTests(unittest.TestCase):
             OKG.StreamProcessing,
             OKG.DataValidation,
             OKG.MetadataManagement,
+            OKG.LinkedDataPublishing,
+            OKG.BenchmarkEvaluation,
+            OKG.GraphAnalytics,
         }
         self.assertEqual(set(self.category_vocab.by_iri), expected_category_terms)
         self.assertEqual(set(self.software_vocab.by_iri), expected_software_terms)
@@ -238,7 +241,7 @@ class SemanticArchitectureTests(unittest.TestCase):
         for vocabulary in (self.category_vocab, self.software_vocab):
             self.assertEqual(
                 str(next(vocabulary.graph.objects(vocabulary.scheme, OWL.versionInfo))),
-                "1.1.1" if vocabulary is self.category_vocab else "0.3.0",
+                "1.1.1" if vocabulary is self.category_vocab else "0.4.0",
             )
             for predicate in (
                 DCTERMS.title,

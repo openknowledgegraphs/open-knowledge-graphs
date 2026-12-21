@@ -34,6 +34,26 @@ def run_pair(resources,tools,eligible=None):
 
 
 class RecommendationContracts(unittest.TestCase):
+
+    def test_software_type_rename_accepts_only_declared_alias_on_same_evidence(self):
+        graph = Graph()
+        a = software(graph, 'validator-a', 'Q1', software_type=str(O.DataValidation))
+        software(graph, 'validator-b', 'Q2', software_type=str(O.DataValidation))
+        r.add_related_resources(graph, 'software')
+        node = graph.value(a, O.recommendation)
+        self.assertEqual(str(graph.value(node, O.reasonText)),
+                         'Same software type: Data Quality & Validation')
+        graph.set((node, O.reasonText, Literal('Same software type: Data Validation')))
+        r.validate_recommendations(graph)
+        graph.set((node, O.reasonText, Literal('Same software type: Graph Database')))
+        with self.assertRaisesRegex(AssertionError, 'misleading reason'):
+            r.validate_recommendations(graph)
+        graph.set((node, O.reasonText, Literal('Same software type: Data Validation')))
+        graph.remove((a, O.softwareType, O.DataValidation))
+        with self.assertRaisesRegex(AssertionError, 'unsupported evidence'):
+            r.validate_recommendations(graph)
+
+
     def test_spec_library_uses_is_not_implements_in_either_direction(self):
         resources,tools=Graph(),Graph()
         spec=add_resource(resources,'spec','Q9001')
