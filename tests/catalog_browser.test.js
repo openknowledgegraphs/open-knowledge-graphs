@@ -1880,6 +1880,9 @@ test("the inline before-send stub in the homepage and About page masks q values"
     assert.equal(out.message, "x /?q=_");
     assert.equal(input.url, "/?tab=a&q=quillon%20zorb&page=2");
     assert.equal(window.okgBeforeSend("event", null), null);
+    const stub = window.okgBeforeSend;
+    vm.runInNewContext(ANALYTICS_SOURCE, { window, document: {}, location: { hostname: "openknowledgegraphs.com" }, Object, URL });
+    assert.notEqual(window.okgBeforeSend, stub, `${file}: analytics.js replaces the stub`);
   }
 });
 
