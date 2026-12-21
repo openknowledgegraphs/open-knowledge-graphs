@@ -984,6 +984,27 @@ def refresh_recommendations(root: Path, eligible_urls: set[str] | None = None):
     return diagnostics
 
 
+@lru_cache(maxsize=1)
+def software_type_alternative_labels():
+    """Declared aliases allow sealed snapshots to survive a preferred-label rename."""
+    graph = Graph().parse(Path(__file__).resolve().parents[1] / 'vocabularies/software-types.ttl')
+    return {str(term): {str(label) for label in graph.objects(term, SKOS.altLabel)
+                       if isinstance(label, Literal) and label.language in (None, 'en')}
+            for term in graph.subjects(RDF.type, OKG.SoftwareType)}
+
+
+def reason_matches(stored, expected):
+    if stored == expected:
+        return True
+    if expected['code'] != 'shared_software_type':
+        return False
+    # Only the displayed label may differ; code, direction and original triples
+    # must still match exactly. Regeneration always emits the preferred label.
+    target = expected['path'][0]['object']
+    return any(stored == dict(expected, text='Same software type: ' + label)
+               for label in software_type_alternative_labels().get(target, ()))
+
+
 def validate_recommendations(graph: Graph, corpus: Graph | None = None, *, complete: bool = True):
     """Check that displayed reasons still follow the admitted source graph."""
     corpus = corpus if corpus is not None else graph
@@ -1015,7 +1036,7 @@ def validate_recommendations(graph: Graph, corpus: Graph | None = None, *, compl
             assert entry['title']==display_labels.title(corpus,target), (subject,'target title')
             pair=score_pair(features_for_resource(corpus,subject),features_for_resource(corpus,target),context=context)
             assert pair.qualifies, (subject,'unqualified pair')
-            assert entry['reason']==primary_reason(corpus,pair), (subject,'misleading reason')
+            assert reason_matches(entry['reason'], primary_reason(corpus,pair)), (subject,'misleading reason')
             assert supporting == (organizations.support(corpus, pair) if entry['reason']['code'] != 'shared_organization' else []), (subject, 'misleading organization support')
 
 
