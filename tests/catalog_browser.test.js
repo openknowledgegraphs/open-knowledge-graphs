@@ -1937,3 +1937,126 @@ test("re-rendering featured cards forgets old timers and never repeats an impres
   clock.tick(1000);
   assert.deepEqual(events.map((event) => event[1].qid), [FEATURED_QIDS[0], FEATURED_QIDS[1]]);
 });
+
+async function linkEventsApp({ width = 1200, search = "", sharedHelper = false } = {}) {
+  const events = [];
+  const ontologies = syntheticItems(60, "Resource");
+  ontologies.forEach((item, i) => { item.title = i >= 5 && i < 20 ? `Brindlewort ${i}` : `Item ${i}`; });
+  const app = await createApp({
+    payloads: defaultPayloads(ontologies, syntheticItems(3, "Software")),
+    width,
+    search,
+    setup(window) {
+      window.umami = { track: (...args) => events.push(args) };
+      window.okgBeforeSend = (type, payload) => payload;
+      if (sharedHelper) window.loadSharedAnalytics = true;
+    },
+  });
+  const named = (name) => events.filter((event) => event[0] === name).map((event) => JSON.parse(JSON.stringify(event[1])));
+  const fire = (target, type = "click", button = type === "auxclick" ? 1 : 0) => {
+    for (const listener of app.document.listeners.get(type) || []) listener({ type, target, button });
+  };
+  const resultLinks = (container) => app.document.getElementById(container).querySelectorAll('a[data-result-click="true"]');
+  return { app, events, named, fire, resultLinks };
+}
+
+test("search_result_click reports tab, QID, overall rank and a result bucket, never the search text", async () => {
+  const { app, named, fire, resultLinks } = await linkEventsApp();
+  searchFor(app, "brindlewort");
+  const links = resultLinks("ontologies-table-body");
+  assert.equal(links.length, 15);
+  fire(links[2]);
+  fire(links[0], "auxclick", 1);
+  fire(links[0], "auxclick", 2);
+  assert.deepEqual(named("search_result_click"), [
+    { tab: "ontologies", qid: "Q1000007", resultRank: 3, resultsBucket: "10-49" },
+    { tab: "ontologies", qid: "Q1000005", resultRank: 1, resultsBucket: "10-49" },
+  ]);
+  for (const event of named("search_result_click")) assert.ok(!/brindlewort/i.test(JSON.stringify(event)));
+  assert.equal(named("outbound_link_click").length, 0);
+});
+
+test("search_result_click ranks across pages and works in the card layout", async () => {
+  const { app, named, fire, resultLinks } = await linkEventsApp({ width: 700 });
+  app.document.getElementById("next-page").click();
+  const links = resultLinks("ontologies-cards");
+  assert.equal(links.length, 10);
+  fire(links[0]);
+  assert.deepEqual(named("search_result_click"), [
+    { tab: "ontologies", qid: "Q10000050", resultRank: 51, resultsBucket: "50+" },
+  ]);
+  app.document.getElementById("tab-software").click();
+  fire(resultLinks("software-cards")[1]);
+  assert.deepEqual(named("search_result_click")[1], { tab: "software", qid: "Q2000001", resultRank: 2, resultsBucket: "1-9" });
+});
+
+test("outbound_link_click carries the record's QID from the homepage", async () => {
+  const { app, named, fire } = await linkEventsApp();
+  const row = app.document.getElementById("ontologies-table-body").children[1];
+  const wikidata = row.querySelector('a[data-link-type="wikidata"]');
+  wikidata.setAttribute("href", wikidata.href);
+  fire(wikidata.children[0] || wikidata);
+  assert.deepEqual(named("outbound_link_click"), [{
+    tab: "ontologies", linkType: "wikidata", destinationHost: "www.wikidata.org",
+    resourceTitle: "Brindlewort 6", qid: "Q1000006",
+  }]);
+  assert.equal(named("search_result_click").length, 0);
+});
+
+test("outbound_link_click leaves qid out when the link has none", async () => {
+  const { app, named, fire } = await linkEventsApp();
+  const link = append(app.document, app.document.root, "a", {
+    attributes: { href: "https://example.test/posting", "data-track-outbound": "true", "data-tab": "jobs", "data-link-type": "job_posting" },
+  });
+  fire(link);
+  const [event] = named("outbound_link_click");
+  assert.equal(event.linkType, "job_posting");
+  assert.ok(!("qid" in event));
+});
+
+test("download_click reports the data file and its format", async () => {
+  const { app, named, fire } = await linkEventsApp();
+  const body = app.document.root.children[0];
+  const [ontologiesTtl] = app.document.querySelectorAll('a[href$="ontologies.ttl"]');
+  const jobs = append(app.document, body, "a", { attributes: { href: "../data/jobs/jobs.ttl?v=1#top" } });
+  const other = append(app.document, body, "a", { attributes: { href: "./about.html" } });
+  const lookalike = append(app.document, body, "a", { attributes: { href: "https://example.test/data/x.ttl" } });
+  fire(ontologiesTtl);
+  fire(jobs, "auxclick", 1);
+  fire(jobs, "auxclick", 2);
+  fire(other);
+  fire(lookalike);
+  assert.deepEqual(named("download_click"), [
+    { file: "ontologies.ttl", format: "ttl" },
+    { file: "jobs/jobs.ttl", format: "ttl" },
+  ]);
+});
+
+test("pagination is sent for previous and next page changes only", async () => {
+  const { app, named } = await linkEventsApp();
+  const previous = app.document.getElementById("previous-page");
+  const next = app.document.getElementById("next-page");
+  next.click();
+  previous.click();
+  previous.disabled = false;
+  previous.click();
+  const category = app.document.getElementById("catalog-category");
+  category.value = "science";
+  category.dispatch("change");
+  assert.deepEqual(named("pagination"), [
+    { tab: "ontologies", page: 2 },
+    { tab: "ontologies", page: 1 },
+  ]);
+});
+
+test("link and page events never throw when the tracker fails", async () => {
+  for (const sharedHelper of [false, true]) {
+    const { app, fire, resultLinks } = await linkEventsApp({ sharedHelper });
+    app.window.umami.track = () => { throw new Error("blocked"); };
+    const [ontologiesTtl] = app.document.querySelectorAll('a[href$="ontologies.ttl"]');
+    assert.doesNotThrow(() => fire(resultLinks("ontologies-table-body")[0]));
+    assert.doesNotThrow(() => fire(ontologiesTtl));
+    assert.doesNotThrow(() => app.document.getElementById("next-page").click());
+    assert.equal(new URLSearchParams(app.window.location.search).get("page"), "2");
+  }
+});
