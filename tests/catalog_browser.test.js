@@ -2043,10 +2043,14 @@ test("pagination is sent for previous and next page changes only", async () => {
   const category = app.document.getElementById("catalog-category");
   category.value = "science";
   category.dispatch("change");
+  next.click();
+  app.window.history.back();
   assert.deepEqual(named("pagination"), [
     { tab: "ontologies", page: 2 },
     { tab: "ontologies", page: 1 },
+    { tab: "ontologies", page: 2 },
   ]);
+  assert.equal(new URLSearchParams(app.window.location.search).get("page"), "1", "back navigation restored page 1 without an event");
 });
 
 test("link and page events never throw when the tracker fails", async () => {
