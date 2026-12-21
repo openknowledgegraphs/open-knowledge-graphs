@@ -1670,6 +1670,11 @@ test("featured impressions need half the card visible for one continuous second,
   io.show(cards[0], 0.3);
   clock.tick(2000);
   assert.equal(named("featured_impression").length, 0, "dropping below half cancels the timer");
+  io.show(cards[0], 0.7);
+  clock.tick(500);
+  io.show(cards[0], 0.49);
+  clock.tick(2000);
+  assert.equal(named("featured_impression").length, 0, "just under half also cancels the timer");
 
   io.show(cards[0], 0.5);
   clock.tick(1000);
@@ -1767,6 +1772,8 @@ test("search_query keeps cleaned text and redacts emails, web addresses and long
     "zorblat graphs", "[redacted]", "glimmer", "[redacted]", "glimmer 1234", "[redacted]", "glimmer", "[redacted]",
   ]);
   for (const event of sent) assert.ok(!/\d{5}|@|example/.test(JSON.stringify(event)), JSON.stringify(event));
+  for (const event of sent) assert.equal("queryLength" in event, event.query !== "[redacted]");
+  assert.equal(sent[0].queryLength, "zorblat graphs".length);
 });
 
 test("search_query reports a coarse result bucket instead of an exact count", async () => {

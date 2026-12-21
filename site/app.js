@@ -321,11 +321,9 @@
     }
 
     lastTrackedSearchSignature = signature;
-    const payload = {
-      tab: state.tab,
-      query: safeQuery,
-      queryLength: sanitized.length,
-    };
+    const payload = { tab: state.tab, query: safeQuery };
+    // The length of redacted text could hint at what it was, so it is left out.
+    if (safeQuery !== "[redacted]") payload.queryLength = sanitized.length;
     // A coarse result range, only once the tab's data has loaded.
     if (store.loadStatus[state.tab] === "ready") {
       payload.resultsBucket = resultsBucket(getActiveItems().length);
@@ -2053,8 +2051,7 @@
       featuredObserver = new window.IntersectionObserver((entries) => {
         for (const entry of entries) {
           const link = entry.target;
-          // Small tolerance: browsers can report a ratio a hair under the threshold.
-          if (entry.isIntersecting && entry.intersectionRatio >= FEATURED_VISIBLE_RATIO - 0.01) {
+          if (entry.isIntersecting && entry.intersectionRatio >= FEATURED_VISIBLE_RATIO) {
             featuredInView.add(link);
             if (pageIsVisible()) startFeaturedTimer(link);
           } else {
