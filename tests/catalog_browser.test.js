@@ -1643,6 +1643,7 @@ async function createFeaturedApp({ observer = true, sharedHelper = false } = {})
       window.setTimeout = clock.setTimeout;
       window.clearTimeout = clock.clearTimeout;
       window.umami = { track: (...args) => events.push(args) };
+      window.okgBeforeSend = (type, payload) => payload;
       if (observer) window.IntersectionObserver = FakeIntersectionObserver;
       if (sharedHelper) window.loadSharedAnalytics = true;
       document.visibilityState = "visible";
@@ -1744,13 +1745,17 @@ test("homepage events go through the shared analytics helper when it is loaded",
   assert.doesNotThrow(() => cards[0].dispatch("click", { button: 0 }));
 });
 
-async function searchEvents(queries) {
+async function searchEvents(queries, { failures = [] } = {}) {
   const events = [];
   const ontologies = syntheticItems(60, "Resource");
   ontologies.forEach((item, i) => { item.title = i < 5 ? `Quillon ${i}` : i < 20 ? `Brindlewort ${i}` : `Item ${i}`; });
   const app = await createApp({
     payloads: defaultPayloads(ontologies, []),
-    setup(window) { window.umami = { track: (...args) => events.push(args) }; },
+    failures,
+    setup(window) {
+      window.umami = { track: (...args) => events.push(args) };
+      window.okgBeforeSend = (type, payload) => payload;
+    },
   });
   for (const query of queries) searchFor(app, query);
   return events.filter((event) => event[0] === "search_query").map((event) => JSON.parse(JSON.stringify(event[1])));
@@ -1802,4 +1807,130 @@ test("search_query reports a coarse result bucket instead of an exact count", as
     ["fixture", "50+"],
     ["quuxwidget", "0"],
   ]);
+});
+
+test("search_query redacts spaced, tabbed, underscored and dashed numbers and any @", async () => {
+  const cases = [
+    ["555 - 123 - 4567", "[redacted]"],
+    ["555   123   4567", "[redacted]"],
+    ["555\t123\t4567", "[redacted]"],
+    ["555 123 4567", "[redacted]"],
+    ["555_123_4567", "[redacted]"],
+    ["555–123–4567", "[redacted]"],
+    ["quorbel @ snaffle", "[redacted]"],
+    ["quorbel@", "[redacted]"],
+    ["iso 639-3", "iso 639-3"],
+    ["zentrovax 2.0.1", "zentrovax 201"],
+    ["glimmer 12 34 56", "glimmer 12 34 56"],
+    ["1 - 2 - 3 - 4", "1 - 2 - 3 - 4"],
+    ["schema.org", "schemaorg"],
+  ];
+  for (const [typed, expected] of cases) {
+    const [event] = await searchEvents([typed]);
+    assert.equal(event.query, expected, JSON.stringify(typed));
+  }
+});
+
+test("search_query leaves out resultsBucket when the tab's data did not load", async () => {
+  // Search listeners are bound after loading settles, so a tab that isn't ready has failed.
+  const [event] = await searchEvents(["quillon"], { failures: ["ontologies"] });
+  assert.equal(event.query, "quillon");
+  assert.ok(!("resultsBucket" in event));
+});
+
+test("homepage events are routed to okgTrack when the helper defines it", async () => {
+  const routed = [];
+  const direct = [];
+  const app = await createApp({
+    payloads: defaultPayloads(syntheticItems(3, "Resource"), []),
+    setup(window) {
+      window.okgTrack = (...args) => routed.push(args);
+      window.umami = { track: (...args) => direct.push(args) };
+    },
+  });
+  searchFor(app, "quillon");
+  assert.equal(routed.length, 1);
+  assert.equal(routed[0][0], "search_query");
+  assert.equal(direct.length, 0);
+});
+
+test("without analytics.js or a before-send filter nothing goes to the tracker directly", async () => {
+  const direct = [];
+  const app = await createApp({
+    payloads: defaultPayloads(syntheticItems(3, "Resource"), []),
+    setup(window) { window.umami = { track: (...args) => direct.push(args) }; },
+  });
+  searchFor(app, "quillon");
+  assert.equal(direct.length, 0);
+});
+
+test("the inline before-send stub in the homepage and About page masks q values", () => {
+  for (const file of ["index.html", "about.html"]) {
+    const html = fs.readFileSync(path.join(ROOT, "site", file), "utf8");
+    const match = html.match(/<script>(\/\* Fallback until analytics\.js loads[^<]*)<\/script>/);
+    assert.ok(match, `${file} has the stub`);
+    assert.ok(html.indexOf(match[0]) < html.indexOf("cloud.umami.is/script.js"), `${file}: stub before the tracker`);
+    assert.ok(html.indexOf("./analytics.js?v=") < html.indexOf("cloud.umami.is/script.js"), `${file}: helper before the tracker`);
+    const window = {};
+    vm.runInNewContext(match[1], { window, Object });
+    const input = { url: "/?tab=a&q=quillon%20zorb&page=2", referrer: "https://search.example/?q=snaffle", message: "x /?q=plorb blub", name: "e" };
+    const out = window.okgBeforeSend("event", input);
+    assert.equal(out.url, "/?tab=a&q=_&page=2");
+    assert.equal(out.referrer, "https://search.example/?q=_");
+    assert.equal(out.message, "x /?q=_");
+    assert.equal(input.url, "/?tab=a&q=quillon%20zorb&page=2");
+    assert.equal(window.okgBeforeSend("event", null), null);
+  }
+});
+
+test("a featured card shown while the page is hidden waits for the page to be visible", async () => {
+  const { clock, cards, io, named, setVisibility } = await createFeaturedApp();
+  setVisibility("hidden");
+  io.show(cards[0], 1);
+  clock.tick(5000);
+  assert.equal(named("featured_impression").length, 0);
+  setVisibility("visible");
+  clock.tick(1000);
+  assert.equal(named("featured_impression").length, 1);
+});
+
+test("re-rendering featured cards forgets old timers and never repeats an impression", () => {
+  const start = APP_SOURCE.indexOf("  // Featured-card analytics.");
+  const renderSource = namedFunctionSource(APP_SOURCE, "renderFeaturedEntries");
+  const end = APP_SOURCE.indexOf(renderSource) + renderSource.length;
+  assert.ok(start > 0 && end > start);
+  const { document } = buildDocument();
+  const clock = fakeClock();
+  const events = [];
+  FakeIntersectionObserver.instances = [];
+  const window = { setTimeout: clock.setTimeout, clearTimeout: clock.clearTimeout, IntersectionObserver: FakeIntersectionObserver };
+  document.visibilityState = "visible";
+  const items = FEATURED_QIDS.map((qid, i) => ({ title: `Plorb ${i}`, wikidataId: `https://www.wikidata.org/wiki/${qid}`, category: "Science" }));
+  const context = vm.createContext({
+    window, document, Object, String, Number, Map, Set,
+    store: { ontologies: items },
+    featured: { resources: FEATURED_QIDS.map((qid) => ({ qid })), software: [] },
+    FEATURED_BADGES: { popular: ["popular", "", "Popular"] },
+    getDetailPageUrl: () => null,
+    trackAnalyticsEvent: (...args) => events.push(args),
+  });
+  vm.runInContext(`${APP_SOURCE.slice(start, end)}\nthis.render = renderFeaturedEntries;`, context);
+  const list = document.getElementById("new-ontologies");
+  context.render(list, "ontologies");
+  const io = FakeIntersectionObserver.instances[0];
+  let cards = list.querySelectorAll("a");
+  io.show(cards[0], 1);
+  clock.tick(1000);
+  io.show(cards[1], 1);
+  clock.tick(500);
+  context.render(list, "ontologies");
+  assert.equal(FakeIntersectionObserver.instances.length, 1, "one observer for the page");
+  clock.tick(5000);
+  assert.equal(events.length, 1, "the old card's pending timer was cancelled");
+  cards = list.querySelectorAll("a");
+  assert.ok(!io.targets.has(cards[0]), "a card already counted is not observed again");
+  assert.equal(io.targets.size, 2);
+  io.show(cards[1], 1);
+  clock.tick(1000);
+  assert.deepEqual(events.map((event) => event[1].qid), [FEATURED_QIDS[0], FEATURED_QIDS[1]]);
 });

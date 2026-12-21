@@ -256,12 +256,14 @@
     if (typeof eventName !== "string" || !eventName) {
       return;
     }
-    // Prefer the shared helper (analytics.js); if it failed to load, call the tracker directly.
+    // Prefer the shared helper (analytics.js). Without it, call the tracker directly only
+    // while a before-send filter (the inline stub in the page) is in place to mask q values.
     if (typeof window.okgTrack === "function") {
       window.okgTrack(eventName, payload);
       return;
     }
-    if (!window.umami || typeof window.umami.track !== "function") {
+    if (typeof window.okgBeforeSend !== "function"
+      || !window.umami || typeof window.umami.track !== "function") {
       return;
     }
     try {
@@ -287,21 +289,23 @@
     if (typeof rawValue !== "string") {
       return false;
     }
-    const value = rawValue.trim().toLowerCase();
+    // Collapse every kind of whitespace (tabs, no-break spaces) before testing.
+    const value = rawValue.replace(/\s+/g, " ").trim().toLowerCase();
     if (!value) {
       return false;
     }
-    const emailPattern = /\b[^\s@]+@[^\s@]+\.[^\s@]+\b/;
+    const sanitized = sanitizeSearchQuery(value);
+    // Any "@" covers email addresses, including spaced or host-less ones.
     const urlPattern = /\bhttps?:\/\/|\bwww\./;
     // Five or more digits in a row look like a phone, account or ID number. Check the
     // sanitized text too: removing punctuation can join shorter runs ("12.345").
     const longNumberPattern = /\d{5,}/;
-    // Seven or more digits split by spaces, hyphens, dots, slashes or parentheses look
-    // like a phone number ("(555) 123-4567"). Year ranges such as "2020 2021" match too.
-    const separatedNumberPattern = /\d(?:[ .\/()-]{0,2}\d){6,}/;
-    return emailPattern.test(value) || urlPattern.test(value)
-      || longNumberPattern.test(value) || longNumberPattern.test(sanitizeSearchQuery(value))
-      || separatedNumberPattern.test(value);
+    // Seven or more digits separated by up to three spaces, dots, underscores, slashes,
+    // parentheses or hyphens/dashes look like a phone number ("(555) 123-4567").
+    const separatedNumberPattern = /\d(?:[\s._\/()\-\u2010-\u2015]{0,3}\d){6,}/;
+    return value.includes("@") || urlPattern.test(value)
+      || longNumberPattern.test(value) || longNumberPattern.test(sanitized)
+      || separatedNumberPattern.test(value) || separatedNumberPattern.test(sanitized);
   }
 
   function resultsBucket(count) {
@@ -328,7 +332,7 @@
     const payload = { tab: state.tab, query: safeQuery };
     // The length of redacted text could hint at what it was, so it is left out.
     if (safeQuery !== "[redacted]") payload.queryLength = sanitized.length;
-    // A coarse result range, only once the tab's data has loaded.
+    // A coarse result range, only when the tab's data has loaded.
     if (store.loadStatus[state.tab] === "ready") {
       payload.resultsBucket = resultsBucket(getActiveItems().length);
     }
