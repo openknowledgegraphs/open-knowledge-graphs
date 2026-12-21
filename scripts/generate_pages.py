@@ -15,6 +15,7 @@ import json
 import os
 import re
 import html
+import functools
 import hashlib
 from html.parser import HTMLParser
 import shutil
@@ -86,6 +87,13 @@ SOFT_404_SIGNALS = [
 
 
 # --- Quality filters ---
+
+@functools.lru_cache(maxsize=None)
+def _site_asset_version(name):
+    """Content hash of a file in site/, read once per run, for ?v= cache busting."""
+    site_dir = Path(__file__).resolve().parents[1] / "site"
+    return hashlib.sha256((site_dir / name).read_bytes()).hexdigest()[:12]
+
 
 def access_url_candidates(item):
     """Ordered access URLs for an item: the homepage, else the source repository,
@@ -737,9 +745,8 @@ def make_page(item, dataset, slug, *, page_urls=()):
         <a href="{BASE_URL}/?tab=jobs&amp;q={urllib.parse.quote(jobs_query)}">See job postings mentioning {title} &rarr;</a>
       </div>"""
 
-    site_dir = Path(__file__).resolve().parents[1] / "site"
-    analytics_version = hashlib.sha256((site_dir / "detail-analytics.js").read_bytes()).hexdigest()[:12]
-    shared_analytics_version = hashlib.sha256((site_dir / "analytics.js").read_bytes()).hexdigest()[:12]
+    analytics_version = _site_asset_version("detail-analytics.js")
+    shared_analytics_version = _site_asset_version("analytics.js")
     catalog_tab = "software" if dataset == "software" else "ontologies"
     page = f"""<!doctype html>
 <html lang="en">

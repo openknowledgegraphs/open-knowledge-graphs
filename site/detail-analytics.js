@@ -12,7 +12,9 @@
     catch { return; }
     if (!["http:", "https:"].includes(destination.protocol)) return;
     if ([window.location.hostname, "openknowledgegraphs.com", "www.openknowledgegraphs.com"].includes(destination.hostname)) return;
-    if (typeof window.okgTrack !== "function") return;
+    /* Prefer the shared helper; if it failed to load, call the tracker directly. */
+    const track = typeof window.okgTrack === "function" ? window.okgTrack
+      : (name, data) => { if (typeof window.umami?.track === "function") window.umami.track(name, data); };
     try {
       const payload = {
         tab: page.dataset.catalogTab,
@@ -24,7 +26,7 @@
       };
       const qid = link.dataset.qid || page.dataset.qid;
       if (qid) payload.qid = qid;
-      window.okgTrack("outbound_link_click", payload);
+      track("outbound_link_click", payload);
     } catch { /* Analytics must never block normal navigation. */ }
   };
   document.addEventListener("click", trackClick);

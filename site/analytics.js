@@ -6,8 +6,11 @@
   const MAX_STACK = 2000;
   const MASK = "_";
 
-  /* Replace a non-empty q value with "_"; keep the key and every other part. */
-  const maskQuery = (value) => String(value).replace(/([?&]q=)[^&#\s"'<>)]+/g, "$1" + MASK);
+  /* Replace a non-empty q value with "_"; keep the key and every other part.
+     In a URL only "&" or "#" ends the value; free text (messages, stacks) also stops at
+     whitespace and quotes so the rest of the text survives. */
+  const maskUrl = (value) => String(value).replace(/([?&#]q=)[^&#]+/g, "$1" + MASK);
+  const maskText = (value) => String(value).replace(/([?&#]q=)[^&#\s"'<>]+/g, "$1" + MASK);
 
   const isSameSite = (value) => {
     try {
@@ -27,13 +30,13 @@
     try {
       if (!payload || typeof payload !== "object") return payload;
       const result = { ...payload };
-      if (typeof result.url === "string") result.url = maskQuery(result.url);
+      if (typeof result.url === "string") result.url = maskUrl(result.url);
       if (typeof result.referrer === "string" && isSameSite(result.referrer)) {
-        result.referrer = maskQuery(result.referrer);
+        result.referrer = maskUrl(result.referrer);
       }
       if (type === "error") {
-        if (typeof result.message === "string") result.message = maskQuery(result.message);
-        if (typeof result.stack === "string") result.stack = maskQuery(result.stack).slice(0, MAX_STACK);
+        if (typeof result.message === "string") result.message = maskText(result.message);
+        if (typeof result.stack === "string") result.stack = maskText(result.stack).slice(0, MAX_STACK);
       }
       return result;
     } catch { return payload; }

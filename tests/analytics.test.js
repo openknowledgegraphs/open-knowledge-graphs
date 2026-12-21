@@ -60,11 +60,19 @@ test('error payloads: url, message and stack are cleaned and the stack is cut', 
 
 test('non-error types leave message and stack alone; payload is returned unchanged otherwise', () => {
   const w = load();
-  const payload = {website: 'w', name: 'search_query', data: {query: 'kept'}, message: 'q=a', stack: 's'};
+  const payload = {website: 'w', name: 'outbound_link_click', data: {tab: 'kept'}, message: 'q=a', stack: 's'};
   const out = w.okgBeforeSend('event', payload);
   assert.equal(JSON.stringify(out), JSON.stringify(payload));
   assert.equal(w.okgBeforeSend('event', null), null);
   assert.equal(w.okgBeforeSend('event', undefined), undefined);
+});
+
+test('url and same-site referrer mask the whole q value, including parentheses and quotes', () => {
+  const w = load();
+  const out = w.okgBeforeSend('event', {url: "/?q=aa(bb)c'd\"e&tab=x#frag", referrer: 'https://openknowledgegraphs.com/?tab=y&q=aa)bb'});
+  assert.equal(out.url, '/?q=_&tab=x#frag');
+  assert.equal(out.referrer, 'https://openknowledgegraphs.com/?tab=y&q=_');
+  assert.ok(!JSON.stringify(out).includes('bb'));
 });
 
 test('input payload is not mutated', () => {

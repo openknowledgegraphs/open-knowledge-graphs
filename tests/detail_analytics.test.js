@@ -27,4 +27,4 @@ test('qid comes from the link, else the page; omitted when neither has one',()=>
  h=harness(null,{qid:'Q1',linkQid:'Q2'});h.click('https://flur.ee');assert.equal(h.events[0][1].qid,'Q2');
  h=harness();h.click('https://flur.ee');assert.ok(!('qid' in h.events[0][1]));
 });
-test('without the shared helper the tracker is a silent no-op',()=>{const h=harness(null,{withHelper:false});assert.doesNotThrow(()=>h.click('https://flur.ee'));assert.equal(h.events.length,0);});
+test('without the shared helper clicks still reach the tracker directly',()=>{const h=harness(null,{withHelper:false});h.click('https://flur.ee');assert.equal(h.events.length,1);assert.equal(h.events[0][0],'outbound_link_click');delete h.window.umami;assert.doesNotThrow(()=>h.click('https://flur.ee'));});
