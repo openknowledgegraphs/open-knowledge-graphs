@@ -8,6 +8,7 @@ const vm = require("node:vm");
 
 const ROOT = path.resolve(__dirname, "..");
 const APP_SOURCE = fs.readFileSync(path.join(ROOT, "site", "app.js"), "utf8");
+const ANALYTICS_SOURCE = fs.readFileSync(path.join(ROOT, "site", "analytics.js"), "utf8");
 const STYLE_SOURCE = fs.readFileSync(path.join(ROOT, "site", "style.css"), "utf8");
 const SITE_SOURCE = fs.readFileSync(path.join(ROOT, "site", "index.html"), "utf8");
 const STANDALONE_SOURCE = fs.readFileSync(path.join(ROOT, "jobs", "site", "index.html"), "utf8");
@@ -440,7 +441,7 @@ function defaultPayloads(ontologies, software) {
   };
 }
 
-async function createApp({ payloads, failures = [], width = 1200, search = "" }) {
+async function createApp({ payloads, failures = [], width = 1200, search = "", setup }) {
   payloads = { featured: JSON.parse(fs.readFileSync(path.join(ROOT, "site/featured.json"), "utf8")), ...payloads };
   const { document } = buildDocument();
   const media = makeMedia(width);
@@ -483,6 +484,7 @@ async function createApp({ payloads, failures = [], width = 1200, search = "" })
   };
   window.history = makeHistory(window, search);
   window.window = window;
+  if (setup) setup(window, document);
   const context = vm.createContext({
     window,
     document,
@@ -493,6 +495,7 @@ async function createApp({ payloads, failures = [], width = 1200, search = "" })
     setTimeout: window.setTimeout,
     clearTimeout: window.clearTimeout,
   });
+  if (window.loadSharedAnalytics) vm.runInContext(ANALYTICS_SOURCE, context, { filename: "site/analytics.js" });
   vm.runInContext(APP_SOURCE, context, { filename: "site/app.js" });
   for (let attempt = 0; attempt < 20; attempt += 1) {
     await new Promise((resolve) => setImmediate(resolve));
@@ -1207,7 +1210,7 @@ test("featured software preserves editorial order, missing release dates, and fa
 
 test("homepage scripts and styles use matching content versions to avoid stale CDN assets", () => {
   const {createHash} = require("node:crypto");
-  for (const asset of ["style.css", "contribute.css", "app.js", "contribute.js", "shared-tags.css", "shared-tags.js"]) {
+  for (const asset of ["style.css", "contribute.css", "app.js", "contribute.js", "shared-tags.css", "shared-tags.js", "analytics.js"]) {
     const digest = createHash("sha256").update(fs.readFileSync(path.join(ROOT, "site", asset))).digest("hex").slice(0, 12);
     assert.ok(SITE_SOURCE.includes(`./${asset}?v=${digest}"`), `refresh the homepage content version for ${asset}`);
   }
@@ -1570,4 +1573,208 @@ test("unknown resource types and legacy capability links cannot hide resources",
   assert.equal(recordCount(app.document.getElementById("ontologies-table-body")), 3);
   assert.equal(app.document.getElementById("catalog-resource-type").value, "all");
   assert.equal(new URLSearchParams(app.window.location.search).has("capability"), false);
+});
+
+// Homepage analytics: featured impressions and clicks, search_query redaction.
+
+function fakeClock() {
+  let now = 0;
+  let nextId = 0;
+  const timers = new Map();
+  return {
+    setTimeout(callback, ms = 0) {
+      nextId += 1;
+      timers.set(nextId, { at: now + ms, callback });
+      return nextId;
+    },
+    clearTimeout(id) {
+      timers.delete(id);
+    },
+    tick(ms) {
+      const end = now + ms;
+      for (;;) {
+        const due = [...timers].filter(([, t]) => t.at <= end).sort((a, b) => a[1].at - b[1].at)[0];
+        if (!due) break;
+        timers.delete(due[0]);
+        now = due[1].at;
+        due[1].callback();
+      }
+      now = end;
+    },
+  };
+}
+
+class FakeIntersectionObserver {
+  constructor(callback, options) {
+    this.callback = callback;
+    this.options = options;
+    this.targets = new Set();
+    FakeIntersectionObserver.instances.push(this);
+  }
+  observe(target) { this.targets.add(target); }
+  unobserve(target) { this.targets.delete(target); }
+  disconnect() { this.targets.clear(); }
+  show(target, ratio) {
+    if (!this.targets.has(target)) return;
+    this.callback([{ target, isIntersecting: ratio > 0, intersectionRatio: ratio }]);
+  }
+}
+FakeIntersectionObserver.instances = [];
+
+const FEATURED_QIDS = ["Q1000001", "Q1000002", "Q1000003"];
+
+async function createFeaturedApp({ observer = true, sharedHelper = false } = {}) {
+  const ontologies = syntheticItems(3, "Resource");
+  ontologies.forEach((item, i) => { item.wikidataId = `https://www.wikidata.org/wiki/${FEATURED_QIDS[i]}`; });
+  delete ontologies[2].category;
+  const payloads = defaultPayloads(ontologies, []);
+  payloads.featured = {
+    resources: [{ qid: "Q9999999", badge: "release" }, { qid: FEATURED_QIDS[0], badge: "popular" },
+      { qid: FEATURED_QIDS[1] }, { qid: FEATURED_QIDS[2], badge: "metadata" }],
+    software: [],
+  };
+  const clock = fakeClock();
+  const events = [];
+  FakeIntersectionObserver.instances = [];
+  const app = await createApp({
+    payloads,
+    failures: ["catalog-events"],
+    setup(window, document) {
+      window.setTimeout = clock.setTimeout;
+      window.clearTimeout = clock.clearTimeout;
+      window.umami = { track: (...args) => events.push(args) };
+      if (observer) window.IntersectionObserver = FakeIntersectionObserver;
+      if (sharedHelper) window.loadSharedAnalytics = true;
+      document.visibilityState = "visible";
+    },
+  });
+  const cards = app.document.getElementById("new-ontologies").querySelectorAll("a");
+  const io = FakeIntersectionObserver.instances[0];
+  const named = (name) => events.filter((event) => event[0] === name).map((event) => JSON.parse(JSON.stringify(event[1])));
+  const setVisibility = (state) => {
+    app.document.visibilityState = state;
+    for (const listener of app.document.listeners.get("visibilitychange") || []) listener({ type: "visibilitychange" });
+  };
+  return { app, clock, cards, io, named, setVisibility };
+}
+
+test("featured impressions need half the card visible for one continuous second, once per card", async () => {
+  const { clock, cards, io, named } = await createFeaturedApp();
+  assert.equal(cards.length, 3);
+  assert.equal(io.options.threshold, 0.5);
+  assert.equal(io.targets.size, 3);
+
+  io.show(cards[0], 0.6);
+  clock.tick(999);
+  assert.equal(named("featured_impression").length, 0);
+  io.show(cards[0], 0.3);
+  clock.tick(2000);
+  assert.equal(named("featured_impression").length, 0, "dropping below half cancels the timer");
+
+  io.show(cards[0], 0.5);
+  clock.tick(1000);
+  assert.deepEqual(named("featured_impression"), [
+    { qid: FEATURED_QIDS[0], kind: "resource", position: 1, category: "Science", badge: "popular" },
+  ]);
+
+  io.targets.add(cards[0]);
+  io.show(cards[0], 0);
+  io.show(cards[0], 1);
+  clock.tick(5000);
+  assert.equal(named("featured_impression").length, 1, "at most one impression per card per page load");
+
+  io.show(cards[1], 1);
+  io.show(cards[2], 0.9);
+  clock.tick(1000);
+  assert.deepEqual(named("featured_impression").slice(1), [
+    { qid: FEATURED_QIDS[1], kind: "resource", position: 2, category: "Science", badge: "none" },
+    { qid: FEATURED_QIDS[2], kind: "resource", position: 3, category: "none", badge: "metadata" },
+  ]);
+});
+
+test("a hidden page cancels the featured timer and visibility restarts it", async () => {
+  const { clock, cards, io, named, setVisibility } = await createFeaturedApp();
+  io.show(cards[1], 0.8);
+  clock.tick(600);
+  setVisibility("hidden");
+  clock.tick(5000);
+  assert.equal(named("featured_impression").length, 0);
+  setVisibility("visible");
+  clock.tick(999);
+  assert.equal(named("featured_impression").length, 0, "the second restarts after the page is visible again");
+  clock.tick(1);
+  assert.equal(named("featured_impression").length, 1);
+  assert.equal(named("featured_impression")[0].position, 2);
+});
+
+test("featured clicks carry the card properties, with or without an impression", async () => {
+  const { cards, named } = await createFeaturedApp();
+  cards[2].dispatch("click", { button: 0 });
+  cards[0].dispatch("auxclick", { button: 1 });
+  cards[0].dispatch("auxclick", { button: 2 });
+  assert.deepEqual(named("featured_click"), [
+    { qid: FEATURED_QIDS[2], kind: "resource", position: 3, category: "none", badge: "metadata" },
+    { qid: FEATURED_QIDS[0], kind: "resource", position: 1, category: "Science", badge: "popular" },
+  ]);
+  assert.equal(named("featured_impression").length, 0);
+  assert.equal(named("outbound_link_click").length, 0);
+});
+
+test("without IntersectionObserver there are no impressions but clicks still send", async () => {
+  const { app, clock, cards, named } = await createFeaturedApp({ observer: false });
+  assert.equal(cards.length, 3);
+  clock.tick(10000);
+  assert.equal(named("featured_impression").length, 0);
+  cards[1].dispatch("click", { button: 0 });
+  assert.equal(named("featured_click").length, 1);
+  assert.equal(app.document.getElementById("new-ontologies").querySelectorAll(".activity-title").length, 3);
+});
+
+test("homepage events go through the shared analytics helper when it is loaded", async () => {
+  const { app, cards, named } = await createFeaturedApp({ sharedHelper: true });
+  assert.equal(typeof app.window.okgTrack, "function");
+  cards[0].dispatch("click", { button: 0 });
+  assert.equal(named("featured_click").length, 1);
+  app.window.umami.track = () => { throw new Error("blocked"); };
+  assert.doesNotThrow(() => cards[0].dispatch("click", { button: 0 }));
+});
+
+async function searchEvents(queries) {
+  const events = [];
+  const ontologies = syntheticItems(60, "Resource");
+  ontologies.forEach((item, i) => { item.title = i < 5 ? `Quillon ${i}` : i < 20 ? `Brindlewort ${i}` : `Item ${i}`; });
+  const app = await createApp({
+    payloads: defaultPayloads(ontologies, []),
+    setup(window) { window.umami = { track: (...args) => events.push(args) }; },
+  });
+  for (const query of queries) searchFor(app, query);
+  return events.filter((event) => event[0] === "search_query").map((event) => JSON.parse(JSON.stringify(event[1])));
+}
+
+test("search_query keeps cleaned text and redacts emails, web addresses and long numbers", async () => {
+  // Repeating the same tracked text is not re-sent, so redacted queries alternate with plain ones.
+  const sent = await searchEvents([
+    "Zorblat Graphs!",
+    "frobnix@example.test",
+    "glimmer",
+    "www.example.test",
+    "glimmer 1234",
+    "call 4155550134",
+    "glimmer",
+    "ref 12.345",
+  ]);
+  assert.deepEqual(sent.map((event) => event.query), [
+    "zorblat graphs", "[redacted]", "glimmer", "[redacted]", "glimmer 1234", "[redacted]", "glimmer", "[redacted]",
+  ]);
+  for (const event of sent) assert.ok(!/\d{5}|@|example/.test(JSON.stringify(event)), JSON.stringify(event));
+});
+
+test("search_query reports a coarse result bucket instead of an exact count", async () => {
+  const sent = await searchEvents(["quillon", "brindlewort", "fixture", "quuxwidget"]);
+  assert.deepEqual(sent.map((event) => [event.query, event.resultsBucket]), [
+    ["quillon", "1-9"],
+    ["brindlewort", "10-49"],
+    ["fixture", "50+"],
+    ["quuxwidget", "0"],
+  ]);
 });

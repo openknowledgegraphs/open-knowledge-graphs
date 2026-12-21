@@ -253,15 +253,17 @@
   }
 
   function trackAnalyticsEvent(eventName, payload = {}) {
-    if (
-      !window.umami ||
-      typeof window.umami.track !== "function" ||
-      typeof eventName !== "string" ||
-      !eventName
-    ) {
+    if (typeof eventName !== "string" || !eventName) {
       return;
     }
-
+    // Prefer the shared helper (analytics.js); if it failed to load, call the tracker directly.
+    if (typeof window.okgTrack === "function") {
+      window.okgTrack(eventName, payload);
+      return;
+    }
+    if (!window.umami || typeof window.umami.track !== "function") {
+      return;
+    }
     try {
       window.umami.track(eventName, payload);
     } catch (error) {
@@ -291,7 +293,18 @@
     }
     const emailPattern = /\b[^\s@]+@[^\s@]+\.[^\s@]+\b/;
     const urlPattern = /\bhttps?:\/\/|\bwww\./;
-    return emailPattern.test(value) || urlPattern.test(value);
+    // Five or more digits in a row look like a phone, account or ID number. Check the
+    // sanitized text too: removing punctuation can join shorter runs ("12.345").
+    const longNumberPattern = /\d{5,}/;
+    return emailPattern.test(value) || urlPattern.test(value)
+      || longNumberPattern.test(value) || longNumberPattern.test(sanitizeSearchQuery(value));
+  }
+
+  function resultsBucket(count) {
+    if (count === 0) return "0";
+    if (count < 10) return "1-9";
+    if (count < 50) return "10-49";
+    return "50+";
   }
 
   function trackSearchQuery(rawValue) {
@@ -308,11 +321,16 @@
     }
 
     lastTrackedSearchSignature = signature;
-    trackAnalyticsEvent("search_query", {
+    const payload = {
       tab: state.tab,
       query: safeQuery,
       queryLength: sanitized.length,
-    });
+    };
+    // A coarse result range, only once the tab's data has loaded.
+    if (store.loadStatus[state.tab] === "ready") {
+      payload.resultsBucket = resultsBucket(getActiveItems().length);
+    }
+    trackAnalyticsEvent("search_query", payload);
   }
 
   function extractHost(value) {
@@ -1984,20 +2002,117 @@
     release: ["release", "✦", "New release"],
   };
 
+  // Featured-card analytics. An impression is a card at least half visible for one
+  // continuous second while the page is visible, sent once per card per page load.
+  const FEATURED_VISIBLE_RATIO = 0.5;
+  const FEATURED_DWELL_MS = 1000;
+  const featuredImpressionsSent = new Set();
+  const featuredTimers = new Map();
+  const featuredInView = new Set();
+  let featuredObserver = null;
+
+  function featuredPayload(link) {
+    return {
+      qid: link.dataset.qid,
+      kind: link.dataset.featuredKind,
+      position: Number(link.dataset.featuredPosition),
+      category: link.dataset.featuredCategory,
+      badge: link.dataset.featuredBadge,
+    };
+  }
+
+  function featuredKey(link) {
+    return `${link.dataset.featuredKind}:${link.dataset.qid}`;
+  }
+
+  function pageIsVisible() {
+    return document.visibilityState !== "hidden";
+  }
+
+  function stopFeaturedTimer(link) {
+    if (!featuredTimers.has(link)) return;
+    window.clearTimeout(featuredTimers.get(link));
+    featuredTimers.delete(link);
+  }
+
+  function startFeaturedTimer(link) {
+    if (featuredTimers.has(link) || featuredImpressionsSent.has(featuredKey(link))) return;
+    featuredTimers.set(link, window.setTimeout(() => {
+      featuredTimers.delete(link);
+      featuredInView.delete(link);
+      if (featuredObserver) featuredObserver.unobserve(link);
+      if (featuredImpressionsSent.has(featuredKey(link))) return;
+      featuredImpressionsSent.add(featuredKey(link));
+      trackAnalyticsEvent("featured_impression", featuredPayload(link));
+    }, FEATURED_DWELL_MS));
+  }
+
+  function getFeaturedObserver() {
+    if (featuredObserver || typeof window.IntersectionObserver !== "function") return featuredObserver;
+    try {
+      featuredObserver = new window.IntersectionObserver((entries) => {
+        for (const entry of entries) {
+          const link = entry.target;
+          // Small tolerance: browsers can report a ratio a hair under the threshold.
+          if (entry.isIntersecting && entry.intersectionRatio >= FEATURED_VISIBLE_RATIO - 0.01) {
+            featuredInView.add(link);
+            if (pageIsVisible()) startFeaturedTimer(link);
+          } else {
+            featuredInView.delete(link);
+            stopFeaturedTimer(link);
+          }
+        }
+      }, { threshold: FEATURED_VISIBLE_RATIO });
+    } catch (_) {
+      return null;
+    }
+    document.addEventListener("visibilitychange", () => {
+      for (const link of featuredInView) {
+        if (pageIsVisible()) startFeaturedTimer(link);
+        else stopFeaturedTimer(link);
+      }
+    });
+    return featuredObserver;
+  }
+
+  function forgetFeaturedCards(list) {
+    for (const link of list.querySelectorAll("a[data-featured-kind]")) {
+      stopFeaturedTimer(link);
+      featuredInView.delete(link);
+      if (featuredObserver) featuredObserver.unobserve(link);
+    }
+  }
+
+  function trackFeaturedClick(event) {
+    if (event.type === "auxclick" && event.button !== 1) return;
+    trackAnalyticsEvent("featured_click", featuredPayload(event.currentTarget || event.target));
+  }
+
   function renderFeaturedEntries(list, tab) {
     const software = tab === "software";
     const selections = software ? featured.software : featured.resources;
     const records = new Map(store[tab].map((item) =>
       [(item.wikidataId || "").split("/").pop(), item]));
+    forgetFeaturedCards(list);
     list.textContent = "";
+    const observer = getFeaturedObserver();
+    let position = 0;
     for (const selection of selections) {
       const qid = selection.qid;
       const item = records.get(qid);
       if (!item) continue;
+      position += 1;
       const li = document.createElement("li");
       const link = document.createElement("a");
       link.href = getDetailPageUrl(item, tab) || `https://www.wikidata.org/wiki/${qid}`;
       link.className = "activity-item";
+      link.dataset.qid = qid;
+      link.dataset.featuredKind = software ? "software" : "resource";
+      link.dataset.featuredPosition = String(position);
+      link.dataset.featuredCategory = item.category || "none";
+      link.dataset.featuredBadge = Object.hasOwn(FEATURED_BADGES, selection.badge) ? selection.badge : "none";
+      link.addEventListener("click", trackFeaturedClick);
+      link.addEventListener("auxclick", trackFeaturedClick);
       const title = document.createElement("span");
       title.className = "activity-title";
       title.textContent = item.title;
@@ -2044,6 +2159,7 @@
       }
       li.appendChild(link);
       list.appendChild(li);
+      if (observer && !featuredImpressionsSent.has(featuredKey(link))) observer.observe(link);
     }
     if (!list.children.length) {
       const empty = document.createElement("li");
