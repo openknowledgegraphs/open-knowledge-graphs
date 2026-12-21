@@ -125,6 +125,13 @@ jobs:
         if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'
         run: python -m pytest tests -q --durations=10
 
+      - name: Run detail analytics tests
+        if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'
+        # Add further analytics test files to this list as they are created.
+        run: |
+          node --test \
+            tests/detail_analytics.test.js
+
       - name: Run KG Jobs tests
         working-directory: ${{ runner.temp }}/catalog-ci
         if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'

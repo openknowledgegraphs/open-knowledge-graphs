@@ -163,6 +163,19 @@ jobs:
           node --test tests/catalog_browser.test.js
           python -m unittest discover -s tests -p 'test_ui_release.py' -v
 
+      - name: Set up Node for detail analytics validation
+        if: (github.event_name != 'workflow_dispatch' || inputs.initialize_semantic_search != true) && inputs.ui_only != true
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate detail analytics behavior before publication
+        if: (github.event_name != 'workflow_dispatch' || inputs.initialize_semantic_search != true) && inputs.ui_only != true
+        # Add further analytics test files to this list as they are created.
+        run: |
+          node --test \
+            tests/detail_analytics.test.js
+
       - name: Pin latest validated dataset snapshots
         if: (github.event_name != 'workflow_dispatch' || inputs.initialize_semantic_search != true) && inputs.ui_only != true
         run: python scripts/dataset_snapshots.py pin --directory "$RUNNER_TEMP/pinned-datasets"
