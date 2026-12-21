@@ -75,6 +75,17 @@ test('url and same-site referrer mask the whole q value, including parentheses a
   assert.ok(!JSON.stringify(out).includes('bb'));
 });
 
+test('error message and stack mask the whole q value, including spaces and apostrophes', () => {
+  const w = load();
+  const out = w.okgBeforeSend('error', {
+    message: "Failed to load /?q=bob's knowledge graph tools",
+    stack: "Error: /?q=two words here\n    at x (https://openknowledgegraphs.com/app.js:1:2)",
+  });
+  assert.equal(out.message, 'Failed to load /?q=_');
+  assert.equal(out.stack, 'Error: /?q=_\n    at x (https://openknowledgegraphs.com/app.js:1:2)');
+  for (const word of ['bob', 'tools', 'two', 'words', 'here']) assert.ok(!JSON.stringify(out).includes(word), word);
+});
+
 test('input payload is not mutated', () => {
   const w = load();
   const payload = {url: '/?q=abc'};
