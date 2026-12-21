@@ -171,10 +171,10 @@ jobs:
 
       - name: Validate detail analytics behavior before publication
         if: (github.event_name != 'workflow_dispatch' || inputs.initialize_semantic_search != true) && inputs.ui_only != true
-        # Add further analytics test files to this list as they are created.
         run: |
           node --test \
-            tests/detail_analytics.test.js
+            tests/detail_analytics.test.js \
+            tests/analytics.test.js
 
       - name: Pin latest validated dataset snapshots
         if: (github.event_name != 'workflow_dispatch' || inputs.initialize_semantic_search != true) && inputs.ui_only != true

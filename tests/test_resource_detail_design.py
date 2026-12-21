@@ -68,6 +68,16 @@ vm.runInNewContext(script, {document: {documentElement: {dataset: {}}},
             self.assertEqual(main['data-resource-title'], item['title'])
             self.assertEqual(main['data-catalog-tab'], tab)
             self.assertEqual(sum(t == 'script' and a.get('src', '').startswith('../../detail-analytics.js?v=') for t, a in tags), 1)
+            self.assertEqual(trackers[0]['data-domains'], 'openknowledgegraphs.com')
+            self.assertEqual(trackers[0]['data-before-send'], 'okgBeforeSend')
+            self.assertEqual(trackers[0]['data-performance'], 'true')
+            self.assertEqual(trackers[0]['data-errors'], 'true')
+            self.assertNotIn('data-exclude-search', trackers[0])
+            self.assertEqual(main['data-qid'], 'Q123')
+            scripts = [a.get('src', '') for t, a in tags if t == 'script']
+            helper = [i for i, s in enumerate(scripts) if s.startswith('../../analytics.js?v=')]
+            self.assertEqual(len(helper), 1)
+            self.assertLess(helper[0], next(i for i, a in enumerate(a for t, a in tags if t == 'script') if 'data-website-id' in a))
 
 
     def test_download_release_and_repository_have_appropriate_nodes(self):

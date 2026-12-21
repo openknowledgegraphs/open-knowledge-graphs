@@ -12,16 +12,21 @@
     catch { return; }
     if (!["http:", "https:"].includes(destination.protocol)) return;
     if ([window.location.hostname, "openknowledgegraphs.com", "www.openknowledgegraphs.com"].includes(destination.hostname)) return;
-    if (typeof window.umami?.track !== "function") return;
+    /* Prefer the shared helper; if it failed to load, call the tracker directly. */
+    const track = typeof window.okgTrack === "function" ? window.okgTrack
+      : (name, data) => { if (typeof window.umami?.track === "function") window.umami.track(name, data); };
     try {
-      window.umami.track("outbound_link_click", {
+      const payload = {
         tab: page.dataset.catalogTab,
         resourceTitle: page.dataset.resourceTitle.slice(0, 120),
         linkType: link.dataset.linkType || "external",
         destinationHost: destination.hostname,
         sourcePage: "detail",
         resourcePath: window.location.pathname,
-      });
+      };
+      const qid = link.dataset.qid || page.dataset.qid;
+      if (qid) payload.qid = qid;
+      track("outbound_link_click", payload);
     } catch { /* Analytics must never block normal navigation. */ }
   };
   document.addEventListener("click", trackClick);
