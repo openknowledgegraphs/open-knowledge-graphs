@@ -29,7 +29,7 @@ The homepage (`site/index.html`, `site/app.js`) and the About page (`site/about.
 
 ### Search text redaction
 
-`query` is `[redacted]` when the typed text contains an email address, a web address (`http://`, `https://` or `www.`), or five or more digits in a row. The digit check runs on both the typed and the cleaned text, because removing punctuation can join shorter runs (`12.345` becomes `12345`). Searches for five-digit standard numbers or Wikidata IDs are therefore also redacted. Numbers split by spaces or hyphens into runs of four digits or fewer are not.
+`query` is `[redacted]` when the typed text contains an email address, a web address (`http://`, `https://` or `www.`), or five or more digits in a row. The digit check runs on both the typed and the cleaned text, because removing punctuation can join shorter runs (`12.345` becomes `12345`). It is also `[redacted]` when the typed text has seven or more digits in a run where each pair of neighbouring digits is separated by nothing or by up to two of: space, hyphen, dot, slash, parenthesis. That covers phone numbers such as `555 123 4567` or `(555) 123-4567`. Searches for five-digit standard numbers, Wikidata IDs and year ranges such as `2020 2021` are therefore also redacted; the maintainers chose privacy over that lost search signal. Shorter numbers such as `639-3` or `2.0.1` are kept.
 
 ### Featured impressions
 

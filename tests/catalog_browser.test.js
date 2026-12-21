@@ -1776,6 +1776,24 @@ test("search_query keeps cleaned text and redacts emails, web addresses and long
   assert.equal(sent[0].queryLength, "zorblat graphs".length);
 });
 
+test("search_query redacts separated phone-like numbers and year ranges but keeps short numbers", async () => {
+  const cases = [
+    ["555 123 4567", "[redacted]"],
+    ["(555) 123-4567", "[redacted]"],
+    ["555.123.4567", "[redacted]"],
+    ["555/123/4567", "[redacted]"],
+    ["call 555-1234 x", "[redacted]"],
+    ["2020 2021", "[redacted]"],
+    ["zentrovax 2.0.1", "zentrovax 201"],
+    ["iso 639-3", "iso 639-3"],
+    ["glimmer 12 34 56", "glimmer 12 34 56"],
+  ];
+  for (const [typed, expected] of cases) {
+    const [event] = await searchEvents([typed]);
+    assert.equal(event.query, expected, typed);
+  }
+});
+
 test("search_query reports a coarse result bucket instead of an exact count", async () => {
   const sent = await searchEvents(["quillon", "brindlewort", "fixture", "quuxwidget"]);
   assert.deepEqual(sent.map((event) => [event.query, event.resultsBucket]), [

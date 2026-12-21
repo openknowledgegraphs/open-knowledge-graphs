@@ -296,8 +296,12 @@
     // Five or more digits in a row look like a phone, account or ID number. Check the
     // sanitized text too: removing punctuation can join shorter runs ("12.345").
     const longNumberPattern = /\d{5,}/;
+    // Seven or more digits split by spaces, hyphens, dots, slashes or parentheses look
+    // like a phone number ("(555) 123-4567"). Year ranges such as "2020 2021" match too.
+    const separatedNumberPattern = /\d(?:[ .\/()-]{0,2}\d){6,}/;
     return emailPattern.test(value) || urlPattern.test(value)
-      || longNumberPattern.test(value) || longNumberPattern.test(sanitizeSearchQuery(value));
+      || longNumberPattern.test(value) || longNumberPattern.test(sanitizeSearchQuery(value))
+      || separatedNumberPattern.test(value);
   }
 
   function resultsBucket(count) {
