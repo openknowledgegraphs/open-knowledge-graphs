@@ -197,3 +197,33 @@ progress, remaining cleanup counts, and elapsed time. Cleanup failures are logge
 as `vector-cleanup-failure`; retirement preserves the original `failure_reason`
 in D1 instead of replacing it with a cleanup error. A successful later cleanup
 does not erase the original publication failure.
+
+## Search log client class
+
+Each logged search row in D1 `queries` carries one label, `client_class`,
+derived from the request when it is logged (`src/client-class.js`). It is one
+id from a short, fixed list: the first-party `okg_publication_verifier`,
+`okg_maintainer_agent` and `okg_mcp_server`, then `ai_assistant_fetch`,
+`mcp_registry`, `python_httpx`, `node_script`, `other_http_tool`,
+`other_declared_bot`, `browser_like`, `empty_ua` and `unknown`. The search
+console line carries the same label as `clientClass`. Only the label is
+stored, never the user agent or header values.
+
+The label comes from the `User-Agent` and an optional `X-OKG-Client` header
+(`mcp`, `verifier` or `maintainer_agent`; other values are ignored). A
+declared header maps onto the matching first-party id. When the agent or the
+header names a first-party client, the verifier ranks above maintainer agents,
+which rank above the MCP server, so the verifier's in-process MCP checks are
+not counted as MCP use. The MCP server sends `User-Agent: okg-mcp/<version>`
+and `X-OKG-Client: mcp`.
+
+Both headers are self-reported, so `client_class` records what a caller
+claims to be. It is used for counting, not for trust, and the Worker does not
+change its behaviour because of it.
+
+Migration `0004_query_client_class.sql` adds the nullable `client_class`
+column to the existing table. Rows written before it, or by an older Worker,
+keep `NULL`. Apply it before deploying the Worker. If the Worker is deployed
+first (for example by a `deploy.yml` rollback with `allow_embedding_fallback`,
+which skips `d1:migrate`), it logs rows without the label instead of dropping
+them. The migration assumes `queries` already exists, as it does in `okg-logs`.
