@@ -82,6 +82,28 @@ def protected(root):
             and p != catalog.HOMEPAGE_MANIFEST_PATH and not is_private_path(p)}
 
 
+def pin_shared_analytics(destination):
+    """Version analytics.js references by the deployed copy, not the source one.
+
+    analytics.js is not a homepage asset: it ships only with a full catalog
+    publication, so the candidate's copy is the live baseline's. Pages that
+    reference it must not run ahead of what is deployed.
+    """
+    shared = destination / 'site/analytics.js'
+    for name in ('index.html', 'about.html'):
+        page = destination / 'site' / name
+        if not page.is_file():
+            continue
+        content = page.read_text()
+        pattern = r'(\./analytics\.js)(?:\?v=[^"\s]+)?'
+        if not re.search(pattern, content):
+            continue
+        if not shared.is_file():
+            raise ValueError(f'{name} references analytics.js, which is not deployed in the baseline')
+        digest = catalog.sha256_file(shared)[:12]
+        page.write_text(re.sub(pattern, lambda m: m[1] + '?v=' + digest, content))
+
+
 def verify_baseline(baseline):
     # A historical snapshot must be verified with its own manifest policy:
     # newer privacy exclusions must not invalidate the original checksums.
@@ -117,6 +139,7 @@ def stage(source, baseline, destination):
         if count != 1:
             raise ValueError(f'Expected one homepage reference to {name}, found {count}')
     index.write_text(content)
+    pin_shared_analytics(destination)
     if protected(destination) != before:
         raise ValueError('Homepage release changed protected catalog data or detail pages')
     previous = catalog.read_manifest(baseline)
