@@ -58,10 +58,14 @@ is a rule on the bucket, not part of this workflow.
 With none of these set, scheduled runs skip with a notice and manual runs fail.
 With some set, every run fails.
 
-The build step also receives the collector's API credentials, only to check that
-the bundle does not contain them. A key found in a file stops the export and
-names the secret and the file. The Adzuna application ID is an identifier that a
-response may repeat, so it is reported by name and does not stop the export.
+The build step also receives the Adzuna key and the Jooble key, to check that the
+bundle does not contain their current values. If one is unset, the build warns and
+continues without that comparison. Separately, and whatever the values are, it
+checks for the authenticated address shapes the collector uses: a non-empty
+`app_key` query parameter, and `jooble.org/api/` followed by a segment of at least
+16 characters with a digit in it. A replaced key that appears outside those
+shapes is not detected. If a content check fails, no bundle is written and the log
+gives no further detail.
 
 After upload the object is read back in full and compared by SHA-256. The run log
 shows the object name, size and checksum.
@@ -77,3 +81,35 @@ python jobs/scripts/export_source_state.py restore --bundle state.tar.gz --sha25
 Add `--snapshot snapshot.json` to require a particular stored snapshot. Every file
 is checked before anything is written. Links, unsafe paths, unlisted files and
 repeated files are refused, and the destination must be new or empty.
+
+## Use a restored bundle with the collector
+
+The collector also needs `jobs.json` and `jobs.ttl`, which are in the stored
+snapshot and not in the bundle. Use the exact snapshot the bundle belongs to: its
+commit is `producer.snapshotCommit` in `manifest.json`. Work in a fresh checkout
+where `jobs/runtime` holds only `.gitignore`, because other files would be mixed
+in with the restored state.
+
+```bash
+git fetch origin dataset-snapshots/jobs
+mkdir /path/to/snapshot
+git archive <snapshotCommit> snapshot.json data/jobs | tar -x -C /path/to/snapshot
+python jobs/scripts/export_source_state.py restore --bundle state.tar.gz --sha256 <checksum> \
+  --snapshot /path/to/snapshot/snapshot.json --destination /path/to/new-directory
+
+for name in jobs.json jobs.ttl run.json identity-history.json; do
+  cp "/path/to/snapshot/data/jobs/$name" jobs/runtime/
+done
+cp -R /path/to/new-directory/sources /path/to/new-directory/raw jobs/runtime/
+python jobs/scripts/restore_source_state.py --runtime jobs/runtime
+```
+
+The last command should report an empty `missingSourceSnapshots` list. This
+prepares a local checkout only. It does not change the Actions cache or the
+stored snapshot that the refresh workflow starts from.
+
+## Sources removed from the registry
+
+`run.json` keeps a removed source in `sourceRefreshes`, but the next refresh drops
+its file from `sources/`. The export then stops and names that source as missing.
+This is deliberate: the export cannot tell a removal from a loss.

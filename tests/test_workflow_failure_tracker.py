@@ -158,7 +158,7 @@ class WorkflowTests(unittest.TestCase):
         for path in (ROOT/'.github/workflows').glob('*.yml'):
             content=path.read_text(); name=next(line.split(':',1)[1].strip() for line in content.splitlines() if line.startswith('name:'))
             workflows[name]=content
-        for name in (*tracker.PROOFS,tracker.HEALTH,'Refresh Resources Software and Jobs'):
+        for name in (*tracker.PROOFS,tracker.HEALTH,'Refresh Resources Software and Jobs','Export Jobs Source State'):
             self.assertIn(f'- "{name}"',text);self.assertIn(name,workflows)
         for name,proofs in tracker.PROOFS.items():
             for proof in proofs:self.assertIn(f'name: {proof}',workflows[name])

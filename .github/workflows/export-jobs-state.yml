@@ -91,7 +91,6 @@ jobs:
       - name: Compare the run's files and write the bundle
         if: steps.storage.outputs.configured == 'true'
         env:
-          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
         run: >-
@@ -99,9 +98,8 @@ jobs:
           --evidence "$RUNNER_TEMP/jobs-state"
           --state jobs/runtime
           --output "$RUNNER_TEMP/jobs-state-bundle.tar.gz"
-          --refuse-env ADZUNA_APP_KEY
-          --refuse-env JOOBLE_API_KEY
-          --report-env ADZUNA_APP_ID
+          --check-env ADZUNA_APP_KEY
+          --check-env JOOBLE_API_KEY
 
       - name: Store the bundle privately and check the stored copy
         if: steps.storage.outputs.configured == 'true'

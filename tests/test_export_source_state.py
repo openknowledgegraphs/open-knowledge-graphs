@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import sys
 import tarfile
+from urllib.parse import quote
 import zipfile
 
 import pytest
@@ -19,7 +20,7 @@ WORKFLOWS = ROOT / '.github/workflows'
 RUN_AT = '2030-01-02T06:00:00Z'
 CREATED, COMMITTED = '2030-01-02T06:10:03Z', '2030-01-02T06:10:12Z'
 REPOSITORY = 'example/repository'
-FAKE_KEYS = {'FAKE_PRIVATE_KEY': 'made-up/private+value', 'FAKE_APP_ID': 'made-up-id'}
+FAKE_KEYS = {'FAKE_PRIVATE_KEY': 'made-up/private+value'}
 STORAGE = {'JOBS_STATE_S3_ENDPOINT': 'https://storage.example.invalid', 'JOBS_STATE_S3_BUCKET': 'example-bucket',
            'JOBS_STATE_S3_ACCESS_KEY_ID': 'made-up-access', 'JOBS_STATE_S3_SECRET_ACCESS_KEY': 'made-up-secret'}
 
@@ -221,7 +222,7 @@ def case(tmp_path, monkeypatch):
         def build(self, output=None):
             return state.build(state=runtime, diagnostics=self.archive, snapshot=snapshot,
                                producer={'runId': 1001}, output=output or self.output,
-                               refuse_env=['FAKE_PRIVATE_KEY'], report_env=['FAKE_APP_ID'])
+                               check_env=['FAKE_PRIVATE_KEY'])
 
     result = Case()
     result.runtime, result.snapshot = runtime, snapshot
@@ -286,29 +287,65 @@ def test_links_in_the_restored_cache_are_refused(case):
         case.build()
 
 
-@pytest.mark.parametrize('form', ['made-up/private+value', 'made-up%2Fprivate%2Bvalue'])
-def test_a_configured_key_blocks_the_bundle_without_being_printed(case, capsys, form):
-    (case.runtime / 'raw/agg.json').write_bytes(dump({'url': 'https://example.invalid/?k=' + form}))
+FAKE_PATH_KEY = '00000000-aaaa-1111-bbbb-222222222222'
+FAKE_QUERY = 'https://api.example.invalid/search?app_id=fake&app_key=fakevalue&what=x'
+FAKE_PATH = 'https://jooble.org/api/' + FAKE_PATH_KEY
+
+
+@pytest.mark.parametrize('body', [
+    b'"made-up/private+value"', b'"made-up%2Fprivate%2Bvalue"', b'"made-up\\/private+value"',
+    *(form.encode() for address in (FAKE_QUERY, FAKE_PATH) for form in (
+        json.dumps(address),
+        json.dumps('https://example.invalid/?next=' + quote(address, safe='')),
+        json.dumps('https://example.invalid/?next=' + quote(quote(address, safe=''), safe='')),
+        json.dumps(address).replace('/', '\\/').replace('&', '\\u0026'),
+        json.dumps(json.dumps(address).replace('/', '\\/').replace('&', '\\u0026')),
+        json.dumps('<a href="' + address.replace('&', '&amp;') + '">')))])
+def test_a_failed_content_check_gives_no_detail(case, capsys, body):
+    (case.runtime / 'raw/agg.json').write_bytes(b'{"value": ' + body + b'}')
     with pytest.raises(state.StateError) as error:
         case.build()
-    assert 'FAKE_PRIVATE_KEY in raw/agg.json' in str(error.value)
+    assert str(error.value) == 'The bundle did not pass its content checks'
     output = capsys.readouterr()
-    assert form not in str(error.value) + output.out + output.err
+    assert output.out + output.err == ''
     assert not case.output.exists()
 
 
-def test_an_application_identifier_is_reported_by_name_only(case, capsys):
-    (case.runtime / 'raw/agg.json').write_bytes(dump({'link': 'https://example.invalid/?src=made-up-id'}))
-    case.build()
-    output = capsys.readouterr().out
-    assert 'FAKE_APP_ID appears in 1 file(s): raw/agg.json' in output
-    assert 'made-up-id' not in output
-
-
-def test_an_unset_key_cannot_pass_the_check(case, monkeypatch):
-    monkeypatch.delenv('FAKE_PRIVATE_KEY')
-    with pytest.raises(state.StateError, match='FAKE_PRIVATE_KEY is unset'):
+@pytest.mark.parametrize('text', [
+    'https://jooble.org/api/about', 'https://jooble.org/api/', 'https://jooble.org/api/documentation-overview',
+    'https://jooble.org/desc/1234567890123456789', 'https://example.invalid/?app_key=&what=x',
+    'https://example.invalid/?app_key=', 'https://example.invalid/?my_app_key=value', 'Set app_key=value here'])
+def test_ordinary_links_pass_the_content_check(case, text):
+    for body in (json.dumps(text), json.dumps(text).replace('/', '\\/').replace('&', '\\u0026'),
+                 json.dumps(quote(text, safe=''))):
+        (case.runtime / 'raw/agg.json').write_bytes(b'{"value": ' + body.encode() + b'}')
         case.build()
+        case.output.unlink()
+
+
+@pytest.mark.parametrize('value', [None, '', 'abc'])
+def test_an_unset_value_warns_but_other_checks_still_apply(case, monkeypatch, capsys, value):
+    if value is None:
+        monkeypatch.delenv('FAKE_PRIVATE_KEY')
+    else:
+        monkeypatch.setenv('FAKE_PRIVATE_KEY', value)
+    case.build()
+    assert '::warning::FAKE_PRIVATE_KEY is unset or too short' in capsys.readouterr().out
+    case.output.unlink()
+    (case.runtime / 'raw/agg.json').write_bytes(dump({'url': FAKE_PATH}))
+    with pytest.raises(state.StateError, match='content checks'):
+        case.build()
+
+
+@pytest.mark.parametrize('error', [ValueError('private detail'), KeyError('private detail')])
+def test_unexpected_errors_print_only_their_type(tmp_path, monkeypatch, capsys, error):
+    def fail(*arguments, **options):
+        raise error
+    monkeypatch.setattr(state, 'check_bundle', fail)
+    assert state.main(['verify', '--bundle', str(tmp_path / 'any')]) == 1
+    output = capsys.readouterr()
+    assert output.err.strip().endswith('verify failed: ' + type(error).__name__)
+    assert 'private detail' not in output.out + output.err
 
 
 def test_an_artifact_with_the_wrong_checksum_is_refused(tmp_path, monkeypatch):
@@ -504,7 +541,8 @@ def test_export_workflow_keeps_the_bundle_and_secrets_private():
     for name in state.STORAGE_ENV:
         holders = [part for part in steps if f'secrets.{name} }}}}' in part]
         assert len(holders) == 1 and 'export_source_state.py upload' in holders[0]
-    for name in ('ADZUNA_APP_ID', 'ADZUNA_APP_KEY', 'JOOBLE_API_KEY'):
+    assert 'ADZUNA_APP_ID' not in text
+    for name in ('ADZUNA_APP_KEY', 'JOOBLE_API_KEY'):
         holders = [part for part in steps if 'secrets.' + name in part]
         assert len(holders) == 1 and 'export_source_state.py build' in holders[0]
         assert f'{name}: ${{{{ secrets.{name} }}}}' in (WORKFLOWS / 'update-jobs.yml').read_text()

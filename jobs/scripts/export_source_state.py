@@ -13,6 +13,7 @@ import argparse
 from datetime import datetime, timedelta, timezone
 import gzip
 import hashlib
+import html
 import io
 import json
 import os
@@ -23,7 +24,7 @@ import subprocess
 import sys
 import tarfile
 import tempfile
-from urllib.parse import quote, urlencode, urlsplit
+from urllib.parse import quote, unquote, urlencode, urlsplit
 import zipfile
 import zlib
 
@@ -54,6 +55,12 @@ ARTIFACT_NAME = 'first-party-diagnostics-{run_id}'
 TOLERANCE = timedelta(seconds=5)
 # A run can be repeated for 30 days and keeps its original creation time.
 RUN_LOOKBACK = timedelta(days=35)
+
+MIN_VALUE_LENGTH = 6
+# A non-empty app_key query parameter, and a jooble.org/api/ path whose segment
+# looks generated. Ordinary pages such as jooble.org/api/about do not match.
+KEYED_QUERY = re.compile(r'[?&]app_key=[^&#\s"\'<>\\]', re.I)
+KEYED_PATH = re.compile(r'jooble\.org(?::443)?/api/(?=[A-Za-z_-]*[0-9])[A-Za-z0-9_-]{16,}', re.I)
 
 STORAGE_ENV = ('JOBS_STATE_S3_ENDPOINT', 'JOBS_STATE_S3_BUCKET',
                'JOBS_STATE_S3_ACCESS_KEY_ID', 'JOBS_STATE_S3_SECRET_ACCESS_KEY')
@@ -296,17 +303,38 @@ def describe_sources(files: dict[str, bytes]) -> dict[str, dict]:
     return sources
 
 
-def credential_hits(files: dict[str, bytes], names: list[str]) -> dict[str, list[str]]:
-    """Return file names holding each configured value, never the value itself."""
-    hits = {}
+def decoded_forms(body: bytes):
+    """Yield text as saved, then with JSON, HTML and URL escapes removed in turn."""
+    text = body.decode('utf-8', 'replace')
+    for _ in range(4):
+        yield text
+        plain = re.sub(r'\\+u00([0-7][0-9a-fA-F])', lambda match: chr(int(match[1], 16)), text)
+        plain = unquote(html.unescape(re.sub(r'\\+/', '/', plain)))
+        if plain == text:
+            return
+        text = plain
+
+
+def has_request_address(body: bytes) -> bool:
+    """Match the two authenticated address shapes built in live_sources.py."""
+    lowered = body.lower()
+    if b'app_key' not in lowered and b'jooble' not in lowered:
+        return False
+    return any(KEYED_QUERY.search(text) or KEYED_PATH.search(text) for text in decoded_forms(body))
+
+
+def passes_content_checks(files: dict[str, bytes], names: list[str]) -> bool:
+    """Check configured values and request addresses without saying what matched."""
+    forms = set()
     for name in names:
         value = os.environ.get(name, '').strip()
-        if len(value) < 6:
-            raise StateError(f'{name} is unset or too short to check for')
-        forms = {value, quote(value, safe=''), json.dumps(value)[1:-1]}
-        hits[name] = [path for path, body in sorted(files.items())
-                      if any(form.encode() in body for form in forms)]
-    return hits
+        if len(value) < MIN_VALUE_LENGTH:
+            print(f'::warning::{name} is unset or too short, so its value is not checked.')
+            continue
+        forms |= {form.encode() for form in (value, quote(value, safe=''), json.dumps(value)[1:-1],
+                                             json.dumps(value)[1:-1].replace('/', '\\/'))}
+    return not any(has_request_address(body) or any(form in body for form in forms)
+                   for body in files.values())
 
 
 def write_bundle(files: dict[str, bytes], manifest: dict, output: Path) -> None:
@@ -321,7 +349,7 @@ def write_bundle(files: dict[str, bytes], manifest: dict, output: Path) -> None:
 
 
 def build(*, state: Path, diagnostics: Path, snapshot: Path, producer: dict, output: Path,
-          refuse_env: list[str], report_env: list[str]) -> dict:
+          check_env: list[str]) -> dict:
     files = read_state(state)
     snapshot_manifest, run_files = read_snapshot(snapshot)
     check_same_run(files, read_diagnostics(diagnostics), run_files)
@@ -340,14 +368,8 @@ def build(*, state: Path, diagnostics: Path, snapshot: Path, producer: dict, out
         'files': {name: {'sha256': sha256(body), 'size': len(body)}
                   for name, body in sorted(files.items())},
     }
-    scanned = {**files, MANIFEST: json_bytes(manifest)}
-    refused = {name: paths for name, paths in credential_hits(scanned, refuse_env).items() if paths}
-    if refused:
-        raise StateError('Bundle refused; configured credential values were found: ' + '; '.join(
-            f'{name} in {", ".join(paths)}' for name, paths in refused.items()))
-    for name, paths in credential_hits(scanned, report_env).items():
-        if paths:
-            print(f'::warning::The value of {name} appears in {len(paths)} file(s): {", ".join(paths)}')
+    if not passes_content_checks({**files, MANIFEST: json_bytes(manifest)}, check_env):
+        raise StateError('The bundle did not pass its content checks')
     for note, keys in (('no raw response', [k for k, row in sources.items() if not row['raw']]),
                        ('no recorded refresh', [k for k, row in sources.items() if not row['refreshedAt']])):
         if keys:
@@ -519,8 +541,7 @@ def main(argv: list[str] | None = None) -> int:
     command.add_argument('--evidence', type=Path, required=True, help='directory written by locate')
     command.add_argument('--state', type=Path, required=True, help='directory holding restored sources/ and raw/')
     command.add_argument('--output', type=Path, required=True)
-    command.add_argument('--refuse-env', action='append', default=[], metavar='NAME')
-    command.add_argument('--report-env', action='append', default=[], metavar='NAME')
+    command.add_argument('--check-env', action='append', default=[], metavar='NAME')
     command = commands.add_parser('upload', help='store a bundle and check the stored copy')
     command.add_argument('--bundle', type=Path, required=True)
     for name in ('verify', 'restore'):
@@ -547,14 +568,14 @@ def main(argv: list[str] | None = None) -> int:
                 state=args.state, diagnostics=args.evidence / 'diagnostics.zip',
                 snapshot=args.evidence / 'snapshot',
                 producer=load_json((args.evidence / 'producer.json').read_bytes(), 'producer.json'),
-                output=args.output, refuse_env=args.refuse_env, report_env=args.report_env)
+                output=args.output, check_env=args.check_env)
         elif args.command == 'verify':
             manifest, _ = check_bundle(args.bundle, checksum=args.sha256, snapshot=args.snapshot)
         else:
             manifest = restore(args.bundle, args.destination, checksum=args.sha256, snapshot=args.snapshot)
         print(json.dumps({'snapshotId': manifest['snapshotId'], 'runId': manifest['producer']['runId'],
                           'sources': len(manifest['sources']), 'files': len(manifest['files'])}, sort_keys=True))
-    except (StateError, OSError, subprocess.CalledProcessError) as exc:
+    except (StateError, OSError, ValueError, KeyError, subprocess.CalledProcessError) as exc:
         detail = str(exc) if isinstance(exc, StateError) else type(exc).__name__
         print(f'::error::Jobs source-state {args.command} failed: {detail}', file=sys.stderr)
         return 1
