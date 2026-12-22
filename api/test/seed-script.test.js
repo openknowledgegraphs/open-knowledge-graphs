@@ -794,3 +794,83 @@ test('slow but progressing visibility can exceed five minutes and still verifies
   assert.equal((await waitForExpectedVectors('G1',ids)).length,2);
   assert.equal(calls,2);assert.equal(time,480000);
 });
+
+
+test("upsert retries server and transport failures with an identical payload", async (t) => {
+  const original = globalThis.fetch;
+  t.after(() => { globalThis.fetch = original; });
+  const requests = [], delays = [], messages = [];
+  globalThis.fetch = async (url, init) => {
+    requests.push({ url, body: init.body });
+    if (requests.length === 1) return Response.json({ success: false }, { status: 500 });
+    if (requests.length === 2) throw new Error("connection lost");
+    return cloudflareResponse({ mutationId: "recovered" });
+  };
+  const vectors = [{ id: "G1:software:Q1", values: [0.1], namespace: "G1" }];
+  assert.equal(await upsertBatch(vectors, {
+    sleepFn: async ms => delays.push(ms), logFn: message => messages.push(message),
+  }), "recovered");
+  assert.deepEqual(delays, [1000, 2000]);
+  assert.deepEqual(requests, Array(3).fill(requests[0]));
+  assert.equal(messages.length, 2);
+});
+
+test("upsert honors Retry-After and stops at its deadline", async (t) => {
+  const original = globalThis.fetch;
+  t.after(() => { globalThis.fetch = original; });
+  let calls = 0, now = 0;
+  const delays = [];
+  globalThis.fetch = async () => {
+    calls++;
+    return Response.json({ success: false }, { status: 429, headers: { "Retry-After": "2" } });
+  };
+  await assert.rejects(upsertBatch([], {
+    nowFn: () => now, deadline: 2500, logFn: () => {},
+    sleepFn: async ms => { delays.push(ms); now += ms; },
+  }), /429/);
+  assert.equal(calls, 2);
+  assert.deepEqual(delays, [2000, 500]);
+});
+
+test("upsert stops after eight attempts and caps exponential backoff", async (t) => {
+  const original = globalThis.fetch;
+  t.after(() => { globalThis.fetch = original; });
+  let calls = 0;
+  const delays = [];
+  globalThis.fetch = async () => {
+    calls++;
+    return Response.json({ success: false }, { status: 503 });
+  };
+  await assert.rejects(upsertBatch([], {
+    sleepFn: async ms => delays.push(ms), logFn: () => {},
+  }), /503/);
+  assert.equal(calls, 8);
+  assert.deepEqual(delays, [1000, 2000, 4000, 8000, 16000, 30000, 30000]);
+});
+
+for (const status of [400, 401, 403]) {
+  test(`upsert does not retry permanent HTTP ${status} errors`, async (t) => {
+    const original = globalThis.fetch;
+    t.after(() => { globalThis.fetch = original; });
+    let calls = 0;
+    globalThis.fetch = async () => {
+      calls++;
+      return Response.json({ success: false }, { status });
+    };
+    await assert.rejects(upsertBatch([], {
+      sleepFn: async () => assert.fail("must not retry"),
+    }), new RegExp(String(status)));
+    assert.equal(calls, 1);
+  });
+}
+
+test("upsert still fails closed on a missing mutation ID", async (t) => {
+  const original = globalThis.fetch;
+  t.after(() => { globalThis.fetch = original; });
+  let calls = 0;
+  globalThis.fetch = async () => { calls++; return cloudflareResponse({}); };
+  await assert.rejects(upsertBatch([], {
+    sleepFn: async () => assert.fail("must not retry"),
+  }), /no mutation ID/);
+  assert.equal(calls, 1);
+});

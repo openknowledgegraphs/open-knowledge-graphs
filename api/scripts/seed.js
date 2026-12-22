@@ -45,6 +45,9 @@ const VERIFY_INTERVAL_MS = Number.parseInt(process.env.VECTOR_VERIFY_INTERVAL_MS
 const EMBED_RETRY_INITIAL_INTERVAL_MS = 1000;
 const EMBED_RETRY_MAX_INTERVAL_MS = 30000;
 const EMBED_MAX_ATTEMPTS = 8;
+const UPSERT_MAX_ATTEMPTS = 8;
+const UPSERT_RETRY_INITIAL_INTERVAL_MS = 1000;
+const UPSERT_RETRY_MAX_INTERVAL_MS = 30000;
 const API_BASE = `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}`;
 const authHeaders = { Authorization: `Bearer ${API_TOKEN}` };
 
@@ -321,19 +324,39 @@ export async function embedBatch(
   }
 }
 
-export async function upsertBatch(vectors) {
+export async function upsertBatch(
+  vectors,
+  { nowFn = Date.now, deadline = nowFn() + VERIFY_TIMEOUT_MS,
+    sleepFn = sleep, logFn = console.warn } = {}
+) {
+  // Replaying identical IDs and values replaces the same records, even when
+  // Cloudflare accepted an earlier request but its response was lost.
   const ndjson = vectors.map((vector) => JSON.stringify(vector)).join("\n");
   const url = new URL(`${API_BASE}/vectorize/v2/indexes/${INDEX_NAME}/upsert`);
   url.searchParams.set("unparsable-behavior", "error");
-  const result = await cloudflareJson(url.toString(), {
-    method: "POST",
-    headers: { "Content-Type": "application/x-ndjson" },
-    body: ndjson,
-  });
-  const mutationId = result.mutationId || result.mutation_id;
-  if (!mutationId) throw new Error("Vectorize upsert returned no mutation ID");
-  process.stdout.write(".");
-  return mutationId;
+  let retryInterval = UPSERT_RETRY_INITIAL_INTERVAL_MS;
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      const result = await cloudflareJson(url.toString(), {
+        method: "POST",
+        headers: { "Content-Type": "application/x-ndjson" },
+        body: ndjson,
+      });
+      const mutationId = result.mutationId || result.mutation_id;
+      if (!mutationId) throw new Error("Vectorize upsert returned no mutation ID");
+      process.stdout.write(".");
+      return mutationId;
+    } catch (error) {
+      if (!isRetryableCloudflareError(error) || attempt >= UPSERT_MAX_ATTEMPTS) throw error;
+      const remaining = Math.max(0, deadline - nowFn());
+      if (remaining === 0) throw error;
+      const delay = Math.min(error.retryAfterMs ?? retryInterval, remaining);
+      logFn(`Vectorize upsert attempt ${attempt} failed; retrying in ${delay}ms: ${error.message}`);
+      if (delay > 0) await sleepFn(delay);
+      if (nowFn() >= deadline) throw error;
+      retryInterval = Math.min(retryInterval * 2, UPSERT_RETRY_MAX_INTERVAL_MS);
+    }
+  }
 }
 
 export async function listAllVectorIds({
