@@ -58,18 +58,18 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/data-quality-vocabulary/",
+      "name": "Data Quality Vocabulary"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/dataset-usage-vocabulary/",
+      "name": "Dataset Usage Vocabulary"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/noria-o/",
       "name": "NORIA-O"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/annotea-bookmark-schema/",
-      "name": "Annotea Bookmark Schema"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-entity-relations/",
-      "name": "Extensions to the OWL-Time Ontology - entity relations"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -102,44 +102,46 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"assignment\":\"https://openknowledgegraphs.com/tag-assignments/f0b1a7e1956ed922ed856d8ee3ddfca6ec957b5bc25663aa8a468e85bf6a6173\",\"field\":\"description\",\"kind\":\"classification\",\"method\":\"human-review\",\"quote\":\"OWL ontology extending DCAT to describe data products and data services\",\"relation\":\"uses\",\"reviewState\":\"reviewed\",\"source\":\"https://openknowledgegraphs.com/resource/data-products-ontology/\",\"target\":\"https://openknowledgegraphs.com/resource/dcat/\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/dcat/#recommendation-1f9532f546d198031220",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/data-quality-vocabulary/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Data Quality Vocabulary",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q16892890\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/data-quality-vocabulary/\"},{\"object\":\"https://www.wikidata.org/wiki/Q16892890\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/dcat/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q142862657\",\"target\":\"http://www.wikidata.org/entity/Q16892890\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/dcat/#recommendation-1e5fd4832feb88cf2208",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/dataset-usage-vocabulary/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Dataset Usage Vocabulary",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q16892890\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/dataset-usage-vocabulary/\"},{\"object\":\"https://www.wikidata.org/wiki/Q16892890\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/dcat/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q142862660\",\"target\":\"http://www.wikidata.org/entity/Q16892890\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/dcat/#recommendation-fc6853c1048f6384f435",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/noria-o/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "NORIA-O",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q16892890\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/noria-o/\"},{\"object\":\"https://www.wikidata.org/wiki/Q16892890\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/dcat/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
       "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138779629\",\"target\":\"http://www.wikidata.org/entity/Q16892890\"}]"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/dcat/#recommendation-ac79797c8fe474cd4191",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/annotea-bookmark-schema/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Annotea Bookmark Schema",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q37033\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/dcat/\"},{\"object\":\"http://www.wikidata.org/entity/Q37033\",\"predicate\":\"https://openknowledgegraphs.com/ontology#creditedCreator\",\"subject\":\"https://openknowledgegraphs.com/resource/annotea-bookmark-schema/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Shared organization: World Wide Web Consortium (this resource: published by; related resource: created by)"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/dcat/#recommendation-c9ded4c645997470c001",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-entity-relations/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Extensions to the OWL-Time Ontology - entity relations",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q37033\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/dcat/\"},{\"object\":\"http://www.wikidata.org/entity/Q37033\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-entity-relations/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Also published by World Wide Web Consortium"
     }
   ],
   "encoding": [
@@ -534,7 +536,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/construction-dataset-context-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Construction Dataset Context ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/data-products-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Data Products Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/noria-o/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">NORIA-O</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/annotea-bookmark-schema/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">Annotea Bookmark Schema</span><span class="detail-related-context">World Wide Web Consortium (this resource: published by; related resource: created by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-entity-relations/"><span class="detail-related-reason">Also published by World Wide Web Consortium</span><span class="detail-related-title">Extensions to the OWL-Time Ontology - entity relations</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/construction-dataset-context-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Construction Dataset Context ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/data-products-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Data Products Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/data-quality-vocabulary/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Data Quality Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dataset-usage-vocabulary/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Dataset Usage Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/noria-o/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">NORIA-O</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

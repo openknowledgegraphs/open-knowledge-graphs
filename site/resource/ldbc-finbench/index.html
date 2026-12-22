@@ -48,11 +48,17 @@
     "name": "Open Knowledge Graphs",
     "url": "https://openknowledgegraphs.com"
   },
+  "version": "0.1.0",
   "mentions": [
     {
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/ldbc-social-network-benchmark/",
       "name": "LDBC Social Network Benchmark"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/beir-benchmark-suite/",
+      "name": "BEIR benchmark suite"
     },
     {
       "@type": "DefinedTermSet",
@@ -68,11 +74,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/grbench/",
       "name": "GRBench"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/ldbc-graphalytics/",
-      "name": "LDBC Graphalytics"
     }
   ],
   "https://openknowledgegraphs.com/ontology#evaluatesCapability": [
@@ -95,12 +96,25 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: Graph database workloads"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/ldbc-finbench/#recommendation-b6e347cabf56e7fa5307",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/beir-benchmark-suite/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "BEIR benchmark suite",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-finbench/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/beir-benchmark-suite/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/ldbc-finbench/#recommendation-712fbae3b7d0fd168f1a",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/blinkg/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "BLINKG",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-finbench/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/blinkg/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -113,7 +127,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/frames/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "FRAMES",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-finbench/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/frames/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -126,27 +140,19 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/grbench/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "GRBench",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-finbench/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/grbench/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/ldbc-finbench/#recommendation-56a837920b3fe12d6162",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/ldbc-graphalytics/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "LDBC Graphalytics",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-finbench/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ldbc-graphalytics/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     }
   ],
+  "releasedEvent": {
+    "@type": "PublicationEvent",
+    "startDate": "2023-06-23",
+    "name": "Release 0.1.0"
+  },
   "subjectOf": [
     {
       "@type": "WebPage",
@@ -419,7 +425,7 @@
         <a href="https://www.wikidata.org/wiki/Q142647099" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/ldbc/ldbc_finbench_driver" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
-      <dl class="detail-facts"><div><dt>License</dt><dd>See Sources and details</dd></div></dl>
+      <dl class="detail-facts"><div><dt>Latest version</dt><dd>0.1.0</dd></div><div><dt>Released</dt><dd>2023-06-23</dd></div><div><dt>License</dt><dd>See Sources and details</dd></div></dl>
       <section class="detail-related" aria-label="Evaluated capabilities"><h2 class="detail-related-heading">Evaluates</h2><a class="detail-category" href="https://openknowledgegraphs.com/?tab=ontologies&amp;capability=graph-database">Graph database workloads</a></section>
       <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://github.com/ldbc/ldbc_finbench_docs" target="_blank" rel="noopener noreferrer">github.com/ldbc/ldbc_finbench_docs &nearr;</a></li></ul></section>
 
@@ -427,7 +433,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ldbc-social-network-benchmark/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">LDBC Social Network Benchmark</span><span class="detail-related-context">Graph database workloads</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/blinkg/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BLINKG</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/frames/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">FRAMES</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/grbench/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GRBench</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ldbc-graphalytics/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">LDBC Graphalytics</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ldbc-social-network-benchmark/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">LDBC Social Network Benchmark</span><span class="detail-related-context">Graph database workloads</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/beir-benchmark-suite/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BEIR benchmark suite</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/blinkg/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BLINKG</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/frames/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">FRAMES</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/grbench/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GRBench</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

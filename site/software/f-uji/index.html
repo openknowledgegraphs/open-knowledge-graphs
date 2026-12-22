@@ -13,11 +13,11 @@
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>F-UJI - Open Knowledge Graphs</title>
-    <meta name="description" content="FAIRsFAIR Research Data Object Assessment Service">
+    <meta name="description" content="software service for automated assessment of the FAIRness of research data objects">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
     <meta property="og:title" content="F-UJI - Open Knowledge Graphs">
-    <meta property="og:description" content="FAIRsFAIR Research Data Object Assessment Service">
+    <meta property="og:description" content="software service for automated assessment of the FAIRness of research data objects">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/software/f-uji/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
@@ -26,7 +26,7 @@
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="F-UJI - Open Knowledge Graphs">
-    <meta name="twitter:description" content="FAIRsFAIR Research Data Object Assessment Service">
+    <meta name="twitter:description" content="software service for automated assessment of the FAIRness of research data objects">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
     <link rel="stylesheet" href="../../style.css">
@@ -36,7 +36,7 @@
   "@type": "SoftwareApplication",
   "@id": "https://openknowledgegraphs.com/software/f-uji/",
   "name": "F-UJI",
-  "description": "FAIRsFAIR Research Data Object Assessment Service",
+  "description": "software service for automated assessment of the FAIRness of research data objects",
   "url": "https://www.f-uji.net/",
   "sameAs": "https://www.wikidata.org/wiki/Q123267667",
   "isPartOf": {
@@ -45,30 +45,7 @@
     "url": "https://openknowledgegraphs.com"
   },
   "softwareVersion": "4.0.1",
-  "applicationCategory": "Data Quality & Validation",
   "programmingLanguage": "Python",
-  "mentions": [
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/ontogate/",
-      "name": "ontogate"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/shacl-play/",
-      "name": "SHACL Play!"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/shacl-playground/",
-      "name": "SHACL Playground"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/shactor/",
-      "name": "SHACTOR"
-    }
-  ],
   "https://openknowledgegraphs.com/ontology#uses": [
     {
       "@id": "http://www.wikidata.org/entity/Q109302681"
@@ -78,60 +55,6 @@
     },
     {
       "@id": "https://openknowledgegraphs.com/entities/python"
-    }
-  ],
-  "https://openknowledgegraphs.com/ontology#recommendation": [
-    {
-      "@id": "https://openknowledgegraphs.com/software/f-uji/#recommendation-d1f2131950ad8a83cd9f",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/ontogate/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ontogate",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#DataValidation\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/f-uji/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#DataValidation\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/ontogate/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Data Quality & Validation"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/software/f-uji/#recommendation-d52178211765d37ae193",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/shacl-play/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "SHACL Play!",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#DataValidation\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/f-uji/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#DataValidation\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/shacl-play/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Data Quality & Validation"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/software/f-uji/#recommendation-4ce65fb32863473de3e9",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/shacl-playground/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "SHACL Playground",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#DataValidation\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/f-uji/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#DataValidation\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/shacl-playground/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Data Quality & Validation"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/software/f-uji/#recommendation-17c6789c45b2f1376d30",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/shactor/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "SHACTOR",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#DataValidation\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/f-uji/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#DataValidation\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/shactor/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Data Quality & Validation"
     }
   ],
   "license": {
@@ -409,10 +332,10 @@
 
       <div class="detail-meta">
         <span class="detail-tag">Software</span>
-        <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
-        <a href="https://openknowledgegraphs.com/?tab=software&softwareType=data-validation" class="detail-category">Data Quality &amp; Validation</a>
+
+
       </div>
-      <p class="detail-description">FAIRsFAIR Research Data Object Assessment Service</p>
+      <p class="detail-description">software service for automated assessment of the FAIRness of research data objects</p>
 
 
       <div class="detail-links">
@@ -424,12 +347,6 @@
 
 
 
-      <div class="detail-related">
-        <h2 class="detail-related-heading">Related resources</h2>
-        <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/software/ontogate/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">ontogate</span><span class="detail-related-context">Data Quality &amp; Validation</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/shacl-play/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">SHACL Play!</span><span class="detail-related-context">Data Quality &amp; Validation</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/shacl-playground/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">SHACL Playground</span><span class="detail-related-context">Data Quality &amp; Validation</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/shactor/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">SHACTOR</span><span class="detail-related-context">Data Quality &amp; Validation</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
-        </div>
-      </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=F-UJI">See job postings mentioning F-UJI &rarr;</a>

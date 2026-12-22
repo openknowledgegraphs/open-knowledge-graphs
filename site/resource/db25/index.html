@@ -37,7 +37,7 @@
   "@id": "https://openknowledgegraphs.com/resource/db25/",
   "name": "DB25",
   "description": "official Danish industry classification, 2025 version; based on NACE",
-  "url": "https://www.dst.dk/da/Statistik/dokumentation/dansk-branchekode-opdateres",
+  "url": "https://www.dst.dk/da/Statistik/dokumentation/nomenklaturer/db",
   "sameAs": "https://www.wikidata.org/wiki/Q131763976",
   "isPartOf": {
     "@type": "DataCatalog",
@@ -47,8 +47,18 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/db03/",
+      "name": "DB03"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/db07/",
       "name": "DB07"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/french-classification-of-activities-2025/",
+      "name": "French classification of activities 2025"
     },
     {
       "@type": "DefinedTermSet",
@@ -59,28 +69,44 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/australian-and-new-zealand-standard-industrial-classification/",
       "name": "Australian and New Zealand Standard Industrial Classification"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/french-classification-of-activities/",
-      "name": "French classification of activities"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/icnpo/",
-      "name": "ICNPO"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/db25/#recommendation-ab5973c3237851128995",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/db03/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "DB03",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/db25/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/db03/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Finance & Business"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/db25/#recommendation-736340a736b11ec7b545",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/db07/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "DB07",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/db25/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/db07/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Finance & Business"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/db25/#recommendation-f237df02df7eeb3ae014",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/french-classification-of-activities-2025/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "French classification of activities 2025",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/db25/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/french-classification-of-activities-2025/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Finance & Business"
@@ -91,7 +117,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/ateco/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ATECO",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/db25/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ateco/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -104,35 +130,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/australian-and-new-zealand-standard-industrial-classification/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Australian and New Zealand Standard Industrial Classification",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/db25/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/australian-and-new-zealand-standard-industrial-classification/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Finance & Business"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/db25/#recommendation-b7fa9dfc5701aa108f18",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/french-classification-of-activities/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "French classification of activities",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/db25/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/french-classification-of-activities/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Finance & Business"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/db25/#recommendation-40e6161008d17acc15d3",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/icnpo/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ICNPO",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/db25/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/icnpo/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Finance & Business"
@@ -151,6 +151,13 @@
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/db25/"
       }
+    },
+    {
+      "@type": "WebSite",
+      "url": "https://www.dst.dk/da/Statistik/dokumentation/nomenklaturer/db",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/db25/"
+      }
     }
   ],
   "mainEntityOfPage": {
@@ -161,6 +168,11 @@
       "@id": "https://openknowledgegraphs.com/resource/db25/"
     },
     "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q131763976-101E7DC6-7CF2-43D1-9BC4-81A95794104F",
+        "description": "official website: https://www.dst.dk/da/Statistik/dokumentation/nomenklaturer/db"
+      },
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q131763976-e23bec10-4660-83ae-259a-06ba1f3a8edd",
@@ -387,7 +399,7 @@
 
 
       <div class="detail-links">
-
+        <a href="https://www.dst.dk/da/Statistik/dokumentation/nomenklaturer/db" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q131763976" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
@@ -400,14 +412,15 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/db07/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">DB07</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ateco/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ATECO</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/australian-and-new-zealand-standard-industrial-classification/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Australian and New Zealand Standard Industrial Classification</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/french-classification-of-activities/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">French classification of activities</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/icnpo/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ICNPO</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/db03/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">DB03</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/db07/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">DB07</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/french-classification-of-activities-2025/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">French classification of activities 2025</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ateco/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ATECO</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/australian-and-new-zealand-standard-industrial-classification/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Australian and New Zealand Standard Industrial Classification</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=DB25">See job postings mentioning DB25 &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Replaces</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q12306821" target="_blank" rel="noopener noreferrer">DB07</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q131763976-e23bec10-4660-83ae-259a-06ba1f3a8edd">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://www.dst.dk/da/Statistik/dokumentation/nomenklaturer/db" target="_blank" rel="noopener noreferrer">https://www.dst.dk/da/Statistik/dokumentation/nomenklaturer/db</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q131763976-101E7DC6-7CF2-43D1-9BC4-81A95794104F">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Replaces</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q12306821" target="_blank" rel="noopener noreferrer">DB07</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q131763976-e23bec10-4660-83ae-259a-06ba1f3a8edd">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>
