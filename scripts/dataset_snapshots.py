@@ -301,7 +301,7 @@ def page_code_digest(repository):
     """
     repository = Path(repository)
     paths = git(repository, 'ls-files', 'scripts', 'vocabularies', 'validation',
-                'ontology.ttl', 'sources.ttl', 'curation/benchmark-capabilities.ttl', 'site/detail-analytics.js', 'site/analytics.js').splitlines()
+                'ontology.ttl', 'sources.ttl', 'curation/benchmark-capabilities.ttl', 'site/detail-analytics.js', 'site/analytics.js', 'site/detail-theme.js').splitlines()
     return tags.digest({p: catalog.sha256_file(repository/p) for p in paths
                         if (repository/p).is_file()})
 
