@@ -1,5 +1,6 @@
 """Network-free tests for the RDF source registry and HTTP bounds."""
 
+import io
 import json
 import sys
 from pathlib import Path
@@ -252,3 +253,56 @@ def test_bounded_http_rejects_malformed_json_shapes(monkeypatch, body):
     monkeypatch.setattr("live_sources.requests.get", lambda *args, **kwargs: response)
     with pytest.raises(LivePipelineError, match="invalid UTF-8 JSON|JSON object"):
         fetch_json_http(build_feed_url(source), source)
+
+
+@pytest.mark.parametrize("key", ["adzuna", "jooble", "jobicy"])
+@pytest.mark.parametrize("failure", ["status", "connect", "body"])
+def test_saved_source_errors_never_include_request_urls(monkeypatch, tmp_path, key, failure):
+    import task42_nightly
+
+    source = load_production_source_registry(REPO_ROOT / "sources.ttl")[key]
+    secrets = {
+        "ADZUNA_APP_ID": "fake-app-id",
+        "ADZUNA_APP_KEY": "fake-app-key",
+        "JOOBLE_API_KEY": "fake-jooble-key",
+    }
+    for name, value in secrets.items():
+        monkeypatch.setenv(name, value)
+    requested = []
+
+    def fake_request(url, **_kwargs):
+        requested.append(url)
+        if failure == "connect":
+            raise requests.ConnectionError(f"Max retries exceeded with url: {url}")
+        response = requests.Response()
+        response.status_code = 403 if failure == "status" else 200
+        response.url = url
+        response.raw = io.BytesIO()
+
+        def broken_body(chunk_size=65536):
+            raise requests.ConnectionError(f"connection lost: {url}")
+            yield b""
+
+        response.iter_content = broken_body
+        return response
+
+    monkeypatch.setattr(requests, "get", fake_request)
+    monkeypatch.setattr(requests, "post", fake_request)
+    feed_url = build_feed_url(source)
+
+    def run_pipeline(**_kwargs):
+        fetch_json_http(feed_url, source)
+
+    monkeypatch.setattr(task42_nightly, "run_pipeline", run_pipeline)
+    output = tmp_path / "result.json"
+    task42_nightly._source_worker(key, str(output))
+
+    saved = output.read_text(encoding="utf-8")
+    error = json.loads(saved)["error"]
+    assert len(requested) == 1
+    assert key in error
+    assert ("HTTP 403" if failure == "status" else "ConnectionError") in error
+    assert "://" not in error
+    assert source.allowed_host not in error
+    for value in (*secrets.values(), requested[0]):
+        assert value not in saved
