@@ -288,13 +288,15 @@ def test_links_in_the_restored_cache_are_refused(case):
 
 
 FAKE_PATH_KEY = '00000000-aaaa-1111-bbbb-222222222222'
-FAKE_QUERY = 'https://api.example.invalid/search?app_id=fake&app_key=fakevalue&what=x'
+FAKE_QUERY = 'https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=fake&app_key=fakevalue&what=x'
+FAKE_SITE_QUERY = 'https://www.adzuna.com/details/1?what=%22made+up%22&app_key=fakevalue'
 FAKE_PATH = 'https://jooble.org/api/' + FAKE_PATH_KEY
 
 
 @pytest.mark.parametrize('body', [
     b'"made-up/private+value"', b'"made-up%2Fprivate%2Bvalue"', b'"made-up\\/private+value"',
-    *(form.encode() for address in (FAKE_QUERY, FAKE_PATH) for form in (
+    *(form.encode() for address in (
+        FAKE_QUERY, FAKE_SITE_QUERY, 'https://adzuna.com?app_key=fakevalue', FAKE_PATH) for form in (
         json.dumps(address),
         json.dumps('https://example.invalid/?next=' + quote(address, safe='')),
         json.dumps('https://example.invalid/?next=' + quote(quote(address, safe=''), safe='')),
@@ -313,8 +315,12 @@ def test_a_failed_content_check_gives_no_detail(case, capsys, body):
 
 @pytest.mark.parametrize('text', [
     'https://jooble.org/api/about', 'https://jooble.org/api/', 'https://jooble.org/api/documentation-overview',
-    'https://jooble.org/desc/1234567890123456789', 'https://example.invalid/?app_key=&what=x',
-    'https://example.invalid/?app_key=', 'https://example.invalid/?my_app_key=value', 'Set app_key=value here'])
+    'https://jooble.org/desc/1234567890123456789', 'https://api.adzuna.com/search?app_key=&what=x',
+    'https://api.adzuna.com/search?app_key=', 'https://api.adzuna.com/search?my_app_key=value',
+    'https://employer.example.invalid/jobs?app_key=value', 'https://notadzuna.com/?app_key=value',
+    'https://adzuna.com.example.invalid/?app_key=value',
+    'https://employer.example.invalid/?app_key=value&from=https://www.adzuna.com/details/1',
+    'https://www.adzuna.com/details/1?a=b https://employer.example.invalid/?app_key=value'])
 def test_ordinary_links_pass_the_content_check(case, text):
     for body in (json.dumps(text), json.dumps(text).replace('/', '\\/').replace('&', '\\u0026'),
                  json.dumps(quote(text, safe=''))):

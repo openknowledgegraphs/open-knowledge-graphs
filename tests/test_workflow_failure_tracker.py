@@ -144,6 +144,15 @@ class ReconciliationTests(unittest.TestCase):
     def test_other_branch_is_ignored(self):
         api=FakeApi();event=run();event['head_branch']='feature'
         self.assertEqual(tracker.reconcile(api,event),[]);self.assertEqual(api.calls,[])
+    def test_skipped_export_does_not_close_an_open_failure(self):
+        name='Export Jobs Source State';proof='Store the bundle privately and check the stored copy'
+        api=FakeApi();failed=run(10,workflow=name);api.runs=[failed];api.jobs[(10,1)]=[job('export','failure')]
+        tracker.reconcile(api,failed);self.assertEqual([i['state'] for i in api.issues],['open'])
+        for number,upload,state in ((11,'skipped','open'),(12,'success','closed')):
+            with self.subTest(upload=upload):
+                event=run(number,'success',name);api.runs.insert(0,event)
+                api.jobs[(number,1)]=[job('export',proof=proof,proof_result=upload)]
+                tracker.reconcile(api,event);self.assertEqual([i['state'] for i in api.issues],[state])
 
 
 class WorkflowTests(unittest.TestCase):
@@ -158,7 +167,7 @@ class WorkflowTests(unittest.TestCase):
         for path in (ROOT/'.github/workflows').glob('*.yml'):
             content=path.read_text(); name=next(line.split(':',1)[1].strip() for line in content.splitlines() if line.startswith('name:'))
             workflows[name]=content
-        for name in (*tracker.PROOFS,tracker.HEALTH,'Refresh Resources Software and Jobs','Export Jobs Source State'):
+        for name in (*tracker.PROOFS,tracker.HEALTH,'Refresh Resources Software and Jobs'):
             self.assertIn(f'- "{name}"',text);self.assertIn(name,workflows)
         for name,proofs in tracker.PROOFS.items():
             for proof in proofs:self.assertIn(f'name: {proof}',workflows[name])

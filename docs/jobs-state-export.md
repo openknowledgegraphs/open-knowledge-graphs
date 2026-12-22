@@ -62,8 +62,8 @@ The build step also receives the Adzuna key and the Jooble key, to check that th
 bundle does not contain their current values. If one is unset, the build warns and
 continues without that comparison. Separately, and whatever the values are, it
 checks for the authenticated address shapes the collector uses: a non-empty
-`app_key` query parameter, and `jooble.org/api/` followed by a segment of at least
-16 characters with a digit in it. A replaced key that appears outside those
+`app_key` query parameter on `adzuna.com` or a subdomain, and `jooble.org/api/`
+followed by a segment of at least 16 characters with a digit in it. A replaced key that appears outside those
 shapes is not detected. If a content check fails, no bundle is written and the log
 gives no further detail.
 

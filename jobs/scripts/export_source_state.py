@@ -57,9 +57,11 @@ TOLERANCE = timedelta(seconds=5)
 RUN_LOOKBACK = timedelta(days=35)
 
 MIN_VALUE_LENGTH = 6
-# A non-empty app_key query parameter, and a jooble.org/api/ path whose segment
-# looks generated. Ordinary pages such as jooble.org/api/about do not match.
-KEYED_QUERY = re.compile(r'[?&]app_key=[^&#\s"\'<>\\]', re.I)
+# A non-empty app_key query parameter on adzuna.com or a subdomain, and a
+# jooble.org/api/ path whose segment looks generated. Other sites' app_key links
+# and ordinary pages such as jooble.org/api/about do not match.
+KEYED_QUERY = re.compile(r'(?<![A-Za-z0-9-])adzuna\.com(?::\d+)?(?:/[^?#\s"\'<>\\]*)?'
+                         r'\?(?:[^#\s"\'<>\\]*&)?app_key=[^&#\s"\'<>\\]', re.I)
 KEYED_PATH = re.compile(r'jooble\.org(?::443)?/api/(?=[A-Za-z_-]*[0-9])[A-Za-z0-9_-]{16,}', re.I)
 
 STORAGE_ENV = ('JOBS_STATE_S3_ENDPOINT', 'JOBS_STATE_S3_BUCKET',
@@ -309,7 +311,11 @@ def decoded_forms(body: bytes):
     for _ in range(4):
         yield text
         plain = re.sub(r'\\+u00([0-7][0-9a-fA-F])', lambda match: chr(int(match[1], 16)), text)
-        plain = unquote(html.unescape(re.sub(r'\\+/', '/', plain)))
+        plain = html.unescape(re.sub(r'\\+/', '/', plain))
+        # Test each layer: decoding a quoted value can end the address early.
+        if plain != text:
+            yield plain
+        plain = unquote(plain)
         if plain == text:
             return
         text = plain
@@ -318,7 +324,7 @@ def decoded_forms(body: bytes):
 def has_request_address(body: bytes) -> bool:
     """Match the two authenticated address shapes built in live_sources.py."""
     lowered = body.lower()
-    if b'app_key' not in lowered and b'jooble' not in lowered:
+    if b'adzuna' not in lowered and b'jooble' not in lowered:
         return False
     return any(KEYED_QUERY.search(text) or KEYED_PATH.search(text) for text in decoded_forms(body))
 
