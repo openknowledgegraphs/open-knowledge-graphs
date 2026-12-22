@@ -447,7 +447,9 @@ def fetch_json_http(url: str, source: SourceConfig) -> dict:
                 allow_redirects=False,
             )
         except requests.RequestException as exc:
-            raise LivePipelineError(f"request to {source.key} failed: {exc}") from exc
+            raise LivePipelineError(
+                f"request to {source.key} failed: {type(exc).__name__}"
+            ) from None
 
     try:
         if 300 <= response.status_code < 400:
@@ -474,7 +476,14 @@ def fetch_json_http(url: str, source: SourceConfig) -> dict:
                     f"{source.key} response exceeds {source.max_response_bytes} bytes"
                 )
     except requests.RequestException as exc:
-        raise LivePipelineError(f"{source.key} returned an HTTP error: {exc}") from exc
+        # Record only the status or exception type, matching the employer-site
+        # fetchers.
+        detail = (
+            f"HTTP {response.status_code}"
+            if isinstance(exc, requests.HTTPError)
+            else type(exc).__name__
+        )
+        raise LivePipelineError(f"{source.key} returned an HTTP error: {detail}") from None
     finally:
         response.close()
 
