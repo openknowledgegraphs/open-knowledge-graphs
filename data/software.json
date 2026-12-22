@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:37:08Z",
+  "generatedAt": "2026-12-22T06:22:07Z",
   "items": [
     {
       "aliases": [],
@@ -1791,7 +1791,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/anzograph/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "detailStatements": [
         {
           "label": "copyrighted",
@@ -1831,7 +1834,22 @@
           "status": "reviewed-empty",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "AnzoGraph",
+              "reviewState": "reviewed",
+              "source": "https://help.altair.com/graphlakehouse/userdoc/home.htm",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "softwareType": "Graph Database",
@@ -4030,54 +4048,74 @@
       ],
       "homepage": "https://github.com/giggsoinc/aryx",
       "latestRelease": {
-        "date": "2026-08-20",
+        "date": "2026-07-16",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/583405bda515c847deced33fc353145e",
+            "node": "http://www.wikidata.org/value/e7140af902350ce726bb52d3786a7c15",
             "precision": 11,
-            "value": "2026-08-20T00:00:00Z"
+            "value": "2026-07-16T00:00:00Z"
           }
         ],
         "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
           "http://www.wikidata.org/prop/qualifier/P577": [
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-08-20T00:00:00Z"
+              "value": "2026-07-16T00:00:00Z"
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/235e4ecaf0acb90cc6befdb5cbf947d2c6993f41": {
+          "http://www.wikidata.org/reference/7bb98d6b6ac33423f1a2abf994c56a857a8be73d": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 1.0.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-07-16T00:00:00Z"
+              }
+            ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-16T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/giggsoinc/aryx/blob/main/CHANGELOG.md"
+                "value": "https://github.com/giggsoinc/aryx/releases/tag/v1.0.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142646720-721BA774-7462-42CE-913B-7F9CD664FBB9",
-        "version": "1.9.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142646720-CE9F1142-DAFD-4B30-9BB3-73B28029E4B3",
+        "version": "1.0.0"
       },
-      "latestVersion": "1.9.0",
+      "latestVersion": "1.0.0",
       "licenses": [
         "Business Source License 1.1"
       ],
       "programmingLanguages": [
         "Python"
       ],
-      "releaseDate": "2026-08-20",
+      "releaseDate": "2026-07-16",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -4673,7 +4711,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/atlan/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "software platform for building enterprise metadata knowledge graphs and governing data",
       "detailStatements": [
         {
@@ -4732,7 +4773,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software platform for building enterprise metadata knowledge graphs and governing data",
+              "reviewState": "reviewed",
+              "source": "https://atlan.com/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "softwareType": "Metadata Management",
@@ -6014,9 +6070,73 @@
       "documentation": [
         "https://github.com/naver/bergen"
       ],
+      "latestRelease": {
+        "date": "2024-10-10",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/77b99d0e55752e605cdf990f6ea085fb",
+            "precision": 11,
+            "value": "2024-10-10T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2024-10-10T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/9088b8e294dbd47eb2064a5f6c90b175c7a7276b": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.1",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2024-10-10T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-22T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/naver/bergen/releases/tag/v0.1"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142743660-219221E1-8C22-4FF3-8119-E5696E734780",
+        "version": "0.1"
+      },
+      "latestVersion": "0.1",
       "licenses": [
         "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International"
       ],
+      "releaseDate": "2024-10-10",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -6042,6 +6162,7 @@
         ],
         "tools": []
       },
+      "softwareType": "Benchmarking & Evaluation",
       "sourceRepo": "https://github.com/naver/bergen",
       "title": "BERGEN",
       "types": [
@@ -7146,7 +7267,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/cainc/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "proprietary software for exploring document collections and visualizing entity networks",
       "detailStatements": [
         {
@@ -7203,7 +7327,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "proprietary software for exploring document collections and visualizing entity networks",
+              "reviewState": "reviewed",
+              "source": "https://cainc.semanticgaps.com/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "softwareType": "Visualization",
@@ -9224,14 +9363,14 @@
       ],
       "homepage": "https://comunica.dev/",
       "latestRelease": {
-        "date": "2026-12-11",
+        "date": "2026-12-19",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/23f5e9b434b3cfe660a8e8db54f92f39",
+            "node": "http://www.wikidata.org/value/a22ba7ed7916464127294f10671d7d83",
             "precision": 11,
-            "value": "2026-12-11T00:00:00Z"
+            "value": "2026-12-19T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -9245,17 +9384,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-11T00:00:00Z"
+              "value": "2026-12-19T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/011e693690a4bd8f13286b7db3c3cbf7ea81f1f4": {
+          "http://www.wikidata.org/reference/dca4d452410db16abffcec8d08f198e9c1ca0756": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 5.6.0",
+                "value": "Release 5.6.1",
                 "xml:lang": "en"
               }
             ],
@@ -9263,32 +9402,32 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-11T00:00:00Z"
+                "value": "2026-12-19T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-13T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/comunica/comunica/releases/tag/v5.6.0"
+                "value": "https://github.com/comunica/comunica/releases/tag/v5.6.1"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140764067-2BADDE7D-8FD7-44FF-8BC6-2A2CF1894EB0",
-        "version": "5.6.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q140764067-03A40A16-4A95-4943-BFA6-A3C1ED6DC7D9",
+        "version": "5.6.1"
       },
-      "latestVersion": "5.6.0",
+      "latestVersion": "5.6.1",
       "licenses": [
         "MIT License"
       ],
-      "releaseDate": "2026-12-11",
+      "releaseDate": "2026-12-19",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -12490,14 +12629,14 @@
       ],
       "homepage": "https://dgraph.io/",
       "latestRelease": {
-        "date": "2026-10-22",
+        "date": "2026-12-19",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/77f1d3b10af32274201052b9153be486",
+            "node": "http://www.wikidata.org/value/a22ba7ed7916464127294f10671d7d83",
             "precision": 11,
-            "value": "2026-10-22T00:00:00Z"
+            "value": "2026-12-19T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -12511,17 +12650,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-10-22T00:00:00Z"
+              "value": "2026-12-19T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/67cc064c7489d127e0b04e1132cdec21e0267416": {
+          "http://www.wikidata.org/reference/9be1f663e5e78bcf8c98db2bc40cd577c010ae67": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 25.5.1",
+                "value": "Release 25.5.2",
                 "xml:lang": "en"
               }
             ],
@@ -12529,35 +12668,35 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-10-22T00:00:00Z"
+                "value": "2026-12-19T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-10-23T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/dgraph-io/dgraph/releases/tag/v25.5.1"
+                "value": "https://github.com/dgraph-io/dgraph/releases/tag/v25.5.2"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q67280318-C8E9A9C0-1B9A-475C-BA1D-428695F10ECA",
-        "version": "25.5.1"
+        "statement": "http://www.wikidata.org/entity/statement/Q67280318-87451328-9E4F-47D3-90F4-185164F77455",
+        "version": "25.5.2"
       },
-      "latestVersion": "25.5.1",
+      "latestVersion": "25.5.2",
       "licenses": [
         "Apache License 2.0"
       ],
       "programmingLanguages": [
         "Go"
       ],
-      "releaseDate": "2026-10-22",
+      "releaseDate": "2026-12-19",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -13688,7 +13827,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/dydra/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "detailStatements": [
         {
           "label": "https://dydra.com/",
@@ -13738,7 +13880,22 @@
           "status": "reviewed-empty",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "Dydra",
+              "reviewState": "reviewed",
+              "source": "https://dydra.com/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "softwareType": "Graph Database",
@@ -15258,11 +15415,8 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/f-uji/",
-      "categories": [
-        "Technology & Web"
-      ],
-      "category": "Technology & Web",
-      "description": "FAIRsFAIR Research Data Object Assessment Service",
+      "categories": [],
+      "description": "software service for automated assessment of the FAIRness of research data objects",
       "detailStatements": [
         {
           "label": "https://github.com/pangaea-data-publisher/fuji",
@@ -15416,26 +15570,11 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "human-review",
-              "phrase": "FAIRsFAIR Research Data Object Assessment Service",
-              "reviewState": "reviewed",
-              "source": "https://openknowledgegraphs.com/software/f-uji/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-            "label": "Technology & Web"
-          }
-        ],
+        "domains": [],
         "tools": [
           {
             "broader": [],
@@ -15485,7 +15624,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/82287b1053bfabc491ce6a701414f34b6d7fdddc5aa2b1d7933353bd84955880",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/740b8e937b7ec58937f289d27d13fbb5b890923594f669a61ecae0c54f9f3d85",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -15503,7 +15642,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/fabric/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "triplestore software library written in Golang",
       "detailStatements": [
         {
@@ -15575,7 +15717,22 @@
           "status": "reviewed-empty",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "triplestore software library written in Golang",
+              "reviewState": "reviewed",
+              "source": "https://github.com/spy16/fabric",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "softwareType": "Developer Library",
@@ -16950,6 +17107,7 @@
           }
         ]
       },
+      "softwareType": "RDF Data Mapping / ETL",
       "sourceRepo": "https://github.com/wintechis/flex-rml",
       "title": "FlexRML",
       "types": [
@@ -16960,7 +17118,7 @@
           "id": "http://www.wikidata.org/entity/Q108249512",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/45d977c1f77dbbdcd980c8a9f1aedd22797dd1bbc432bd7efb18b0da84507064",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/12e60ce95e25ee90991f4052f13a235b08198ef2c3a01fc06a0719b300f9b661",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -18063,14 +18221,14 @@
       ],
       "homepage": "https://flur.ee/platform/flureedb",
       "latestRelease": {
-        "date": "2026-12-07",
+        "date": "2026-12-21",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/d3e9650b9567474402388b2eb9b52dcd",
+            "node": "http://www.wikidata.org/value/be7ba7a59b6340e7718d19ee5d06dfa3",
             "precision": 11,
-            "value": "2026-12-07T00:00:00Z"
+            "value": "2026-12-21T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -18084,17 +18242,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-07T00:00:00Z"
+              "value": "2026-12-21T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/a85a3a764a2c90f09ac0ad45d7f81d086f897023": {
+          "http://www.wikidata.org/reference/43283f01f98acb1c84d878790ed8ace4d820cd70": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 5.0.2",
+                "value": "Release 5.0.3",
                 "xml:lang": "en"
               }
             ],
@@ -18102,32 +18260,32 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-07T00:00:00Z"
+                "value": "2026-12-21T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-09T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/fluree/db/releases/tag/v5.0.2"
+                "value": "https://github.com/fluree/db/releases/tag/v5.0.3"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q124653386-D6EA6CA8-0477-416A-8FD1-6A182E433C65",
-        "version": "5.0.2"
+        "statement": "http://www.wikidata.org/entity/statement/Q124653386-D48FA19B-DC4A-4C6A-BA1C-8BE6D4A49FBB",
+        "version": "5.0.3"
       },
-      "latestVersion": "5.0.2",
+      "latestVersion": "5.0.3",
       "licenses": [
         "Business Source License 1.1"
       ],
-      "releaseDate": "2026-12-07",
+      "releaseDate": "2026-12-21",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -18503,7 +18661,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/forestqb/",
-      "categories": [],
+      "categories": [
+        "Environment & Agriculture"
+      ],
+      "category": "Environment & Agriculture",
       "detailStatements": [
         {
           "label": "https://github.com/i3omar/ForestQB",
@@ -18552,7 +18713,22 @@
           "status": "reviewed-empty",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "ForestQB",
+              "reviewState": "reviewed",
+              "source": "https://github.com/i3omar/ForestQB",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+            "label": "Environment & Agriculture"
+          }
+        ],
         "tools": []
       },
       "softwareType": "SPARQL Tooling",
@@ -18567,7 +18743,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/foundation/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "Data, and its history, via change requests",
       "detailStatements": [
         {
@@ -18738,7 +18917,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Data, and its history, via change requests",
+              "reviewState": "reviewed",
+              "source": "https://git.sr.ht/~amirouche/copernic",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -18767,7 +18961,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/fa8d902cb2c7b552d8d36d0dd9b84337cad9bc7b68de4e6337f790bce5d5ba04",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/8a78d581fcd147acab6d81256b3d319f6c00a843474b031e6382818505323d97",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -19702,7 +19896,10 @@
         "GDB"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/genosdb/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "creators": [
         {
           "githubProfile": "https://github.com/estebanrfp",
@@ -19793,14 +19990,14 @@
       ],
       "homepage": "https://genosdb.com",
       "latestRelease": {
-        "date": "2026-12-13",
+        "date": "2026-12-19",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/092fd23ac002dbe448a02a9a3f8c68db",
+            "node": "http://www.wikidata.org/value/a22ba7ed7916464127294f10671d7d83",
             "precision": 11,
-            "value": "2026-12-13T00:00:00Z"
+            "value": "2026-12-19T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -19814,17 +20011,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-13T00:00:00Z"
+              "value": "2026-12-19T00:00:00Z"
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/072518cc8f471b8d4845a9ba57d717abe15c5acc": {
+          "http://www.wikidata.org/reference/51ff75463b0f6bcae9c674b368e685f12bfb864a": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.1.0",
+                "value": "Release 0.2.0",
                 "xml:lang": "en"
               }
             ],
@@ -19832,35 +20029,35 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-13T00:00:00Z"
+                "value": "2026-12-19T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-14T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/estebanrfp/gdb/releases/tag/native-v0.1.0"
+                "value": "https://github.com/estebanrfp/gdb/releases/tag/native-v0.2.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142419971-D6D3C00E-E7EF-4A34-BD97-71C5BA7C3353",
-        "version": "0.1.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142419971-64D0FC87-8F85-4369-BC48-7736F11FB3C2",
+        "version": "0.2.0"
       },
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.2.0",
       "licenses": [
         "proprietary license"
       ],
       "programmingLanguages": [
         "JavaScript"
       ],
-      "releaseDate": "2026-12-13",
+      "releaseDate": "2026-12-19",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -19869,9 +20066,25 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "distributed peer-to-peer graph database written in JavaScript",
+              "reviewState": "reviewed",
+              "source": "https://github.com/estebanrfp/gdb",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
+      "softwareType": "Graph Database",
       "sourceRepo": "https://github.com/estebanrfp/gdb",
       "title": "GenosDB",
       "types": [
@@ -19962,14 +20175,14 @@
       ],
       "homepage": "https://mylonasc.github.io/gestaltdb/",
       "latestRelease": {
-        "date": "2026-11-02",
+        "date": "2026-12-20",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/762bec04ed33207b1e860fa406d42dfe",
+            "node": "http://www.wikidata.org/value/80788cb2eb7d82666e621c02e228c699",
             "precision": 11,
-            "value": "2026-11-02T00:00:00Z"
+            "value": "2026-12-20T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -19983,17 +20196,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-11-02T00:00:00Z"
+              "value": "2026-12-20T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/36313e3bec37016712e8263b7d3f85a95e2c09a5": {
+          "http://www.wikidata.org/reference/e9253dc6310e9dc296c4c42bca78dc23d3169b3e": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.17.0",
+                "value": "Release 0.18.1",
                 "xml:lang": "en"
               }
             ],
@@ -20001,35 +20214,35 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-02T00:00:00Z"
+                "value": "2026-12-20T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-03T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/mylonasc/gestaltdb/releases/tag/v0.17.0"
+                "value": "https://github.com/mylonasc/gestaltdb/releases/tag/v0.18.1"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q141762523-C92E07B8-E1B4-4DBA-AEEB-05CD316C63A8",
-        "version": "0.17.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q141762523-C5DB5B76-4EB5-485A-AA81-40B316530458",
+        "version": "0.18.1"
       },
-      "latestVersion": "0.17.0",
+      "latestVersion": "0.18.1",
       "licenses": [
         "MIT License"
       ],
       "programmingLanguages": [
         "Python"
       ],
-      "releaseDate": "2026-11-02",
+      "releaseDate": "2026-12-20",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -20249,7 +20462,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/glean/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "enterprise search and AI software that builds a knowledge graph of organizational content, people and activity",
       "detailStatements": [
         {
@@ -20308,7 +20524,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "enterprise search and AI software that builds a knowledge graph of organizational content, people and activity",
+              "reviewState": "reviewed",
+              "source": "https://www.glean.com/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "softwareType": "AI Agent Tooling",
@@ -20710,47 +20941,74 @@
       ],
       "homepage": "https://grafeo.dev",
       "latestRelease": {
-        "date": "2026-11-15",
+        "date": "2026-12-20",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/286a4b501ddcf37dfa9ecfec87624810",
+            "node": "http://www.wikidata.org/value/80788cb2eb7d82666e621c02e228c699",
             "precision": 11,
-            "value": "2026-11-15T00:00:00Z"
+            "value": "2026-12-20T00:00:00Z"
           }
         ],
         "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
           "http://www.wikidata.org/prop/qualifier/P577": [
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-11-15T00:00:00Z"
+              "value": "2026-12-20T00:00:00Z"
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/2a8fca4f6f38ad39dcd663381928aee55d5bbdef": {
+          "http://www.wikidata.org/reference/eff8053108b5e6c051f9d4c891d6cbbfe1690230": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.6.4",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-20T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-22T00:00:00Z"
+              }
+            ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/GrafeoDB/grafeo/releases/tag/v0.6.3"
+                "value": "https://github.com/GrafeoDB/grafeo/releases/tag/v0.6.4"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142555839-04C15917-E2FD-40ED-AFC2-F7BA2B263338",
-        "version": "0.6.3"
+        "statement": "http://www.wikidata.org/entity/statement/Q142555839-434304A4-5454-4C96-8E4B-B2A76475BA5A",
+        "version": "0.6.4"
       },
-      "latestVersion": "0.6.3",
+      "latestVersion": "0.6.4",
       "licenses": [
         "Apache License 2.0"
       ],
       "programmingLanguages": [
         "Rust"
       ],
-      "releaseDate": "2026-11-15",
+      "releaseDate": "2026-12-20",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -20812,7 +21070,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/graph-modeler/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "desktop software for graph modeling, visualization and structured graph export",
       "detailStatements": [
         {
@@ -20916,7 +21177,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "desktop software for graph modeling, visualization and structured graph export",
+              "reviewState": "reviewed",
+              "source": "https://graphmodeler.com/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "softwareType": "Visualization",
@@ -21319,7 +21595,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/graphd/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "creators": [
         {
           "name": "Metaweb",
@@ -21426,7 +21705,22 @@
           "status": "reviewed-empty",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "triplestore by Metaweb",
+              "reviewState": "reviewed",
+              "source": "https://github.com/googlearchive/graphd",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "softwareType": "Graph Database",
@@ -22426,6 +22720,7 @@
         ],
         "tools": []
       },
+      "softwareType": "Graph Analytics & Machine Learning",
       "sourceRepo": "https://github.com/alibaba/GraphScope",
       "title": "GraphScope",
       "types": [
@@ -23712,47 +24007,67 @@
       ],
       "homepage": "https://foundry.helix-db.com/",
       "latestRelease": {
-        "date": "2026-12-16",
+        "date": "2026-12-20",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/49a68b4f08b3d05ddf727d1f2e8e1967",
+            "node": "http://www.wikidata.org/value/80788cb2eb7d82666e621c02e228c699",
             "precision": 11,
-            "value": "2026-12-16T00:00:00Z"
+            "value": "2026-12-20T00:00:00Z"
           }
         ],
         "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
           "http://www.wikidata.org/prop/qualifier/P577": [
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-16T00:00:00Z"
+              "value": "2026-12-20T00:00:00Z"
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/da1f3b87b940125be71bee6f5fec1b80b2af7e80": {
+          "http://www.wikidata.org/reference/0c156abecbfe3ca389ee40edac8435a50cb35b24": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.1.12",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-20T00:00:00Z"
+              }
+            ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-16T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/HelixDB/helix-foundry/releases/tag/local-0.1.11"
+                "value": "https://github.com/HelixDB/helix-foundry/releases/tag/local-0.1.12"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142646843-6AECFC69-D550-4D9D-A463-E5904AFEA14D",
-        "version": "local-0.1.11"
+        "statement": "http://www.wikidata.org/entity/statement/Q142646843-F72D29E4-C9B3-40A9-8E99-CF7C58274FD7",
+        "version": "0.1.12"
       },
-      "latestVersion": "local-0.1.11",
+      "latestVersion": "0.1.12",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -23760,7 +24075,7 @@
         "Go",
         "TypeScript"
       ],
-      "releaseDate": "2026-12-16",
+      "releaseDate": "2026-12-20",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -23856,14 +24171,14 @@
       ],
       "homepage": "https://www.helix-db.com/",
       "latestRelease": {
-        "date": "2026-12-09",
+        "date": "2026-12-20",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/6da5fbea5d540646c55f2c5c3f1a2617",
+            "node": "http://www.wikidata.org/value/80788cb2eb7d82666e621c02e228c699",
             "precision": 11,
-            "value": "2026-12-09T00:00:00Z"
+            "value": "2026-12-20T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -23877,17 +24192,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-09T00:00:00Z"
+              "value": "2026-12-20T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/b8397bcaa55ad70583c0afa50c0027234f6ae1c9": {
+          "http://www.wikidata.org/reference/113a4b86f6823e6d49d3292c5204ff11d2907ad1": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 3.10.0",
+                "value": "Release 3.10.1",
                 "xml:lang": "en"
               }
             ],
@@ -23895,32 +24210,32 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-09T00:00:00Z"
+                "value": "2026-12-20T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-10T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/HelixDB/helix-db/releases/tag/v3.10.0"
+                "value": "https://github.com/HelixDB/helix-db/releases/tag/v3.10.1"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q141919775-D80667FD-FEDF-4AC7-98AE-FCD5CA2322A6",
-        "version": "3.10.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q141919775-52079094-CE06-4377-AF51-FA2772CA6994",
+        "version": "3.10.1"
       },
-      "latestVersion": "3.10.0",
+      "latestVersion": "3.10.1",
       "licenses": [
         "Apache License 2.0"
       ],
-      "releaseDate": "2026-12-09",
+      "releaseDate": "2026-12-20",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -24370,54 +24685,74 @@
       ],
       "homepage": "https://hindsight.ai/oss",
       "latestRelease": {
-        "date": "2026-12-10",
+        "date": "2026-12-21",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/33aa849ab827bf840cc8539a83fe62ce",
+            "node": "http://www.wikidata.org/value/be7ba7a59b6340e7718d19ee5d06dfa3",
             "precision": 11,
-            "value": "2026-12-10T00:00:00Z"
+            "value": "2026-12-21T00:00:00Z"
           }
         ],
         "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
           "http://www.wikidata.org/prop/qualifier/P577": [
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-10T00:00:00Z"
+              "value": "2026-12-21T00:00:00Z"
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/c7f7e9d018a8d484ee787a80f09dc953b9588c38": {
+          "http://www.wikidata.org/reference/e8f157ef85b0ff52a1ed061965ea65346f63c20d": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 1.4.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-21T00:00:00Z"
+              }
+            ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-17T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/hindsightai/hindsight/releases/tag/v1.3.2"
+                "value": "https://github.com/hindsightai/hindsight/releases/tag/v1.4.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142686668-9B889DA1-65F8-466E-B743-B9A8835D9628",
-        "version": "1.3.2"
+        "statement": "http://www.wikidata.org/entity/statement/Q142686668-F6761379-8DAA-4D3C-B390-C356F255F6C0",
+        "version": "1.4.0"
       },
-      "latestVersion": "1.3.2",
+      "latestVersion": "1.4.0",
       "licenses": [
         "MIT License"
       ],
       "programmingLanguages": [
         "Python"
       ],
-      "releaseDate": "2026-12-10",
+      "releaseDate": "2026-12-21",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -28874,7 +29209,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/katts/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "Katts is A Triple Torrent Sieve",
       "detailStatements": [
         {
@@ -28946,7 +29284,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Katts is A Triple Torrent Sieve",
+              "reviewState": "reviewed",
+              "source": "https://github.com/uzh/katts",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -28975,7 +29328,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/dc619653910d07c174df3a83ece021fc69c8dbca167fd91c5cd7f8fd5cb18ad4",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/3f94567d9ed5f1a59029525aaf4e4fdaa92f3342e6723bb3c61e9357d50d25fd",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -31977,7 +32330,10 @@
         "LOV"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/linked-open-vocabularies/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "dataset of ontologies",
       "detailStatements": [
         {
@@ -32096,7 +32452,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "dataset of ontologies",
+              "reviewState": "reviewed",
+              "source": "https://github.com/pyvandenbussche/lov",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -32135,7 +32506,7 @@
           "id": "https://openknowledgegraphs.com/entities/javascript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/6c9685109620f68638813dd5584d693980c22c4bf1e34bfb783d612f371d9a09",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/febed1e7bf18c2c4e5faa539a74bf487b67cb6fbe8d899e8acde9713735f75ff",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -36283,6 +36654,7 @@
         ],
         "tools": []
       },
+      "softwareType": "Ontology Engineering",
       "sourceRepo": "https://github.com/inovexcorp/mobi",
       "title": "mobi",
       "types": [
@@ -42191,7 +42563,7 @@
         ],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -42212,7 +42584,7 @@
         ],
         "tools": []
       },
-      "softwareType": "Data Validation",
+      "softwareType": "Data Quality & Validation",
       "title": "ontogate",
       "types": [
         "Software"
@@ -44949,7 +45321,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/ontopstream/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "OntopStream is a research protype extension of the popular Ontology-Based Data Access engine Ontop.",
       "detailStatements": [
         {
@@ -45085,7 +45460,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "OntopStream is a research protype extension of the popular Ontology-Based Data Access engine Ontop.",
+              "reviewState": "reviewed",
+              "source": "https://github.com/chimera-suite/OntopStream",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -45130,7 +45520,7 @@
           "id": "http://www.wikidata.org/entity/Q56861590",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/6e4a02143d5a3c56e960eb6ed85944e4f87ad5bab42ba05fa671cb2de66d78ab",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/eb372bba14aa951416dcc9595e641efe3f22d9612ed97d12fd565c47c24b09fd",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -45146,7 +45536,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/e6057523582077d6f22ddbe6f446d2c112c4b5589ed7115ac37a361d40b66bbd",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/d67becbc6edc7116351666afdc8aeb59ca0e0d44edcb6630b08ceb2e93913d61",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -46716,6 +47106,7 @@
           }
         ]
       },
+      "softwareType": "Linked Data Publishing & Applications",
       "sourceRepo": "https://github.com/structureddynamics/OSF-Web-Services",
       "title": "Open Semantic Framework",
       "types": [
@@ -46726,7 +47117,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/e7f0bb558e77783b014853907cde485284372acd76d493534fccd126f5f37cbd",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/c64c610e6183f6fa636a90ef3a89ef39854cc627ba373f0bd37407d8cb44f37d",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -48174,7 +48565,10 @@
         "Orient"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/orientdb/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "open source NoSQL database management system written in Java",
       "detailStatements": [
         {
@@ -48472,7 +48866,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "open source NoSQL database management system written in Java",
+              "reviewState": "reviewed",
+              "source": "https://github.com/orientechnologies/orientdb",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -48501,7 +48910,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/9cce1e50619773d925c6940c39ca76b407552bfaeaafac302b3340e9d614237d",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/09b66c914b27c2128218cdc027c9f3b3cd7b8010820b7a413e9ba142812e672a",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -48751,7 +49160,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/orionbelt-ontology-builder/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "browser-based editor for OWL ontologies and SKOS vocabularies",
       "detailStatements": [
         {
@@ -48886,7 +49298,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "browser-based editor for OWL ontologies and SKOS vocabularies",
+              "reviewState": "reviewed",
+              "source": "https://github.com/ralforion/orionbelt-ontology-builder",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "softwareType": "Ontology Engineering",
@@ -49321,6 +49748,7 @@
         ],
         "tools": []
       },
+      "softwareType": "Ontology Engineering",
       "sourceRepo": "https://github.com/mdaquin/OWBO",
       "title": "OWBO - Ontology White Board",
       "types": [
@@ -49829,6 +50257,7 @@
           }
         ]
       },
+      "softwareType": "Graph Analytics & Machine Learning",
       "sourceRepo": "https://github.com/KRR-Oxford/OWL2Vec-Star",
       "title": "OWL2Vec*",
       "types": [
@@ -49839,7 +50268,7 @@
           "id": "http://www.wikidata.org/entity/Q826165",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/75dd3ae771aa302fafb02a4d8561616753f891b0f5a36aa28092c453e50d072e",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/392906b9d16a84ce5cdee9f8aa2ced5bc80cfc699463b5e2aa2d0535de8911bd",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -49855,7 +50284,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/9e9d3c4dd1b2ee07f6de88510bab17f5c8f057d9877f59947c756ef3e4f4d794",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/726218fa614c3a0b39512f6ecb0328b85bcc4100f7493e61c2da38434636d81c",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -51108,7 +51537,10 @@
         "Ontology Manager"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/palantir-ontology-manager/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "Palantir Foundry application for creating and maintaining ontology object types, properties, links and actions",
       "detailStatements": [
         {
@@ -51167,7 +51599,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Palantir Foundry application for creating and maintaining ontology object types, properties, links and actions",
+              "reviewState": "reviewed",
+              "source": "https://www.palantir.com/docs/foundry/ontology-manager/overview",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "softwareType": "Ontology Engineering",
@@ -52680,6 +53127,7 @@
           }
         ]
       },
+      "softwareType": "Linked Data Publishing & Applications",
       "sourceRepo": "https://github.com/AtomGraph/Processor",
       "title": "Processor",
       "types": [
@@ -52690,7 +53138,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/ce213533632989598e1ffe9d8dc1eda475f38c10e865a2aa595b716822eddf39",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/48be9d891330529eccea012646544b08c91818c606f84badd9627f1a0b2e997b",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -53293,6 +53741,7 @@
           }
         ]
       },
+      "softwareType": "Linked Data Publishing & Applications",
       "sourceRepo": "https://github.com/cygri/pubby",
       "title": "Pubby",
       "types": [
@@ -53303,7 +53752,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/8c4c92ccbf3393d05fc75b7672d0c8153d52a9c4e4d793569b18ce2dd1b1551b",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/044d2ae8a96713eaa5da6669c4dcd42ec4d2cbc363e942e73f7eeb5385e4cd6e",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -55785,7 +56234,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/racer/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "semantic reasoner",
       "detailStatements": [
         {
@@ -55902,7 +56354,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "semantic reasoner",
+              "reviewState": "reviewed",
+              "source": "https://github.com/ha-mo-we/Racer",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -55931,7 +56398,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/a4514b87bf5e95da14b17f51eb0ae861b32f630eac9120395a6cab1afa74bc0f",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/eeba6a03e36e51f7a5facee99bfd54a57df9f64c7bfbba9a285d02e67ba6e375",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -55951,7 +56418,10 @@
         "DAGOBAH Radar Station"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/radar-station/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "creators": [
         {
           "googleScholarProfile": "https://scholar.google.com/citations?user=GiXjj-sAAAAJ",
@@ -56067,7 +56537,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Radar Station: Using Knowledge Graph Embeddings for Semantic Table Interpretation (row, column, and relationships between columns annotations) and Entity Disambiguation",
+              "reviewState": "reviewed",
+              "source": "https://github.com/Orange-OpenSource/radar-station",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -56096,7 +56581,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/3e971fafc852891bf21542ccc542ebce01f0fd393ba02e132e4c34c3b82aaeaf",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/e61b3d544f296170e7c0086903b2929664a5f429a55b5656bcc5acbee006075d",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -56718,7 +57203,11 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/rdf-playground/",
-      "categories": [],
+      "categories": [
+        "Education & Training",
+        "Technology & Web"
+      ],
+      "category": "Education & Training",
       "description": "web application for Linked Data courses, built for CC7220, a course at Universidad de Chile",
       "detailStatements": [
         {
@@ -56855,7 +57344,36 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "web application for Linked Data courses, built for CC7220, a course at Universidad de Chile",
+              "reviewState": "reviewed",
+              "source": "https://github.com/RDFPlaygroundProject/RDFPlayground",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#EducationTraining",
+            "label": "Education & Training"
+          },
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "web application for Linked Data courses, built for CC7220, a course at Universidad de Chile",
+              "reviewState": "reviewed",
+              "source": "https://github.com/RDFPlaygroundProject/RDFPlayground",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -58575,7 +59093,10 @@
         "Sesame"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/rdf4j/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "Eclipse RDF4J: scalable RDF for Java",
       "detailStatements": [
         {
@@ -58768,7 +59289,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Eclipse RDF4J: scalable RDF for Java",
+              "reviewState": "reviewed",
+              "source": "https://github.com/eclipse-rdf4j/rdf4j",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -58813,7 +59349,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/eb8d9f1febc7782a3a5d0ec224749fc33a0e8596927485e0a1104140a98b1144",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/731ebd49ef5645deaa6e2675359bcbb5635b8f7e41db43855c366c43701685c8",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -61748,7 +62284,10 @@
         "RelationalAI Knowledge Graph Coprocessor"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/relationalai/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "software platform for building relational knowledge graphs and reasoning over data in Snowflake",
       "detailStatements": [
         {
@@ -61807,7 +62346,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software platform for building relational knowledge graphs and reasoning over data in Snowflake",
+              "reviewState": "reviewed",
+              "source": "https://www.relational.ai/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "softwareType": "Knowledge Graph Construction",
@@ -63389,7 +63943,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/rsp4j/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "library for RDF stream processing",
       "detailStatements": [
         {
@@ -63528,7 +64085,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "library for RDF stream processing",
+              "reviewState": "reviewed",
+              "source": "https://github.com/streamreasoning/rsp4j",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -63573,7 +64145,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/20ec71cf06b323cdefab467ef869f0a0d3fdf00f6265b81609c17e61150cae37",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/d5ddaafcdb1cd8087c0f8366ddb1cb1111e5d387bafc8619657ac05a6bb07f42",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -63589,7 +64161,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/401cd61e102d1b7ac247e6b690fb185b83861695289c49dbc3316828d345db36",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/6f77913a3be2866261a52e801beb942cd6074c1f4d727b2fea6bc2f666a895ba",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -64059,7 +64631,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/sampo-ui/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "Sampo-UI is a framework for developing user interfaces for semantic portals to publish Linked Open Data.",
       "detailStatements": [
         {
@@ -64249,7 +64824,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Sampo-UI is a framework for developing user interfaces for semantic portals to publish Linked Open Data.",
+              "reviewState": "reviewed",
+              "source": "https://github.com/SemanticComputing/sampo-ui",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -64278,7 +64868,7 @@
           "id": "https://openknowledgegraphs.com/entities/javascript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/9326279b9da71b5f37ca192c19a912b07767e2df4e4c4da35ba7ca90d259c582",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/fe8882429996b494050b6118c53c517a89e9088326f2f9d4f014582d241124fe",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -64298,7 +64888,10 @@
         "Semantic Analytics Stack"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/sansa/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "creators": [
         {
           "name": "University of Bonn",
@@ -64523,7 +65116,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "big data RDF processing and analytics stack built on Apache Spark and Apache Jena",
+              "reviewState": "reviewed",
+              "source": "https://github.com/SANSA-Stack/SANSA-Stack",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -64570,7 +65178,7 @@
           "id": "http://www.wikidata.org/entity/Q1686799",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/c781a67b2ad7eea0a6968e2569cd38936a3c429b87a2fa78289f332e3d514a86",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/6df9ba6ab3d1bb8bb43dde77571a1cfbe4c0e23615649d33c0216778ecf71c44",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -64586,7 +65194,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/957dca4e839fb87c066e683af756460a44f8d8d12f1c09ceff6963e79283cfee",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/5c118bd66071d892bce1a2505dd7af449fd732344052407cd7c0a16fd175ed90",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -66589,7 +67197,7 @@
         ],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -66657,7 +67265,7 @@
           }
         ]
       },
-      "softwareType": "Data Validation",
+      "softwareType": "Data Quality & Validation",
       "sourceRepo": "https://github.com/sparna-git/shacl-play",
       "title": "SHACL Play!",
       "types": [
@@ -66668,7 +67276,7 @@
           "id": "http://www.wikidata.org/entity/Q29377821",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/32075276b8b9d87355621123694a84f41e92c21e45b2b3cdd4759a2377e6769d",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/2b13e769cc060aeac578c59b4e992a9c903d6c850c06007d19bab20833d7739a",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -66684,7 +67292,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/e1af10a2ccacb7de434b226fa72a07bc5278402c3a2d958512195887e4081808",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/41f4695a677a15eb97d7417ae6ceefedc486c9fe54d25cd149f39a9970f5956c",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -66700,7 +67308,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/4f15a01504ecc08bbb2a132e86b4ecd019df73d4bcf378585b66d260bb67df69",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/cf733cd22ef1503704a1558fa66c2db5f5909ef372649713d6f7f69de715534c",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -66840,7 +67448,7 @@
         ],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -66908,7 +67516,7 @@
           }
         ]
       },
-      "softwareType": "Data Validation",
+      "softwareType": "Data Quality & Validation",
       "sourceRepo": "https://github.com/zazuko/shacl-playground",
       "title": "SHACL Playground",
       "types": [
@@ -66919,7 +67527,7 @@
           "id": "http://www.wikidata.org/entity/Q29377821",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/d71bb344c160a9ecb4866321b6d2009cc5c49db553c2c27065dce604e18e77e7",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/fa63ce6f63c8185d1162872e87155d2942cf1495cc2ba71073edaacb430c9bed",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -66941,7 +67549,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/03bcdab8ec97985d777c540803a7e5ea3f77371a2695ed3aa1995d2f78eb390c",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/42f957a26f282fc502d177d466186310cfcfac33c12b0ef593bcd2332cf22c49",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -66957,7 +67565,7 @@
           "id": "https://openknowledgegraphs.com/entities/javascript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/444f023b81112e106d6df3e0988e66f7de84fc430b5149ace3fbb51b3149931c",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/d6d0a4798b43123157b936a0f467a2b02271094381ac9ab1ca97448ebef6ee75",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -67391,6 +67999,7 @@
           }
         ]
       },
+      "softwareType": "Data Quality & Validation",
       "sourceRepo": "https://github.com/dkw-aau/demo-shactor",
       "title": "SHACTOR",
       "types": [
@@ -67401,7 +68010,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/44cbe8866eb145ad54153217bd7a0b01b8f2d57dcc078f82380f2c776768be8e",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/1a6319e144140188a84c314a32a885a10fa946bd26ab419c122baa26b1220111",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -74326,7 +74935,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/streamingmassif/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "creators": [
         {
           "name": "Pieter Bonte",
@@ -74405,7 +75017,22 @@
           "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Cascading Stream Reasoning with Streaming MASSIF",
+              "reviewState": "reviewed",
+              "source": "https://github.com/KNowledgeOnWebScale/StreamingMASSIF",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -74434,7 +75061,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/9ab91ba758479940cb3538ab1ff8f978133497a0312f47c09e83ca70b117c907",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/c4c06c660d714b517e1cd68c321f2e8768d71cf9c6162b5d9898afac13b37736",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -78781,6 +79408,7 @@
           }
         ]
       },
+      "softwareType": "Visualization",
       "sourceRepo": "https://github.com/pwin/turtle-editor-viewer",
       "title": "Turtle Editor Viewer",
       "types": [
@@ -78791,7 +79419,7 @@
           "id": "http://www.wikidata.org/entity/Q54871",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/ce0d4ccbe41087e868cfd61353b4fdaf817f4090d56635fdab96f9703880ad10",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/fdbdf7dbb7fe9601e999d49c69d48d6adc4e0e73f7c2dcd5ad7cb5ffc3118820",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -78807,7 +79435,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/05a8ca4181e69e17a91c413aa8f1274e7fe0c97283feea6bfee7075a8231d186",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/753254901711597ce2a7cf2287a373ab7b010675ee9c73de6a639a7de1cff160",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -78823,7 +79451,7 @@
           "id": "https://openknowledgegraphs.com/entities/typescript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/972bed146b1338ed4ab336a7964033884a3b0946d61d811faeb33ac3f7813b54",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/cb41e11141318a9d1f50bc5a950fc0fbdafc601e1ce05e2552136752961bc923",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -84013,6 +84641,7 @@
           }
         ]
       },
+      "softwareType": "Linked Data Publishing & Applications",
       "title": "Wistor",
       "types": [
         "Software"
@@ -84022,7 +84651,7 @@
           "id": "http://www.wikidata.org/entity/Q29377821",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/089765898a82da0a3bd7c41f2f45b204edbc10b785bf37ead44b719cc7cb2ba5",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/f8238b2503831b5c1228da34359aaecd81304cd6fd10fd6c24f8e97499b3fbb6",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -84038,7 +84667,7 @@
           "id": "http://www.wikidata.org/entity/Q54871",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/39395f696907e77ae7202722055798742b69db618da9d19a8aba5f7990a75030",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/d2d7ace5524164800183db908e14685a7ec3932eb84a9e18baf96759a6813397",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -84054,7 +84683,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/9944d7b34244ac95f135b7feace1920ee923c8acc9876604a074a64fe7acdfa2",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/3b0e52d27ded557e3d97884e23cb9d2b655c5ad979248c2d56b1a3c6671e53af",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -84070,7 +84699,7 @@
           "id": "http://www.wikidata.org/entity/Q826165",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/ff3321e9a3afb733ba6f87dd06cc9c438ffa22b5e6febf97e746ffdaa7f48bbe",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/60c818761924c6992a8f0cea54da88c1571926cede34fe03f0d3872f2908531f",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -84091,7 +84720,10 @@
         "Worlds SDK"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/worlds/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "creators": [
         {
           "name": "Wazoo Technologies",
@@ -84143,7 +84775,16 @@
         "dates": [],
         "qualifiers": {},
         "rank": "http://wikiba.se/ontology#NormalRank",
-        "references": {},
+        "references": {
+          "http://www.wikidata.org/reference/ee173c562aed348e4cc849c1544a0ef676a20f85": {
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://www.npmjs.com/package/@wazootech/worlds-sdk"
+              }
+            ]
+          }
+        },
         "statement": "http://www.wikidata.org/entity/statement/Q142842954-46f354b7-450a-af42-b1ce-7cfc775da3fb",
         "version": "0.16.4"
       },
@@ -84161,9 +84802,25 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "open-source knowledge graph memory SDK for AI agents",
+              "reviewState": "reviewed",
+              "source": "https://github.com/wazootech/worlds-sdk-ts",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
+      "softwareType": "AI Agent Tooling",
       "sourceRepo": "https://github.com/wazootech/worlds-sdk-ts",
       "title": "Worlds",
       "types": [
@@ -85587,6 +86244,7 @@
           }
         ]
       },
+      "softwareType": "Linked Data Publishing & Applications",
       "sourceRepo": "https://github.com/zazuko/trifid",
       "title": "Zazuko Trifid",
       "types": [
@@ -85597,7 +86255,7 @@
           "id": "http://www.wikidata.org/entity/Q54871",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/df737171af15df518b23e69acbdacdd4775c189e1fe96c6ec2f4d0dd36d6bb45",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/7ecb5d8e584a67bde7693110e7023c9afb790ab2c4fd6a43774f8a8151325c0c",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -85613,7 +86271,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/5ccced90be2f72cc44fe06391e8dd1b3e906995c2cf3935102bc5a769031545c",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/66021be40cc3a94c8aa6991387eecf7f2ce0e254ba5a7f52200d241d2b689623",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -85629,7 +86287,7 @@
           "id": "https://openknowledgegraphs.com/entities/typescript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/d7a548eb0de3a76c5a79d23f9681c24aa62048e4f16506c8ad60b0801c8fed61",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/962133a1333478bc31f1f9a4e59e89493ecaf3bab15f9fb164d8b55298e1dd97",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
