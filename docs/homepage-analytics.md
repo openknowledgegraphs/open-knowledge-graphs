@@ -19,7 +19,10 @@ The homepage (`site/index.html`, `site/app.js`) and the About page (`site/about.
 | `search_query` | The search box settles after typing (debounced input; submitting the form doesn't send one). Repeating the same tracked text on the same tab isn't re-sent. | `tab`; `query`: the text in lower case, whitespace collapsed, characters other than `a-z 0-9 space _ -` removed, at most 64 characters, or `[redacted]` (see below); `queryLength`: length of the cleaned text, left out when `query` is `[redacted]`; `resultsBucket`: `0`, `1-9`, `10-49` or `50+` matching records on the tab, omitted unless the tab's data has loaded. |
 | `featured_impression` | A featured card is at least half visible for one continuous second while the page is visible. At most once per card per page load. | `qid`, `kind` (`resource` or `software`), `position` (1-based among the cards actually rendered), `category` (the item's category, or `none`), `badge` (`popular`, `metadata`, `release` or `none`). |
 | `featured_click` | Click, or middle click, on a featured card. It goes to the detail page, or to Wikidata when the item has none; no `outbound_link_click` is added. | Same as `featured_impression`. |
-| `outbound_link_click` | Click on an external link in a catalog row or card. | `tab`, `linkType`, `destinationHost`, `resourceTitle` (at most 120 characters). |
+| `outbound_link_click` | Click on an external link in a catalog row or card. | `tab`, `linkType`, `destinationHost`, `resourceTitle` (at most 120 characters), `qid` (the record's Wikidata ID on resource and software links; left out on job and source-attribution links). |
+| `search_result_click` | Click, or middle click, on the title link of a resource or software row or card, which goes to its detail page. Sent whether or not a search is active. Records without a detail page or a valid QID, and job rows, send no event. | `tab`, `qid`, `resultRank` (1-based place among all matching records, across pages), `resultsBucket` (`0`, `1-9`, `10-49` or `50+` matching records when the results were shown). |
+| `download_click` | Click, or middle click, on a link to a published data file (`./data/...`), such as the footer TTL links. | `file` (the path inside the data folder, without query or fragment, e.g. `jobs/jobs.ttl`), `format` (the file extension, or `none`). |
+| `pagination` | The previous or next page button changes the page. Page resets caused by filter, sort, tab or search changes, and back/forward navigation, send no event. | `tab`, `page` (the new page number). |
 | `tab_switch` | Catalog tab change. | `fromTab`, `toTab`. |
 | `sort_change` | Sort change. | `tab`, `sort`, `order`, `previousSort`, `previousOrder`. |
 | `category_filter` | Category filter change. | `tab`, `category`, `categoryLabel`. |
@@ -40,7 +43,9 @@ Five-digit standard numbers, Wikidata IDs and year ranges such as `2020 2021` ar
 
 Known gaps: digits split by letters (`555x123x4567`) are not redacted, and bare domains without `www.` (`schema.org`) are not redacted, so that searches for them keep working.
 
-`resultsBucket` replaces the raw `resultCount` proposed in the analytics spec (B3).
+`resultsBucket` replaces the raw `resultCount` proposed in the analytics spec (B3), on both `search_query` and `search_result_click`.
+
+The spec's `shared_tag_filter` event is not sent: the homepage has no tools, activities or domains filter control. Shared tags are read only from URL parameters.
 
 ### Featured impressions
 

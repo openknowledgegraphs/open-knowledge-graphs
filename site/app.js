@@ -350,6 +350,18 @@
     }
   }
 
+  // A link to a published data file (./data/... or ../data/...): the path inside the
+  // data folder and its extension. Query strings and fragments are not included.
+  function downloadDetails(link) {
+    if (!link) return null;
+    const href = String(link.getAttribute("href") || "");
+    const match = href.match(/^(?:\.\.?\/)?data\/([^?#]+)/);
+    if (!match) return null;
+    const file = match[1];
+    const extension = file.includes(".") ? file.split(".").pop().toLowerCase() : "";
+    return { file, format: extension || "none" };
+  }
+
   function isValidTab(tab) {
     return tab === "ontologies" || tab === "software" || tab === "jobs";
   }
@@ -930,6 +942,32 @@
       if (typeof analyticsData.tab === "string" && analyticsData.tab) {
         link.dataset.tab = analyticsData.tab;
       }
+      if (typeof analyticsData.qid === "string" && analyticsData.qid) {
+        link.dataset.qid = analyticsData.qid;
+      }
+    }
+    return link;
+  }
+
+  // The bare Wikidata ID ("Q123") of a resource or software record, or "".
+  function itemQid(item) {
+    const qid = String(item?.wikidataId || "").split("/").pop();
+    return /^Q\d+$/.test(qid) ? qid : "";
+  }
+
+  // Title link to a record's detail page. Rank and result bucket are fixed when the
+  // results are rendered, so a click reports what was on screen.
+  function createResultTitleLink(item, href, tab, resultRank, resultCount) {
+    const link = document.createElement("a");
+    link.href = href;
+    link.textContent = item.title;
+    const qid = itemQid(item);
+    if (qid && Number.isInteger(resultRank) && Number.isInteger(resultCount)) {
+      link.dataset.resultClick = "true";
+      link.dataset.qid = qid;
+      link.dataset.tab = tab;
+      link.dataset.resultRank = String(resultRank);
+      link.dataset.resultsBucket = resultsBucket(resultCount);
     }
     return link;
   }
@@ -944,17 +982,16 @@
     return row;
   }
 
-  function renderOntologyRow(item) {
+  function renderOntologyRow(item, result = {}) {
     const row = document.createElement("tr");
     row.dataset.record = "true";
 
     const titleCell = document.createElement("td");
     const detailUrl = getDetailPageUrl(item, "ontologies");
     if (detailUrl) {
-      const link = document.createElement("a");
-      link.href = detailUrl;
-      link.textContent = item.title;
-      titleCell.appendChild(link);
+      titleCell.appendChild(
+        createResultTitleLink(item, detailUrl, "ontologies", result.rank, result.count)
+      );
     } else {
       titleCell.textContent = item.title;
     }
@@ -988,6 +1025,7 @@
         linkType: "wikidata",
         resourceTitle: item.title,
         tab: "ontologies",
+        qid: itemQid(item),
       })
     );
     if (hasUsableHomepage(item)) {
@@ -999,6 +1037,7 @@
           linkType: "homepage",
           resourceTitle: item.title,
           tab: "ontologies",
+          qid: itemQid(item),
         })
       );
     }
@@ -1011,6 +1050,7 @@
           linkType: "source_repo",
           resourceTitle: item.title,
           tab: "ontologies",
+          qid: itemQid(item),
         })
       );
     }
@@ -1024,17 +1064,16 @@
     return `${item.latestVersion}${item.releaseStatus === "prerelease" ? " (prerelease)" : ""}`;
   }
 
-  function renderSoftwareRow(item) {
+  function renderSoftwareRow(item, result = {}) {
     const row = document.createElement("tr");
     row.dataset.record = "true";
 
     const titleCell = document.createElement("td");
     const detailUrl = getDetailPageUrl(item, "software");
     if (detailUrl) {
-      const link = document.createElement("a");
-      link.href = detailUrl;
-      link.textContent = item.title;
-      titleCell.appendChild(link);
+      titleCell.appendChild(
+        createResultTitleLink(item, detailUrl, "software", result.rank, result.count)
+      );
     } else {
       titleCell.textContent = item.title;
     }
@@ -1064,6 +1103,7 @@
         linkType: "wikidata",
         resourceTitle: item.title,
         tab: "software",
+        qid: itemQid(item),
       })
     );
     if (hasUsableHomepage(item)) {
@@ -1075,6 +1115,7 @@
           linkType: "homepage",
           resourceTitle: item.title,
           tab: "software",
+          qid: itemQid(item),
         })
       );
     }
@@ -1087,6 +1128,7 @@
           linkType: "source_repo",
           resourceTitle: item.title,
           tab: "software",
+          qid: itemQid(item),
         })
       );
     }
@@ -1276,7 +1318,7 @@
     card.appendChild(description);
   }
 
-  function renderOntologyCard(item) {
+  function renderOntologyCard(item, result = {}) {
     const card = document.createElement("article");
     card.className = "card";
     card.dataset.record = "true";
@@ -1284,10 +1326,9 @@
     const title = document.createElement("h3");
     const detailUrl = getDetailPageUrl(item, "ontologies");
     if (detailUrl) {
-      const link = document.createElement("a");
-      link.href = detailUrl;
-      link.textContent = item.title;
-      title.appendChild(link);
+      title.appendChild(
+        createResultTitleLink(item, detailUrl, "ontologies", result.rank, result.count)
+      );
     } else {
       title.textContent = item.title;
     }
@@ -1311,6 +1352,7 @@
         linkType: "wikidata",
         resourceTitle: item.title,
         tab: "ontologies",
+        qid: itemQid(item),
       })
     );
     if (hasUsableHomepage(item)) {
@@ -1320,6 +1362,7 @@
           linkType: "homepage",
           resourceTitle: item.title,
           tab: "ontologies",
+          qid: itemQid(item),
         })
       );
     }
@@ -1330,6 +1373,7 @@
           linkType: "source_repo",
           resourceTitle: item.title,
           tab: "ontologies",
+          qid: itemQid(item),
         })
       );
     }
@@ -1338,7 +1382,7 @@
     return card;
   }
 
-  function renderSoftwareCard(item) {
+  function renderSoftwareCard(item, result = {}) {
     const card = document.createElement("article");
     card.className = "card";
     card.dataset.record = "true";
@@ -1346,10 +1390,9 @@
     const title = document.createElement("h3");
     const detailUrl = getDetailPageUrl(item, "software");
     if (detailUrl) {
-      const link = document.createElement("a");
-      link.href = detailUrl;
-      link.textContent = item.title;
-      title.appendChild(link);
+      title.appendChild(
+        createResultTitleLink(item, detailUrl, "software", result.rank, result.count)
+      );
     } else {
       title.textContent = item.title;
     }
@@ -1375,6 +1418,7 @@
         linkType: "wikidata",
         resourceTitle: item.title,
         tab: "software",
+        qid: itemQid(item),
       })
     );
     if (hasUsableHomepage(item)) {
@@ -1384,6 +1428,7 @@
           linkType: "homepage",
           resourceTitle: item.title,
           tab: "software",
+          qid: itemQid(item),
         })
       );
     }
@@ -1394,6 +1439,7 @@
           linkType: "source_repo",
           resourceTitle: item.title,
           tab: "software",
+          qid: itemQid(item),
         })
       );
     }
@@ -1479,7 +1525,7 @@
     return card;
   }
 
-  function renderTable(items) {
+  function renderTable(items, start = 0, resultCount = items.length) {
     const tableBody = document.getElementById(TABLE_BODY_IDS[state.tab]);
     if (!tableBody) {
       return;
@@ -1508,12 +1554,12 @@
         : state.tab === "jobs"
         ? renderJobRow
         : renderSoftwareRow;
-    items.forEach((item) => {
-      tableBody.appendChild(rowRenderer(item));
+    items.forEach((item, index) => {
+      tableBody.appendChild(rowRenderer(item, { rank: start + index + 1, count: resultCount }));
     });
   }
 
-  function renderCards(items) {
+  function renderCards(items, start = 0, resultCount = items.length) {
     const cardContainer = document.getElementById(CARD_CONTAINER_IDS[state.tab]);
     if (!cardContainer) {
       return;
@@ -1540,8 +1586,8 @@
         : state.tab === "jobs"
         ? renderJobCard
         : renderSoftwareCard;
-    items.forEach((item) => {
-      cardContainer.appendChild(cardRenderer(item));
+    items.forEach((item, index) => {
+      cardContainer.appendChild(cardRenderer(item, { rank: start + index + 1, count: resultCount }));
     });
   }
 
@@ -1706,9 +1752,9 @@
     const matchingItems = getActiveItems();
     const pageInfo = paginateItems(matchingItems);
     if (shouldRenderCards()) {
-      renderCards(pageInfo.items);
+      renderCards(pageInfo.items, pageInfo.start, matchingItems.length);
     } else {
-      renderTable(pageInfo.items);
+      renderTable(pageInfo.items, pageInfo.start, matchingItems.length);
     }
     updateResultsMeta(pageInfo, matchingItems.length, allItems.length);
     updatePagination(pageInfo, matchingItems.length);
@@ -1910,6 +1956,7 @@
       dom.previousPage.addEventListener("click", () => {
         if (state.page > 1) {
           applyState({ ...state, page: state.page - 1 });
+          trackAnalyticsEvent("pagination", { tab: state.tab, page: state.page });
         }
       });
     }
@@ -1920,6 +1967,7 @@
         const totalPages = Math.max(1, Math.ceil(matchingCount / PAGE_SIZE));
         if (state.page < totalPages) {
           applyState({ ...state, page: state.page + 1 });
+          trackAnalyticsEvent("pagination", { tab: state.tab, page: state.page });
         }
       });
     }
@@ -1940,13 +1988,40 @@
         return;
       }
 
-      trackAnalyticsEvent("outbound_link_click", {
+      const payload = {
         tab: link.dataset.tab || state.tab,
         linkType: link.dataset.linkType || "external",
         destinationHost: extractHost(href),
         resourceTitle: (link.dataset.resourceTitle || "").slice(0, 120),
-      });
+      };
+      if (link.dataset.qid) payload.qid = link.dataset.qid;
+      trackAnalyticsEvent("outbound_link_click", payload);
     });
+
+    // Result title clicks and data file downloads, including middle clicks.
+    const trackLinkClick = (event) => {
+      try {
+        if (event.type === "auxclick" && event.button !== 1) return;
+        const target = event.target;
+        if (!(target instanceof Element)) return;
+        const resultLink = target.closest('a[data-result-click="true"]');
+        if (resultLink) {
+          trackAnalyticsEvent("search_result_click", {
+            tab: resultLink.dataset.tab,
+            qid: resultLink.dataset.qid,
+            resultRank: Number(resultLink.dataset.resultRank),
+            resultsBucket: resultLink.dataset.resultsBucket,
+          });
+          return;
+        }
+        const download = downloadDetails(target.closest("a[href]"));
+        if (download) trackAnalyticsEvent("download_click", download);
+      } catch (error) {
+        console.warn("Analytics event failed", error);
+      }
+    };
+    document.addEventListener("click", trackLinkClick);
+    document.addEventListener("auxclick", trackLinkClick);
 
     window.addEventListener("popstate", () => {
       catalogBrowsing = new URLSearchParams(window.location.search).has("tab") || window.location.hash === "#catalog-results";
