@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-color-family="artifact">
   <head>
     <script>
       try {
@@ -7,6 +7,7 @@
       } catch (_) {}
     </script>
     <meta charset="utf-8">
+    <script defer src="../../detail-theme.js?v=9f2e965e71ce"></script>
     <script defer src="../../analytics.js?v=67baae9eddef"></script>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
@@ -64,13 +65,13 @@
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/sparql2nl/",
-      "name": "SPARQL2NL"
+      "@id": "https://openknowledgegraphs.com/software/sparql2git/",
+      "name": "SPARQL2Git"
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/sparqlanalytics/",
-      "name": "SparqlAnalytics"
+      "@id": "https://openknowledgegraphs.com/software/sparql2nl/",
+      "name": "SPARQL2NL"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -114,27 +115,27 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: SPARQL Tooling"
     },
     {
-      "@id": "https://openknowledgegraphs.com/software/sparqlprog/#recommendation-9642825c9fe2758e83fe",
+      "@id": "https://openknowledgegraphs.com/software/sparqlprog/#recommendation-40b9ae11d7b493da5817",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/sparql2nl/"
+        "@id": "https://openknowledgegraphs.com/software/sparql2git/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "SPARQL2NL",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SparqlTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/sparqlprog/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SparqlTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/sparql2nl/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "SPARQL2Git",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SparqlTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/sparqlprog/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SparqlTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/sparql2git/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: SPARQL Tooling"
     },
     {
-      "@id": "https://openknowledgegraphs.com/software/sparqlprog/#recommendation-47de00a57ec2996d59ac",
+      "@id": "https://openknowledgegraphs.com/software/sparqlprog/#recommendation-9642825c9fe2758e83fe",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/sparqlanalytics/"
+        "@id": "https://openknowledgegraphs.com/software/sparql2nl/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "SparqlAnalytics",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SparqlTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/sparqlprog/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SparqlTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/sparqlanalytics/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "SPARQL2NL",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SparqlTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/sparqlprog/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SparqlTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/sparql2nl/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: SPARQL Tooling"
@@ -400,7 +401,10 @@
   </head>
   <body>
     <main class="detail-page" data-catalog-tab="software" data-resource-title="sparqlprog" data-qid="Q124653453">
-      <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
+      <nav class="detail-navigation" aria-label="Resource navigation">
+        <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
+        <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+      </nav>
       <h1 class="detail-title">sparqlprog</h1>
 
       <div class="detail-meta">
@@ -423,7 +427,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/software/eqlat/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">Eqlat</span><span class="detail-related-context">SPARQL Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/riq/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">RIQ</span><span class="detail-related-context">SPARQL Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/safe/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">safe</span><span class="detail-related-context">SPARQL Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/sparql2nl/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">SPARQL2NL</span><span class="detail-related-context">SPARQL Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/sparqlanalytics/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">SparqlAnalytics</span><span class="detail-related-context">SPARQL Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/software/eqlat/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">Eqlat</span><span class="detail-related-context">SPARQL Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/riq/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">RIQ</span><span class="detail-related-context">SPARQL Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/safe/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">safe</span><span class="detail-related-context">SPARQL Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/sparql2git/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">SPARQL2Git</span><span class="detail-related-context">SPARQL Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/sparql2nl/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">SPARQL2NL</span><span class="detail-related-context">SPARQL Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

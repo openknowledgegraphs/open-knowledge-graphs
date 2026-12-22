@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-color-family="blue">
   <head>
     <script>
       try {
@@ -7,6 +7,7 @@
       } catch (_) {}
     </script>
     <meta charset="utf-8">
+    <script defer src="../../detail-theme.js?v=9f2e965e71ce"></script>
     <script defer src="../../analytics.js?v=67baae9eddef"></script>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
@@ -61,6 +62,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/formal-ethics-seed-ontology/",
+      "name": "Formal Ethics Seed Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/cyc/",
       "name": "Cyc"
     },
@@ -68,11 +74,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/knowledge-representation-ontology/",
       "name": "Knowledge Representation Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/library-of-ontologies/",
-      "name": "Library of Ontologies"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -113,12 +114,26 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q7635093\",\"target\":\"http://www.wikidata.org/entity/Q55118370\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/#recommendation-11a16f3395b1eba2da2f",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/formal-ethics-seed-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Formal Ethics Seed Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q7635093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/formal-ethics-seed-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q7635093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q142223181\",\"target\":\"http://www.wikidata.org/entity/Q7635093\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/#recommendation-f45c365df6b8b0e083b6",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/cyc/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Cyc",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cyc/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -131,22 +146,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/knowledge-representation-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Knowledge Representation Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/knowledge-representation-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/#recommendation-1387866e9797cb052542",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/library-of-ontologies/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Library of Ontologies",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/library-of-ontologies/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
@@ -437,7 +439,10 @@
   </head>
   <body>
     <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="Suggested Upper Merged Ontology" data-qid="Q7635093">
-      <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
+      <nav class="detail-navigation" aria-label="Resource navigation">
+        <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
+        <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+      </nav>
       <h1 class="detail-title">Suggested Upper Merged Ontology</h1>
       <p class="detail-field"><strong>Also known as:</strong> SUMO, SUMO ontology</p>
       <div class="detail-meta">
@@ -460,7 +465,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/xwkont-core-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">XwkOnt Core Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/emotion-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Emotion Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cyc/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Cyc</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/knowledge-representation-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Knowledge Representation Ontology</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/library-of-ontologies/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Library of Ontologies</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/xwkont-core-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">XwkOnt Core Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/emotion-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Emotion Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/formal-ethics-seed-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Formal Ethics Seed Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cyc/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Cyc</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/knowledge-representation-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Knowledge Representation Ontology</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
