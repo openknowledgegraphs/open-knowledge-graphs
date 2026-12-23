@@ -45,6 +45,7 @@
     "name": "Open Knowledge Graphs",
     "url": "https://openknowledgegraphs.com"
   },
+  "version": "1.0.0",
   "mentions": [
     {
       "@type": "DefinedTermSet",
@@ -53,23 +54,23 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/2wikimultihopqa/",
-      "name": "2WikiMultihopQA"
+      "@id": "https://openknowledgegraphs.com/resource/graphrag-bench/",
+      "name": "GraphRAG-Bench (Xiang et al.)"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/beir-benchmark-suite/",
-      "name": "BEIR benchmark suite"
+      "@id": "https://openknowledgegraphs.com/resource/longmemeval/",
+      "name": "LongMemEval"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/berlin-sparql-benchmark/",
-      "name": "Berlin SPARQL Benchmark"
+      "@id": "https://openknowledgegraphs.com/resource/qald-10/",
+      "name": "QALD-10"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/blinkg/",
-      "name": "BLINKG"
+      "@id": "https://openknowledgegraphs.com/resource/ragtruth/",
+      "name": "RAGTruth"
     }
   ],
   "https://openknowledgegraphs.com/ontology#evaluatesCapability": [
@@ -92,58 +93,68 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: RDF data mapping"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/#recommendation-e5d67c77b36f7d26a787",
+      "@id": "https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/#recommendation-509ab23a860003cbf4a6",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/2wikimultihopqa/"
+        "@id": "https://openknowledgegraphs.com/resource/graphrag-bench/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "2WikiMultihopQA",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/2wikimultihopqa/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "GraphRAG-Bench (Xiang et al.)",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/graphrag-bench/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/#recommendation-b6e347cabf56e7fa5307",
+      "@id": "https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/#recommendation-7174385fa9e573fc01dc",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/beir-benchmark-suite/"
+        "@id": "https://openknowledgegraphs.com/resource/longmemeval/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "BEIR benchmark suite",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/beir-benchmark-suite/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "LongMemEval",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/longmemeval/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/#recommendation-2f45dea3f547f01cf39c",
+      "@id": "https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/#recommendation-6928715d0786231d0d28",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/berlin-sparql-benchmark/"
+        "@id": "https://openknowledgegraphs.com/resource/qald-10/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Berlin SPARQL Benchmark",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/berlin-sparql-benchmark/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "QALD-10",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/qald-10/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/#recommendation-712fbae3b7d0fd168f1a",
+      "@id": "https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/#recommendation-89082d4c8b63f27c81d8",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/blinkg/"
+        "@id": "https://openknowledgegraphs.com/resource/ragtruth/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "BLINKG",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/blinkg/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "RAGTruth",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ragtruth/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     }
   ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "MIT License",
+    "sameAs": "http://www.wikidata.org/entity/Q334661"
+  },
+  "releasedEvent": {
+    "@type": "PublicationEvent",
+    "startDate": "2024-04-16",
+    "name": "Release 1.0.0"
+  },
   "subjectOf": [
     {
       "@type": "WebPage",
@@ -176,6 +187,11 @@
       "@id": "https://openknowledgegraphs.com/resource/krown-rdf-materialization-benchmark/"
     },
     "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q140706027-37EB3E3C-C927-4BB8-A857-8208289A81F9",
+        "description": "copyright license: MIT License"
+      },
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q140706027-832D799D-F992-4DCE-87F6-13E86AB9A05C",
@@ -411,7 +427,7 @@
         <a href="https://www.wikidata.org/wiki/Q140706027" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/kg-construct/KROWN" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
-
+      <dl class="detail-facts"><div><dt>Latest version</dt><dd>1.0.0</dd></div><div><dt>Released</dt><dd>2024-04-16</dd></div><div><dt>License</dt><dd>MIT License</dd></div></dl>
       <section class="detail-related" aria-label="Evaluated capabilities"><h2 class="detail-related-heading">Evaluates</h2><a class="detail-category" href="https://openknowledgegraphs.com/?tab=ontologies&amp;capability=rdf-mapping">RDF data mapping</a></section>
       <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://github.com/kg-construct/KROWN" target="_blank" rel="noopener noreferrer">github.com/kg-construct/KROWN &nearr;</a></li></ul></section>
 
@@ -419,14 +435,15 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/gtfs-madrid-bench/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">GTFS-Madrid-Bench</span><span class="detail-related-context">RDF data mapping</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2wikimultihopqa/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">2WikiMultihopQA</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/beir-benchmark-suite/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BEIR benchmark suite</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/berlin-sparql-benchmark/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Berlin SPARQL Benchmark</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/blinkg/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BLINKG</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/gtfs-madrid-bench/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">GTFS-Madrid-Bench</span><span class="detail-related-context">RDF data mapping</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/graphrag-bench/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GraphRAG-Bench (Xiang et al.)</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/longmemeval/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">LongMemEval</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/qald-10/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">QALD-10</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ragtruth/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">RAGTruth</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=KROWN">See job postings mentioning KROWN RDF materialization benchmark &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://w3id.org/kg-construct/KROWN" target="_blank" rel="noopener noreferrer">https://w3id.org/kg-construct/KROWN</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q140706027-DCB6766C-640A-4C1E-854B-F1BB4950DECA">Wikidata statement</a></li></ul></dd></div>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q334661" target="_blank" rel="noopener noreferrer">MIT License</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q140706027-37EB3E3C-C927-4BB8-A857-8208289A81F9">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://w3id.org/kg-construct/KROWN" target="_blank" rel="noopener noreferrer">https://w3id.org/kg-construct/KROWN</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q140706027-DCB6766C-640A-4C1E-854B-F1BB4950DECA">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/kg-construct/KROWN" target="_blank" rel="noopener noreferrer">https://github.com/kg-construct/KROWN</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q140706027-832D799D-F992-4DCE-87F6-13E86AB9A05C">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>

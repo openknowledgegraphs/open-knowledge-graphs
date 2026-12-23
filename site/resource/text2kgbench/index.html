@@ -62,13 +62,13 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/2wikimultihopqa/",
-      "name": "2WikiMultihopQA"
+      "@id": "https://openknowledgegraphs.com/resource/beir-benchmark-suite/",
+      "name": "BEIR benchmark suite"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/beir-benchmark-suite/",
-      "name": "BEIR benchmark suite"
+      "@id": "https://openknowledgegraphs.com/resource/frames/",
+      "name": "FRAMES"
     }
   ],
   "https://openknowledgegraphs.com/ontology#evaluatesCapability": [
@@ -117,32 +117,37 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Both evaluate: Knowledge graph construction"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/text2kgbench/#recommendation-e5d67c77b36f7d26a787",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/2wikimultihopqa/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "2WikiMultihopQA",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/text2kgbench/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/2wikimultihopqa/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
-    },
-    {
       "@id": "https://openknowledgegraphs.com/resource/text2kgbench/#recommendation-b6e347cabf56e7fa5307",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/beir-benchmark-suite/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "BEIR benchmark suite",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/text2kgbench/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/beir-benchmark-suite/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/text2kgbench/#recommendation-4752ca48395d5e911133",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/frames/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "FRAMES",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/text2kgbench/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/frames/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     }
   ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Apache License 2.0",
+    "sameAs": "http://www.wikidata.org/entity/Q13785927"
+  },
   "subjectOf": [
     {
       "@type": "WebPage",
@@ -168,6 +173,11 @@
       "@id": "https://openknowledgegraphs.com/resource/text2kgbench/"
     },
     "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q142742136-024810DB-70DC-4BAC-882A-86D2523AA2B6",
+        "description": "copyright license: Apache License 2.0"
+      },
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q142742136-8FEA9C4A-5952-45FF-B136-AD376871B179",
@@ -398,7 +408,7 @@
         <a href="https://www.wikidata.org/wiki/Q142742136" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/cenguix/Text2KGBench" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
-
+      <dl class="detail-facts"><div><dt>License</dt><dd>Apache License 2.0</dd></div></dl>
       <section class="detail-related" aria-label="Evaluated capabilities"><h2 class="detail-related-heading">Evaluates</h2><a class="detail-category" href="https://openknowledgegraphs.com/?tab=ontologies&amp;capability=knowledge-graph-construction">Knowledge graph construction</a></section>
       <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://github.com/cenguix/Text2KGBench" target="_blank" rel="noopener noreferrer">github.com/cenguix/Text2KGBench &nearr;</a></li></ul></section>
 
@@ -406,14 +416,15 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/blinkg/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">BLINKG</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/lm-kbc-2023-benchmark-dataset/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">LM-KBC 2023 benchmark dataset</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/mine/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">MINE</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2wikimultihopqa/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">2WikiMultihopQA</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/beir-benchmark-suite/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BEIR benchmark suite</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/blinkg/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">BLINKG</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/lm-kbc-2023-benchmark-dataset/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">LM-KBC 2023 benchmark dataset</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/mine/"><span class="detail-related-reason">Tests the same capability</span><span class="detail-related-title">MINE</span><span class="detail-related-context">Knowledge graph construction</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/beir-benchmark-suite/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BEIR benchmark suite</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/frames/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">FRAMES</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=Text2KGBench">See job postings mentioning Text2KGBench &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/cenguix/Text2KGBench" target="_blank" rel="noopener noreferrer">https://github.com/cenguix/Text2KGBench</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142742136-8FEA9C4A-5952-45FF-B136-AD376871B179">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q13785927" target="_blank" rel="noopener noreferrer">Apache License 2.0</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142742136-024810DB-70DC-4BAC-882A-86D2523AA2B6">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/cenguix/Text2KGBench" target="_blank" rel="noopener noreferrer">https://github.com/cenguix/Text2KGBench</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q142742136-8FEA9C4A-5952-45FF-B136-AD376871B179">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>
