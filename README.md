@@ -372,6 +372,9 @@ Tag pushes never trigger publication, so pointer maintenance cannot create deplo
 
 File: `.github/workflows/validate.yml`
 
+- Chooses full validation, or a scoped path for UI-only, homepage-only and catalog-mention changes
+- Builds one offline catalog candidate, then runs the test suites and catalog checks against it in parallel jobs
+- Reports one overall result in the `validate` job, which fails unless every job the change needs succeeded
 - Runs the complete unit-test suite
 - Runs the shared validator against the pull request's base branch
 - Validates the reproducible Task 24 Wikidata audit and exact dry-run plan

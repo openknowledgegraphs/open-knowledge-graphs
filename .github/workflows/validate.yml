@@ -9,13 +9,23 @@ on:
 permissions:
   contents: read
 
-jobs:
-  validate:
-    runs-on: ubuntu-latest
-    # Regression and jobs suites together can take 28 minutes on hosted runners.
-    # Reserve time for catalog/evidence/manifest validation and runner variability.
-    timeout-minutes: 60
+env:
+  BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
 
+# The rebuilt catalog candidate takes most of the time, so it is built once and
+# shared. Everything that can be checked separately runs in its own job, and
+# `validate` passes only if every job this change needs has succeeded.
+jobs:
+  scope:
+    name: Choose checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      full: ${{ steps.route.outputs.full }}
+      ui_only: ${{ steps.scope.outputs.ui_only }}
+      homepage_only: ${{ steps.homepage_scope.outputs.homepage_only }}
+      mentions_only: ${{ steps.mention_scope.outputs.mentions_only }}
+      published_sha: ${{ steps.route.outputs.published_sha }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -23,8 +33,6 @@ jobs:
           fetch-depth: 1
 
       - name: Fetch exact comparison and published snapshots
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
         run: git fetch --no-tags --depth=1 origin "$BASE_SHA" refs/tags/catalog-current:refs/tags/catalog-current
 
       - name: Reject tracked private working records
@@ -33,7 +41,6 @@ jobs:
       - name: Classify catalog-mention changes using the base branch policy
         id: mention_scope
         env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
           EVENT_NAME: ${{ github.event_name }}
         shell: bash
         run: |
@@ -47,8 +54,6 @@ jobs:
       - name: Classify UI-only changes using the base branch policy
         id: scope
         if: github.event_name == 'pull_request'
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
         shell: bash
         run: |
           if git cat-file -e "$BASE_SHA:scripts/ui_release.py" 2>/dev/null; then
@@ -61,8 +66,6 @@ jobs:
       - name: Classify dedicated homepage release changes
         id: homepage_scope
         if: github.event_name == 'pull_request'
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
         run: |
           python - <<'PYTHON'
           import os, subprocess
@@ -80,6 +83,259 @@ jobs:
               f.write('homepage_only=' + str(homepage_only).lower() + '\n')
           PYTHON
 
+      # Any value other than an explicit "true" means the full run.
+      - name: Choose full or scoped validation
+        id: route
+        env:
+          UI_ONLY: ${{ steps.scope.outputs.ui_only }}
+          HOMEPAGE_ONLY: ${{ steps.homepage_scope.outputs.homepage_only }}
+          MENTIONS_ONLY: ${{ steps.mention_scope.outputs.mentions_only }}
+        shell: bash
+        run: |
+          full=true
+          if [ "$UI_ONLY" = "true" ] || [ "$HOMEPAGE_ONLY" = "true" ] || [ "$MENTIONS_ONLY" = "true" ]; then
+            full=false
+          fi
+          published_sha=$(git rev-parse 'refs/tags/catalog-current^{commit}')
+          echo "published_sha=$published_sha" >> "$GITHUB_OUTPUT"
+          echo "full=$full" >> "$GITHUB_OUTPUT"
+
+  node-tests:
+    name: Scheduler and analytics tests
+    needs: scope
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Test nightly refresh scheduler
+        run: npm --prefix scheduler test
+
+      - name: Run detail analytics tests
+        if: needs.scope.outputs.full == 'true'
+        run: |
+          node --test \
+            tests/detail_analytics.test.js \
+            tests/analytics.test.js
+
+  inputs:
+    name: Checked-in datasets
+    needs: scope
+    if: needs.scope.outputs.full == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: |
+            requirements.txt
+            jobs/requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -r jobs/requirements.txt
+          pip install -r requirements-jobs-contract.txt
+
+      - name: Validate checked-in datasets before any rebuild
+        run: python scripts/ci_catalog.py check-inputs
+
+  candidate:
+    name: Build catalog candidate
+    needs: scope
+    if: needs.scope.outputs.full == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Fetch exact comparison and pinned published snapshot
+        env:
+          PUBLISHED_SHA: ${{ needs.scope.outputs.published_sha }}
+        run: git fetch --no-tags --depth=1 origin "$BASE_SHA" "$PUBLISHED_SHA"
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: |
+            requirements.txt
+            jobs/requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -r jobs/requirements.txt
+          pip install -r requirements-jobs-contract.txt
+
+      # The checks deferred here run in the `inputs` and `catalog-checks` jobs.
+      - name: Verify published snapshot; build offline CI candidate
+        env:
+          PUBLISHED_SHA: ${{ needs.scope.outputs.published_sha }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          git worktree add --detach "$RUNNER_TEMP/ci-published" "$PUBLISHED_SHA"
+          python scripts/ci_catalog.py prepare --destination "$RUNNER_TEMP/catalog-ci" --published "$RUNNER_TEMP/ci-published" --baseline-ref "$BASE_SHA" --defer-checks
+          python scripts/ci_catalog.py pack --candidate "$RUNNER_TEMP/catalog-ci" --archive "$RUNNER_TEMP/candidate.tar.gz"
+
+      - name: Share candidate with the test jobs
+        uses: actions/upload-artifact@v4
+        with:
+          name: ci-candidate
+          path: ${{ runner.temp }}/candidate.tar.gz
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 3
+          overwrite: true
+
+  regression:
+    name: Regression, API and MCP tests
+    needs: [scope, candidate]
+    if: needs.scope.outputs.full == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: api/package-lock.json
+
+      - name: Restore rebuilt candidate
+        uses: ./.github/actions/restore-ci-candidate
+        with:
+          base-sha: ${{ env.BASE_SHA }}
+
+      - name: Install API and MCP packages from the candidate
+        run: |
+          npm --prefix "$RUNNER_TEMP/catalog-ci/api" ci
+          pip install -e "$RUNNER_TEMP/catalog-ci/mcp-server"
+
+      - name: Record candidate state before the tests
+        run: |
+          state=$(python scripts/ci_catalog.py fingerprint --candidate "$RUNNER_TEMP/catalog-ci")
+          echo "CANDIDATE_STATE=$state" >> "$GITHUB_ENV"
+
+      - name: Run regression tests
+        working-directory: ${{ runner.temp }}/catalog-ci
+        run: python -m pytest tests -q -n 4 --dist loadfile --durations=10
+
+      - name: Run generation-aware API and Vectorize tests
+        working-directory: ${{ runner.temp }}/catalog-ci
+        run: npm --prefix api test
+
+      - name: Run local MCP generation and fallback tests
+        working-directory: ${{ runner.temp }}/catalog-ci
+        run: python -m unittest discover -s mcp-server/tests -v
+
+      - name: Confirm the tests left the candidate unchanged
+        run: |
+          state=$(python scripts/ci_catalog.py fingerprint --candidate "$RUNNER_TEMP/catalog-ci")
+          test "$state" = "$CANDIDATE_STATE"
+
+  jobs-tests:
+    name: KG Jobs tests
+    needs: [scope, candidate]
+    if: needs.scope.outputs.full == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Restore rebuilt candidate
+        uses: ./.github/actions/restore-ci-candidate
+        with:
+          base-sha: ${{ env.BASE_SHA }}
+
+      - name: Record candidate state before the tests
+        run: |
+          state=$(python scripts/ci_catalog.py fingerprint --candidate "$RUNNER_TEMP/catalog-ci")
+          echo "CANDIDATE_STATE=$state" >> "$GITHUB_ENV"
+
+      - name: Run KG Jobs tests
+        working-directory: ${{ runner.temp }}/catalog-ci
+        run: python -m pytest jobs/tests -q -n 4 --dist loadfile --durations=10
+
+      - name: Confirm the tests left the candidate unchanged
+        run: |
+          state=$(python scripts/ci_catalog.py fingerprint --candidate "$RUNNER_TEMP/catalog-ci")
+          test "$state" = "$CANDIDATE_STATE"
+
+  catalog-checks:
+    name: Catalog, classification and manifest checks
+    needs: [scope, candidate]
+    if: needs.scope.outputs.full == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Restore rebuilt candidate
+        uses: ./.github/actions/restore-ci-candidate
+        with:
+          base-sha: ${{ env.BASE_SHA }}
+
+      - name: Validate catalog against the base branch
+        working-directory: ${{ runner.temp }}/catalog-ci
+        run: python scripts/validate_catalog.py --baseline-ref "$BASE_SHA"
+
+      - name: Validate shared classification evidence and projections
+        working-directory: ${{ runner.temp }}/catalog-ci
+        run: python scripts/validate_shared_tags.py
+
+      - name: Verify transactional snapshot manifest
+        working-directory: ${{ runner.temp }}/catalog-ci
+        run: python scripts/catalog_snapshot.py verify --root .
+
+  scoped:
+    name: Scoped UI, homepage or mention checks
+    needs: scope
+    if: needs.scope.outputs.full == 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Fetch exact comparison and published snapshots
+        run: git fetch --no-tags --depth=1 origin "$BASE_SHA" refs/tags/catalog-current:refs/tags/catalog-current
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -93,11 +349,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-          cache: npm
-          cache-dependency-path: api/package-lock.json
 
       - name: Install dependencies
-        if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true'
+        if: needs.scope.outputs.mentions_only == 'true'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
@@ -105,95 +359,64 @@ jobs:
           pip install -r requirements-jobs-contract.txt
 
       - name: Run complete jobs suite for catalog-mention changes
-        if: steps.mention_scope.outputs.mentions_only == 'true'
+        if: needs.scope.outputs.mentions_only == 'true'
         run: python -m pytest jobs/tests -q -n 4 --dist loadfile --durations=10
-
-      - name: Pin and verify published snapshot; build offline CI candidate
-        if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
-          PYTHONUNBUFFERED: "1"
-        run: |
-          published_sha=$(git rev-parse 'refs/tags/catalog-current^{commit}')
-          git worktree add --detach "$RUNNER_TEMP/ci-published" "$published_sha"
-          python scripts/ci_catalog.py prepare --destination "$RUNNER_TEMP/catalog-ci" --published "$RUNNER_TEMP/ci-published" --baseline-ref "$BASE_SHA"
-          npm --prefix "$RUNNER_TEMP/catalog-ci/api" ci
-          pip install -e "$RUNNER_TEMP/catalog-ci/mcp-server"
-
-      - name: Run regression tests
-        working-directory: ${{ runner.temp }}/catalog-ci
-        if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'
-        run: python -m pytest tests -q --durations=10
-
-      - name: Run detail analytics tests
-        if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'
-        run: |
-          node --test \
-            tests/detail_analytics.test.js \
-            tests/analytics.test.js
-
-      - name: Run KG Jobs tests
-        working-directory: ${{ runner.temp }}/catalog-ci
-        if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'
-        run: python -m pytest jobs/tests -q -n 4 --dist loadfile --durations=10
-
-      - name: Run generation-aware API and Vectorize tests
-        working-directory: ${{ runner.temp }}/catalog-ci
-        if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'
-        run: npm --prefix api test
-
-      - name: Test nightly refresh scheduler
-        run: npm --prefix scheduler test
-
-      - name: Run local MCP generation and fallback tests
-        working-directory: ${{ runner.temp }}/catalog-ci
-        if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'
-        run: python -m unittest discover -s mcp-server/tests -v
-
-      - name: Validate catalog against the base branch
-        working-directory: ${{ runner.temp }}/catalog-ci
-        if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'
-        run: python scripts/validate_catalog.py --baseline-ref "${{ github.event.pull_request.base.sha || github.sha }}"
-
-      - name: Validate shared classification evidence and projections
-        working-directory: ${{ runner.temp }}/catalog-ci
-        if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'
-        run: python scripts/validate_shared_tags.py
-
-      - name: Verify transactional snapshot manifest
-        working-directory: ${{ runner.temp }}/catalog-ci
-        if: steps.scope.outputs.ui_only != 'true' && steps.homepage_scope.outputs.homepage_only != 'true' && steps.mention_scope.outputs.mentions_only != 'true'
-        run: python scripts/catalog_snapshot.py verify --root .
 
       - name: Install UI validation dependencies
-        if: steps.scope.outputs.ui_only == 'true' || steps.homepage_scope.outputs.homepage_only == 'true'
+        if: needs.scope.outputs.ui_only == 'true' || needs.scope.outputs.homepage_only == 'true'
         run: python -m pip install -r requirements.txt
 
       - name: Test frontend behavior and UI release guardrails
-        if: steps.scope.outputs.ui_only == 'true' || steps.homepage_scope.outputs.homepage_only == 'true'
+        if: needs.scope.outputs.ui_only == 'true' || needs.scope.outputs.homepage_only == 'true'
         run: |
           node --test tests/catalog_browser.test.js
           python -m unittest discover -s tests -p 'test_ui_release.py' -v
 
       - name: Verify UI candidate against unchanged base datasets
-        if: steps.scope.outputs.ui_only == 'true' && steps.homepage_scope.outputs.homepage_only != 'true'
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha || github.sha }}
+        if: needs.scope.outputs.ui_only == 'true' && needs.scope.outputs.homepage_only != 'true'
         run: |
           git worktree add --detach "$RUNNER_TEMP/ui-baseline" "$BASE_SHA"
           python scripts/ui_release.py stage --repository . --baseline "$RUNNER_TEMP/ui-baseline" --destination "$RUNNER_TEMP/ui-candidate" --started-at "$(date -u +'%Y-%m-%dT%H:%M:%SZ')"
 
       - name: Test dedicated homepage publication
-        if: steps.homepage_scope.outputs.homepage_only == 'true'
+        if: needs.scope.outputs.homepage_only == 'true'
         run: |
           python -m unittest discover -s tests -p test_homepage_release.py -v
           python -m unittest discover -s tests -p test_pages_deployment.py -v
           python -m unittest discover -s tests -p test_catalog_snapshot.py -v
           python -m unittest discover -s tests -p test_task22_workflows.py -v
+          python -m unittest discover -s tests -p test_pr_validation_scope.py -v
           python scripts/homepage_release.py validate --source .
 
       - name: Rehearse homepage overlay against verified live snapshot
-        if: steps.homepage_scope.outputs.homepage_only == 'true'
+        if: needs.scope.outputs.homepage_only == 'true'
         run: |
           git worktree add --detach "$RUNNER_TEMP/homepage-baseline" catalog-current
           python scripts/homepage_release.py stage --baseline "$RUNNER_TEMP/homepage-baseline" --destination "$RUNNER_TEMP/homepage-candidate"
+
+  # Keep this job's name: it is the single result that covers the whole run.
+  # It runs even after failures, because a skipped job reports as passing.
+  validate:
+    needs: [scope, node-tests, inputs, candidate, regression, jobs-tests, catalog-checks, scoped]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Require every job this change needs
+        env:
+          FULL: ${{ needs.scope.outputs.full }}
+          ALWAYS: ${{ needs.scope.result }} ${{ needs.node-tests.result }}
+          FULL_ONLY: ${{ needs.inputs.result }} ${{ needs.candidate.result }} ${{ needs.regression.result }} ${{ needs.jobs-tests.result }} ${{ needs.catalog-checks.result }}
+          SCOPED_ONLY: ${{ needs.scoped.result }}
+        shell: bash
+        run: |
+          echo "full=$FULL always=[$ALWAYS] full-only=[$FULL_ONLY] scoped-only=[$SCOPED_ONLY]"
+          case "$FULL" in
+            true) expected="success success success success success success success skipped" ;;
+            false) expected="success success skipped skipped skipped skipped skipped success" ;;
+            *) echo "::error::The scope job did not choose a validation path."; exit 1 ;;
+          esac
+          if [ "$ALWAYS $FULL_ONLY $SCOPED_ONLY" != "$expected" ]; then
+            echo "::error::A required job failed, was cancelled or did not run."
+            exit 1
+          fi

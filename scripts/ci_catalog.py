@@ -9,10 +9,12 @@ No acquisition, classifier API, deployment, commits, or ref updates are performe
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import subprocess
 import sys
+import tarfile
 import tempfile
 
 
@@ -44,12 +46,16 @@ def validate_inputs(root):
     validate_shared_tags.validate(root)
 
 
-def assemble(root, published, baseline_ref):
+def assemble(root, published, baseline_ref, defer_checks=False):
     import catalog_snapshot as catalog
     import dataset_snapshots as datasets
     import shared_tags as tags
 
-    validate_inputs(root)
+    # Deferred checks are not optional: the caller must run `check-inputs` on the
+    # source checkout, and the catalog, shared-tag and manifest validators on the
+    # finished candidate. Pull-request CI runs them in parallel jobs.
+    if not defer_checks:
+        validate_inputs(root)
     started = catalog.utc_now()
     # Bootstrap means use precisely the datasets checked into this PR. Do not
     # pull moving snapshot branches or contact upstream sites during CI.
@@ -64,15 +70,17 @@ def assemble(root, published, baseline_ref):
             "--membership-baseline", str(published), "--refresh-shared-projections",
             "--reuse-assembled-projections")
         datasets.record_inputs(root, root)
-        run(root, sys.executable, "scripts/validate_catalog.py", "--baseline-ref", baseline_ref)
-        run(root, sys.executable, "scripts/validate_shared_tags.py")
+        if not defer_checks:
+            run(root, sys.executable, "scripts/validate_catalog.py", "--baseline-ref", baseline_ref)
+            run(root, sys.executable, "scripts/validate_shared_tags.py")
         for command in ("finalize-jobs", "finalize"):
             run(root, sys.executable, "scripts/dataset_snapshots.py", command,
                 "--directory", str(pinned), "--started-at", started)
-        catalog.verify_all_manifests(root)
+        if not defer_checks:
+            catalog.verify_all_manifests(root)
 
 
-def prepare(repository, destination, published, baseline_ref):
+def prepare(repository, destination, published, baseline_ref, defer_checks=False):
     import catalog_snapshot as catalog
 
     repository, destination, published = (p.resolve() for p in (repository, destination, published))
@@ -87,23 +95,85 @@ def prepare(repository, destination, published, baseline_ref):
     # Run the worker from the candidate so module-level repository paths, review
     # stores, and subprocesses all resolve to the same source revision.
     run(destination, sys.executable, "scripts/ci_catalog.py", "assemble",
-        "--published", str(published), "--baseline-ref", baseline_ref)
+        "--published", str(published), "--baseline-ref", baseline_ref,
+        *(["--defer-checks"] if defer_checks else []))
+
+
+def pack(candidate, archive):
+    """Archive every candidate file except the worktree's machine-local Git pointer."""
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=candidate, text=True).strip()
+    archive.parent.mkdir(parents=True, exist_ok=True)
+    with tarfile.open(archive, "w:gz", compresslevel=1, pax_headers={"comment": head}) as bundle:
+        for path in sorted(candidate.iterdir()):
+            if path.name != ".git":
+                bundle.add(path, arcname=path.name)
+
+
+def restore(repository, archive, destination):
+    """Recreate a packed candidate as a worktree of the same source revision."""
+    if destination.exists():
+        raise ValueError("CI candidate destination must not already exist")
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=repository, text=True).strip()
+    with tarfile.open(archive, "r:gz") as bundle:
+        if bundle.pax_headers.get("comment") != head:
+            raise ValueError("CI candidate was built from a different source revision")
+        # Without a checkout, files the rebuild deleted stay deleted.
+        run(repository, "git", "worktree", "add", "--detach", "--no-checkout", str(destination), "HEAD")
+        bundle.extractall(destination, filter="data")
+    run(destination, "git", "reset", "--quiet")
+
+
+def fingerprint(root):
+    """Digest every difference from HEAD, including untracked files not ignored by Git."""
+    digest = hashlib.sha256(subprocess.check_output(
+        ["git", "diff", "--no-ext-diff", "--binary", "HEAD"], cwd=root))
+    untracked = subprocess.check_output(
+        ["git", "ls-files", "--others", "--exclude-standard", "-z"], cwd=root)
+    for name in sorted(filter(None, untracked.split(b"\0"))):
+        path = root / name.decode("utf-8")
+        content = str(path.readlink()).encode() if path.is_symlink() else path.read_bytes()
+        digest.update(name + b"\0" + hashlib.sha256(content).digest())
+    return digest.hexdigest()
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("prepare", "assemble"))
-    parser.add_argument("--repository", type=Path, default=Path(__file__).resolve().parents[1])
-    parser.add_argument("--destination", type=Path)
-    parser.add_argument("--published", type=Path, required=True)
-    parser.add_argument("--baseline-ref", required=True)
+    commands = parser.add_subparsers(dest="command", required=True)
+    source = Path(__file__).resolve().parents[1]
+
+    def command(name, help_text, *paths):
+        sub = commands.add_parser(name, help=help_text)
+        sub.add_argument("--repository", type=Path, default=source)
+        for path in paths:
+            sub.add_argument(path, type=Path, required=True)
+        return sub
+
+    builders = (
+        command("prepare", "build a candidate in a new worktree", "--destination", "--published"),
+        command("assemble", "rebuild this worktree in place (used by prepare)", "--published"),
+    )
+    for sub in builders:
+        sub.add_argument("--baseline-ref", required=True)
+        sub.add_argument("--defer-checks", action="store_true",
+                         help="skip input and output validation that the caller runs separately")
+    command("check-inputs", "validate the checked-in datasets before any rebuild")
+    command("pack", "archive a finished candidate", "--candidate", "--archive")
+    command("restore", "unpack a candidate into a new worktree", "--archive", "--destination")
+    command("fingerprint", "print a digest of a candidate's changes", "--candidate")
     args = parser.parse_args()
+    repository = args.repository.resolve()
     if args.command == "prepare":
-        if args.destination is None:
-            parser.error("prepare requires --destination")
-        prepare(args.repository, args.destination, args.published, args.baseline_ref)
+        prepare(repository, args.destination, args.published, args.baseline_ref, args.defer_checks)
+    elif args.command == "assemble":
+        assemble(repository, args.published.resolve(), args.baseline_ref, args.defer_checks)
+    elif args.command == "check-inputs":
+        validate_inputs(repository)
+    elif args.command == "pack":
+        pack(args.candidate.resolve(), args.archive.resolve())
+    elif args.command == "restore":
+        restore(repository, args.archive.resolve(), args.destination.resolve())
     else:
-        assemble(args.repository.resolve(), args.published.resolve(), args.baseline_ref)
+        print(fingerprint(args.candidate.resolve()))
 
 
 if __name__ == "__main__":
