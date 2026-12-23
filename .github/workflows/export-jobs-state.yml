@@ -1,9 +1,14 @@
 name: Export Jobs Source State
 
 # Copies the collector's saved source state to private storage. It never collects,
-# and it uses only the run that produced the currently stored jobs snapshot.
+# and it uses only the run that produced the currently stored jobs snapshot, which
+# can be older than the refresh that started this one.
 # See docs/jobs-state-export.md.
 on:
+  workflow_run:
+    workflows: ["Refresh Resources Software and Jobs"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: "47 9 * * *"
@@ -18,7 +23,7 @@ concurrency:
 
 jobs:
   export:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository))
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -34,7 +39,7 @@ jobs:
           settings="$HAS_ENDPOINT $HAS_BUCKET $HAS_ACCESS_KEY_ID $HAS_SECRET_ACCESS_KEY"
           if [ "$settings" = "true true true true" ]; then
             echo "configured=true" >> "$GITHUB_OUTPUT"
-          elif [ "$settings" = "false false false false" ] && [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+          elif [ "$settings" = "false false false false" ] && [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then
             echo "configured=false" >> "$GITHUB_OUTPUT"
             echo "::notice::Jobs source-state export skipped: storage is not configured."
           else

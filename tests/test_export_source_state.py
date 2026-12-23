@@ -100,6 +100,16 @@ def test_a_run_that_stored_at_another_time_is_not_used():
         find(api)
 
 
+def test_the_storing_run_is_chosen_whichever_refresh_started_the_export():
+    api = FakeGitHub()
+    api.add(1001)
+    assert find(api)['runId'] == 1001
+    # A later successful refresh found no effective change and kept the snapshot.
+    api.add(1002, base=40)
+    record = find(api)
+    assert (record['runId'], record['cacheKey']) == (1001, 'kg-jobs-private-last-good-main-1001')
+
+
 def test_two_candidate_runs_are_ambiguous():
     api = FakeGitHub()
     api.add(1001)
@@ -483,6 +493,21 @@ def test_upload_reads_the_object_back(case, storage):
         assert not set(FAKE_KEYS) & set(call['env'])
 
 
+def test_exporting_the_same_snapshot_again_rewrites_the_same_object(case, storage, tmp_path, capsys):
+    log = storage()
+    receipts = []
+    for name in ('first.tar.gz', 'second.tar.gz'):
+        case.build(tmp_path / name)
+        capsys.readouterr()
+        assert state.main(['upload', '--bundle', str(tmp_path / name)]) == 0
+        receipts.append(json.loads(capsys.readouterr().out))
+    assert receipts[0] == receipts[1]
+    puts = [argv for argv in (json.loads(line)['argv'] for line in log.read_text().splitlines())
+            if 'put-object' in argv]
+    assert len(puts) == 2
+    assert puts[0][puts[0].index('--key') + 1] == puts[1][puts[1].index('--key') + 1]
+
+
 @pytest.mark.parametrize('mode, message', [('corrupt', 'does not match'), ('fail', r'failed \(AccessDenied\)$')])
 def test_a_bad_copy_or_failed_request_fails_the_upload(case, storage, mode, message):
     storage(mode)
@@ -556,8 +581,9 @@ def test_export_workflow_keeps_the_bundle_and_secrets_private():
 
 @pytest.mark.parametrize('present, event, code, configured', [
     (4, 'schedule', 0, 'true'), (4, 'workflow_dispatch', 0, 'true'), (0, 'schedule', 0, 'false'),
+    (4, 'workflow_run', 0, 'true'), (0, 'workflow_run', 0, 'false'), (3, 'workflow_run', 1, None),
     (0, 'workflow_dispatch', 1, None), (3, 'schedule', 1, None)])
-def test_missing_storage_skips_on_schedule_and_fails_otherwise(tmp_path, present, event, code, configured):
+def test_missing_storage_skips_automatic_runs_and_fails_otherwise(tmp_path, present, event, code, configured):
     check = next(part for part in steps_of('export-jobs-state.yml') if 'id: storage' in part)
     script = check.split('run: |\n', 1)[1]
     names = re.findall(r'^          (HAS_\w+):', check, re.M)
