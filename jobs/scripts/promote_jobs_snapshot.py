@@ -79,7 +79,8 @@ def main(argv: list[str] | None = None) -> int:
     try:
         promote(args.runtime, args.destination)
     except (PromotionError, OSError) as exc:
-        parser.exit(1, f"Jobs snapshot promotion failed: {exc}\n")
+        detail = exc if isinstance(exc, PromotionError) else type(exc).__name__
+        parser.exit(1, f"Jobs snapshot promotion failed: {detail}\n")
     return 0
 
 

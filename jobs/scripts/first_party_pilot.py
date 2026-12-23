@@ -34,7 +34,7 @@ from first_party_sources import (  # noqa: E402
     FirstPartySource, FirstPartySourceError, fetch_source,
     load_first_party_sources, records_from_payload,
 )
-from rdf_utils import write_deterministic_turtle  # noqa: E402
+from rdf_utils import failed_properties, write_deterministic_turtle  # noqa: E402
 from reconcile import reconcile_records  # noqa: E402
 from job_normalization import add_job_tags, normalize_workplace  # noqa: E402
 
@@ -393,9 +393,9 @@ def validate_pilot_graph(graph: Graph) -> None:
     data.parse(REPO_ROOT / "organizations.ttl", format="turtle")
     data.parse(REPO_ROOT / "ontology.ttl", format="turtle")
     shapes = Graph().parse(ROOT / "ontology.ttl", format="turtle")
-    conforms, _, report = validate(data, shacl_graph=shapes, ont_graph=shapes, inference="none")
+    conforms, results, _ = validate(data, shacl_graph=shapes, ont_graph=shapes, inference="none")
     if not conforms:
-        raise PilotError(f"first-party pilot RDF failed SHACL:\n{report}")
+        raise PilotError(f"first-party pilot RDF failed SHACL: {failed_properties(results)}")
 
 
 def _publish(

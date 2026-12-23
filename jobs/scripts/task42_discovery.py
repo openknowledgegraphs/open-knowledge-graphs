@@ -21,6 +21,7 @@ from task42_source_audit import fixed_cohort
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_OUTPUT = ROOT / "audits" / "task42-careers-discovery.json"
 MAX_RESPONSE_BYTES = 2_000_000
+BYTE_CAP_MESSAGE = f"response-exceeded-{MAX_RESPONSE_BYTES}-byte-cap"
 REQUEST_TIMEOUT_SECONDS = 20
 MAX_REDIRECTS = 5
 MAX_WORKERS = 8
@@ -184,6 +185,12 @@ def _specific_reason(status: int | None, error: str | None, candidates: list[dic
     return f"retrieved-html-with-{link_count}-links:no-recognized-provider-or-jobposting"
 
 
+def _retrieval_error(exc: Exception) -> str:
+    """Record the type with our own message; request exceptions quote the address."""
+    message = BYTE_CAP_MESSAGE if str(exc) == BYTE_CAP_MESSAGE else "request-failed"
+    return f"{type(exc).__name__}:{message}"
+
+
 def _secondary_probe(url: str) -> dict:
     result = {
         "requestedUrl": url, "finalUrl": None, "httpStatus": None,
@@ -202,7 +209,7 @@ def _secondary_probe(url: str) -> dict:
         for chunk in response.iter_content(64 * 1024):
             body.extend(chunk)
             if len(body) > MAX_RESPONSE_BYTES:
-                raise RuntimeError(f"response-exceeded-{MAX_RESPONSE_BYTES}-byte-cap")
+                raise RuntimeError(BYTE_CAP_MESSAGE)
         result.update({
             "contentSha256": hashlib.sha256(body).hexdigest(),
             "contentType": response.headers.get("Content-Type"),
@@ -218,7 +225,7 @@ def _secondary_probe(url: str) -> dict:
             result["jobPostingCount"] = _jobposting_count(parser.json_ld)
             result["linkCount"] = len(parser.links)
     except (requests.RequestException, RuntimeError) as exc:
-        result["retrievalError"] = f"{type(exc).__name__}:{exc}"
+        result["retrievalError"] = _retrieval_error(exc)
     return result
 
 
@@ -274,7 +281,7 @@ def inspect_page(row: dict) -> dict:
         for chunk in response.iter_content(64 * 1024):
             body.extend(chunk)
             if len(body) > MAX_RESPONSE_BYTES:
-                raise RuntimeError(f"response-exceeded-{MAX_RESPONSE_BYTES}-byte-cap")
+                raise RuntimeError(BYTE_CAP_MESSAGE)
         result.update({
             "contentSha256": hashlib.sha256(body).hexdigest(),
             "contentType": response.headers.get("Content-Type"),
@@ -309,7 +316,7 @@ def inspect_page(row: dict) -> dict:
             for url in _probe_candidates(requested_url, response.url, parser.links)
         ]
     except (requests.RequestException, RuntimeError) as exc:
-        result["retrievalError"] = f"{type(exc).__name__}:{exc}"
+        result["retrievalError"] = _retrieval_error(exc)
         result["secondaryProbes"] = []
     result["discoveryReason"] = _specific_reason(
         result["httpStatus"], result["retrievalError"],
@@ -343,7 +350,7 @@ def inspect_supplement(identifier: str, probe: dict) -> dict:
         for chunk in response.iter_content(64 * 1024):
             body.extend(chunk)
             if len(body) > MAX_RESPONSE_BYTES:
-                raise RuntimeError(f"response-exceeded-{MAX_RESPONSE_BYTES}-byte-cap")
+                raise RuntimeError(BYTE_CAP_MESSAGE)
         result.update({
             "contentSha256": hashlib.sha256(body).hexdigest(),
             "httpStatus": response.status_code,
@@ -360,7 +367,7 @@ def inspect_supplement(identifier: str, probe: dict) -> dict:
                     result["resultCount"] = payload[key]
                     break
     except (requests.RequestException, RuntimeError) as exc:
-        result["retrievalError"] = f"{type(exc).__name__}:{exc}"
+        result["retrievalError"] = _retrieval_error(exc)
     return result
 
 

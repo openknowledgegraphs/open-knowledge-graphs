@@ -41,6 +41,7 @@ def write(path, value):
 def collect_access(runtime):
     """At most eight requests, no redirects/retries, 20s and 5MB per response."""
     rows = []
+    cap_message = 'access evidence exceeds 5MB cap'
     for key in KEYS:
         source = load_first_party_sources()[key]
         for kind, url in [('robots', source.robots_url), ('terms', source.terms_url)]:
@@ -52,13 +53,15 @@ def collect_access(runtime):
                     for chunk in response.iter_content(65536):
                         body.extend(chunk)
                         if len(body) > 5_000_000:
-                            raise ValueError('access evidence exceeds 5MB cap')
+                            raise ValueError(cap_message)
                     target = runtime / 'access' / f'{key}-{kind}.txt'
                     target.parent.mkdir(parents=True, exist_ok=True)
                     target.write_bytes(body)
                     row.update(sha256=digest(target), bytes=len(body), file=str(target.relative_to(ROOT)))
             except (requests.RequestException, ValueError) as exc:
-                row['error'] = str(exc)
+                # Request exceptions quote the address, so record only their type.
+                message = cap_message if str(exc) == cap_message else 'request failed'
+                row['error'] = f'{type(exc).__name__}: {message}'
             rows.append(row)
     write(runtime / 'access-evidence.json', rows)
     return rows

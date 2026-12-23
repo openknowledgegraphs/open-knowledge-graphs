@@ -154,7 +154,9 @@ def _check(page: dict, fetcher) -> dict:
             result["providerCandidates"] = candidates[:20]
     except (requests.RequestException, DiscoveryMonitorError) as exc:
         result["change"] = "unreachable"
-        result["retrievalError"] = f"{type(exc).__name__}:{exc}"
+        # Request exceptions quote the address, so record only their type.
+        message = exc if isinstance(exc, DiscoveryMonitorError) else "request-failed"
+        result["retrievalError"] = f"{type(exc).__name__}:{message}"
     return result
 
 

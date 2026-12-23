@@ -206,7 +206,8 @@ def main(argv: list[str] | None = None) -> int:
                 encoding="utf-8",
             )
     except (OSError, json.JSONDecodeError, QualificationAuditError) as exc:
-        print(f"Task 40 qualification audit failed: {exc}", file=sys.stderr)
+        message = exc if isinstance(exc, QualificationAuditError) else type(exc).__name__
+        print(f"Task 40 qualification audit failed: {message}", file=sys.stderr)
         return 1
     print(
         "Task 40 qualification audit valid: "

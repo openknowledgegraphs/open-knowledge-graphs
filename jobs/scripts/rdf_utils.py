@@ -1,9 +1,11 @@
 """Deterministic RDF serialization helpers."""
 
+import re
 from pathlib import Path
 
-from rdflib import BNode, Graph
+from rdflib import BNode, Graph, URIRef
 from rdflib.compare import to_canonical_graph
+from rdflib.namespace import SH
 
 
 def write_deterministic_turtle(graph: Graph, destination: Path) -> None:
@@ -27,3 +29,13 @@ def write_deterministic_turtle(graph: Graph, destination: Path) -> None:
     for triple in triples:
         stable.add(triple)
     stable.serialize(destination=str(destination), format="turtle")
+
+
+def failed_properties(results: Graph) -> str:
+    """List the properties a SHACL report names, without the values it quotes."""
+    names = {
+        re.split("[#/]", path)[-1]
+        for path in results.objects(None, SH.resultPath)
+        if isinstance(path, URIRef)
+    }
+    return ", ".join(sorted(names)) or "no property named"

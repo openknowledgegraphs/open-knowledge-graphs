@@ -793,7 +793,7 @@ def _base_record(
     }.get(source.provider, set())
     if parsed.hostname not in allowed_posting_hosts:
         raise FirstPartySourceError(
-            f"{source.key} posting URL uses an unapproved host {parsed.hostname!r}"
+            f"{source.key} posting URL uses an unapproved host"
         )
     if source.key == "first-party-public-library-of-science":
         if (
@@ -1937,7 +1937,7 @@ def workday_records(payload, source: FirstPartySource) -> list[dict]:
                 or external_path in discovered
             ):
                 raise FirstPartySourceError(
-                    f"Workday listing contains an invalid or duplicate job path: {external_path!r}"
+                    "Workday listing contains an invalid or duplicate job path"
                 )
             discovered[external_path] = item
     if sorted(unavailable) != payload.get("unavailableRequisitions", []):
@@ -3122,7 +3122,7 @@ class _SelectMindsListingParser(HTMLParser):
                 or parsed.fragment
             ):
                 raise FirstPartySourceError(
-                    f"SelectMinds result contains an invalid job URL: {url}"
+                    "SelectMinds result contains an invalid job URL"
                 )
             self.links.add(urlunparse(parsed))
         if self._location_depth:
@@ -3357,11 +3357,12 @@ def selectminds_records(payload, source: FirstPartySource) -> list[dict]:
         ):
             raise FirstPartySourceError(
                 "SelectMinds detail violates its exact Medicine contract "
-                f"(urlId={match.group(1) if match else None!r}, "
-                f"jobId={parser.job_id!r}, requisitionId={parser.requisition_id!r}, "
+                f"(jobIdMatches={bool(match) and parser.job_id == match.group(1)}, "
+                f"requisitionIdPresent={bool(parser.requisition_id)}, "
                 f"descriptions={parser.description_count}, "
                 f"descriptionBytes={len(parser.description.encode('utf-8'))}, "
-                f"location={detail_location!r}, titlePresent={bool(parser.title)})"
+                f"locationMatches={detail_location == exact_location}, "
+                f"titlePresent={bool(parser.title)})"
             )
         records.append(_base_record(
             source,
@@ -3629,8 +3630,7 @@ def microsoft_research_records(payload, source: FirstPartySource) -> list[dict]:
             ):
                 raise FirstPartySourceError(
                     "Microsoft Research complete API record violates its exact "
-                    f"permalink/content contract (id={source_id!r}, slug={slug!r}, "
-                    f"permalink={permalink!r}, recordUrl={url!r}, contentBytes="
+                    "permalink/content contract (contentBytes="
                     f"{len(_strip_html(str(item.get('content') or '')).encode('utf-8'))})"
                 )
             if apply_url and not re.fullmatch(
@@ -3823,7 +3823,7 @@ def _fetch_body_from_hosts(
         or parsed.username or parsed.password or parsed.fragment
     ):
         raise FirstPartySourceError(
-            f"{source.key} detail URL escaped its reviewed hosts: {endpoint}"
+            f"{source.key} detail URL escaped its reviewed hosts"
         )
     try:
         response = requests.get(

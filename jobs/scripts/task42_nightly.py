@@ -144,6 +144,16 @@ def _atomic_json(path: Path, value) -> None:
     os.replace(temporary, path)
 
 
+def _error_text(exc: Exception) -> str:
+    """Return our own error messages, but only the type of any other exception.
+
+    Other exceptions can quote a request address or a value from the source.
+    """
+    ours = (NightlyRunError, LivePipelineError, FirstPartySourceError, SourceScheduleError)
+    message = exc if isinstance(exc, ours) else "unexpected failure"
+    return f"{type(exc).__name__}: {message}"
+
+
 def _source_worker(source_key: str, output: str) -> None:
     source_progress.configure(Path(output).with_suffix(".progress.json"))
     result = {"error": None, "rawPayload": None, "run": None}
@@ -157,7 +167,7 @@ def _source_worker(source_key: str, output: str) -> None:
         result["rawPayload"] = json.loads(raw_path.read_text(encoding="utf-8"))
         result["run"] = run
     except (LivePipelineError, FirstPartySourceError, OSError, ValueError) as exc:
-        result["error"] = f"{type(exc).__name__}: {exc}"
+        result["error"] = _error_text(exc)
     _atomic_json(Path(output), result)
 
 
@@ -380,7 +390,7 @@ def run_nightly(
                             force_refresh=force_refresh,
                         )
                 except (LivePipelineError, FirstPartySourceError, OSError, ValueError) as exc:
-                    error = f"replay failed: {type(exc).__name__}: {exc}"
+                    error = f"replay failed: {_error_text(exc)}"
                 else:
                     last_refreshed_source = due[key]
                     source_results.append({
@@ -499,7 +509,7 @@ def main(argv: list[str] | None = None) -> int:
         NightlyRunError, LivePipelineError, FirstPartySourceError,
         SourceScheduleError, OSError, ValueError,
     ) as exc:
-        print(f"Nightly production refresh failed before publication: {exc}", file=sys.stderr)
+        print(f"Nightly production refresh failed before publication: {_error_text(exc)}", file=sys.stderr)
         return 1
     if args.github_output:
         with args.github_output.open("a", encoding="utf-8") as stream:
