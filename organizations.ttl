@@ -2494,7 +2494,8 @@ orgtype:role-standards-steward a owl:Class ;
     dcterms:identifier "franz-inc" ;
     owl:sameAs <http://www.wikidata.org/entity/Q11333728> ;
     kgjobs:active true ;
-    kgjobs:inclusionEvidence <https://openknowledgegraphs.com/organization/franz-inc/evidence/660d37f6d2946ec2> ;
+    kgjobs:inclusionEvidence <https://openknowledgegraphs.com/organization/franz-inc/evidence/660d37f6d2946ec2>,
+        <https://openknowledgegraphs.com/organization/franz-inc/evidence/agraph-python-license> ;
     kgjobs:lastVerified "2026-08-27"^^xsd:date ;
     kgjobs:reviewStatus "evidence-reviewed" ;
     okg:jobsProductionEnabled false ;
@@ -2504,9 +2505,12 @@ orgtype:role-standards-steward a owl:Class ;
 <https://openknowledgegraphs.com/organization/franz-inc/evidence/660d37f6d2946ec2> a kgjobs:InclusionEvidence ;
     dcterms:date "2026-08-26"^^xsd:date ;
     dcterms:description "Franz develops AllegroGraph and maintains its MIT-licensed agraph-python client; the client license does not describe the AllegroGraph server." ;
-    dcterms:source <https://www.wikidata.org/wiki/Q4731408>,
-        <https://github.com/franzinc/agraph-python>,
-        <https://github.com/franzinc/agraph-python/blob/master/LICENSE> .
+    dcterms:source <https://www.wikidata.org/wiki/Q4731408> .
+
+<https://openknowledgegraphs.com/organization/franz-inc/evidence/agraph-python-license> a kgjobs:InclusionEvidence ;
+    dcterms:date "2026-12-22"^^xsd:date ;
+    dcterms:description "The MIT license applies to the agraph-python client, not the AllegroGraph server." ;
+    dcterms:source <https://github.com/franzinc/agraph-python/blob/master/LICENSE> .
 
 <https://openknowledgegraphs.com/organization/free-university-of-bozen-bolzano/> a prov:Entity,
         okg:Organization,

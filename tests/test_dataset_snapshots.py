@@ -60,6 +60,16 @@ class DatasetSnapshotTests(unittest.TestCase):
         self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup)
         self.base=Path(self.tmp.name);self.root=self.base/'root';self.terms=fixture(self.root)
 
+    def test_reprojection_refreshes_stale_organization_names(self):
+        shutil.copy2(ROOT/'organizations.ttl', self.root/'organizations.ttl')
+        tags.write_json(self.root/'data/organizations.json', {'organizations': [{'name': 'Old name'}]})
+        with patch.object(tags, 'load_vocabulary', return_value=(self.terms, 'version')):
+            snapshots.reproject(self.root, {k: {'terms': list(self.terms.values())} for k in snapshots.KINDS})
+        payload=tags.read(self.root/'data/organizations.json')
+        rows={r['identifier']: r for r in payload['organizations']}
+        self.assertEqual(rows['finnish-terminology-centre-tsk']['name'], 'Finnish Terminology Centre')
+        self.assertEqual(len(rows), 153)
+
     def seal(self,kind='jobs',name='bundle'):
         destination=self.base/name
         snapshots.bundle(self.root,kind,destination,'abc123')

@@ -271,6 +271,10 @@ def reproject(root, old_vocabularies):
         tags.write_json(previous/f'{kind}-vocabulary.json', vocabulary)
     # Repair saved or freshly acquired snapshots before reviewing their tags.
     sys.path.insert(0, str(ROOT/'jobs/scripts'))
+    # Organization identities come from maintained inputs, not an older snapshot.
+    if (root/"organizations.ttl").exists():
+        from organization_registry import build_projection, write_projection
+        write_projection(build_projection(root/"organizations.ttl"), root/"data/organizations.json")
     from repair_job_provenance import repair
     print(json.dumps({'jobProvenanceRepair': repair(root)}))
     # Review log from the publisher checkout wins over older snapshot results.
