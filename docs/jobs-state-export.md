@@ -116,8 +116,53 @@ python jobs/scripts/restore_source_state.py --runtime jobs/runtime
 ```
 
 The last command should report an empty `missingSourceSnapshots` list. This
-prepares a local checkout only. It does not change the Actions cache or the
-stored snapshot that the refresh workflow starts from.
+prepares a local checkout only. To give the state back to the refresh workflow,
+use the next section.
+
+## Recover the refresh workflow's state
+
+The refresh starts from the stored snapshot and an Actions cache. If that cache is
+lost, `Install Jobs Source State` makes a new one from a stored bundle. It runs by
+hand, from `main` only. It never collects and does not change the stored snapshot.
+
+1. In the log of the latest successful `Export Jobs Source State` run, copy the
+   `object` and `sha256` values. The bundle must belong to the snapshot now at the
+   head of `dataset-snapshots/jobs`; any other bundle is refused.
+2. Run `Install Jobs Source State` with both values and `dry_run` on (the default).
+   This does everything except save the cache, so it is also the restore rehearsal.
+3. Run it again with `dry_run` off. The last check must pass: it asks for the cache
+   the way the refresh does and requires the new one.
+4. Start a new `Update KG Jobs Data` or refresh run. Do not repeat an old run: it
+   looks first for the cache with its own run ID.
+
+The install waits for a refresh or jobs run and makes later ones wait. It refuses to
+start while a publication run is active; try again when that has finished. A
+publication normally follows each refresh.
+
+If no bundle matches the head snapshot, this workflow cannot help. Do not work
+around the check: state from another run does not fit the stored snapshot.
+
+After an install, the export keeps failing if the original run's cache is gone,
+because the installed cache is not that run's. It works again after the next refresh
+that stores a snapshot. Keep the bundle you installed until then.
+
+### Why the refresh picks the installed cache
+
+GitHub looks for the exact `key`, then for keys starting with it, then for keys
+starting with `restore-keys`, taking the most recently created match. It searches
+only caches from the same branch or the default branch, saved with the same paths
+and compression
+([reference](https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching)).
+
+- A new refresh asks for its own run ID, which no cache has yet, so it falls through
+  to the newest key starting with `kg-jobs-private-last-good-main-`.
+- The installed key is that prefix plus `restored-<run ID>-<attempt>`. It is created
+  last, while no refresh can save another, so it is the newest. No run ID can match
+  `restored-`, and the attempt keeps the key unique, because a saved key cannot be
+  changed.
+- The install runs on `main` with the same path list and runner type as the refresh.
+
+Any later successful collection saves a newer cache and takes over, as usual.
 
 ## Sources removed from the registry
 
