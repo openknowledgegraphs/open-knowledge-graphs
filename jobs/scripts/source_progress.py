@@ -2,9 +2,12 @@
 import json
 from contextlib import contextmanager
 from datetime import datetime, timezone
+import errno
 import os
+import sys
 import threading
 import time
+import traceback
 from pathlib import Path
 
 _lock = threading.Lock()
@@ -45,6 +48,22 @@ def read(path):
 # request headers or credentials. Flush immediately for GitHub's live log viewer.
 def emit(event, **fields):
     print(json.dumps({"event": event, "timestamp": datetime.now(timezone.utc).isoformat(), **fields}, sort_keys=True), flush=True)
+
+
+def error_name(exc):
+    """Name an exception by type, plus the errno of a system error, never its text."""
+    name = type(exc).__name__
+    number = getattr(exc, "errno", None)
+    if isinstance(exc, OSError) and isinstance(number, int):
+        name += f" {errno.errorcode.get(number, number)}"
+    return name
+
+
+def print_unexpected(_type, exc, trace):
+    """``sys.excepthook`` that prints no message, source line or chained exception."""
+    print(f"Unexpected {error_name(exc)}", file=sys.stderr)
+    for frame, line in traceback.walk_tb(trace):
+        print(f"  {frame.f_code.co_filename}:{line}", file=sys.stderr, flush=True)
 
 
 def safe_snapshot(state):
