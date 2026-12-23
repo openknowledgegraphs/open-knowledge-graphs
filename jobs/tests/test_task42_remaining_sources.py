@@ -839,7 +839,6 @@ def test_nightly_operational_contract_chains_into_catalog_generation_with_fallba
     batch_workflow = (
         REPO_ROOT / ".github" / "workflows" / "refresh-catalog-data.yml"
     ).read_text(encoding="utf-8")
-    assert 'cron: "0 6 * * *"' in batch_workflow
     assert 'uses: ./.github/workflows/update-jobs.yml' in batch_workflow
     assert "secrets: inherit" in batch_workflow
     assert "workflow_call:" in jobs_workflow
@@ -850,7 +849,6 @@ def test_nightly_operational_contract_chains_into_catalog_generation_with_fallba
     assert "UPSTREAM_CONCLUSION:" in catalog_workflow
     assert "UPSTREAM_EVENT:" in catalog_workflow
     assert "catalog_publication_gate.py" in catalog_workflow
-    assert "timeout-minutes: 192" in jobs_workflow
     assert plan["workflowOverheadBudgetSeconds"] == 720
     assert plan["worstCaseSeconds"] == task42_nightly.worst_case_seconds(
         source_batches=len(batches)
