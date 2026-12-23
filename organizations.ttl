@@ -1823,7 +1823,7 @@ orgtype:role-standards-steward a owl:Class ;
         orgtype:kind-nonprofit-foundation,
         orgtype:role-vocabulary-maintainer,
         schema:Organization ;
-    dcterms:description "organization" ;
+    dcterms:description "American membership association supporting the preservation and interpretation of state and local history" ;
     dcterms:identifier "american-association-for-state-and-local-history" ;
     owl:sameAs <http://www.wikidata.org/entity/Q4743036> ;
     kgjobs:active true ;
@@ -1874,7 +1874,8 @@ orgtype:role-standards-steward a owl:Class ;
     kgjobs:lastVerified "2026-08-26"^^xsd:date ;
     kgjobs:reviewStatus "evidence-reviewed" ;
     okg:jobsProductionEnabled false ;
-    schema:name "American Folklore Society" .
+    schema:name "American Folklore Society" ;
+    schema:url <https://americanfolkloresociety.org/> .
 
 <https://openknowledgegraphs.com/organization/american-folklore-society/evidence/1e8a534e1dbd481a> a kgjobs:InclusionEvidence ;
     dcterms:date "2026-08-26"^^xsd:date ;
@@ -2109,7 +2110,7 @@ orgtype:role-standards-steward a owl:Class ;
     kgjobs:reviewStatus "evidence-reviewed" ;
     okg:jobsProductionEnabled false ;
     schema:name "Bibliothèque de l'Université Laval" ;
-    schema:url <https://www5.bibl.ulaval.ca> .
+    schema:url <https://www.bibl.ulaval.ca/> .
 
 <https://openknowledgegraphs.com/organization/bibliotheque-de-l-universite-laval/evidence/38f5ea227e4010b5> a kgjobs:InclusionEvidence ;
     dcterms:date "2026-08-26"^^xsd:date ;
@@ -2423,7 +2424,7 @@ orgtype:role-standards-steward a owl:Class ;
         orgtype:kind-consortium-association,
         orgtype:role-vocabulary-maintainer,
         schema:Organization ;
-    dcterms:description "EU research project under the Framework Programmes" ;
+    dcterms:description "European research infrastructure providing access to Holocaust sources and expertise" ;
     dcterms:identifier "european-holocaust-research-infrastructure" ;
     owl:sameAs <http://www.wikidata.org/entity/Q21755493> ;
     kgjobs:active true ;
@@ -2466,7 +2467,7 @@ orgtype:role-standards-steward a owl:Class ;
         orgtype:kind-consortium-association,
         orgtype:role-vocabulary-maintainer,
         schema:Organization ;
-    dcterms:description "general interest association prducing terminology services" ;
+    dcterms:description "general interest association producing terminology services" ;
     dcterms:identifier "finnish-terminology-centre-tsk" ;
     kgjobs:careersPage <https://sanastokeskus.fi/tsk/fi/avoimet_ty%C3%B6paikat-35.html> ;
     owl:sameAs <http://www.wikidata.org/entity/Q94778608> ;
@@ -2475,7 +2476,9 @@ orgtype:role-standards-steward a owl:Class ;
     kgjobs:lastVerified "2026-08-26"^^xsd:date ;
     kgjobs:reviewStatus "evidence-reviewed" ;
     okg:jobsProductionEnabled false ;
-    schema:name "Finnish Terminology Centre TSK" .
+    schema:alternateName "Finnish Terminology Centre TSK" ;
+    schema:name "Finnish Terminology Centre" ;
+    schema:url <https://sanastokeskus.fi/tsk/en> .
 
 <https://openknowledgegraphs.com/organization/finnish-terminology-centre-tsk/evidence/65505dad3a2d615e> a kgjobs:InclusionEvidence ;
     dcterms:date "2026-08-26"^^xsd:date ;
@@ -2487,10 +2490,12 @@ orgtype:role-standards-steward a owl:Class ;
         orgtype:kind-commercial-enterprise,
         orgtype:role-open-source-steward,
         schema:Organization ;
+    dcterms:description "American software company developing knowledge graph and Common Lisp technologies" ;
     dcterms:identifier "franz-inc" ;
     owl:sameAs <http://www.wikidata.org/entity/Q11333728> ;
     kgjobs:active true ;
-    kgjobs:inclusionEvidence <https://openknowledgegraphs.com/organization/franz-inc/evidence/660d37f6d2946ec2> ;
+    kgjobs:inclusionEvidence <https://openknowledgegraphs.com/organization/franz-inc/evidence/660d37f6d2946ec2>,
+        <https://openknowledgegraphs.com/organization/franz-inc/evidence/agraph-python-license> ;
     kgjobs:lastVerified "2026-08-27"^^xsd:date ;
     kgjobs:reviewStatus "evidence-reviewed" ;
     okg:jobsProductionEnabled false ;
@@ -2499,8 +2504,13 @@ orgtype:role-standards-steward a owl:Class ;
 
 <https://openknowledgegraphs.com/organization/franz-inc/evidence/660d37f6d2946ec2> a kgjobs:InclusionEvidence ;
     dcterms:date "2026-08-26"^^xsd:date ;
-    dcterms:description "AllegroGraph credits this candidate through P178." ;
+    dcterms:description "Franz develops AllegroGraph and maintains its MIT-licensed agraph-python client; the client license does not describe the AllegroGraph server." ;
     dcterms:source <https://www.wikidata.org/wiki/Q4731408> .
+
+<https://openknowledgegraphs.com/organization/franz-inc/evidence/agraph-python-license> a kgjobs:InclusionEvidence ;
+    dcterms:date "2026-12-22"^^xsd:date ;
+    dcterms:description "The MIT license applies to the agraph-python client, not the AllegroGraph server." ;
+    dcterms:source <https://github.com/franzinc/agraph-python/blob/master/LICENSE> .
 
 <https://openknowledgegraphs.com/organization/free-university-of-bozen-bolzano/> a prov:Entity,
         okg:Organization,
@@ -3595,6 +3605,7 @@ orgtype:role-standards-steward a owl:Class ;
         orgtype:kind-commercial-enterprise,
         orgtype:role-vocabulary-maintainer,
         schema:Organization ;
+    dcterms:description "Norwegian company providing book metadata and digital infrastructure for the book industry" ;
     dcterms:identifier "q107620349" ;
     owl:sameAs <http://www.wikidata.org/entity/Q107620349> ;
     kgjobs:active true ;

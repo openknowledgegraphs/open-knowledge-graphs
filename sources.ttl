@@ -1058,7 +1058,9 @@ kgjs:remotive a dcat:Dataset ;
 src:WikidataOntologyEligibilityPolicy a okg:SourceEligibilityPolicy ;
     okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
     okg:sourceDataset src:WikidataDataset ;
-    okg:sourceExclusion src:exclude-Q30079268,
+    okg:sourceExclusion src:exclude-Q138493777,
+        src:exclude-Q18159905,
+        src:exclude-Q30079268,
         src:exclude-Q138494985,
         src:exclude-Q138494916,
         src:exclude-Q138494613,
@@ -3234,3 +3236,17 @@ src:include-Q142746524 a okg:SourceInclusion ;
     okg:sourceDataset src:WikidataDataset ;
     okg:sourceEntity wd:Q142746524 ;
     okg:targetTerm okg:Benchmark .
+
+# Reviewed catalog exclusions from metadata batches #504 and #505.
+src:exclude-Q138493777 a okg:SourceExclusion ;
+    dcterms:description "Gliomarker is a curated biomarker database. Its reviewed implementation embeds external PreMedKB; this does not establish a standalone Gliomarker knowledge graph. Reconsider with resource-specific graph evidence."@en ;
+    dcterms:source <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/504>,
+        <https://github.com/yjcyxky/gliomarker/blob/ee375cb6727cfec76ef3db4f504c84faf762e010/src/views/biomarker/BiomarkerDetails.vue>,
+        <https://github.com/yjcyxky/gliomarker/blob/ee375cb6727cfec76ef3db4f504c84faf762e010/public/static/docs/download.md> ;
+    okg:sourceEntity wd:Q138493777 .
+
+src:exclude-Q18159905 a okg:SourceExclusion ;
+    dcterms:description "Deleted English Wikipedia Dorset dialect glossary. No maintained replacement was established; an archived copy is not a new official resource. Preserve the historical Wikidata item."@en ;
+    dcterms:source <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/505>,
+        <https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/Glossary_of_Dorset_dialect_words> ;
+    okg:sourceEntity wd:Q18159905 .
