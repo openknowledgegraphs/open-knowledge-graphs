@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:22:07Z",
+  "generatedAt": "2026-12-23T06:23:16Z",
   "items": [
     {
       "aliases": [],
@@ -1831,7 +1831,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "reviewed-empty",
+          "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -9050,14 +9050,14 @@
       ],
       "homepage": "https://www.cognee.ai/",
       "latestRelease": {
-        "date": "2026-12-18",
+        "date": "2026-12-22",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/75e5d4fdebbae37bccb2f9c6f366a0ff",
+            "node": "http://www.wikidata.org/value/0759e56ac6befc5ad5034de44dbd0756",
             "precision": 11,
-            "value": "2026-12-18T00:00:00Z"
+            "value": "2026-12-22T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -9071,17 +9071,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-18T00:00:00Z"
+              "value": "2026-12-22T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/a4130433766d18cc1e10d886efa099bb1d2877f5": {
+          "http://www.wikidata.org/reference/4c65adb208e37ba3df2df96fdcf7bfb13356c0b8": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 1.6.17",
+                "value": "Release 1.6.18",
                 "xml:lang": "en"
               }
             ],
@@ -9089,35 +9089,35 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-18T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-19T00:00:00Z"
+                "value": "2026-12-23T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/topoteretes/cognee/releases/tag/v1.6.17"
+                "value": "https://github.com/topoteretes/cognee/releases/tag/v1.6.18"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140639987-7976373A-134C-4EC8-B46D-83A2E0BB41E9",
-        "version": "1.6.17"
+        "statement": "http://www.wikidata.org/entity/statement/Q140639987-09281CA8-7D28-4F90-A7C2-781060362DA3",
+        "version": "1.6.18"
       },
-      "latestVersion": "1.6.17",
+      "latestVersion": "1.6.18",
       "licenses": [
         "Apache License 2.0"
       ],
       "programmingLanguages": [
         "Python"
       ],
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-22",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -13877,7 +13877,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "reviewed-empty",
+          "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -15415,7 +15415,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/software/f-uji/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "software service for automated assessment of the FAIRness of research data objects",
       "detailStatements": [
         {
@@ -15574,7 +15577,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "software service for automated assessment of the FAIRness of research data objects",
+              "reviewState": "reviewed",
+              "source": "https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/503",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": [
           {
             "broader": [],
@@ -15592,6 +15610,7 @@
           }
         ]
       },
+      "softwareType": "Data Quality & Validation",
       "sourceRepo": "https://github.com/pangaea-data-publisher/fuji",
       "title": "F-UJI",
       "types": [
@@ -15624,7 +15643,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/740b8e937b7ec58937f289d27d13fbb5b890923594f669a61ecae0c54f9f3d85",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/ec2c7d060ecc54d21165ddf9115f5e33316ac8c4c32ab2608d4d4bb13e217658",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -15714,7 +15733,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "reviewed-empty",
+          "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -18710,7 +18729,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "reviewed-empty",
+          "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -18961,7 +18980,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/8a78d581fcd147acab6d81256b3d319f6c00a843474b031e6382818505323d97",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/2fe24c9b929ddf189b9dd808ab733ec33a975d9d6d699a3dc28861fb93b070d3",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -21702,7 +21721,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "reviewed-empty",
+          "status": "complete",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -24685,14 +24704,14 @@
       ],
       "homepage": "https://hindsight.ai/oss",
       "latestRelease": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/be7ba7a59b6340e7718d19ee5d06dfa3",
+            "node": "http://www.wikidata.org/value/0759e56ac6befc5ad5034de44dbd0756",
             "precision": 11,
-            "value": "2026-12-21T00:00:00Z"
+            "value": "2026-12-22T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -24706,17 +24725,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-21T00:00:00Z"
+              "value": "2026-12-22T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/e8f157ef85b0ff52a1ed061965ea65346f63c20d": {
+          "http://www.wikidata.org/reference/cb375c1e774a55aac2150d58824c6f38d19b89c3": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 1.4.0",
+                "value": "Release 1.4.1",
                 "xml:lang": "en"
               }
             ],
@@ -24724,35 +24743,35 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-21T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-22T00:00:00Z"
+                "value": "2026-12-23T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/hindsightai/hindsight/releases/tag/v1.4.0"
+                "value": "https://github.com/hindsightai/hindsight/releases/tag/v1.4.1"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142686668-F6761379-8DAA-4D3C-B390-C356F255F6C0",
-        "version": "1.4.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142686668-5BE4A4A6-F8A6-4347-A39B-E98CE3DB173F",
+        "version": "1.4.1"
       },
-      "latestVersion": "1.4.0",
+      "latestVersion": "1.4.1",
       "licenses": [
         "MIT License"
       ],
       "programmingLanguages": [
         "Python"
       ],
-      "releaseDate": "2026-12-21",
+      "releaseDate": "2026-12-22",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -29328,7 +29347,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/3f94567d9ed5f1a59029525aaf4e4fdaa92f3342e6723bb3c61e9357d50d25fd",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/1b262bd1a2fd90b5d7c6fa15c97fee3a0a058b522a791d88d7030c89246835df",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -30889,51 +30908,71 @@
       ],
       "homepage": "https://kosmeo.dev/",
       "latestRelease": {
-        "date": "2026-12-14",
+        "date": "2026-12-21",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/5b48c4d1eccc24e8058bad5f8529d393",
+            "node": "http://www.wikidata.org/value/be7ba7a59b6340e7718d19ee5d06dfa3",
             "precision": 11,
-            "value": "2026-12-14T00:00:00Z"
+            "value": "2026-12-21T00:00:00Z"
           }
         ],
         "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
           "http://www.wikidata.org/prop/qualifier/P577": [
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-14T00:00:00Z"
+              "value": "2026-12-21T00:00:00Z"
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/531aae4dabfcf0278155f0bc9596621b4fa9cf7c": {
+          "http://www.wikidata.org/reference/07f3b18754772483a55ffea9b1bb275a89e78787": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.4.1",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-21T00:00:00Z"
+              }
+            ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-15T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/GrafeoDB/kosmeo/releases/tag/v0.4.0"
+                "value": "https://github.com/GrafeoDB/kosmeo/releases/tag/v0.4.1"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142609988-4D8B6606-032A-4D18-9AD8-25B66B2FBDDF",
-        "version": "0.4.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142609988-FAD4E58E-7BF3-4122-8725-00BAAD662622",
+        "version": "0.4.1"
       },
-      "latestVersion": "0.4.0",
+      "latestVersion": "0.4.1",
       "licenses": [
         "Apache License 2.0"
       ],
-      "releaseDate": "2026-12-14",
+      "releaseDate": "2026-12-21",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -31423,14 +31462,14 @@
       ],
       "homepage": "https://ladybugdb.com/",
       "latestRelease": {
-        "date": "2026-11-29",
+        "date": "2026-12-20",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/d5f7a2c6aafccfeb0ed6b2aa93d90fc8",
+            "node": "http://www.wikidata.org/value/80788cb2eb7d82666e621c02e228c699",
             "precision": 11,
-            "value": "2026-11-29T00:00:00Z"
+            "value": "2026-12-20T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -31444,17 +31483,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-11-29T00:00:00Z"
+              "value": "2026-12-20T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/9ac4f13ef6059fd686a13a64c966c1b75af73551": {
+          "http://www.wikidata.org/reference/31f8b2ba30d7a845e8e4f944b41b9505db246ba1": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.23.1",
+                "value": "Release 0.24.0",
                 "xml:lang": "en"
               }
             ],
@@ -31462,32 +31501,32 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-29T00:00:00Z"
+                "value": "2026-12-20T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-30T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/LadybugDB/ladybug/releases/tag/v0.23.1"
+                "value": "https://github.com/LadybugDB/ladybug/releases/tag/v0.24.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q141919776-B7601840-990B-4D5C-845C-263513197A2F",
-        "version": "0.23.1"
+        "statement": "http://www.wikidata.org/entity/statement/Q141919776-7EE10106-0B55-4340-B306-C8B0C8029D4A",
+        "version": "0.24.0"
       },
-      "latestVersion": "0.23.1",
+      "latestVersion": "0.24.0",
       "licenses": [
         "MIT License"
       ],
-      "releaseDate": "2026-11-29",
+      "releaseDate": "2026-12-20",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -32506,7 +32545,7 @@
           "id": "https://openknowledgegraphs.com/entities/javascript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/febed1e7bf18c2c4e5faa539a74bf487b67cb6fbe8d899e8acde9713735f75ff",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/b17543f9a683f1d3065b199c95b86c1873ce0cec4d9730de8435ac88f5d32ad0",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -36327,14 +36366,14 @@
       ],
       "homepage": "https://mnemoverse.com",
       "latestRelease": {
-        "date": "2026-12-18",
+        "date": "2026-12-20",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/75e5d4fdebbae37bccb2f9c6f366a0ff",
+            "node": "http://www.wikidata.org/value/80788cb2eb7d82666e621c02e228c699",
             "precision": 11,
-            "value": "2026-12-18T00:00:00Z"
+            "value": "2026-12-20T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -36348,17 +36387,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-18T00:00:00Z"
+              "value": "2026-12-20T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/5eaa849f66e81f196db3bcd7cb6aa93f99840fd2": {
+          "http://www.wikidata.org/reference/47455b970fa27a7bb489ffa3a5356c8aa3659769": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.20.0",
+                "value": "Release 0.21.0",
                 "xml:lang": "en"
               }
             ],
@@ -36366,35 +36405,35 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-18T00:00:00Z"
+                "value": "2026-12-20T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-19T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/mnemoverse/mcp-memory-server/releases/tag/v0.20.0"
+                "value": "https://github.com/mnemoverse/mcp-memory-server/releases/tag/v0.21.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q141108527-CC3160DF-8930-4273-AAAE-C26C6EF2C28E",
-        "version": "0.20.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q141108527-8E76E4DD-E6F7-4576-B4E1-39D12D9B9AC7",
+        "version": "0.21.0"
       },
-      "latestVersion": "0.20.0",
+      "latestVersion": "0.21.0",
       "licenses": [
         "MIT License"
       ],
       "programmingLanguages": [
         "TypeScript"
       ],
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-20",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -39164,14 +39203,14 @@
       ],
       "homepage": "https://neo4j.com/docs/ontology-graph-spec/libraries/",
       "latestRelease": {
-        "date": "2026-12-10",
+        "date": "2026-12-21",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/33aa849ab827bf840cc8539a83fe62ce",
+            "node": "http://www.wikidata.org/value/be7ba7a59b6340e7718d19ee5d06dfa3",
             "precision": 11,
-            "value": "2026-12-10T00:00:00Z"
+            "value": "2026-12-21T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -39185,17 +39224,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-10T00:00:00Z"
+              "value": "2026-12-21T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/710fac07247779424af55de395c04263098aaf9e": {
+          "http://www.wikidata.org/reference/bb9e187eea63067b0aaf832194473a13bfb31472": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 2.0.0",
+                "value": "Release 3.0.0",
                 "xml:lang": "en"
               }
             ],
@@ -39203,32 +39242,32 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-10T00:00:00Z"
+                "value": "2026-12-21T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-11T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/neo4j/ontology-graph-spec/releases/tag/release/v2.0.0"
+                "value": "https://github.com/neo4j/ontology-graph-spec/releases/tag/release/v3.0.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142150688-2C29E75E-50C5-4AE5-8563-823388FDB106",
-        "version": "2.0.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142150688-845DB018-BD60-4CA4-A2A0-F0AF7F932681",
+        "version": "3.0.0"
       },
-      "latestVersion": "2.0.0",
+      "latestVersion": "3.0.0",
       "licenses": [
         "Apache License 2.0"
       ],
-      "releaseDate": "2026-12-10",
+      "releaseDate": "2026-12-21",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -40573,14 +40612,14 @@
       ],
       "homepage": "https://github.com/NVIDIA/auto-ontology",
       "latestRelease": {
-        "date": "2026-12-09",
+        "date": "2026-12-22",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/6da5fbea5d540646c55f2c5c3f1a2617",
+            "node": "http://www.wikidata.org/value/0759e56ac6befc5ad5034de44dbd0756",
             "precision": 11,
-            "value": "2026-12-09T00:00:00Z"
+            "value": "2026-12-22T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -40594,17 +40633,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-09T00:00:00Z"
+              "value": "2026-12-22T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/e32f3c4f63408d821d130d84b8681549ce0651f7": {
+          "http://www.wikidata.org/reference/30bfd821252927aca61134deb61a804e3de4cc16": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 1.4.0",
+                "value": "Release 1.5.0",
                 "xml:lang": "en"
               }
             ],
@@ -40612,28 +40651,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-09T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-10T00:00:00Z"
+                "value": "2026-12-23T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/NVIDIA/auto-ontology/releases/tag/v1.4.0"
+                "value": "https://github.com/NVIDIA/auto-ontology/releases/tag/v1.5.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142056494-98E2540C-A403-4DC7-95D1-DE4D7D15FD0D",
-        "version": "1.4.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142056494-8A4807E5-7191-4624-B37D-45011F9EA724",
+        "version": "1.5.0"
       },
-      "latestVersion": "1.4.0",
+      "latestVersion": "1.5.0",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -40641,7 +40680,7 @@
         "Python",
         "TypeScript"
       ],
-      "releaseDate": "2026-12-09",
+      "releaseDate": "2026-12-22",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -45520,7 +45559,7 @@
           "id": "http://www.wikidata.org/entity/Q56861590",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/eb372bba14aa951416dcc9595e641efe3f22d9612ed97d12fd565c47c24b09fd",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/b3542dc8231aaee0141676c6c62d3efc9efc8c5377a5d4950b740d4e7ebad76b",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -45536,7 +45575,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/d67becbc6edc7116351666afdc8aeb59ca0e0d44edcb6630b08ceb2e93913d61",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/a2d97ce53e9c2c2217d12a4e71b3fdb4a08ef02f2c13b96d8ad92c0ea72244ee",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -47211,14 +47250,14 @@
       ],
       "homepage": "https://github.com/fabio-rovai/open-ontologies",
       "latestRelease": {
-        "date": "2026-10-23",
+        "date": "2026-12-20",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/a00f12f23e884e3a16f053adbbed60a3",
+            "node": "http://www.wikidata.org/value/80788cb2eb7d82666e621c02e228c699",
             "precision": 11,
-            "value": "2026-10-23T00:00:00Z"
+            "value": "2026-12-20T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -47232,17 +47271,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-10-23T00:00:00Z"
+              "value": "2026-12-20T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/59f6b83b6973fc6ce224ed571473cadb49f6b74e": {
+          "http://www.wikidata.org/reference/9b813f6eca4878b4d2869ae8756b0645559336d1": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 2.1.0",
+                "value": "Release 2.2.0",
                 "xml:lang": "en"
               }
             ],
@@ -47250,32 +47289,32 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-10-23T00:00:00Z"
+                "value": "2026-12-20T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-10-24T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/fabio-rovai/open-ontologies/releases/tag/v2.1.0"
+                "value": "https://github.com/fabio-rovai/open-ontologies/releases/tag/v2.2.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q138644309-36506E0C-185F-4916-A916-ECA5B199AF96",
-        "version": "2.1.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q138644309-75BD751F-2386-44A0-A80D-DAB1BB05DDED",
+        "version": "2.2.0"
       },
-      "latestVersion": "2.1.0",
+      "latestVersion": "2.2.0",
       "licenses": [
         "MIT License"
       ],
-      "releaseDate": "2026-10-23",
+      "releaseDate": "2026-12-20",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -48910,7 +48949,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/09b66c914b27c2128218cdc027c9f3b3cd7b8010820b7a413e9ba142812e672a",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/56d365cffda76c3750e5bfd9f2c52a10642e8132aa299fd55cc6f00161042e6d",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -56398,7 +56437,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/eeba6a03e36e51f7a5facee99bfd54a57df9f64c7bfbba9a285d02e67ba6e375",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/892393042f3a1855a65c39918509e9c25b280c78e765a22cb7052cccb703ba8f",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -56581,7 +56620,7 @@
           "id": "https://openknowledgegraphs.com/entities/python",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/e61b3d544f296170e7c0086903b2929664a5f429a55b5656bcc5acbee006075d",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/0355644bfda5e9b4866056202587794883f111e3a6eb24a271d1e9f9fab71f6e",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -57870,14 +57909,14 @@
       ],
       "homepage": "https://chromewebstore.google.com/detail/rdf-viewer/faagocbckgmgaihajdohdogcjglpeccc",
       "latestRelease": {
-        "date": "2026-11-01",
+        "date": "2026-12-21",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/8996a30d6b2f7c80e7e7919d1ba4b5c8",
+            "node": "http://www.wikidata.org/value/be7ba7a59b6340e7718d19ee5d06dfa3",
             "precision": 11,
-            "value": "2026-11-01T00:00:00Z"
+            "value": "2026-12-21T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -57891,17 +57930,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-11-01T00:00:00Z"
+              "value": "2026-12-21T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/19667425fe808c42c18d22132ab8c49f0b575316": {
+          "http://www.wikidata.org/reference/614646610f55e9a93fab76e6f43de1c81de741eb": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 1.10",
+                "value": "Release 1.11",
                 "xml:lang": "en"
               }
             ],
@@ -57909,35 +57948,35 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-01T00:00:00Z"
+                "value": "2026-12-21T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-15T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/doga/rdf-viewer-chrome-extension/releases/tag/1.10"
+                "value": "https://github.com/doga/rdf-viewer-chrome-extension/releases/tag/1.11"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142501825-DF5CCEBF-94CC-44B4-9310-73CC545F4CE9",
-        "version": "1.10"
+        "statement": "http://www.wikidata.org/entity/statement/Q142501825-798FD81E-1B76-4BB0-A23E-D95DBE37918F",
+        "version": "1.11"
       },
-      "latestVersion": "1.10",
+      "latestVersion": "1.11",
       "licenses": [
         "Apache License 2.0"
       ],
       "programmingLanguages": [
         "JavaScript"
       ],
-      "releaseDate": "2026-11-01",
+      "releaseDate": "2026-12-21",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -59349,7 +59388,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/731ebd49ef5645deaa6e2675359bcbb5635b8f7e41db43855c366c43701685c8",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/018550532cd69fa9b5eb44f5d1ec3ad61e10707aec5eadbcbc649d0febcd1358",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -62673,14 +62712,14 @@
       ],
       "homepage": "https://caviri.github.io/rete/",
       "latestRelease": {
-        "date": "2026-12-18",
+        "date": "2026-12-20",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/75e5d4fdebbae37bccb2f9c6f366a0ff",
+            "node": "http://www.wikidata.org/value/80788cb2eb7d82666e621c02e228c699",
             "precision": 11,
-            "value": "2026-12-18T00:00:00Z"
+            "value": "2026-12-20T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -62694,17 +62733,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-18T00:00:00Z"
+              "value": "2026-12-20T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/ebc1a50e6a32a7a761f997f61514e8a8bf8f80e4": {
+          "http://www.wikidata.org/reference/04a8726975374c674a965c2cd8462ab4346eba45": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.9.0",
+                "value": "Release 0.9.1",
                 "xml:lang": "en"
               }
             ],
@@ -62712,32 +62751,32 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-18T00:00:00Z"
+                "value": "2026-12-20T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-19T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/caviri/rete/releases/tag/v0.9.0"
+                "value": "https://github.com/caviri/rete/releases/tag/v0.9.1"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142502299-476A3FD3-FE0F-4EF9-A2AC-FB5B09A21199",
-        "version": "0.9.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142502299-B00CC6FA-FFA3-4BF8-BEFE-E11FBC99B1FC",
+        "version": "0.9.1"
       },
-      "latestVersion": "0.9.0",
+      "latestVersion": "0.9.1",
       "licenses": [
         "Apache License 2.0"
       ],
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-20",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -64145,7 +64184,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/d5ddaafcdb1cd8087c0f8366ddb1cb1111e5d387bafc8619657ac05a6bb07f42",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/f4bc363f30b2b716eecef401b559178715b02673228b92a1b8f5fb1ef2a27605",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -64161,7 +64200,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/6f77913a3be2866261a52e801beb942cd6074c1f4d727b2fea6bc2f666a895ba",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/734fa1848f80fdba0f93e8c764cb4297e7a1d1dfddcfa63f4813bf7e9d476177",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -64868,7 +64907,7 @@
           "id": "https://openknowledgegraphs.com/entities/javascript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/fe8882429996b494050b6118c53c517a89e9088326f2f9d4f014582d241124fe",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/f1de47551d7bf4496f53170373e956841fe1ff93d384a963e1fdfad6defc4866",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -65178,7 +65217,7 @@
           "id": "http://www.wikidata.org/entity/Q1686799",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/6df9ba6ab3d1bb8bb43dde77571a1cfbe4c0e23615649d33c0216778ecf71c44",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/44511754924b1a69f0849537878ab9f9bf0b20ee43774cc10295426b9408485b",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -65194,7 +65233,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/5c118bd66071d892bce1a2505dd7af449fd732344052407cd7c0a16fd175ed90",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/cc6a39b823823cd644ff0d4213a8037eea3eeffd4609642f733b64338f2aad35",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -67276,7 +67315,7 @@
           "id": "http://www.wikidata.org/entity/Q29377821",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/2b13e769cc060aeac578c59b4e992a9c903d6c850c06007d19bab20833d7739a",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/fcbfb137eea894bee412e835ba0665bb1d0b558444090d79ea891092c1f1e9b5",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -67292,7 +67331,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/41f4695a677a15eb97d7417ae6ceefedc486c9fe54d25cd149f39a9970f5956c",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/d570e481dcfc681663134b83556b4834eed5ba0a5e2c61fc5825dfd631ddf0b9",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -67308,7 +67347,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/cf733cd22ef1503704a1558fa66c2db5f5909ef372649713d6f7f69de715534c",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/1e2990b5eb0d706ee1eec3d35a45d0285e8bc3e2d93e33936de1a0a4300777cd",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -67527,7 +67566,7 @@
           "id": "http://www.wikidata.org/entity/Q29377821",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/fa63ce6f63c8185d1162872e87155d2942cf1495cc2ba71073edaacb430c9bed",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/7868f6cec44bf1191d1207f77207e87f20984ec3e1887627930dce2184d0ff68",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -67549,7 +67588,7 @@
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/42f957a26f282fc502d177d466186310cfcfac33c12b0ef593bcd2332cf22c49",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/29a7cc9e8e8cf7b99404b4dd1f941fb134af6ae99ae321463a6ae9705e268873",
               "field": "description",
               "kind": "classification",
               "method": "human-review",
@@ -67565,7 +67604,7 @@
           "id": "https://openknowledgegraphs.com/entities/javascript",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/d6d0a4798b43123157b936a0f467a2b02271094381ac9ab1ca97448ebef6ee75",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/48cded7e2933cbd43f48fa6937016d157af62908e53ec7d55714faef961717a4",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "human-review",
@@ -75061,7 +75100,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/c4c06c660d714b517e1cd68c321f2e8768d71cf9c6162b5d9898afac13b37736",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/7e72504ddb2f34d4f4b13dec72a72fccc65a0322d88fd6fa7c11a14a0bc1441c",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -77014,14 +77053,14 @@
       ],
       "homepage": "https://github.com/filip26/titanium-json-ld",
       "latestRelease": {
-        "date": "2026-12-01",
+        "date": "2026-12-20",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/9b941b863a234c570c3e193d50ce16e1",
+            "node": "http://www.wikidata.org/value/80788cb2eb7d82666e621c02e228c699",
             "precision": 11,
-            "value": "2026-12-01T00:00:00Z"
+            "value": "2026-12-20T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -77035,17 +77074,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-01T00:00:00Z"
+              "value": "2026-12-20T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/db89979dcdf6aea661a9fb455956d978369c98fb": {
+          "http://www.wikidata.org/reference/6350b8a2955e53c771b31eebbd68d23b1b664d05": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 2.0.0",
+                "value": "Release 2.0.1",
                 "xml:lang": "en"
               }
             ],
@@ -77053,32 +77092,32 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-01T00:00:00Z"
+                "value": "2026-12-20T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-02T00:00:00Z"
+                "value": "2026-12-22T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/filip26/titanium-json-ld/releases/tag/v2.0.0"
+                "value": "https://github.com/filip26/titanium-json-ld/releases/tag/v2.0.1"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140704883-BD43AEBC-7A63-4617-8F3A-15DD1477E313",
-        "version": "2.0.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q140704883-1ECF456A-9781-4A6E-A0CD-653910B49100",
+        "version": "2.0.1"
       },
-      "latestVersion": "2.0.0",
+      "latestVersion": "2.0.1",
       "licenses": [
         "Apache License 2.0"
       ],
-      "releaseDate": "2026-12-01",
+      "releaseDate": "2026-12-20",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -83117,9 +83156,73 @@
         "https://weknora.weixin.qq.com/docs/03-features/09-knowledge-graph"
       ],
       "homepage": "https://weknora.weixin.qq.com/",
+      "latestRelease": {
+        "date": "2026-11-24",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/3f31374b5c62336ca306a8763a803360",
+            "precision": 11,
+            "value": "2026-11-24T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-11-24T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/bcde434bc944ea2d4261228cfba741925e03e9c2": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.9.1",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-11-24T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-22T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/Tencent/WeKnora/releases/tag/v0.9.1"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142815217-7F3A2EF8-5076-48EF-AE3C-3DDFE8BE7A46",
+        "version": "0.9.1"
+      },
+      "latestVersion": "0.9.1",
       "licenses": [
         "MIT License"
       ],
+      "releaseDate": "2026-11-24",
+      "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
           {
