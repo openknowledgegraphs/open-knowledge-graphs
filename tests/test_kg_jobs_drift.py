@@ -247,3 +247,79 @@ def test_a_missing_sources_file_is_not_sent_to_another_list(copies):
     (main / 'sources.ttl').rename(main.parent / 'moved')
     assert only_problem(main, record) == (
         'sources.ttl: missing here, so job sources are not compared; restore it')
+
+
+def test_a_file_can_move_from_shared_to_differs_to_only_in_kg_jobs(copies):
+    main, other, kg, record, _ = copies
+    write(other, 'jobs/shared.py', 'later\n')
+    later = publish(other)
+    record['differs']['jobs/shared.py'] = {**record['shared'].pop('jobs/shared.py'), 'reason': 'why'}
+    record, refused = drift.regenerate(main, record, kg, later)
+    assert not refused and not drift.verify(main, record, kg)[0]
+    (main / 'jobs/shared.py').rename(main.parent / 'moved')
+    record['kg_jobs_only']['jobs/shared.py'] = record['differs'].pop('jobs/shared.py')
+    record, refused = drift.regenerate(main, record, kg, later)
+    assert not refused and not drift.verify(main, record, kg)[0]
+
+
+@pytest.mark.parametrize('section, path', [
+    ('differs', 'jobs/adapted.py'), ('kg_jobs_only', 'jobs/loader.py')])
+def test_a_reason_alone_is_enough_to_record(copies, section, path):
+    main, _, kg, record, commit = copies
+    record[section][path] = 'why'
+    assert only_problem(main, record) == f'{path}: not compared with kg-jobs yet; run "record"'
+    assert len(drift.verify(main, record, kg)[0]) == 1
+    fixed, refused = drift.regenerate(main, record, kg, commit)
+    assert not refused and fixed[section][path]['reason'] == 'why'
+    assert not drift.verify(main, fixed, kg)[0]
+
+
+def test_record_restores_missing_job_sources(copies):
+    main, _, kg, record, commit = copies
+    del record['shared_parts']
+    assert only_problem(main, record).endswith('run "record"')
+    fixed, refused = drift.regenerate(main, record, kg, commit)
+    assert not refused and not drift.verify(main, fixed, kg)[0]
+
+
+@pytest.mark.parametrize('section, path', [
+    ('shared', 'jobs/shared.py'), ('shared_parts', 'sources.ttl'),
+    ('differs', 'jobs/adapted.py'), ('kg_jobs_only', 'jobs/loader.py')])
+@pytest.mark.parametrize('wrong', ['0' * 40, 'empty', None])
+def test_record_repairs_a_wrong_commit(copies, section, path, wrong):
+    main, other, kg, record, _ = copies
+    if wrong == 'empty':  # on kg-jobs main, but without this content
+        for name in ('jobs/shared.py', 'jobs/adapted.py', 'jobs/loader.py', 'sources.ttl'):
+            write(other, name, '# other\n')
+        wrong = publish(other)
+        git(other, 'revert', '--no-edit', 'HEAD')
+        git(other, 'update-ref', 'refs/remotes/origin/main', 'HEAD')
+    record[section][path]['commit'] = wrong
+    if wrong is None:
+        del record[section][path]['commit']
+    problems, _ = drift.verify(main, record, kg)
+    assert len(problems) == 1 and problems[0].startswith(f'{path}: ')
+    fixed, refused = drift.regenerate(main, record, kg, drift.UPSTREAM)
+    assert not refused and not drift.verify(main, fixed, kg)[0]
+
+
+def test_a_file_listed_twice_fails(copies):
+    main, _, kg, record, commit = copies
+    record['main_only']['jobs/shared.py'] = 'why'
+    message = 'jobs/shared.py: listed in both shared and main_only; keep one'
+    assert only_problem(main, record) == message
+    assert drift.regenerate(main, record, kg, commit)[1] == [message]
+
+
+def test_record_writes_nothing_while_something_is_left_to_resolve(copies, monkeypatch, capsys):
+    main, other, _, record, _ = copies
+    saved = main / drift.RECORD
+    write(main, drift.RECORD, json.dumps(record))
+    monkeypatch.setattr(drift, 'ROOT', main)
+    before = saved.read_bytes()
+    write(main, 'jobs/shared.py', 'edited\n')
+    assert drift.main(['record', '--kg-jobs', str(other)]) == 1
+    assert saved.read_bytes() == before and 'jobs/shared.py' in capsys.readouterr().err
+    write(main, 'jobs/shared.py', 'same\n')
+    assert drift.main(['record', '--kg-jobs', str(other)]) == 0
+    assert drift.main(['verify', '--kg-jobs', str(other)]) == 0

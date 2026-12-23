@@ -36,6 +36,7 @@ PART = 'sources.ttl'
 SOURCE_NAMESPACE = 'https://openknowledgegraphs.com/jobs/source/'
 UPSTREAM = 'origin/main'
 FILE_SECTIONS = ('shared', 'differs', 'main_owned', 'main_only', 'kg_jobs_only')
+COMPARED = ('differs', 'kg_jobs_only')  # these entries hold a reason and hashes
 UPDATE = ('make the matching change in kg-jobs, then run '
           '"python scripts/kg_jobs_drift.py record --kg-jobs <clone>" '
           '(see CONTRIBUTING.md)')
@@ -93,8 +94,10 @@ def check(root: Path, record: dict) -> list[str]:
                 reason = entry.get('reason') if isinstance(entry, dict) else entry
                 if not isinstance(reason, str) or not reason.strip():
                     problems.append(f'{path}: listed under {section} without a reason')
+                elif section in COMPARED and not isinstance(entry, dict):
+                    problems.append(f'{path}: not compared with kg-jobs yet; run "record"')
     if PART not in record.get('shared_parts', {}):
-        problems.append(f'{PART}: missing from shared_parts, so job sources are not compared')
+        problems.append(f'{PART}: missing from shared_parts, so job sources are not compared; run "record"')
 
     for path in sorted(covered_files(root) - set(listed)):
         problems.append(f'{path}: not listed in {RECORD}. If kg-jobs has the same file, {UPDATE}. '
@@ -114,6 +117,8 @@ def check(root: Path, record: dict) -> list[str]:
                 problems.append(f'{path}: {what} changed. To keep both copies the same, {UPDATE}')
 
     for path, entry in record.get('differs', {}).items():
+        if not isinstance(entry, dict):
+            continue
         current = local_digest(root, path)
         if current is None:
             problems.append(f'{path}: listed under differs but missing here. Move the entry to '
@@ -124,7 +129,8 @@ def check(root: Path, record: dict) -> list[str]:
                             'Run "record" to move it to shared')
         elif current != entry.get('main_sha256'):
             problems.append(f'{path}: differs from kg-jobs on purpose, but changed since it was '
-                            f'last compared. If the change belongs in the collector, {UPDATE}')
+                            f'last compared. If the change belongs in the collector, {UPDATE}. '
+                            'If it belongs only here, just run "record"')
 
     for section in ('main_owned', 'main_only'):
         for path in record.get(section, {}):
@@ -160,6 +166,13 @@ class KgJobs:
         found = self.git('cat-file', 'blob', f'{commit}:{path}')
         return None if found.returncode else digest(path, found.stdout)
 
+    def holds(self, entry: dict, path: str, key: str = 'sha256') -> bool:
+        """Say whether an entry's recorded commit really has the recorded content."""
+        try:
+            return key in entry and self.digest(self.commit(entry['commit']), path) == entry[key]
+        except (KeyError, ValueError):
+            return False
+
     def files(self, commit: str) -> set[str]:
         raw = self.git('ls-tree', '-r', '-z', '--name-only', commit, '--', COVERED)
         return {p for p in raw.stdout.decode().split('\0') if p}
@@ -186,6 +199,10 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
     new = copy.deepcopy(record)
     for section in (*FILE_SECTIONS, 'shared_parts'):
         new.setdefault(section, {})
+    new['shared_parts'].setdefault(PART, {})
+    for section in COMPARED:
+        new[section] = {path: entry if isinstance(entry, dict) else {'reason': entry}
+                        for path, entry in new[section].items()}
     refused = []
 
     def refuse(path, section):
@@ -200,7 +217,7 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
     for section in ('shared', 'shared_parts'):
         for path, entry in list(new[section].items()):
             current = local_digest(root, path)
-            if current == entry.get('sha256'):
+            if current == entry.get('sha256') and kg.holds(entry, path):
                 continue
             if current == kg.digest(commit, path):
                 if current is None:
@@ -212,7 +229,8 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
 
     for path, entry in list(new['differs'].items()):
         current = local_digest(root, path)
-        if current is not None and current == entry.get('main_sha256') != entry.get('kg_jobs_sha256'):
+        if (current is not None and current == entry.get('main_sha256') != entry.get('kg_jobs_sha256')
+                and kg.holds(entry, path, 'kg_jobs_sha256')):
             continue
         theirs = kg.digest(commit, path)
         if current is None or theirs is None:
@@ -221,8 +239,8 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
             del new['differs'][path]
             new['shared'][path] = stamp(path)
         else:
-            new['differs'][path] = {**entry, 'commit': commit, 'main_sha256': current,
-                                    'kg_jobs_sha256': theirs}
+            new['differs'][path] = {'reason': entry.get('reason'), 'commit': commit,
+                                    'main_sha256': current, 'kg_jobs_sha256': theirs}
 
     for section in ('main_owned', 'main_only'):
         for path in list(new[section]):
@@ -237,11 +255,11 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
                 new['shared'][path] = stamp(path)
             else:
                 refuse(path, 'kg_jobs_only')
-        elif 'sha256' not in entry:
+        elif not kg.holds(entry, path):
             if kg.digest(commit, path) is None:
                 refuse(path, 'kg_jobs_only')
             else:
-                new['kg_jobs_only'][path] = {**entry, **stamp(path)}
+                new['kg_jobs_only'][path] = {'reason': entry.get('reason'), **stamp(path)}
 
     listed = {p for section in FILE_SECTIONS for p in new[section]}
     for path in sorted(covered_files(root) - listed):
@@ -252,7 +270,7 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
 
     for section in (*FILE_SECTIONS, 'shared_parts'):
         new[section] = dict(sorted(new[section].items()))
-    return new, refused
+    return new, refused or check(root, new)
 
 
 def verify(root: Path, record: dict, kg: KgJobs) -> tuple[list[str], list[str]]:
@@ -263,6 +281,8 @@ def verify(root: Path, record: dict, kg: KgJobs) -> tuple[list[str], list[str]]:
     for section, key in (('shared', 'sha256'), ('shared_parts', 'sha256'),
                          ('differs', 'kg_jobs_sha256'), ('kg_jobs_only', 'sha256')):
         for path, entry in record.get(section, {}).items():
+            if not isinstance(entry, dict):
+                continue  # check() has reported it
             try:
                 commit = kg.commit(entry['commit'])
             except (KeyError, ValueError) as error:
