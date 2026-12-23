@@ -98,14 +98,15 @@ def check(root: Path, record: dict) -> list[str]:
 
     for path in sorted(covered_files(root) - set(listed)):
         problems.append(f'{path}: not listed in {RECORD}. If kg-jobs has the same file, {UPDATE}. '
-                        'Otherwise add it under main_only or differs with a reason')
+                        'Otherwise add it with a reason: under main_only if kg-jobs has no such '
+                        'file, or under differs if its copy is different on purpose')
 
     for section in ('shared', 'shared_parts'):
         for path, entry in record.get(section, {}).items():
             current = local_digest(root, path)
             if current is None:
-                problems.append(f'{path}: listed as shared but missing. Remove it in kg-jobs too, '
-                                f'then {UPDATE}')
+                problems.append(f'{path}: listed as shared but missing here. If the collector no longer needs '
+                                f'it, {UPDATE}. Otherwise move the entry to kg_jobs_only with a reason')
             elif current != entry.get('sha256'):
                 what = 'job source statements' if section == 'shared_parts' else 'shared file'
                 problems.append(f'{path}: {what} changed. To keep both copies the same, {UPDATE}')
@@ -113,7 +114,8 @@ def check(root: Path, record: dict) -> list[str]:
     for path, entry in record.get('differs', {}).items():
         current = local_digest(root, path)
         if current is None:
-            problems.append(f'{path}: listed under differs but missing; update {RECORD}')
+            problems.append(f'{path}: listed under differs but missing here. Move the entry to '
+                            'kg_jobs_only with a reason, or remove it if kg-jobs has no such file')
         elif current == entry.get('kg_jobs_sha256'):
             problems.append(f'{path}: listed under differs but now the same as kg-jobs. '
                             'Run "record" to move it to shared')
@@ -160,6 +162,19 @@ class KgJobs:
         return {p for p in raw.stdout.decode().split('\0') if p}
 
 
+def placement(here: bool, there: bool) -> str:
+    """Say which list fits a file whose copies are not the same."""
+    if here and there:
+        return ('merge the same change in kg-jobs and fetch the clone, or list it under '
+                'differs with a reason')
+    if here:
+        return 'kg-jobs does not have it; port it, or list it under main_only with a reason'
+    if there:
+        return ('only kg-jobs has it; remove it there and fetch the clone, or list it under '
+                'kg_jobs_only with a reason')
+    return 'neither repository has it; remove the entry'
+
+
 def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, list[str]]:
     """Return the updated record and what still has to be resolved by hand."""
     commit = kg.commit(name)
@@ -168,6 +183,12 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
     for section in (*FILE_SECTIONS, 'shared_parts'):
         new.setdefault(section, {})
     refused = []
+
+    def refuse(path, section):
+        here, there = (root / path).is_file(), kg.digest(commit, path) is not None
+        advice = ('merge the same change in kg-jobs and fetch the clone' if path == PART
+                  else placement(here, there))
+        refused.append(f'{path} ({section}), compared with kg-jobs at {short}: {advice}')
 
     def stamp(path):
         return {'commit': commit, 'sha256': kg.digest(commit, path)}
@@ -183,8 +204,7 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
                 else:
                     new[section][path] = stamp(path)
             else:
-                refused.append(f'{path}: not the same as kg-jobs at {short}. Merge the same change there '
-                               'and fetch the clone, or move the entry to differs with a reason')
+                refuse(path, section)
 
     for path, entry in list(new['differs'].items()):
         current = local_digest(root, path)
@@ -192,7 +212,7 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
             continue
         theirs = kg.digest(commit, path)
         if current is None or theirs is None:
-            refused.append(f'{path}: under differs, but not present both here and at kg-jobs {short}')
+            refuse(path, 'differs')
         elif current == theirs:
             del new['differs'][path]
             new['shared'][path] = stamp(path)
@@ -212,10 +232,10 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
                 del new['kg_jobs_only'][path]
                 new['shared'][path] = stamp(path)
             else:
-                refused.append(f'{path}: exists here but not the same as kg-jobs at {short}')
+                refuse(path, 'kg_jobs_only')
         elif 'sha256' not in entry:
             if kg.digest(commit, path) is None:
-                refused.append(f'{path}: under kg_jobs_only, but not in kg-jobs at {short}')
+                refuse(path, 'kg_jobs_only')
             else:
                 new['kg_jobs_only'][path] = {**entry, **stamp(path)}
 
@@ -224,8 +244,7 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
         if local_digest(root, path) == kg.digest(commit, path):
             new['shared'][path] = stamp(path)
         else:
-            refused.append(f'{path}: unlisted and not the same as kg-jobs at {short}; '
-                           'port it, or list it under main_only or differs with a reason')
+            refuse(path, 'not listed')
 
     for section in (*FILE_SECTIONS, 'shared_parts'):
         new[section] = dict(sorted(new[section].items()))

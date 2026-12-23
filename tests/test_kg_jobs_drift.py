@@ -41,6 +41,13 @@ def publish(repository):
     return git(repository, 'rev-parse', 'HEAD')
 
 
+def publish_if_changed(repository):
+    if git(repository, 'status', '--porcelain'):
+        return publish(repository)
+    git(repository, 'update-ref', 'refs/remotes/origin/main', 'HEAD')
+    return git(repository, 'rev-parse', 'HEAD')
+
+
 @pytest.fixture
 def copies(tmp_path):
     main, other = tmp_path / 'main', tmp_path / 'kg-jobs'
@@ -124,7 +131,39 @@ def test_record_refuses_content_that_is_not_in_kg_jobs(copies):
     write(main, 'jobs/shared.py', 'edited\n')
     _, refused = drift.regenerate(main, record, kg, commit)
     assert len(refused) == 1
-    assert refused[0].startswith(f'jobs/shared.py: not the same as kg-jobs at {commit[:12]}. Merge')
+    assert refused[0].startswith(
+        f'jobs/shared.py (shared), compared with kg-jobs at {commit[:12]}: merge the same change')
+    write(main, 'jobs/shared.py', 'same\n')
+    write(main, 'sources.ttl', SOURCES.replace('"Board"', '"Other"'))
+    _, refused = drift.regenerate(main, record, kg, commit)
+    assert len(refused) == 1 and 'differs' not in refused[0]
+
+
+@pytest.mark.parametrize('section, path', [
+    ('shared', 'jobs/shared.py'), ('differs', 'jobs/adapted.py'),
+    ('kg_jobs_only', 'jobs/loader.py'), (None, 'jobs/new.py')])
+@pytest.mark.parametrize('here, there, advised', [
+    (True, True, 'differs'), (True, False, 'main_only'), (False, True, 'kg_jobs_only')])
+def test_the_advised_list_is_accepted(copies, section, path, here, there, advised):
+    main, other, kg, record, _ = copies
+    for repository, exists in ((main, here), (other, there)):
+        if exists:
+            write(repository, path, f'changed in {repository.name}\n')
+        elif (repository / path).exists():
+            (repository / path).rename(main.parent / f'moved-{repository.name}')
+    git(other, 'commit', '--allow-empty', '-qm', 'start')
+    later = publish_if_changed(other)
+    _, refused = drift.regenerate(main, record, kg, later)
+    if section == advised or (section is None and not here):
+        assert not refused
+        return
+    assert len(refused) == 1 and f'under {advised} with a reason' in refused[0]
+    if section:
+        del record[section][path]
+    record[advised][path] = 'why' if advised == 'main_only' else {'reason': 'why'}
+    fixed, refused = drift.regenerate(main, record, kg, later)
+    assert not refused
+    assert drift.check(main, fixed) == [] and not drift.verify(main, fixed, kg)[0]
 
 
 def test_record_keeps_the_older_commit_of_files_kg_jobs_has_since_changed(copies):

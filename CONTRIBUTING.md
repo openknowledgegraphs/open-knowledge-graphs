@@ -92,7 +92,7 @@ organization registry builder. Change them without updating kg-jobs.
 
 For a new file that should stay different, or exist on one side only, add it to
 `differs`, `main_owned`, `main_only` or `kg_jobs_only` with a reason (and remove any `shared`
-entry), then run `record`. Use this for a file kg-jobs has since restructured, and
+entry), then run `record`. `differs` is only for files both repositories have. Use this for a file kg-jobs has since restructured, and
 name the matching kg-jobs pull request in the reason.
 
 Files you do not change keep the commit they were last compared with, so later
