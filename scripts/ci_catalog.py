@@ -12,6 +12,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import posixpath
 import subprocess
 import sys
 import tarfile
@@ -100,23 +101,41 @@ def prepare(repository, destination, published, baseline_ref, defer_checks=False
 
 
 def pack(candidate, archive):
-    """Archive every candidate file except the worktree's machine-local Git pointer."""
+    """Archive a candidate and return the archive's SHA-256.
+
+    Private working records and the worktree's machine-local Git pointer stay out.
+    """
+    from publication_privacy import is_private_path
+
     head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=candidate, text=True).strip()
     archive.parent.mkdir(parents=True, exist_ok=True)
     with tarfile.open(archive, "w:gz", compresslevel=1, pax_headers={"comment": head}) as bundle:
         for path in sorted(candidate.iterdir()):
             if path.name != ".git":
-                bundle.add(path, arcname=path.name)
+                bundle.add(path, arcname=path.name,
+                           filter=lambda member: None if is_private_path(member.name) else member)
+    return file_sha256(archive)
 
 
-def restore(repository, archive, destination):
+def file_sha256(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def restore(repository, archive, destination, expected_sha256):
     """Recreate a packed candidate as a worktree of the same source revision."""
+    from publication_privacy import is_private_path
+
     if destination.exists():
         raise ValueError("CI candidate destination must not already exist")
+    if file_sha256(archive) != expected_sha256:
+        raise ValueError("CI candidate archive does not match its recorded SHA-256")
     head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=repository, text=True).strip()
     with tarfile.open(archive, "r:gz") as bundle:
         if bundle.pax_headers.get("comment") != head:
             raise ValueError("CI candidate was built from a different source revision")
+        if any(is_private_path(posixpath.normpath(name)) for name in bundle.getnames()):
+            raise ValueError("CI candidate contains private working records")
         # Without a checkout, files the rebuild deleted stay deleted.
         run(repository, "git", "worktree", "add", "--detach", "--no-checkout", str(destination), "HEAD")
         bundle.extractall(destination, filter="data")
@@ -157,8 +176,9 @@ def main():
         sub.add_argument("--defer-checks", action="store_true",
                          help="skip input and output validation that the caller runs separately")
     command("check-inputs", "validate the checked-in datasets before any rebuild")
-    command("pack", "archive a finished candidate", "--candidate", "--archive")
-    command("restore", "unpack a candidate into a new worktree", "--archive", "--destination")
+    command("pack", "archive a finished candidate and print its SHA-256", "--candidate", "--archive")
+    restorer = command("restore", "unpack a candidate into a new worktree", "--archive", "--destination")
+    restorer.add_argument("--sha256", required=True, help="digest printed by pack")
     command("fingerprint", "print a digest of a candidate's changes", "--candidate")
     args = parser.parse_args()
     repository = args.repository.resolve()
@@ -169,9 +189,9 @@ def main():
     elif args.command == "check-inputs":
         validate_inputs(repository)
     elif args.command == "pack":
-        pack(args.candidate.resolve(), args.archive.resolve())
+        print(pack(args.candidate.resolve(), args.archive.resolve()))
     elif args.command == "restore":
-        restore(repository, args.archive.resolve(), args.destination.resolve())
+        restore(repository, args.archive.resolve(), args.destination.resolve(), args.sha256)
     else:
         print(fingerprint(args.candidate.resolve()))
 

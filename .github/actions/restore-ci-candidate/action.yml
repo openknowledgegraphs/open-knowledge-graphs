@@ -5,6 +5,9 @@ inputs:
   base-sha:
     description: Commit used for catalog comparisons
     required: true
+  archive-sha256:
+    description: SHA-256 recorded when the candidate was packed
+    required: true
 
 runs:
   using: composite
@@ -36,6 +39,7 @@ runs:
       shell: bash
       env:
         BASE_SHA: ${{ inputs.base-sha }}
+        ARCHIVE_SHA256: ${{ inputs.archive-sha256 }}
       run: |
         git fetch --no-tags --depth=1 origin "$BASE_SHA"
-        python scripts/ci_catalog.py restore --archive "$RUNNER_TEMP/ci-candidate-archive/candidate.tar.gz" --destination "$RUNNER_TEMP/catalog-ci"
+        python scripts/ci_catalog.py restore --archive "$RUNNER_TEMP/ci-candidate-archive/candidate.tar.gz" --destination "$RUNNER_TEMP/catalog-ci" --sha256 "$ARCHIVE_SHA256"

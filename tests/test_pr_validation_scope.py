@@ -168,5 +168,14 @@ class ParallelJobTests(unittest.TestCase):
         for name in ('regression', 'jobs-tests', 'catalog-checks'):
             self.assertIn('needs: [scope, candidate]', self.jobs[name])
             self.assertIn('uses: ./.github/actions/restore-ci-candidate', self.jobs[name])
+            self.assertIn('archive-sha256: ${{ needs.candidate.outputs.archive_sha256 }}', self.jobs[name])
         for name in ('regression', 'jobs-tests'):
             self.assertIn('Confirm the tests left the candidate unchanged', self.jobs[name])
+
+    def test_jobs_that_run_node_pin_its_version(self):
+        # The catalog build, regression tests and UI staging call Node indirectly.
+        node_commands = re.compile(r'\b(?:node --test|npm )|ci_catalog\.py prepare|pytest tests |ui_release\.py stage')
+        users = {name for name, job in self.jobs.items() if node_commands.search(job)}
+        self.assertEqual(users, {'node-tests', 'candidate', 'regression', 'scoped'})
+        for name in users:
+            self.assertRegex(self.jobs[name], r'uses: actions/setup-node@v4\n        with:\n          node-version: "22"')

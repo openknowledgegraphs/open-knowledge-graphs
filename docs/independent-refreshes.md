@@ -208,6 +208,8 @@ No source refresh, classification API call, publication, or ref update occurs.
 Offline page generation retains only verified, unchanged page membership from the
 published baseline; new or changed homepages still need live verification during
 publication. The candidate is built once and shared as a workflow artifact.
+Private working records stay out of that artifact, and each job checks its SHA-256
+before unpacking it.
 Regression, API, and MCP tests, jobs tests, and the catalog, classification, and
 manifest checks then run against that same candidate in parallel jobs. The input
 checks run in their own job on the PR checkout. `--defer-checks` tells the builder
