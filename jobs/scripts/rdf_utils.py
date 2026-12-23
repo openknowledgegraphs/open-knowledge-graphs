@@ -1,9 +1,10 @@
 """Deterministic RDF serialization helpers."""
 
 import re
+from collections import Counter
 from pathlib import Path
 
-from rdflib import BNode, Graph, URIRef
+from rdflib import BNode, Graph
 from rdflib.compare import to_canonical_graph
 from rdflib.namespace import SH
 
@@ -31,11 +32,23 @@ def write_deterministic_turtle(graph: Graph, destination: Path) -> None:
     stable.serialize(destination=str(destination), format="turtle")
 
 
-def failed_properties(results: Graph) -> str:
-    """List the properties a SHACL report names, without the values it quotes."""
-    names = {
-        re.split("[#/]", path)[-1]
-        for path in results.objects(None, SH.resultPath)
-        if isinstance(path, URIRef)
-    }
-    return ", ".join(sorted(names)) or "no property named"
+def shacl_failures(results: Graph, shapes: Graph) -> str:
+    """Count SHACL failures by property and constraint, without record values.
+
+    Paths and messages are kept only if our shapes define them, because a report
+    can also take both from the data.
+    """
+    paths = set(shapes.objects(None, SH.path))
+    messages = {str(message) for message in shapes.objects(None, SH.message)}
+    counts = Counter()
+    for result in results.objects(None, SH.result):
+        path = results.value(result, SH.resultPath)
+        component = str(results.value(result, SH.sourceConstraintComponent))
+        label = re.split("[#/]", component)[-1].removesuffix("ConstraintComponent")
+        if path in paths and not isinstance(path, BNode):
+            label = f"{re.split('[#/]', path)[-1]} {label}"
+        for message in sorted(map(str, results.objects(result, SH.resultMessage))):
+            if message in messages:
+                label += f" ({message})"
+        counts[label] += 1
+    return "; ".join(f"{label} x{count}" for label, count in sorted(counts.items()))

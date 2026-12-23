@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from datetime import datetime, timezone
-from email.utils import parsedate_to_datetime
+from email.utils import format_datetime, parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import quote, unquote, parse_qsl, urlencode, urljoin, urlparse, urlunparse
@@ -3895,6 +3895,22 @@ def _workday_request(source, session, method, endpoint, *, budget=None, **kwargs
             time.sleep(attempt + 1)
 
 
+def _retry_after(response):
+    """Normalize Retry-After to seconds or an HTTP date; it is diagnostic only."""
+    value = response.headers.get("Retry-After") if response is not None else None
+    if value is None:
+        return None
+    try:
+        if re.fullmatch(r"\s*[0-9]+\s*", value):
+            return str(int(value))
+        date = parsedate_to_datetime(value)
+        # An HTTP date is always UTC, though its older forms do not say so.
+        date = date.astimezone(timezone.utc) if date.tzinfo else date.replace(tzinfo=timezone.utc)
+        return format_datetime(date, usegmt=True)
+    except (TypeError, ValueError, IndexError, OverflowError):
+        return "invalid"
+
+
 def _workday_request_once(source, session, method, endpoint, **kwargs):
     _https_exact_host(endpoint, source.allowed_host, "Workday endpoint")
     started = time.monotonic()
@@ -3915,7 +3931,7 @@ def _workday_request_once(source, session, method, endpoint, **kwargs):
             failedPath=urlparse(endpoint).path,
             failureType=type(exc).__name__,
             failureHttpStatus=getattr(response, "status_code", None),
-            failureRetryAfter=response.headers.get("Retry-After") if response is not None else None,
+            failureRetryAfter=_retry_after(response),
         )
         if isinstance(exc, FirstPartySourceError):
             raise
@@ -3927,7 +3943,7 @@ def _workday_request_once(source, session, method, endpoint, **kwargs):
             lastFinishedPath=urlparse(endpoint).path,
             lastRequestSeconds=round(time.monotonic() - started, 3),
             lastHttpStatus=getattr(response, "status_code", None),
-            retryAfter=response.headers.get("Retry-After") if response is not None else None,
+            retryAfter=_retry_after(response),
         )
 
 
