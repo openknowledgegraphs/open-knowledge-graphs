@@ -337,6 +337,9 @@ def test_a_file_changed_to_an_older_kg_jobs_version_moves_to_shared(copies):
     assert fixed['shared']['jobs/adapted.py']['commit'] == commit
     problems, notes = drift.verify(main, fixed, kg)
     assert not problems and f'jobs/adapted.py: kg-jobs has changed it since {commit[:12]}' in notes
+    (other / 'jobs/adapted.py').rename(main.parent / 'moved')
+    _, refused = drift.regenerate(main, record, kg, publish(other))
+    assert len(refused) == 1 and 'kg-jobs does not have it' in refused[0]
 
 
 def test_an_entry_without_hashes_is_recorded_again(copies):

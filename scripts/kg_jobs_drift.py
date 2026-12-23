@@ -126,7 +126,7 @@ def check(root: Path, record: dict) -> list[str]:
                             'kg-jobs has no such file')
         elif current == entry.get('kg_jobs_sha256'):
             problems.append(f'{path}: listed under differs but now the same as kg-jobs. '
-                            'Run "record" to move it to shared')
+                            'Run "record" to move it to shared; if it stops, follow its advice')
         elif current != entry.get('main_sha256'):
             problems.append(f'{path}: differs from kg-jobs on purpose, but changed since it was '
                             f'last compared. If the change belongs in the collector, {UPDATE}. '
@@ -260,7 +260,7 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
         if current is not None and current == theirs:
             del new['differs'][path]
             new['shared'][path] = stamp(path)
-        elif (current is not None and current == entry.get('kg_jobs_sha256')
+        elif (None not in (current, theirs) and current == entry.get('kg_jobs_sha256')
               and kg.holds(entry, path, 'kg_jobs_sha256')):
             # The same as the version it was compared with, though kg-jobs has moved on.
             del new['differs'][path]
