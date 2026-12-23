@@ -243,10 +243,15 @@ def test_the_advice_for_a_deliberate_difference_removed_here_works(copies):
 
 
 def test_a_missing_sources_file_is_not_sent_to_another_list(copies):
-    main, _, _, record, _ = copies
+    main, other, kg, record, commit = copies
     (main / 'sources.ttl').rename(main.parent / 'moved')
     assert only_problem(main, record) == (
         'sources.ttl: missing here, so job sources are not compared; restore it')
+    for name in (commit, drift.UPSTREAM):  # also when kg-jobs has lost it
+        _, refused = drift.regenerate(main, record, kg, name)
+        assert len(refused) == 1 and refused[0].endswith('restore it here')
+        (other / 'sources.ttl').rename(main.parent / f'moved-{name[:6]}') if name == commit else None
+        publish_if_changed(other)
 
 
 def test_a_file_can_move_from_shared_to_differs_to_only_in_kg_jobs(copies):
@@ -299,7 +304,46 @@ def test_record_repairs_a_wrong_commit(copies, section, path, wrong):
         del record[section][path]['commit']
     problems, _ = drift.verify(main, record, kg)
     assert len(problems) == 1 and problems[0].startswith(f'{path}: ')
+    if wrong == '0' * 40:
+        same, refused = drift.regenerate(main, record, kg, drift.UPSTREAM)
+        assert same == record and len(refused) == 1 and 'remove "commit" from the entry' in refused[0]
+        del record[section][path]['commit']
     fixed, refused = drift.regenerate(main, record, kg, drift.UPSTREAM)
+    assert not refused and not drift.verify(main, fixed, kg)[0]
+
+
+def test_an_out_of_date_clone_cannot_roll_the_record_back(copies):
+    main, other, kg, record, commit = copies
+    write(other, 'jobs/adapted.py', 'kg-jobs later\n')
+    write(other, 'jobs/loader.py', 'kg-jobs later\n')
+    later = publish(other)
+    for section, path in (('differs', 'jobs/adapted.py'), ('kg_jobs_only', 'jobs/loader.py')):
+        record[section][path] = {'reason': 'why'}
+    record, refused = drift.regenerate(main, record, kg, later)
+    assert not refused
+    git(other, 'update-ref', 'refs/remotes/origin/main', commit)
+    same, refused = drift.regenerate(main, record, kg, drift.UPSTREAM)
+    assert same == record and len(refused) == 2 and all('Fetch the clone' in line for line in refused)
+
+
+def test_a_file_changed_to_an_older_kg_jobs_version_moves_to_shared(copies):
+    main, other, kg, record, commit = copies
+    write(other, 'jobs/adapted.py', 'kg-jobs later\n')
+    later = publish(other)
+    write(main, 'jobs/adapted.py', 'kg-jobs\n')
+    assert 'Run "record" to move it to shared' in only_problem(main, record)
+    fixed, refused = drift.regenerate(main, record, kg, later)
+    assert not refused and not fixed['differs']
+    assert fixed['shared']['jobs/adapted.py']['commit'] == commit
+    problems, notes = drift.verify(main, fixed, kg)
+    assert not problems and f'jobs/adapted.py: kg-jobs has changed it since {commit[:12]}' in notes
+
+
+def test_an_entry_without_hashes_is_recorded_again(copies):
+    main, _, kg, record, commit = copies
+    record['shared']['jobs/shared.py'] = 'why'
+    assert only_problem(main, record).startswith('jobs/shared.py: shared file changed')
+    fixed, refused = drift.regenerate(main, record, kg, commit)
     assert not refused and not drift.verify(main, fixed, kg)[0]
 
 

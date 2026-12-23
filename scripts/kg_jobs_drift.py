@@ -112,7 +112,7 @@ def check(root: Path, record: dict) -> list[str]:
             elif current is None:
                 problems.append(f'{path}: listed as shared but missing here. If the collector no longer needs '
                                 f'it, {UPDATE}. Otherwise move the entry to kg_jobs_only with a reason and run "record"')
-            elif current != entry.get('sha256'):
+            elif not isinstance(entry, dict) or current != entry.get('sha256'):
                 what = 'job source statements' if section == 'shared_parts' else 'shared file'
                 problems.append(f'{path}: {what} changed. To keep both copies the same, {UPDATE}')
 
@@ -173,6 +173,23 @@ class KgJobs:
         except (KeyError, ValueError):
             return False
 
+    def unreachable(self, record: dict) -> list[str]:
+        """Entries whose commit this clone lacks: it is out of date, or the commit is wrong."""
+        found: dict[str, list[str]] = {}
+        for section in ('shared', 'shared_parts', *COMPARED):
+            for path, entry in record.get(section, {}).items():
+                if isinstance(entry, dict) and 'commit' in entry:
+                    found.setdefault(str(entry['commit']), []).append(path)
+        messages = []
+        for name, paths in sorted(found.items()):
+            try:
+                self.commit(name)
+            except ValueError:
+                messages += [f'{path}: its recorded commit {name[:12]} is not on {UPSTREAM} of this clone. '
+                             'Fetch the clone and try again. If it is still missing, remove "commit" '
+                             'from the entry and run "record" again' for path in sorted(paths)]
+        return messages
+
     def files(self, commit: str) -> set[str]:
         raw = self.git('ls-tree', '-r', '-z', '--name-only', commit, '--', COVERED)
         return {p for p in raw.stdout.decode().split('\0') if p}
@@ -196,10 +213,16 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
     """Return the updated record and what still has to be resolved by hand."""
     commit = kg.commit(name)
     short = commit[:12]
+    unreachable = kg.unreachable(record)
+    if unreachable:
+        return record, unreachable
     new = copy.deepcopy(record)
     for section in (*FILE_SECTIONS, 'shared_parts'):
         new.setdefault(section, {})
     new['shared_parts'].setdefault(PART, {})
+    for section in ('shared', 'shared_parts'):
+        new[section] = {path: entry if isinstance(entry, dict) else {}
+                        for path, entry in new[section].items()}
     for section in COMPARED:
         new[section] = {path: entry if isinstance(entry, dict) else {'reason': entry}
                         for path, entry in new[section].items()}
@@ -207,8 +230,9 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
 
     def refuse(path, section):
         here, there = (root / path).is_file(), kg.digest(commit, path) is not None
-        advice = ('merge the same change in kg-jobs and fetch the clone' if path == PART
-                  else placement(here, there))
+        advice = placement(here, there)
+        if path == PART:
+            advice = 'merge the same change in kg-jobs and fetch the clone' if here else 'restore it here'
         refused.append(f'{path} ({section}), compared with kg-jobs at {short}: {advice}')
 
     def stamp(path):
@@ -219,7 +243,7 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
             current = local_digest(root, path)
             if current == entry.get('sha256') and kg.holds(entry, path):
                 continue
-            if current == kg.digest(commit, path):
+            if current == kg.digest(commit, path) and (current is not None or section == 'shared'):
                 if current is None:
                     del new[section][path]
                 else:
@@ -233,11 +257,16 @@ def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, l
                 and kg.holds(entry, path, 'kg_jobs_sha256')):
             continue
         theirs = kg.digest(commit, path)
-        if current is None or theirs is None:
-            refuse(path, 'differs')
-        elif current == theirs:
+        if current is not None and current == theirs:
             del new['differs'][path]
             new['shared'][path] = stamp(path)
+        elif (current is not None and current == entry.get('kg_jobs_sha256')
+              and kg.holds(entry, path, 'kg_jobs_sha256')):
+            # The same as the version it was compared with, though kg-jobs has moved on.
+            del new['differs'][path]
+            new['shared'][path] = {'commit': entry['commit'], 'sha256': current}
+        elif current is None or theirs is None:
+            refuse(path, 'differs')
         else:
             new['differs'][path] = {'reason': entry.get('reason'), 'commit': commit,
                                     'main_sha256': current, 'kg_jobs_sha256': theirs}
