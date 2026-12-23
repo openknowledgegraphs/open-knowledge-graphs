@@ -484,6 +484,14 @@ def restore(archive: Path, destination: Path, **checks) -> dict:
     return manifest
 
 
+def check_head(archive: Path, *, checksum: str | None = None) -> dict:
+    """Check a bundle against the stored snapshot branch as it is now."""
+    with tempfile.TemporaryDirectory() as directory:
+        pin_snapshot(Path(directory) / 'snapshot')
+        return check_bundle(archive, checksum=checksum,
+                            snapshot=Path(directory) / 'snapshot/snapshot.json')[0]
+
+
 def install(archive: Path, runtime: Path, *, checksum: str) -> dict:
     """Put a bundle in the collector's runtime if it matches the stored snapshot's head."""
     runtime = Path(runtime)
@@ -603,6 +611,8 @@ def main(argv: list[str] | None = None) -> int:
         command.add_argument('--snapshot', type=Path, help='snapshot.json the bundle must belong to')
         if name == 'restore':
             command.add_argument('--destination', type=Path, required=True)
+        else:
+            command.add_argument('--head', action='store_true', help='require the snapshot now at the branch head')
     args = parser.parse_args(argv)
     try:
         if args.command == 'locate':
@@ -625,6 +635,8 @@ def main(argv: list[str] | None = None) -> int:
             manifest = download(args.object, args.sha256, args.output)
         elif args.command == 'install':
             manifest = install(args.bundle, args.runtime, checksum=args.sha256)
+        elif args.command == 'verify' and args.head:
+            manifest = check_head(args.bundle, checksum=args.sha256)
         elif args.command == 'verify':
             manifest, _ = check_bundle(args.bundle, checksum=args.sha256, snapshot=args.snapshot)
         else:

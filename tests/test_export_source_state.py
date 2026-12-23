@@ -668,7 +668,55 @@ def test_only_an_exact_object_name_and_checksum_are_accepted(stored, tmp_path):
         state.download(stored.object.replace('run1001', 'run1002'), stored.sha256, stored.fetched)
 
 
+def test_install_checks_the_given_checksum_itself(stored):
+    with pytest.raises(state.StateError, match='expected SHA-256'):
+        state.install(stored.output, stored.target, checksum='0' * 64)
+    assert [path.name for path in stored.target.iterdir()] == ['.gitignore']
+
+
+def test_a_snapshot_stored_during_the_install_is_noticed(stored, capsys):
+    assert fetch_and_install(stored) == 0
+    recheck = ['verify', '--head', '--bundle', str(stored.fetched), '--sha256', stored.sha256]
+    assert state.main(recheck) == 0
+    path = stored.snapshot / 'snapshot.json'
+    path.write_bytes(dump({**json.loads(path.read_bytes()), 'snapshotId': 'cd' * 32}))
+    assert state.main(recheck) == 1
+    assert 'belongs to a different snapshot' in capsys.readouterr().err
+
+
 INSTALL = 'install-jobs-state.yml'
+
+
+def run_step(marker, **env):
+    script = next(part for part in steps_of(INSTALL) if marker in part).split('run: |\n', 1)[1]
+    return state.subprocess.run(['bash', '-e', '-c', script], capture_output=True,
+                                env={'PATH': os.environ['PATH'], **env}).returncode
+
+
+def test_a_failed_state_check_stops_the_install():
+    assert run_step("if: steps.source_state.outputs.needed != 'false'") == 1
+
+
+@pytest.mark.parametrize('selected, code', [('restored-2-1', 0), ('', 1), ('1', 1), ('restored-2-10', 1)])
+def test_only_the_installed_cache_counts_as_success(selected, code):
+    assert run_step('INSTALLED:', SELECTED=selected, INSTALLED='restored-2-1') == code
+    step = next(part for part in steps_of(INSTALL) if 'INSTALLED:' in part)
+    assert 'SELECTED: ${{ steps.selected.outputs.cache-matched-key }}\n' in step
+    assert 'id: selected\n' in next(part for part in steps_of(INSTALL) if 'lookup-only: true' in part)
+
+
+def test_install_can_only_read_the_repository():
+    text = (WORKFLOWS / INSTALL).read_text()
+    assert '\npermissions:\n  contents: read\n  actions: read\n\n' in text
+    assert text.count('permissions:') == 1
+
+
+def test_install_uses_the_same_cache_actions_and_paths_as_the_refresh():
+    def cache_steps(name):
+        return {re.search(r'uses: (actions/cache\S*)', part).group(1): path_block(part)
+                for part in steps_of(name) if 'uses: actions/cache' in part}
+    assert cache_steps(INSTALL) == cache_steps('update-jobs.yml')
+    assert len(cache_steps(INSTALL)) == 2
 
 
 def test_the_refresh_would_select_the_installed_cache():
@@ -695,7 +743,7 @@ def test_install_saves_only_after_every_check_and_never_in_a_dry_run():
     assert re.search(r'      dry_run:\n(?:        .+\n)*        default: true\n        type: boolean\n', text)
     order = [next(i for i, part in enumerate(steps) if marker in part) for marker in (
         'state.py download', 'state.py install', 'restore_source_state.py --runtime jobs/runtime',
-        "if: steps.source_state.outputs.needed != 'false'", 'actions/cache/save@', 'lookup-only: true', 'INSTALLED:')]
+        "if: steps.source_state.outputs.needed != 'false'", 'state.py verify --head', 'actions/cache/save@', 'lookup-only: true', 'INSTALLED:')]
     assert order == sorted(order)
     for index in order[-3:]:
         assert '\n        if: inputs.dry_run == false\n' in steps[index]

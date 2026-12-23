@@ -104,6 +104,14 @@ jobs:
           echo "::error::The collector's state check did not pass."
           exit 1
 
+      - name: Check that the stored snapshot has not moved
+        env:
+          BUNDLE_SHA256: ${{ inputs.sha256 }}
+        run: >-
+          python jobs/scripts/export_source_state.py verify --head
+          --bundle "$RUNNER_TEMP/jobs-state-bundle.tar.gz"
+          --sha256 "$BUNDLE_SHA256"
+
       # The path block is part of the cache identity: keep it the same as in
       # update-jobs.yml. The key must start with that workflow's restore key.
       - name: Save the installed state for the next refresh

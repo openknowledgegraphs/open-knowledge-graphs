@@ -125,8 +125,9 @@ The refresh starts from the stored snapshot and an Actions cache. If that cache 
 lost, `Install Jobs Source State` makes a new one from a stored bundle. It runs by
 hand, from `main` only. It never collects and does not change the stored snapshot.
 
-1. In the log of the latest successful `Export Jobs Source State` run, copy the
-   `object` and `sha256` values. The bundle must belong to the snapshot now at the
+1. Open the latest successful `Export Jobs Source State` run. In the log of its step
+   `Store the bundle privately and check the stored copy`, copy the `object` and
+   `sha256` values. The bundle must belong to the snapshot now at the
    head of `dataset-snapshots/jobs`; any other bundle is refused.
 2. Run `Install Jobs Source State` with both values and `dry_run` on (the default).
    This does everything except save the cache, so it is also the restore rehearsal.
@@ -137,10 +138,24 @@ hand, from `main` only. It never collects and does not change the stored snapsho
 
 The install waits for a refresh or jobs run and makes later ones wait. It refuses to
 start while a publication run is active; try again when that has finished. A
-publication normally follows each refresh.
+publication normally follows each refresh. A dry run takes the same locks, so it can
+delay a refresh: avoid the nightly window, which opens at 06:17 UTC.
 
-If no bundle matches the head snapshot, this workflow cannot help. Do not work
-around the check: state from another run does not fit the stored snapshot.
+### If no bundle matches the head snapshot
+
+This is possible every day between the nightly refresh, which usually stores its
+snapshot by 06:50 UTC, and the export at 09:47 UTC.
+
+1. Run `Export Jobs Source State` by hand. It works only while the cache and the
+   diagnostics artifact of the run that stored the head snapshot both exist. If it
+   passes, use its new bundle in the steps above.
+2. If it fails, leave collection stopped and tell the maintainers. Published jobs
+   stay up.
+
+Do not start refreshes to get past this. With no cache left, a refresh stops before
+collecting: its old recovery file covers only a few sources, and only at the refresh
+times it recorded. If an older cache is left, a refresh would use it, although it
+does not belong to the stored snapshot.
 
 After an install, the export keeps failing if the original run's cache is gone,
 because the installed cache is not that run's. It works again after the next refresh
