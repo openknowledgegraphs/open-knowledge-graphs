@@ -80,8 +80,8 @@ To change a shared file or job source:
 2. Fetch your kg-jobs clone, then run
    `python scripts/kg_jobs_drift.py record --kg-jobs <clone>` and commit the
    updated list with your change. It only accepts commits on the clone's
-   `origin/main` (`--commit` picks an older one) and writes nothing if a shared
-   file is not identical.
+   `origin/main` (`--commit` picks an older one). It writes nothing while
+   anything is left to resolve, and says what to do.
 
 Files that are different on purpose are under `differs`. Changing one here also
 fails the test: port what belongs in the collector, then run `record`. It cannot
