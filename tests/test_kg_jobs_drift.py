@@ -99,7 +99,8 @@ def test_unlisted_new_file_fails_but_ignored_runtime_output_does_not(copies):
     write(main, 'jobs/runtime/run.json', '{}\n')
     assert drift.check(main, record) == []
     write(main, 'jobs/new.py', 'new\n')
-    assert only_problem(main, record).startswith('jobs/new.py: not listed')
+    message = only_problem(main, record)
+    assert message.startswith('jobs/new.py: not listed') and message.endswith('Then run "record"')
 
 
 @pytest.mark.parametrize('path', ['jobs/shared.py', 'jobs/adapted.py', 'jobs/publish.py', 'jobs/registry.py'])
@@ -216,3 +217,33 @@ def test_job_sources_and_hashes_cannot_be_dropped_from_the_record(copies):
     assert not refused and drift.check(main, fixed) == []
     del fixed['shared_parts']['sources.ttl']
     assert only_problem(main, fixed).startswith('sources.ttl: missing from shared_parts')
+
+
+@pytest.mark.parametrize('same', [True, False])
+def test_the_advice_for_a_file_that_now_exists_here_works(copies, same):
+    main, _, kg, record, commit = copies
+    write(main, 'jobs/loader.py', 'kg-jobs\n' if same else 'other\n')
+    assert 'Run "record"; if it stops, follow its advice' in only_problem(main, record)
+    fixed, refused = drift.regenerate(main, record, kg, commit)
+    if not same:
+        assert len(refused) == 1 and 'only under differs with a reason; then run "record" again' in refused[0]
+        entry = record['kg_jobs_only'].pop('jobs/loader.py')
+        record['differs']['jobs/loader.py'] = entry
+        fixed, refused = drift.regenerate(main, record, kg, commit)
+    assert not refused and not drift.verify(main, fixed, kg)[0]
+
+
+def test_the_advice_for_a_deliberate_difference_removed_here_works(copies):
+    main, _, kg, record, commit = copies
+    (main / 'jobs/adapted.py').rename(main.parent / 'moved')
+    assert 'kg_jobs_only with a reason and run "record"' in only_problem(main, record)
+    record['kg_jobs_only']['jobs/adapted.py'] = record['differs'].pop('jobs/adapted.py')
+    fixed, refused = drift.regenerate(main, record, kg, commit)
+    assert not refused and not drift.verify(main, fixed, kg)[0]
+
+
+def test_a_missing_sources_file_is_not_sent_to_another_list(copies):
+    main, _, _, record, _ = copies
+    (main / 'sources.ttl').rename(main.parent / 'moved')
+    assert only_problem(main, record) == (
+        'sources.ttl: missing here, so job sources are not compared; restore it')

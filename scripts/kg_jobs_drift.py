@@ -99,14 +99,16 @@ def check(root: Path, record: dict) -> list[str]:
     for path in sorted(covered_files(root) - set(listed)):
         problems.append(f'{path}: not listed in {RECORD}. If kg-jobs has the same file, {UPDATE}. '
                         'Otherwise add it with a reason: under main_only if kg-jobs has no such '
-                        'file, or under differs if its copy is different on purpose')
+                        'file, or under differs if its copy is different on purpose. Then run "record"')
 
     for section in ('shared', 'shared_parts'):
         for path, entry in record.get(section, {}).items():
             current = local_digest(root, path)
-            if current is None:
+            if current is None and section == 'shared_parts':
+                problems.append(f'{path}: missing here, so job sources are not compared; restore it')
+            elif current is None:
                 problems.append(f'{path}: listed as shared but missing here. If the collector no longer needs '
-                                f'it, {UPDATE}. Otherwise move the entry to kg_jobs_only with a reason')
+                                f'it, {UPDATE}. Otherwise move the entry to kg_jobs_only with a reason and run "record"')
             elif current != entry.get('sha256'):
                 what = 'job source statements' if section == 'shared_parts' else 'shared file'
                 problems.append(f'{path}: {what} changed. To keep both copies the same, {UPDATE}')
@@ -115,7 +117,8 @@ def check(root: Path, record: dict) -> list[str]:
         current = local_digest(root, path)
         if current is None:
             problems.append(f'{path}: listed under differs but missing here. Move the entry to '
-                            'kg_jobs_only with a reason, or remove it if kg-jobs has no such file')
+                            'kg_jobs_only with a reason and run "record", or remove it if '
+                            'kg-jobs has no such file')
         elif current == entry.get('kg_jobs_sha256'):
             problems.append(f'{path}: listed under differs but now the same as kg-jobs. '
                             'Run "record" to move it to shared')
@@ -131,7 +134,7 @@ def check(root: Path, record: dict) -> list[str]:
     for path in record.get('kg_jobs_only', {}):
         if (root / path).is_file():
             problems.append(f'{path}: listed as only in kg-jobs but exists here. '
-                            'Remove the entry, then run "record"')
+                            'Run "record"; if it stops, follow its advice')
     return problems
 
 
@@ -163,15 +166,16 @@ class KgJobs:
 
 
 def placement(here: bool, there: bool) -> str:
-    """Say which list fits a file whose copies are not the same."""
+    """Say which list fits a file whose copies are not the same. A file has one entry."""
     if here and there:
-        return ('merge the same change in kg-jobs and fetch the clone, or list it under '
-                'differs with a reason')
+        return ('merge the same change in kg-jobs and fetch the clone, or list it only '
+                'under differs with a reason; then run "record" again')
     if here:
-        return 'kg-jobs does not have it; port it, or list it under main_only with a reason'
+        return ('kg-jobs does not have it; port it, or list it only under '
+                'main_only with a reason; then run "record" again')
     if there:
-        return ('only kg-jobs has it; remove it there and fetch the clone, or list it under '
-                'kg_jobs_only with a reason')
+        return ('only kg-jobs has it; remove it there and fetch the clone, or list it only '
+                'under kg_jobs_only with a reason; then run "record" again')
     return 'neither repository has it; remove the entry'
 
 
