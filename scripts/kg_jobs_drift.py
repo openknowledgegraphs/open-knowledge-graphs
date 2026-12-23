@@ -1,0 +1,294 @@
+#!/usr/bin/env python3
+"""Keep the collector copy here in step with openknowledgegraphs/kg-jobs.
+
+Until collection moves, every tracked file under jobs/, and the job source
+statements in sources.ttl, are listed in tests/kg_jobs_drift.json:
+
+  shared        same content as the kg-jobs commit recorded for that file
+  shared_parts  same job source statements as kg-jobs sources.ttl
+  differs       in both repositories, different on purpose
+  main_owned    may be in both; stays here after the split, so it is not compared
+  main_only     only here
+  kg_jobs_only  only in kg-jobs
+
+``check`` works offline. ``verify`` and ``record`` read a local kg-jobs clone
+through git objects (never its working files) and accept only commits that are
+on its origin/main. ``record`` writes nothing if anything is left to resolve.
+Entries whose file has not changed here keep their commit, so a file can stay
+compared with an older kg-jobs commit after kg-jobs moves on.
+"""
+from __future__ import annotations
+
+import argparse
+import copy
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+from rdflib import BNode, Graph, URIRef
+
+ROOT = Path(__file__).resolve().parents[1]
+RECORD = 'tests/kg_jobs_drift.json'
+COVERED = 'jobs/'
+PART = 'sources.ttl'
+SOURCE_NAMESPACE = 'https://openknowledgegraphs.com/jobs/source/'
+UPSTREAM = 'origin/main'
+FILE_SECTIONS = ('shared', 'differs', 'main_owned', 'main_only', 'kg_jobs_only')
+UPDATE = ('make the matching change in kg-jobs, then run '
+          '"python scripts/kg_jobs_drift.py record --kg-jobs <clone>" '
+          '(see CONTRIBUTING.md)')
+
+
+def sha256(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def statements_sha256(turtle: bytes) -> str:
+    """Hash the job source statements, ignoring layout and blank node labels."""
+    graph = Graph().parse(data=turtle, format='turtle')
+
+    def term(value):
+        if not isinstance(value, BNode):
+            return value.n3()
+        return '[%s]' % ' ; '.join(sorted(
+            f'{p.n3()} {term(o)}' for p, o in graph.predicate_objects(value)))
+
+    lines = sorted(
+        f'{s.n3()} {p.n3()} {term(o)}'
+        for s, p, o in graph
+        if isinstance(s, URIRef) and str(s).startswith(SOURCE_NAMESPACE))
+    return sha256('\n'.join(lines).encode())
+
+
+def digest(path: str, data: bytes) -> str:
+    return statements_sha256(data) if path == PART else sha256(data)
+
+
+def covered_files(root: Path) -> set[str]:
+    """Tracked and not-yet-added files; ignored runtime output is left out."""
+    raw = subprocess.check_output([
+        'git', '-C', str(root), 'ls-files', '-z', '--cached', '--others',
+        '--exclude-standard', '--', COVERED])
+    return {p for p in raw.decode().split('\0') if p and (root / p).is_file()}
+
+
+def local_digest(root: Path, path: str) -> str | None:
+    file = root / path
+    return digest(path, file.read_bytes()) if file.is_file() else None
+
+
+def check(root: Path, record: dict) -> list[str]:
+    """Return one message per problem; needs no kg-jobs clone."""
+    problems = []
+    listed: dict[str, str] = {}
+    for section in FILE_SECTIONS:
+        for path in record.get(section, {}):
+            if path in listed:
+                problems.append(f'{path}: listed in both {listed[path]} and {section}; keep one')
+            listed[path] = section
+            if section != 'shared':
+                entry = record[section][path]
+                reason = entry.get('reason') if isinstance(entry, dict) else entry
+                if not isinstance(reason, str) or not reason.strip():
+                    problems.append(f'{path}: listed under {section} without a reason')
+    if PART not in record.get('shared_parts', {}):
+        problems.append(f'{PART}: missing from shared_parts, so job sources are not compared')
+
+    for path in sorted(covered_files(root) - set(listed)):
+        problems.append(f'{path}: not listed in {RECORD}. If kg-jobs has the same file, {UPDATE}. '
+                        'Otherwise add it under main_only or differs with a reason')
+
+    for section in ('shared', 'shared_parts'):
+        for path, entry in record.get(section, {}).items():
+            current = local_digest(root, path)
+            if current is None:
+                problems.append(f'{path}: listed as shared but missing. Remove it in kg-jobs too, '
+                                f'then {UPDATE}')
+            elif current != entry.get('sha256'):
+                what = 'job source statements' if section == 'shared_parts' else 'shared file'
+                problems.append(f'{path}: {what} changed. To keep both copies the same, {UPDATE}')
+
+    for path, entry in record.get('differs', {}).items():
+        current = local_digest(root, path)
+        if current is None:
+            problems.append(f'{path}: listed under differs but missing; update {RECORD}')
+        elif current == entry.get('kg_jobs_sha256'):
+            problems.append(f'{path}: listed under differs but now the same as kg-jobs. '
+                            'Run "record" to move it to shared')
+        elif current != entry.get('main_sha256'):
+            problems.append(f'{path}: differs from kg-jobs on purpose, but changed since it was '
+                            f'last compared. If the change belongs in the collector, {UPDATE}')
+
+    for section in ('main_owned', 'main_only'):
+        for path in record.get(section, {}):
+            if not (root / path).is_file():
+                problems.append(f'{path}: listed under {section} but missing; remove the entry')
+
+    for path in record.get('kg_jobs_only', {}):
+        if (root / path).is_file():
+            problems.append(f'{path}: listed as only in kg-jobs but exists here. '
+                            'Remove the entry, then run "record"')
+    return problems
+
+
+class KgJobs:
+    """Committed content of a local kg-jobs clone."""
+
+    def __init__(self, path: Path):
+        self.path = path
+
+    def git(self, *args: str) -> subprocess.CompletedProcess:
+        return subprocess.run(['git', '-C', str(self.path), *args], capture_output=True)
+
+    def commit(self, name: str) -> str:
+        found = self.git('rev-parse', '--verify', '--quiet', f'{name}^{{commit}}')
+        if found.returncode:
+            raise ValueError(f'kg-jobs has no commit {name}; fetch the clone first')
+        commit = found.stdout.decode().strip()
+        if self.git('merge-base', '--is-ancestor', commit, UPSTREAM).returncode:
+            raise ValueError(f'{name} is not on kg-jobs {UPSTREAM}; merge it there first')
+        return commit
+
+    def digest(self, commit: str, path: str) -> str | None:
+        found = self.git('cat-file', 'blob', f'{commit}:{path}')
+        return None if found.returncode else digest(path, found.stdout)
+
+    def files(self, commit: str) -> set[str]:
+        raw = self.git('ls-tree', '-r', '-z', '--name-only', commit, '--', COVERED)
+        return {p for p in raw.stdout.decode().split('\0') if p}
+
+
+def regenerate(root: Path, record: dict, kg: KgJobs, name: str) -> tuple[dict, list[str]]:
+    """Return the updated record and what still has to be resolved by hand."""
+    commit = kg.commit(name)
+    short = commit[:12]
+    new = copy.deepcopy(record)
+    for section in (*FILE_SECTIONS, 'shared_parts'):
+        new.setdefault(section, {})
+    refused = []
+
+    def stamp(path):
+        return {'commit': commit, 'sha256': kg.digest(commit, path)}
+
+    for section in ('shared', 'shared_parts'):
+        for path, entry in list(new[section].items()):
+            current = local_digest(root, path)
+            if current == entry.get('sha256'):
+                continue
+            if current == kg.digest(commit, path):
+                if current is None:
+                    del new[section][path]
+                else:
+                    new[section][path] = stamp(path)
+            else:
+                refused.append(f'{path}: not the same as kg-jobs at {short}. Merge the same change there '
+                               'and fetch the clone, or move the entry to differs with a reason')
+
+    for path, entry in list(new['differs'].items()):
+        current = local_digest(root, path)
+        if current is not None and current == entry.get('main_sha256') != entry.get('kg_jobs_sha256'):
+            continue
+        theirs = kg.digest(commit, path)
+        if current is None or theirs is None:
+            refused.append(f'{path}: under differs, but not present both here and at kg-jobs {short}')
+        elif current == theirs:
+            del new['differs'][path]
+            new['shared'][path] = stamp(path)
+        else:
+            new['differs'][path] = {**entry, 'commit': commit, 'main_sha256': current,
+                                    'kg_jobs_sha256': theirs}
+
+    for section in ('main_owned', 'main_only'):
+        for path in list(new[section]):
+            if not (root / path).is_file():
+                del new[section][path]
+
+    for path, entry in list(new['kg_jobs_only'].items()):
+        current = local_digest(root, path)
+        if current is not None:
+            if current == kg.digest(commit, path):
+                del new['kg_jobs_only'][path]
+                new['shared'][path] = stamp(path)
+            else:
+                refused.append(f'{path}: exists here but not the same as kg-jobs at {short}')
+        elif 'sha256' not in entry:
+            if kg.digest(commit, path) is None:
+                refused.append(f'{path}: under kg_jobs_only, but not in kg-jobs at {short}')
+            else:
+                new['kg_jobs_only'][path] = {**entry, **stamp(path)}
+
+    listed = {p for section in FILE_SECTIONS for p in new[section]}
+    for path in sorted(covered_files(root) - listed):
+        if local_digest(root, path) == kg.digest(commit, path):
+            new['shared'][path] = stamp(path)
+        else:
+            refused.append(f'{path}: unlisted and not the same as kg-jobs at {short}; '
+                           'port it, or list it under main_only or differs with a reason')
+
+    for section in (*FILE_SECTIONS, 'shared_parts'):
+        new[section] = dict(sorted(new[section].items()))
+    return new, refused
+
+
+def verify(root: Path, record: dict, kg: KgJobs) -> tuple[list[str], list[str]]:
+    """Problems with the record, and notes about later kg-jobs changes."""
+    problems = check(root, record)
+    notes = []
+    head = kg.commit(UPSTREAM)
+    for section, key in (('shared', 'sha256'), ('shared_parts', 'sha256'),
+                         ('differs', 'kg_jobs_sha256'), ('kg_jobs_only', 'sha256')):
+        for path, entry in record.get(section, {}).items():
+            try:
+                commit = kg.commit(entry['commit'])
+            except (KeyError, ValueError) as error:
+                problems.append(f'{path}: unusable recorded commit ({error})')
+                continue
+            if kg.digest(commit, path) != entry.get(key):
+                problems.append(f'{path}: recorded hash does not match kg-jobs at {commit[:12]}')
+            elif kg.digest(head, path) != entry[key]:
+                notes.append(f'{path}: kg-jobs has changed it since {commit[:12]}')
+    listed = {p for section in FILE_SECTIONS for p in record.get(section, {})}
+    theirs = kg.files(head)
+    notes += [f'{path}: new in kg-jobs' for path in sorted(theirs - listed)]
+    notes += [f'{path}: under main_only, but kg-jobs now has it'
+              for path in sorted(theirs & set(record.get('main_only', {})))]
+    return problems, notes
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('command', choices=('check', 'verify', 'record'))
+    parser.add_argument('--kg-jobs', type=Path, help='local kg-jobs clone (verify, record)')
+    parser.add_argument('--commit', default=UPSTREAM,
+                        help='kg-jobs commit to record changed files against (record)')
+    args = parser.parse_args(argv)
+    if args.command != 'check' and args.kg_jobs is None:
+        parser.error(f'{args.command} needs --kg-jobs')
+    record_path = ROOT / RECORD
+    record = json.loads(record_path.read_text(encoding='utf-8'))
+    notes: list[str] = []
+    try:
+        if args.command == 'check':
+            problems = check(ROOT, record)
+        elif args.command == 'verify':
+            problems, notes = verify(ROOT, record, KgJobs(args.kg_jobs))
+        else:
+            updated, problems = regenerate(ROOT, record, KgJobs(args.kg_jobs), args.commit)
+            if not problems:
+                record_path.write_text(json.dumps(updated, indent=2) + '\n', encoding='utf-8')
+    except ValueError as error:
+        problems = [str(error)]
+    for note in notes:
+        print(f'note: {note}')
+    for problem in problems:
+        print(problem, file=sys.stderr)
+    if not problems:
+        print(f'{args.command}: ok')
+    return 1 if problems else 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

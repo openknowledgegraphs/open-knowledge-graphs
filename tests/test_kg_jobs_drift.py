@@ -1,0 +1,179 @@
+"""The collector copy here matches kg-jobs except where tests/kg_jobs_drift.json says."""
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+
+import kg_jobs_drift as drift  # noqa: E402
+
+SOURCES = '''@prefix kgjs: <https://openknowledgegraphs.com/jobs/source/> .
+@prefix ex: <https://example.test/> .
+kgjs:board ex:publisher [ ex:name "Board" ] .
+'''
+
+
+def test_collector_copy_matches_the_record():
+    record = json.loads((ROOT / drift.RECORD).read_text(encoding='utf-8'))
+    problems = drift.check(ROOT, record)
+    assert not problems, '\n' + '\n'.join(problems)
+
+
+def git(repository, *args):
+    return subprocess.check_output([
+        'git', '-C', str(repository), '-c', 'user.name=test', '-c', 'user.email=test@example.test',
+        '-c', 'commit.gpgsign=false', *args], text=True).strip()
+
+
+def write(root, path, text):
+    (root / path).parent.mkdir(parents=True, exist_ok=True)
+    (root / path).write_text(text, encoding='utf-8')
+
+
+def publish(repository):
+    git(repository, 'add', '-A')
+    git(repository, 'commit', '-qm', 'change')
+    git(repository, 'update-ref', 'refs/remotes/origin/main', 'HEAD')
+    return git(repository, 'rev-parse', 'HEAD')
+
+
+@pytest.fixture
+def copies(tmp_path):
+    main, other = tmp_path / 'main', tmp_path / 'kg-jobs'
+    for repository in (main, other):
+        repository.mkdir()
+        git(repository, 'init', '-q')
+        write(repository, 'jobs/shared.py', 'same\n')
+        write(repository, 'jobs/adapted.py', 'kg-jobs\n' if repository == other else 'main\n')
+        write(repository, 'sources.ttl', SOURCES)
+    write(main, 'jobs/publish.py', 'main\n')
+    write(main, 'jobs/registry.py', 'main\n')
+    write(main, '.gitignore', 'jobs/runtime/\n')
+    write(other, 'jobs/loader.py', 'kg-jobs\n')
+    commit = publish(other)
+    kg = drift.KgJobs(other)
+    start = {
+        'shared_parts': {'sources.ttl': {'commit': commit, 'sha256': kg.digest(commit, 'sources.ttl')}},
+        'differs': {'jobs/adapted.py': {'reason': 'loader'}},
+        'main_owned': {'jobs/registry.py': 'registry'},
+        'main_only': {'jobs/publish.py': 'publishing'},
+        'kg_jobs_only': {'jobs/loader.py': {'reason': 'loader'}},
+    }
+    record, refused = drift.regenerate(main, start, kg, commit)
+    assert not refused
+    assert drift.check(main, record) == []
+    return main, other, kg, record, commit
+
+
+def only_problem(main, record):
+    problems = drift.check(main, record)
+    assert len(problems) == 1, problems
+    return problems[0]
+
+
+def test_changed_shared_file_fails(copies):
+    main, _, _, record, _ = copies
+    write(main, 'jobs/shared.py', 'edited\n')
+    assert only_problem(main, record).startswith('jobs/shared.py: shared file changed')
+
+
+def test_changed_deliberate_difference_fails(copies):
+    main, _, _, record, _ = copies
+    write(main, 'jobs/adapted.py', 'edited\n')
+    assert only_problem(main, record).startswith('jobs/adapted.py: differs from kg-jobs on purpose')
+
+
+def test_unlisted_new_file_fails_but_ignored_runtime_output_does_not(copies):
+    main, _, _, record, _ = copies
+    write(main, 'jobs/runtime/run.json', '{}\n')
+    assert drift.check(main, record) == []
+    write(main, 'jobs/new.py', 'new\n')
+    assert only_problem(main, record).startswith('jobs/new.py: not listed')
+
+
+@pytest.mark.parametrize('path', ['jobs/shared.py', 'jobs/adapted.py', 'jobs/publish.py', 'jobs/registry.py'])
+def test_removed_listed_file_fails(copies, path):
+    main, _, _, record, _ = copies
+    (main / path).rename(main.parent / 'moved')
+    assert only_problem(main, record).startswith(f'{path}: listed')
+
+
+def test_stale_difference_fails_then_moves_to_shared(copies):
+    main, _, kg, record, commit = copies
+    write(main, 'jobs/adapted.py', 'kg-jobs\n')
+    assert 'now the same as kg-jobs' in only_problem(main, record)
+    updated, refused = drift.regenerate(main, record, kg, commit)
+    assert not refused
+    assert 'jobs/adapted.py' in updated['shared'] and not updated['differs']
+
+
+def test_job_source_statements_are_compared_not_the_file_layout(copies):
+    main, _, _, record, _ = copies
+    write(main, 'sources.ttl', SOURCES + '# comment\nex:resource ex:name "Not a job source" .\n')
+    assert drift.check(main, record) == []
+    write(main, 'sources.ttl', SOURCES.replace('"Board"', '"Other"'))
+    assert only_problem(main, record).startswith('sources.ttl: job source statements changed')
+
+
+def test_record_refuses_content_that_is_not_in_kg_jobs(copies):
+    main, _, kg, record, commit = copies
+    write(main, 'jobs/shared.py', 'edited\n')
+    _, refused = drift.regenerate(main, record, kg, commit)
+    assert len(refused) == 1
+    assert refused[0].startswith(f'jobs/shared.py: not the same as kg-jobs at {commit[:12]}. Merge')
+
+
+def test_record_keeps_the_older_commit_of_files_kg_jobs_has_since_changed(copies):
+    main, other, kg, record, commit = copies
+    write(other, 'jobs/shared.py', 'split\n')
+    write(other, 'jobs/added.py', 'both\n')
+    write(main, 'jobs/added.py', 'both\n')
+    later = publish(other)
+    updated, refused = drift.regenerate(main, record, kg, later)
+    assert not refused
+    assert updated['shared']['jobs/shared.py']['commit'] == commit
+    assert updated['shared']['jobs/added.py']['commit'] == later
+    problems, notes = drift.verify(main, updated, kg)
+    assert not problems
+    assert f'jobs/shared.py: kg-jobs has changed it since {commit[:12]}' in notes
+
+
+def test_record_needs_a_commit_on_kg_jobs_main(copies):
+    main, other, kg, record, _ = copies
+    git(other, 'commit', '-qm', 'local only', '--allow-empty')
+    with pytest.raises(ValueError, match='not on kg-jobs'):
+        drift.regenerate(main, record, kg, 'HEAD')
+
+
+def test_files_that_stay_here_can_change_freely(copies):
+    main, other, kg, record, _ = copies
+    write(other, 'jobs/registry.py', 'kg-jobs copy\n')
+    later = publish(other)
+    write(main, 'jobs/registry.py', 'edited\n')
+    assert drift.check(main, record) == []
+    assert drift.regenerate(main, record, kg, later) == (record, [])
+    problems, notes = drift.verify(main, record, kg)
+    assert not problems and not any('registry' in note for note in notes)
+
+
+@pytest.mark.parametrize('section', ['differs', 'main_owned', 'main_only', 'kg_jobs_only'])
+@pytest.mark.parametrize('reason', ['', ' ', None])
+def test_exceptions_need_a_reason(copies, section, reason):
+    main, _, _, record, _ = copies
+    path, entry = next(iter(record[section].items()))
+    record[section][path] = {**entry, 'reason': reason} if isinstance(entry, dict) else reason
+    assert only_problem(main, record) == f'{path}: listed under {section} without a reason'
+
+
+def test_job_sources_and_hashes_cannot_be_dropped_from_the_record(copies):
+    main, _, kg, record, commit = copies
+    del record['shared']['jobs/shared.py']['sha256']
+    assert only_problem(main, record).startswith('jobs/shared.py: shared file changed')
+    fixed, refused = drift.regenerate(main, record, kg, commit)
+    assert not refused and drift.check(main, fixed) == []
+    del fixed['shared_parts']['sources.ttl']
+    assert only_problem(main, fixed).startswith('sources.ttl: missing from shared_parts')

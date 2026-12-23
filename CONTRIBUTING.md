@@ -66,6 +66,44 @@ statement. Repository release pages are not polled. See [release metadata and
 activity history](docs/releases-and-events.md) for supported fields, precision,
 missing-data behavior and the shared event contract.
 
+## Changing a jobs collector file
+
+Until collection moves to [kg-jobs](https://github.com/openknowledgegraphs/kg-jobs),
+the collector exists here and there. `tests/kg_jobs_drift.json` lists every
+file under `jobs/`, and `tests/test_kg_jobs_drift.py` fails when a file and its
+entry no longer agree. It also compares the job source statements in
+`sources.ttl`.
+
+To change a shared file or job source:
+
+1. Make the same change in kg-jobs and merge it there.
+2. Fetch your kg-jobs clone, then run
+   `python scripts/kg_jobs_drift.py record --kg-jobs <clone>` and commit the
+   updated list with your change. It only accepts commits on the clone's
+   `origin/main` (`--commit` picks an older one) and writes nothing if a shared
+   file is not identical.
+
+Files that are different on purpose are under `differs`. Changing one here also
+fails the test: port what belongs in the collector, then run `record`. It cannot
+tell whether you ported it, so reviewers should check that.
+
+Files under `main_owned` stay in this repository after the split, for example the
+organization registry builder. Change them without updating kg-jobs.
+
+For a new file that should stay different, or exist on one side only, add it to
+`differs`, `main_owned`, `main_only` or `kg_jobs_only` with a reason (and remove any `shared`
+entry), then run `record`. Use this for a file kg-jobs has since restructured, and
+name the matching kg-jobs pull request in the reason.
+
+Files you do not change keep the commit they were last compared with, so later
+changes in kg-jobs do not fail the test.
+`python scripts/kg_jobs_drift.py verify --kg-jobs <clone>` checks the recorded
+hashes against kg-jobs and notes what has changed there since. CI does not run it.
+
+The shorter CI route for catalog-mention changes does not run this test, and a PR
+that updates the list takes the full route instead. Run the test yourself first:
+`python -m pytest tests/test_kg_jobs_drift.py`.
+
 ## Pull Request Guidelines
 
 - Keep PRs focused and scoped to one task/theme.

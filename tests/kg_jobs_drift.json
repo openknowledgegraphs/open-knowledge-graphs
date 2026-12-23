@@ -1,0 +1,666 @@
+{
+  "shared": {
+    "jobs/.gitignore": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "256180565e5100eafa49c367644d11692660a114fa402876cd028d49b6a1c310"
+    },
+    "jobs/README.md": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "1e653a745cb613affb26edb26b327842aa6c170f5e559c2fffbc967931c23cfd"
+    },
+    "jobs/career-monitor-baseline.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "ea4bf0502793774af27b2b43bf8ed32834875228519592721a8c3bf5ed0a2252"
+    },
+    "jobs/catalog-mention-policy.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "814e594d042a59d7ccb67fbf979b686bcff3c595c58eda54bd419077f448264f"
+    },
+    "jobs/curation/employer-corrections.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "59ccb5bcc3233ccce36b251de4ff00dd1b3b2b007c865273590cae84abcc494c"
+    },
+    "jobs/curation/job-identity-policy.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "539197a6ac68289e241b760f75165783de5a86ac36b4ab7c15374f85ee17971f"
+    },
+    "jobs/curation/location-aliases.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "95fcc769ed4437813f6ab4bda07ee2ff09073815e3a58d1b1badd8fe455fe769"
+    },
+    "jobs/curation/reviewed-job-requisitions.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "c9713f9999229b2c761cf8dbf618c6b4e8e34d2d2531c0ec662011c4041533fb"
+    },
+    "jobs/employers.ttl": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "c55cc25dda8c40599f64f37ab5017a3dec5decb5ce7ebc595e96fd93ac38d127"
+    },
+    "jobs/fixtures/jobs.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "85075d8354fc9939ee793b41ccae1c30ce970d7c6426f1c895b80b2286b9196f"
+    },
+    "jobs/ontology.ttl": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "a1f9a87061e2933e1b09718b38b6c920fb30a8cb2e2aab768407bb716874517f"
+    },
+    "jobs/requirements.txt": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "2743b97d7b64319d29bc3aa5bc14ba5ec1c0b9de991677af0457e862388ef48c"
+    },
+    "jobs/scripts/adzuna_adapter.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "b94541c61344298854eb5b990328e8232058b23a87b68bc439fb1165f7148536"
+    },
+    "jobs/scripts/arbeitnow_adapter.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "5ac9a1989c47b15d224177b1487d83bc269b0b674e97177c4b5ec096bf14c0cf"
+    },
+    "jobs/scripts/audit_first_party_qualification.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "0c129da08994e4affa02d9e4c7962585a8b424c74f3428aa172723a3d6fb9fae"
+    },
+    "jobs/scripts/build_task43_audit.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "d5944c064f76c80cc12dd8d76034a75dc3a8250db13a39847fcba2bbdb76ea33"
+    },
+    "jobs/scripts/career_discovery_monitor.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "456750dcffacf1c57909fb795447181f18ee659a4fb314b8a83d4fe0f4d5ddf7"
+    },
+    "jobs/scripts/classifier.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "682a9934364c7ed8b5d0e5f4625644cbedefc8b41043dd48da8b0d38e3c85aa9"
+    },
+    "jobs/scripts/employer_identity_report.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "6b3f6a09c3c7f9041bf5a27856bbdfa91b13a4b2804bd9dac170bc703309dcfd"
+    },
+    "jobs/scripts/entities.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "487267b716ea96a648fd795c37124d7ebaf7970b93848b66e3dcb7adb501a233"
+    },
+    "jobs/scripts/first_party_classifier.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "235a6d1786924eadd86482a3de7b884aec0f6b6b7bed77a29519be01baaa92fe"
+    },
+    "jobs/scripts/first_party_pilot.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "97e765c14dc05004a48ee295f8f62cb5b5ad1df2cda69547f2f73960f1251b8a"
+    },
+    "jobs/scripts/first_party_sources.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "ea757237930853a89b3a936f61076c103e8407d067f8f1ea51c95c613bd50a75"
+    },
+    "jobs/scripts/generate.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "1ce5bf1122d0dbcbf7572bc2b45e0de20d8ffbf341510a1cb457607e41c0d535"
+    },
+    "jobs/scripts/himalayas_adapter.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "7114c07bb27693048336140648ef94a9e8e1c05370bf135fd1559caffb31e96a"
+    },
+    "jobs/scripts/job_identity.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "96fb6f21c17d77849a652e793db4ea8602a87e28934f10aa6565dd5989903444"
+    },
+    "jobs/scripts/job_normalization.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "8d8a33213962e25ae260c06092bee615388266d058de2bd8ccc62496bf361c26"
+    },
+    "jobs/scripts/job_provenance.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "42b084c6d7327aefbb842879648772b6cb229b044186ed6fdf67b10a6af6655b"
+    },
+    "jobs/scripts/jobicy_adapter.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "a85a316dc07769a86154a6057501cd1686cbfabddc1595dd34027f2e09e52b41"
+    },
+    "jobs/scripts/jooble_adapter.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "011f83c91e82b38681cf17e4f1f6db586229988680ea3bae92fff97559e35ada"
+    },
+    "jobs/scripts/live_pipeline.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "a94d6cff38e8d09341874953700c8a766945f0e54b7c8afbee6157569279bfbd"
+    },
+    "jobs/scripts/live_records.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "d545b78e13eb5a2eea9468999dabf917007aac5388ba25419dcf23bc7177b8de"
+    },
+    "jobs/scripts/live_sources.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "58473fc587e382fec3697dbf581e71985baae77d66f61fe93998afece9202bf3"
+    },
+    "jobs/scripts/match_employer_wikidata.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "bb8a76adba75079e0331816077b642a1490c8b04818e930571387944e5417daa"
+    },
+    "jobs/scripts/promote_jobs_snapshot.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "2f62c7cd8575411e9334c990f1d800e9dbfd361b540c6c326a97f43bcf3d9cc5"
+    },
+    "jobs/scripts/rdf_context.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "757c032ec26c24b40f1642ef726d7ba2865cc0beafee38a6cb1575f477e12fb4"
+    },
+    "jobs/scripts/rdf_utils.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "96551d092d8784ca0d93864e900ff76a4c273a668c4cdae47982e4808bfd9376"
+    },
+    "jobs/scripts/rebuild_catalog_mentions.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "0d15730eca00e7fa8b793f7313069af865375213e021f966338153270cfa660c"
+    },
+    "jobs/scripts/reconcile.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "ed0259f8f8dfe7893827881e923d73303b4721d8afb4d79578c142d1f4b6697b"
+    },
+    "jobs/scripts/remotive_adapter.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "0f2d90ed53b05b05e2ab5bafbe15dc4944ecf2d28626d63f64509f06a103c6c5"
+    },
+    "jobs/scripts/repair_job_provenance.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "1c6de5be257a19f3529868064de06b11603c3b4ab458584742e5f6864a520e2e"
+    },
+    "jobs/scripts/source_progress.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "d8771a6195404786e2f4f8c49b0dae0f3cf81a217caa008a2c24eb8bf28bd48d"
+    },
+    "jobs/scripts/source_schedule.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "00998c0cbaf0c278201b59340a504356661c30cb4d548fada0dd56ad00d378cd"
+    },
+    "jobs/scripts/source_state.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "b8f0fac55b7b765b764c1f74756e9c4c31ab1353a4097820eea9c4fa3b3a9183"
+    },
+    "jobs/scripts/task41_review.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "0991c9f13ab01f5a8c84eb90c1fbc965a496ce3d90ed23a3ab9825a9add76a96"
+    },
+    "jobs/scripts/task42_discovery.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "3d1f33daf28be0e59456cae255d31666291b58da3ec1c28fd6c087eb0aa5ca89"
+    },
+    "jobs/scripts/task42_nightly.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "914af4c4fdd5e35fda58bff675005d8ed70494180b9c46389795c4edb0c9ad5f"
+    },
+    "jobs/scripts/task42_review_archive.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "5c1f8aaf8ff4cfba389ab9a9e54d89a742abb44ba4415cfd6d6149d0a79c8f1c"
+    },
+    "jobs/scripts/task42_source_audit.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "01f5e4e4b4fcfce39ce3d26fd94cbad49f20b3bc3a236b9d9294e5b577ce8c05"
+    },
+    "jobs/scripts/task46_review_rebuild.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "d0fd49bde1cae67943c044dbcf3d850969a201517f3ceb2a933465654ac19b92"
+    },
+    "jobs/tests/fixtures/arbeitnow-page-1.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "815f52a2dd84820c586085b032fb10cafac65f06b57a5d8384613049d07e6ead"
+    },
+    "jobs/tests/fixtures/arbeitnow-page-2.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "35108dd55eec0f734d4f6d465788f73c5694f34349e63b887b0b01faeb732bca"
+    },
+    "jobs/tests/fixtures/catalog-mentions.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "6e4fa3c9e2788e65343e1d64a47233a247f16d6b0a1276bf72bdbe364322f835"
+    },
+    "jobs/tests/fixtures/first-party-pilot/ashby.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "f13ede46c7d6c921a3a14226e3506beb00e98422b14ac8c1bc42ff4f8caf85c4"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-accenture.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "bb40688e72f91ddf3625440e5bb03bd579af48d4715f35694945b494325e1e5e"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-amazon.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "b0956be673e0c03e1818120d593209682607ca8cb5fa36f09cd45b2ba5b6ec1f"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-capital-one.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "450e6903ed0dc2b7a7ef37648ccd436640cccf02ec803b1b4567673c4ef35969"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-crowdstrike.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "0c558b3b587cd5f7116e79d57f28e6f18627ae3b3709873bae660b6814b93dad"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-danish-bibliographic-centre.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "3bb729e4bbb4e82f39883be97cdfdb3ee4ddd5fa8c00726c99b9adb25ddb9e20"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-eccenca.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "4365d592903dc6e1c9ce71840bc312f6ccf2ecb4458130f3e05778dacfed31aa"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-embl-ebi.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "26fc0eb889ec27053c2d06213f5948729b5f27ddbb2d0d3280d36e4e9ec5aa09"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-graphwise.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "77dfc27bf8e0298e5d1cc2fc6f718b18291053b6374dbf04487e171bf3bdd507"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-institute-of-scientific-and-technical-information.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "82d14de871e99fbcc8f086e1b55a276eb346efc2411a16cee43579e18873c5b5"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-inter-university-consortium-for-political-and-social-research.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "f5afc4f7e96d44ffb07eae3e6db8a39da865b2ccf4442f955d8ca658db8a0478"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-jpmorgan-chase.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "f4545718a04edd1118d2cf7662b8c0fe49ca110e103983861a32547bb5856db4"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-linux-foundation.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "0dece800e73c294daab3960d26246d26fb7178e4a8eebaef079998d6d80a2647"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-metaphacts.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "4339c0030bd230ac76395185f8f9bff40e7e3fe6a40929347edcee9306bc7d63"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-metropolitan-museum-of-art.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "ac0d1c3b2aeecdc9cc5f958647b5ab80591336b024972e57fe5b3604867a454b"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-microsoft-research.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "c6defe6ae0f316f8244af131d61d8239062befd3238d348c1033ef70b9787ed1"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-national-library-of-norway.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "27f26876c995130c704537e5a1e2a7e00543516c4e6d5dc26c9e79f55c8db833"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-public-library-of-science.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "eb436d6f81b7e0edd1bfee6540f245ef8d75aa111614ae491c63b3ede412c81e"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-regenstrief-institute.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "995206cfbb612b66df634dcfd668dd31d7b64f8f8b7aca7b7344c8254d4c0852"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-renaissance-computing-institute.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "923b26a0d81687bd6b54bda7169e23eef0e7c98a42a090971327dd7abfa07730"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-sage-publishing.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "44039d8a5a165de9222e44c7fca0d72c94d9f54e84b772d80061b6e0da2b6dc9"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-sap-task44.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "3ce2b2991139c543b881e1507da410a1e7173529722d6f198f5f53b8f31d3089"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-sap.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "0dda6f9e519209a263d7a51a203d8697a89b85756147e4878ed4c63a51e6c1f5"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-sib-swiss-institute-of-bioinformatics.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "274d5454f19e85185cb14588a38516f01a5dba5c2f89159b00d68479a6dec3ac"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-stanford-university-school-of-medicine.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "3cc9e30866d505e105335f386a8a089cb2262034307384a73518b65542cee24b"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-the-open-university.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "5b670ceaa7aa221aa37064b135e0d738a9f045482c83b7a67b4d57d4602cd3ea"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-triply.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "a9aa352f401c511113c0a76d11138c5b4e7e724b9eb49ca24db27e4898fe97c9"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-university-of-maryland.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "96660b2dd6c95ed945d08d2ede1b6d1da09fbae67c9592486dd1c8c670feb9c0"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-university-of-north-carolina-at-chapel-hill.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "1642fd30ce784fa939c292306586b1cd617be9c6f88d000592d597416b8767b6"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-wikimedia-deutschland.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "98566c79a4e268768c170e346cf70a20b0a90c5998261957faa284b126f1e2fe"
+    },
+    "jobs/tests/fixtures/first-party-pilot/first-party-workday-employer-review.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "a66e0cda37a250bb180c10b18d6308e25d5aff528e4b66195736a13436f74a98"
+    },
+    "jobs/tests/fixtures/first-party-pilot/greenhouse.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "41e30f2b962d88a74b793cc71acb0e883993d6b7d462f7619810ba6ca27d6417"
+    },
+    "jobs/tests/fixtures/first-party-pilot/lever.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "af617f5df3d9493505ff8ddc8c70e90336a064079b655086f210bdb701791cad"
+    },
+    "jobs/tests/fixtures/first-party-pilot/rippling.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "4f52ce88b5611b9cab59f3d28fcbd8ed3eea4aed5ae55a40a8cb15c75295b284"
+    },
+    "jobs/tests/fixtures/first-party-pilot/schema.html": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "7fd670124f63c5a09a00dbb9e7729730089e3c0679e3b00119f0273dc135f667"
+    },
+    "jobs/tests/fixtures/first-party-run-183/manifest.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "7e2aefb99f552cc81a4147e3e5fe82a4a3fb49dc1d2da7cca54d4068a5668d93"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-eccenca.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "0f1b2b360cb784d4eda9ea96e1f09a149c2c3156c5ff5269535513e058bf8523"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-enterprise-knowledge.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "98fdc0b18b5e98e682fa7f301583562953f2857ce5e76e9b8c8fae78faf3a46b"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-graphwise.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "9d3bab5f87272991af20e75c806706b846f6f0ce74e5e9daaa506848ed22d4e3"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-metaphacts.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "655f681e1c372ba9b087bde4cad9667b52c8d2d99fb624cb9fdafecf867a6ba8"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-neo4j.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "ec3715f3106c89213b13820d61adc4d8c78d610e631e4ca4b4d40eada0e665a6"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-relationalai.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "700986c40e0de43557196a03338882d42c7da599e0a084153503282ffd5eccef"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-stardog.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "a19641748f7012b8713e25f14a82f37a762628741403141db1910d933e96f233"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-tigergraph.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "185c34ca1e3f6e074da79a575d8c555fe0162c0734dd4233cd5eed704c1bc25f"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-topquadrant.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "99875a7f56f41309f4a850d9c4fd3ec0168daa17a70dda043af1990750569069"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-w3c.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "3949cf71c09c04db89504abfd36ce21b7afa60a41cab3e160db5ea773da22dc3"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-weaviate.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "4a58a072c1576a48fb9c660f7418425463c84472e1a35d4a145d6442b16f6452"
+    },
+    "jobs/tests/fixtures/first-party-run-183/raw/first-party-wikimedia.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "e2d23c555e63b9a89ad06530ba2a6d9bff680648cb5414f01e742cebc8396d8c"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-eccenca.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "31e50d0fd4ef6c2f08213b9d745479132c89d5ec98249a1351f7f64b0a32c8ff"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-enterprise-knowledge.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-graphwise.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "12b72fdcd91ebcf295e9cd28f7ff56b2d1e32317d6f159478e06208218545e9f"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-metaphacts.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-neo4j.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "85d6b8635bd53e0e0aaf0554a4efe3b361eff179df0cec2b1ba188cbb3384473"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-relationalai.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "a13bf9c98305f5e5b53119bb37e1dc19c7d5224f42eeb89c020729fe9ae4aa20"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-stardog.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "b4414a239e366876f92a909eac2b45929008372b03b11210af9f7c1eda6d2c42"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-tigergraph.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "9d84b803d47ec09681d53bb5acf05b520fd14a16dfe9c1d09abc839e328fabdc"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-topquadrant.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "a7e8763399373c1a61e41af26a28dc244d0d4fcdce9f3b2fb23d0a923506778d"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-w3c.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-weaviate.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "a7d7b7a0c82f9cc663797f1bbf5e95598aec0491cd78efb5f1f1866e1d40bdb7"
+    },
+    "jobs/tests/fixtures/first-party-run-183/sources/first-party-wikimedia.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "62db15707fabcc7ff307d3cf02a5373fc49618915b9663cd18aa2854280ae5c3"
+    },
+    "jobs/tests/fixtures/himalayas.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "5a5795d60b09a311511e3dfa02644612fb7ae62c8fe8cb68a0f2a9ac7d9d9687"
+    },
+    "jobs/tests/fixtures/remotive.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "7a65be41e464da79b379ae157cb9c3387e3c5ba917bd16a673b62fedd8f75484"
+    },
+    "jobs/tests/fixtures/task55/confirmed-pairs.json": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "6f6f59559991ee8f5fb82f6e14bf3d5dda0c02e1dab507542468b22872882aad"
+    },
+    "jobs/tests/test_determinism.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "d2684f68ad20a70415f0a02c25dca7e54cf91c40ab4979d9143e2e7bb5a28e4f"
+    },
+    "jobs/tests/test_employer_identity.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "cac1f67b52034213bae1653c0189d5c83bdfe4a13c5b0155285dd53a050aecc3"
+    },
+    "jobs/tests/test_emply_decoding.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "4dde7a5e30b00f8c0202933c01f3a0f84043112cd1fff9b906994167958b8a51"
+    },
+    "jobs/tests/test_everyday_word_mentions.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "1ea0f1bc02c8073027c5921e4abbf260400debab4a8f88163f5a31c8cae547dc"
+    },
+    "jobs/tests/test_evidence.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "9ab1b8ce57f05aa374fef83d792459f9456b422561e53829b618cc4746e5c241"
+    },
+    "jobs/tests/test_first_party_sources.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "5a442e94f2d7907bd4aac4f9419581b090586921310b1f95663cf382ae5bf012"
+    },
+    "jobs/tests/test_fixtures.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "42242c11146b27519e0b33564a465e1678acc5baac3f78f50ad704db808e4788"
+    },
+    "jobs/tests/test_job_provenance.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "81e8f87736dc0bb88b79484b126dd66a7e1f43afa794e258284f1ab4b51ad5bb"
+    },
+    "jobs/tests/test_job_tag_history_independence.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "854afd294da439ffd35c7c5a6e985e2f690067159cc3302d6aa00b1b15079f39"
+    },
+    "jobs/tests/test_live_normalization.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "c1c6eab32f5418162c59b342ac374f66581628a3bdc763c3bad2f0c70ccec180"
+    },
+    "jobs/tests/test_live_pipeline.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "e3e4291541eb7dd4e81f56655e011d4a40628cfb5feb2f2130fd6029ac8ccdf1"
+    },
+    "jobs/tests/test_live_source_registry.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "9a54d26380ec1336beadb0284fffdde990f728ba397360a560f1fe9009966bcf"
+    },
+    "jobs/tests/test_oct15_source_recovery.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "7bbe3ca14c0dfb46537d7975a13250e4e945758a346ef7e30767804df5156019"
+    },
+    "jobs/tests/test_overnight_source_recovery.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "cbe38c83f966c23f02468d6c4b4a03a2e9ddd24459a6e2e5cb72ef350311465a"
+    },
+    "jobs/tests/test_rdf_homonym_context.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "c4c77e0b3942c3c89cb917404562da8e20f3f584900e2b88790c3f766da63f84"
+    },
+    "jobs/tests/test_reconciliation.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "7dc8f3884789a258e5671c926ea50c9feebbd58787708a97f891fe119fd242d9"
+    },
+    "jobs/tests/test_saved_error_detail.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "e25d7dd19edcba03043ef4513ffa29cb21abade2e217080399c6715e71bc2b75"
+    },
+    "jobs/tests/test_shacl.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "f9a846af08ba3dee5c411fa14d45a4a61094fa3b90a90d3dca8230215b4f88ca"
+    },
+    "jobs/tests/test_source_progress_logging.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "fdd50e0e8fe4351eac00f5c495251d155da1e0abdaaede951133e2ec24440dd9"
+    },
+    "jobs/tests/test_source_state.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "6e92444c911feb86f453339169febdf7c9b9f96ba6579a9f1aa382a6255971e7"
+    },
+    "jobs/tests/test_task43_employer_sources.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "77e7f983a6f6879b77fb0709b3a59cf67a88f2df3b5213f3cc15ab6e9ba0a7d3"
+    },
+    "jobs/tests/test_task44_normalization.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "b29488d8ac8c484067ec7a1a1c00ad4df38288dbfb77604251170f7a84119924"
+    },
+    "jobs/tests/test_task55_identity.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "143caed4853e93192c06d1714a5bf5b41852e3e7560bcc6861f910c9e4b75e29"
+    },
+    "jobs/tests/test_vocab.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "a419ca8fe2740ab8847018ca8ba06e228f4177855c2845d89fcec896bf9426b1"
+    },
+    "jobs/tests/test_vocabulary_precision.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "818293bd5c5f1a14bb540f08974b70b7418780e1437b60d37c15cc6f8a432a70"
+    },
+    "jobs/tests/test_workday_transport.py": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "6c3ffecbf6c894669f7136793b67e004390855ecf4fb14c9a341c00b7364001e"
+    },
+    "jobs/vocabularies/kg-jobs.ttl": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "3c95040902dc438b47033e037d50ba037b825d44ef35bf8acfeaa327aae4c205"
+    }
+  },
+  "shared_parts": {
+    "sources.ttl": {
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "d40e687e3837d073ccbe5d52a4fafa43742d015021b4fc7723a417e376541879"
+    }
+  },
+  "differs": {
+    "jobs/scripts/catalog_mentions.py": {
+      "reason": "kg-jobs reads eligible pages from its catalog input bundle through catalog_inputs.py",
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "main_sha256": "7d17b9c551c10f4da38c90b1dc29aec34a3ce9729667ec91e35e47808dd540f6",
+      "kg_jobs_sha256": "37632cf135b39a6765920e3751d8223a6c52c21baab715b856db607b75f71dbd"
+    },
+    "jobs/tests/conftest.py": {
+      "reason": "kg-jobs tests use a made-up jobs snapshot and build jobs/data",
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "main_sha256": "87cc37065c2c6c7509b90820abcfa3979f8c7f121d679d86c7865e310004031a",
+      "kg_jobs_sha256": "6ac35bd89b44caf13a8fdae50e9090c4f5cefa078875fbb833b6be84c35dd750"
+    },
+    "jobs/tests/test_catalog_mentions.py": {
+      "reason": "kg-jobs has no publishing manifest to test",
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "main_sha256": "f769906d667ea4442071bddd4f6c8e2821ed3f6b303e885679fe606e0fd461f4",
+      "kg_jobs_sha256": "41521b4c1ae71519b0bbd70086dbcc98b2f749444329e8c6bf571cb4301dfdbc"
+    },
+    "jobs/tests/test_task39_production.py": {
+      "reason": "kg-jobs tests need no site, workflow or published snapshot from this repository",
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "main_sha256": "4f002f5f39f5eec732c2d6c2bd75674c25ed109110311b84c54d870f8d56ff83",
+      "kg_jobs_sha256": "d90d6be19d12f366a0936c998345652eb3568c1fd4d06c93ea6501482f53c306"
+    },
+    "jobs/tests/test_task40_cutover.py": {
+      "reason": "kg-jobs tests need no site, workflow or published snapshot from this repository",
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "main_sha256": "fb44a7a2a8ed132a25b64adf1d2e48efc7722e501a11f848a258a6339fed06aa",
+      "kg_jobs_sha256": "5211de48521f3e7f244341ae236d56b5e6ce2d83612df3b610fcad6526501fa2"
+    },
+    "jobs/tests/test_task41_commercial_sources.py": {
+      "reason": "kg-jobs tests use a made-up baseline and no workflow from this repository",
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "main_sha256": "5a8e05db742099b40c8cd1481cb4cbfda168668c2d10f294147c2d23963980ca",
+      "kg_jobs_sha256": "3fbf8278bfd896f734f206950d4991d116c837e6f7d55bb116a40322e7e78180"
+    },
+    "jobs/tests/test_task42_remaining_sources.py": {
+      "reason": "kg-jobs tests need no workflow or published snapshot from this repository",
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "main_sha256": "06b5b0d8dbde74eacdefbc861a6303a296d4a860c7647f74b20c588f36b2c066",
+      "kg_jobs_sha256": "1857b58357f9db65b84bd4077d4c59193e43704d8c5b3d42cab9b2be8d689f36"
+    },
+    "jobs/tests/test_task46_enrichment.py": {
+      "reason": "kg-jobs tests need no catalog, site or publishing code from this repository",
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "main_sha256": "babd33b3d2f322c81766b18b8b9e1d022ae856687f598ec768a2f957827409fb",
+      "kg_jobs_sha256": "c51bfc991f23ff6ededc3a1e3a87a52b4669f264d3e7d8ad4c555f87df153fc8"
+    },
+    "jobs/tests/test_task46_pilot_refresh.py": {
+      "reason": "kg-jobs tests use a made-up jobs snapshot",
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "main_sha256": "42a9046df64547cce3ca2c31a44acde6f8d6d842bc744b0de0343c3b4661bb60",
+      "kg_jobs_sha256": "0bf54e8ff76cbfb3e4f151cacfcca4912280ceb76daa1f7deddf5d91c75d1e34"
+    }
+  },
+  "main_owned": {
+    "jobs/scripts/organization_registry.py": "builds the organization registry, which stays here after the split",
+    "jobs/tests/test_organization_registry.py": "tests the organization registry builder, which stays here after the split"
+  },
+  "main_only": {
+    "jobs/curation/state-recovery-2026-12-10.json": "receipt for the state recovery run here",
+    "jobs/data/jobs.json": "generated output; not tracked in kg-jobs",
+    "jobs/data/jobs.ttl": "generated output; not tracked in kg-jobs",
+    "jobs/runtime/.gitignore": "kg-jobs ignores jobs/runtime from its root .gitignore",
+    "jobs/scripts/export_source_state.py": "backs up the state of the collector running here",
+    "jobs/scripts/restore_source_state.py": "restores the state of the collector running here",
+    "jobs/site/favicon.svg": "generated output; not tracked in kg-jobs",
+    "jobs/site/index.html": "generated output; not tracked in kg-jobs",
+    "jobs/site/organizations.html": "generated output; not tracked in kg-jobs",
+    "jobs/tests/test_local_pilot_views.py": "tests the site pages, which are not in kg-jobs"
+  },
+  "kg_jobs_only": {
+    "jobs/scripts/catalog_inputs.py": {
+      "reason": "reads the catalog input bundle",
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "6b2eb1d59ffad515f36acb99235207945236a02c6b584b63c29813cd031c056f"
+    },
+    "jobs/tests/fixtures/jobs-snapshot.json": {
+      "reason": "made-up published snapshot for tests",
+      "commit": "bf2541995f5a6553b18260d5b8e7b05b8f7864e5",
+      "sha256": "b099cd3871850cd35dfc618be8afeaa83d2aabad0416793a40ac681f95e91463"
+    }
+  }
+}
