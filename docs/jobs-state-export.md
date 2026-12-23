@@ -143,8 +143,10 @@ delay a refresh: avoid the nightly window, which opens at 06:17 UTC.
 
 ### If no bundle matches the head snapshot
 
-This is possible every day between the nightly refresh, which usually stores its
-snapshot by 06:50 UTC, and the export at 09:47 UTC.
+This is possible for a short time after each refresh, until the export it starts has
+finished. It lasts longer if that export fails, if the refresh stored a jobs snapshot
+but failed elsewhere, or if a jobs run was started on its own; the daily export then
+tries again. It is due at 09:47 UTC, but GitHub can start it hours late.
 
 1. Run `Export Jobs Source State` by hand. It works only while the cache and the
    diagnostics artifact of the run that stored the head snapshot both exist. If it
