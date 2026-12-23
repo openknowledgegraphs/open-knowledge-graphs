@@ -144,6 +144,17 @@ class ReconciliationTests(unittest.TestCase):
     def test_other_branch_is_ignored(self):
         api=FakeApi();event=run();event['head_branch']='feature'
         self.assertEqual(tracker.reconcile(api,event),[]);self.assertEqual(api.calls,[])
+    def test_export_after_an_unsuccessful_refresh_is_ignored_but_failures_count(self):
+        name='Export Jobs Source State';proof='Store the bundle privately and check the stored copy'
+        self.assertIn("workflow_run.conclusion != 'skipped'",WORKFLOW.read_text())
+        api=FakeApi();skipped=run(9,'skipped',name);api.runs=[skipped];api.jobs[(9,1)]=[job('export','skipped')]
+        tracker.reconcile(api,skipped);self.assertEqual(api.writes(),[])
+        for number,conclusion,upload,states in ((10,'failure','failure',['open']),(11,'skipped',None,['open']),
+                                                (12,'success','success',['closed'])):
+            with self.subTest(number=number):
+                event=run(number,conclusion,name);api.runs.insert(0,event)
+                api.jobs[(number,1)]=[job('export',conclusion,proof if upload else None,upload)]
+                tracker.reconcile(api,event);self.assertEqual([i['state'] for i in api.issues],states)
     def test_skipped_export_does_not_close_an_open_failure(self):
         name='Export Jobs Source State';proof='Store the bundle privately and check the stored copy'
         api=FakeApi();failed=run(10,workflow=name);api.runs=[failed];api.jobs[(10,1)]=[job('export','failure')]

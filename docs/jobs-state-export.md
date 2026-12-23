@@ -2,7 +2,11 @@
 
 `Export Jobs Source State` copies the collector's saved source state to private
 storage. It never runs the collector and makes no requests to job sites. It runs
-daily and by hand, from `main` only.
+from `main` only: after each successful `Refresh Resources Software and Jobs` run,
+daily at 09:47 UTC, and by hand.
+
+The daily run covers what the first trigger does not: a refresh that stored a jobs
+snapshot but failed elsewhere, and a jobs run started on its own.
 
 ## What a bundle holds
 
@@ -31,6 +35,13 @@ evidence of what is stored. The export:
    `sources/` and first-party `raw/` files to be identical in the cache and the
    artifact.
 
+The refresh that starts an export is not assumed to be that run. A refresh that
+finds no effective change keeps the older snapshot, and its own cache then does not
+belong to what is stored.
+
+Exporting a snapshot again writes the same bytes to the same object name while the
+code is unchanged. It still needs the original run's cache and artifact.
+
 Any mismatch, missing source or missing piece of evidence stops the export.
 Aggregator raw files have no second copy to compare with. They are tied to the
 run by the cache key, its save time and the matching files beside them.
@@ -55,7 +66,7 @@ values go to the upload step alone:
 The credentials need only to write and read objects in that bucket. Object expiry
 is a rule on the bucket, not part of this workflow.
 
-With none of these set, scheduled runs skip with a notice and manual runs fail.
+With none of these set, automatic runs skip with a notice and manual runs fail.
 With some set, every run fails.
 
 The build step also receives the Adzuna key and the Jooble key, to check that the
