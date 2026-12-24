@@ -1058,7 +1058,7 @@ kgjs:remotive a dcat:Dataset ;
 src:WikidataOntologyEligibilityPolicy a okg:SourceEligibilityPolicy ;
     okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
     okg:sourceDataset src:WikidataDataset ;
-    okg:sourceExclusion src:exclude-Q138494588,
+    okg:sourceExclusion src:exclude-Q55118420, src:exclude-Q138494588,
         src:exclude-Q138493777,
         src:exclude-Q18159905,
         src:exclude-Q30079268,
@@ -3261,3 +3261,11 @@ src:exclude-Q138494588 a okg:SourceExclusion ;
         <https://neuinfo.org/data/record/nlx_144509-1/RRID%3ASCR_010334/resolver?i=rrid%3Ascr_010334&q=>,
         <https://ncbo.github.io/kg-bioportal/graphs/resource/HC/> ;
     okg:sourceEntity wd:Q138494588 .
+
+# Issue #509: a research project is not a standalone ontology artifact.
+src:exclude-Q55118420 a okg:SourceExclusion ;
+    dcterms:description "IPOP is a research project applying existing biomedical ontologies to prostate cancer clinical reports, not an independently identified ontology artifact. Its former homepage now redirects to the unrelated Knotation tool. Preserve the historical Wikidata item."@en ;
+    dcterms:source <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/509>,
+        <https://www.nature.com/articles/npre.2009.3570.1>,
+        <http://ipop.ontodev.com> ;
+    okg:sourceEntity wd:Q55118420 .
