@@ -17,7 +17,7 @@ catalog validation, page admission, manifest verification, or live rollback chec
 - Use the #644 sampled aggregator fixture for pilot tests, retaining the explicit
   full-snapshot SHACL/determinism test. Run all jobs tests on four workers grouped
   by file, so tests sharing module fixtures stay together.
-- Run the regression directory with pytest, serially. This includes both unittest
+- Run the regression directory with pytest, on four workers grouped by file. This includes both unittest
   classes and plain-function tests; the old unittest command missed the latter.
 - Fetch the PR checkout, exact comparison commit and `catalog-current`, rather
   than all repository history, for validation. The release/rollback publisher's
@@ -68,7 +68,7 @@ Use separate clean checkouts for the baseline and candidate. Install root and jo
 requirements. For the jobs command, pytest-xdist is included in jobs requirements.
 
 ```sh
-python -m pytest tests -q --durations=10
+python -m pytest tests -q -n 4 --dist loadfile --durations=10
 python -m pytest jobs/tests -q -n 4 --dist loadfile --durations=10
 python scripts/ci_catalog.py prepare \
   --destination /tmp/okg-performance-candidate \

@@ -179,9 +179,9 @@ class HomepageRetryTests(unittest.IsolatedAsyncioTestCase):
             if path == "/soft404":
                 body = b"Page not found. " * 20
             if path == "/slow-recover" and counts[path] == 1:
-                await asyncio.sleep(0.08)
+                await asyncio.sleep(0.8)
             if path == "/timeout":
-                await asyncio.sleep(0.2)
+                await asyncio.sleep(2)
             extra = "x-amzn-waf-action: challenge\r\n" if status == 202 else ""
             writer.write(f"HTTP/1.1 {status} Response\r\n{extra}Content-Length: {len(body)}\r\nConnection: close\r\n\r\n".encode() + body)
             try:
@@ -196,7 +196,8 @@ class HomepageRetryTests(unittest.IsolatedAsyncioTestCase):
             base = f"http://127.0.0.1:{server.sockets[0].getsockname()[1]}"
             paths = ["/rate-recover", "/server-recover", "/rate-block", "/missing", "/server-down", "/soft404", "/slow-recover", "/timeout", "/challenge", "/known-broken-challenge", "/forbidden"]
             output = io.StringIO()
-            with mock.patch.object(generate_pages, "LINK_TIMEOUTS", (0.05, 0.1, 0.15)), contextlib.redirect_stdout(output):
+            # Long enough that a busy machine cannot turn a prompt reply into a timeout.
+            with mock.patch.object(generate_pages, "LINK_TIMEOUTS", (0.5, 1, 1.5)), contextlib.redirect_stdout(output):
                 health = {base + path: {"status": "unavailable"} for path in ("/rate-recover", "/known-broken-challenge")}
                 accepted = await generate_pages.check_links([{"homepage": base + p} for p in paths], health)
         self.assertEqual(accepted, {base + p for p in ("/rate-recover", "/server-recover", "/rate-block", "/slow-recover", "/challenge", "/forbidden")})
