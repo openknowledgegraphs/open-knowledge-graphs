@@ -1,0 +1,118 @@
+name: Export Jobs Source State
+
+# Copies the collector's saved source state to private storage. It never collects,
+# and it uses only the run that produced the currently stored jobs snapshot, which
+# can be older than the refresh that started this one.
+# See docs/jobs-state-export.md.
+on:
+  workflow_run:
+    workflows: ["Refresh Resources Software and Jobs"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "47 9 * * *"
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: export-jobs-state
+  cancel-in-progress: false
+
+jobs:
+  export:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Check whether storage is configured
+        id: storage
+        env:
+          HAS_ENDPOINT: ${{ secrets.JOBS_STATE_S3_ENDPOINT != '' }}
+          HAS_BUCKET: ${{ secrets.JOBS_STATE_S3_BUCKET != '' }}
+          HAS_ACCESS_KEY_ID: ${{ secrets.JOBS_STATE_S3_ACCESS_KEY_ID != '' }}
+          HAS_SECRET_ACCESS_KEY: ${{ secrets.JOBS_STATE_S3_SECRET_ACCESS_KEY != '' }}
+        run: |
+          settings="$HAS_ENDPOINT $HAS_BUCKET $HAS_ACCESS_KEY_ID $HAS_SECRET_ACCESS_KEY"
+          if [ "$settings" = "true true true true" ]; then
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          elif [ "$settings" = "false false false false" ] && [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ]; then
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Jobs source-state export skipped: storage is not configured."
+          else
+            echo "::error::Storage is not fully configured. Set all four JOBS_STATE_S3_* secrets."
+            exit 1
+          fi
+
+      - name: Checkout repository
+        if: steps.storage.outputs.configured == 'true'
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        if: steps.storage.outputs.configured == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install snapshot verification dependencies
+        if: steps.storage.outputs.configured == 'true'
+        run: python -m pip install -r requirements.txt
+
+      - name: Pin the stored snapshot and find the run that produced it
+        id: producer
+        if: steps.storage.outputs.configured == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          python jobs/scripts/export_source_state.py locate
+          --repository "$GITHUB_REPOSITORY"
+          --output "$RUNNER_TEMP/jobs-state"
+          --github-output "$GITHUB_OUTPUT"
+
+      # The path block is part of the cache identity: keep it the same as in
+      # update-jobs.yml. There are no restore-keys, so no other run can match.
+      - name: Restore source state from that run only
+        id: state
+        if: steps.storage.outputs.configured == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            jobs/runtime/sources
+            jobs/runtime/raw
+          key: ${{ steps.producer.outputs.cache_key }}
+          fail-on-cache-miss: true
+
+      - name: Reject an inexact cache match
+        if: steps.storage.outputs.configured == 'true' && steps.state.outputs.cache-matched-key != steps.producer.outputs.cache_key
+        run: |
+          echo "::error::The restored cache is not from the run that stored the snapshot."
+          exit 1
+
+      - name: Compare the run's files and write the bundle
+        if: steps.storage.outputs.configured == 'true'
+        env:
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+        run: >-
+          python jobs/scripts/export_source_state.py build
+          --evidence "$RUNNER_TEMP/jobs-state"
+          --state jobs/runtime
+          --output "$RUNNER_TEMP/jobs-state-bundle.tar.gz"
+          --check-env ADZUNA_APP_KEY
+          --check-env JOOBLE_API_KEY
+
+      - name: Store the bundle privately and check the stored copy
+        if: steps.storage.outputs.configured == 'true'
+        env:
+          JOBS_STATE_S3_ENDPOINT: ${{ secrets.JOBS_STATE_S3_ENDPOINT }}
+          JOBS_STATE_S3_BUCKET: ${{ secrets.JOBS_STATE_S3_BUCKET }}
+          JOBS_STATE_S3_ACCESS_KEY_ID: ${{ secrets.JOBS_STATE_S3_ACCESS_KEY_ID }}
+          JOBS_STATE_S3_SECRET_ACCESS_KEY: ${{ secrets.JOBS_STATE_S3_SECRET_ACCESS_KEY }}
+        run: >-
+          python jobs/scripts/export_source_state.py upload
+          --bundle "$RUNNER_TEMP/jobs-state-bundle.tar.gz"

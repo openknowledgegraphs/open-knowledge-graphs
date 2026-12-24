@@ -82,3 +82,8 @@ def test_midnight_batch_is_the_only_automatic_publication_trigger():
     assert 'schedule:' not in publisher
     assert 'workflows: ["Refresh Resources Software and Jobs"]' in publisher
     assert "github.event.workflow_run.conclusion == 'success'" in publisher
+
+
+def test_nightly_jobs_time_limit():
+    jobs_workflow = (ROOT / '.github/workflows/update-jobs.yml').read_text()
+    assert "timeout-minutes: 192" in jobs_workflow

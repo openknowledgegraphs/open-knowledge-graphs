@@ -8,7 +8,9 @@ Catalog-mention changes confined to the explicit allowlist in
 the PR checkout. They do not rebuild all resource/software detail pages or run
 unrelated API, MCP, and general regression suites. Changes to acquisition,
 classification, dependencies, datasets, publishing, workflows, or the routing
-policy itself still take the full path. Existing UI/homepage routes are retained.
+policy itself still take the full path. Existing UI/homepage routes are retained,
+but a UI or homepage change that also edits `validate.yml`, a routing rule or a
+test that guards one takes the full path.
 
 The mention allowlist is loaded from the PR's base commit, so a PR cannot expand
 its own fast-path eligibility. Renames consider both the removed and added path.

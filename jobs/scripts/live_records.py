@@ -19,7 +19,7 @@ from rdflib.namespace import RDF, XSD
 from classifier import Evidence, classify, find_evidence
 from entities import KGJD, apply_confirmed_wikidata_matches, employer_uri
 from live_sources import LivePipelineError, SourceConfig
-from rdf_utils import write_deterministic_turtle
+from rdf_utils import shacl_failures, write_deterministic_turtle
 from reconcile import merge_source_occurrences
 
 SCHEMA = Namespace("https://schema.org/")
@@ -432,12 +432,12 @@ def validate_graph(graph: Graph, root: Path) -> None:
     data.parse(root.parent / "sources.ttl", format="turtle")
     shapes = Graph()
     shapes.parse(root / "ontology.ttl", format="turtle")
-    conforms, _, report = validate(
+    conforms, results, _ = validate(
         data, shacl_graph=shapes, ont_graph=shapes,
         inference="none", abort_on_first=False,
     )
     if not conforms:
-        raise LivePipelineError(f"live RDF failed SHACL validation:\n{report}")
+        raise LivePipelineError(f"live RDF failed SHACL validation: {shacl_failures(results, shapes)}")
 
 
 def _recover_interrupted_publication(runtime_dir: Path) -> None:

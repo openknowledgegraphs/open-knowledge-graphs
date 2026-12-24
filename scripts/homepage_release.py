@@ -24,7 +24,7 @@ BADGES = {'release', 'metadata', 'popular'}
 SCOPED_FILES = {'site/' + p for p in ASSETS + OPTIONAL_ASSETS} | {
     'scripts/homepage_release.py', 'tests/test_homepage_release.py',
     'tests/catalog_browser.test.js', 'docs/homepage-publishing.md',
-    '.github/workflows/publish-homepage.yml', '.github/workflows/validate.yml',
+    '.github/workflows/publish-homepage.yml',
 }
 
 
@@ -195,7 +195,7 @@ def main():
         print(rollback_baseline(args.source))
         return
     if args.command == 'classify':
-        files = subprocess.check_output(['git', 'diff', '--name-only', args.base, 'HEAD'], cwd=args.source, text=True).splitlines()
+        files = subprocess.check_output(['git', 'diff', '--no-renames', '--name-only', args.base, 'HEAD'], cwd=args.source, text=True).splitlines()
         result = {'homepage_only': bool(files) and bool(set(files) & {'site/' + n for n in ASSETS}) and set(files) <= SCOPED_FILES}
     elif args.command == 'stage':
         result = {'generation_id': stage(args.source, args.baseline, args.destination)['generationId']}

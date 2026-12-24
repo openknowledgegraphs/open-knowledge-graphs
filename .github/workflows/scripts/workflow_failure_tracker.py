@@ -26,6 +26,8 @@ PROOFS = {
     "Roll Back Catalog Generation": (
         "Verify rollback API, vector generation, and all local MCP search tools",
     ),
+    # Without storage settings an automatic export succeeds but stores nothing.
+    "Export Jobs Source State": ("Store the bundle privately and check the stored copy",),
 }
 
 

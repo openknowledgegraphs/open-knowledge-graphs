@@ -21,6 +21,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import source_progress  # noqa: E402
 from task42_discovery import LinkParser, _provider  # noqa: E402
 from task42_source_audit import fixed_cohort, task42_review_sources  # noqa: E402
 
@@ -154,7 +155,9 @@ def _check(page: dict, fetcher) -> dict:
             result["providerCandidates"] = candidates[:20]
     except (requests.RequestException, DiscoveryMonitorError) as exc:
         result["change"] = "unreachable"
-        result["retrievalError"] = f"{type(exc).__name__}:{exc}"
+        # Request exceptions quote the address, so record only their type.
+        message = exc if isinstance(exc, DiscoveryMonitorError) else "request-failed"
+        result["retrievalError"] = f"{type(exc).__name__}:{message}"
     return result
 
 
@@ -216,4 +219,5 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
+    sys.excepthook = source_progress.print_unexpected
     raise SystemExit(main())

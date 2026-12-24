@@ -12,7 +12,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from datetime import datetime, timezone
-from email.utils import parsedate_to_datetime
+from email.utils import format_datetime, parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import quote, unquote, parse_qsl, urlencode, urljoin, urlparse, urlunparse
@@ -793,7 +793,7 @@ def _base_record(
     }.get(source.provider, set())
     if parsed.hostname not in allowed_posting_hosts:
         raise FirstPartySourceError(
-            f"{source.key} posting URL uses an unapproved host {parsed.hostname!r}"
+            f"{source.key} posting URL uses an unapproved host"
         )
     if source.key == "first-party-public-library-of-science":
         if (
@@ -1937,7 +1937,7 @@ def workday_records(payload, source: FirstPartySource) -> list[dict]:
                 or external_path in discovered
             ):
                 raise FirstPartySourceError(
-                    f"Workday listing contains an invalid or duplicate job path: {external_path!r}"
+                    "Workday listing contains an invalid or duplicate job path"
                 )
             discovered[external_path] = item
     if sorted(unavailable) != payload.get("unavailableRequisitions", []):
@@ -3122,7 +3122,7 @@ class _SelectMindsListingParser(HTMLParser):
                 or parsed.fragment
             ):
                 raise FirstPartySourceError(
-                    f"SelectMinds result contains an invalid job URL: {url}"
+                    "SelectMinds result contains an invalid job URL"
                 )
             self.links.add(urlunparse(parsed))
         if self._location_depth:
@@ -3357,11 +3357,12 @@ def selectminds_records(payload, source: FirstPartySource) -> list[dict]:
         ):
             raise FirstPartySourceError(
                 "SelectMinds detail violates its exact Medicine contract "
-                f"(urlId={match.group(1) if match else None!r}, "
-                f"jobId={parser.job_id!r}, requisitionId={parser.requisition_id!r}, "
+                f"(jobIdMatches={bool(match) and parser.job_id == match.group(1)}, "
+                f"requisitionIdPresent={bool(parser.requisition_id)}, "
                 f"descriptions={parser.description_count}, "
                 f"descriptionBytes={len(parser.description.encode('utf-8'))}, "
-                f"location={detail_location!r}, titlePresent={bool(parser.title)})"
+                f"locationMatches={detail_location == exact_location}, "
+                f"titlePresent={bool(parser.title)})"
             )
         records.append(_base_record(
             source,
@@ -3629,8 +3630,7 @@ def microsoft_research_records(payload, source: FirstPartySource) -> list[dict]:
             ):
                 raise FirstPartySourceError(
                     "Microsoft Research complete API record violates its exact "
-                    f"permalink/content contract (id={source_id!r}, slug={slug!r}, "
-                    f"permalink={permalink!r}, recordUrl={url!r}, contentBytes="
+                    "permalink/content contract (contentBytes="
                     f"{len(_strip_html(str(item.get('content') or '')).encode('utf-8'))})"
                 )
             if apply_url and not re.fullmatch(
@@ -3823,7 +3823,7 @@ def _fetch_body_from_hosts(
         or parsed.username or parsed.password or parsed.fragment
     ):
         raise FirstPartySourceError(
-            f"{source.key} detail URL escaped its reviewed hosts: {endpoint}"
+            f"{source.key} detail URL escaped its reviewed hosts"
         )
     try:
         response = requests.get(
@@ -3895,6 +3895,22 @@ def _workday_request(source, session, method, endpoint, *, budget=None, **kwargs
             time.sleep(attempt + 1)
 
 
+def _retry_after(response):
+    """Normalize Retry-After to seconds or an HTTP date; it is diagnostic only."""
+    value = response.headers.get("Retry-After") if response is not None else None
+    if value is None:
+        return None
+    try:
+        if re.fullmatch(r"\s*[0-9]+\s*", value):
+            return str(int(value))
+        date = parsedate_to_datetime(value)
+        # An HTTP date is always UTC, though its older forms do not say so.
+        date = date.astimezone(timezone.utc) if date.tzinfo else date.replace(tzinfo=timezone.utc)
+        return format_datetime(date, usegmt=True)
+    except (TypeError, ValueError, IndexError, OverflowError):
+        return "invalid"
+
+
 def _workday_request_once(source, session, method, endpoint, **kwargs):
     _https_exact_host(endpoint, source.allowed_host, "Workday endpoint")
     started = time.monotonic()
@@ -3915,7 +3931,7 @@ def _workday_request_once(source, session, method, endpoint, **kwargs):
             failedPath=urlparse(endpoint).path,
             failureType=type(exc).__name__,
             failureHttpStatus=getattr(response, "status_code", None),
-            failureRetryAfter=response.headers.get("Retry-After") if response is not None else None,
+            failureRetryAfter=_retry_after(response),
         )
         if isinstance(exc, FirstPartySourceError):
             raise
@@ -3927,7 +3943,7 @@ def _workday_request_once(source, session, method, endpoint, **kwargs):
             lastFinishedPath=urlparse(endpoint).path,
             lastRequestSeconds=round(time.monotonic() - started, 3),
             lastHttpStatus=getattr(response, "status_code", None),
-            retryAfter=response.headers.get("Retry-After") if response is not None else None,
+            retryAfter=_retry_after(response),
         )
 
 

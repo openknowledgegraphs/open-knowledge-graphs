@@ -21,6 +21,7 @@ from first_party_classifier import (  # noqa: E402
     load_first_party_policy,
 )
 from first_party_sources import load_first_party_sources  # noqa: E402
+from source_progress import error_name  # noqa: E402
 
 
 class QualificationAuditError(RuntimeError):
@@ -206,7 +207,8 @@ def main(argv: list[str] | None = None) -> int:
                 encoding="utf-8",
             )
     except (OSError, json.JSONDecodeError, QualificationAuditError) as exc:
-        print(f"Task 40 qualification audit failed: {exc}", file=sys.stderr)
+        message = exc if isinstance(exc, QualificationAuditError) else error_name(exc)
+        print(f"Task 40 qualification audit failed: {message}", file=sys.stderr)
         return 1
     print(
         "Task 40 qualification audit valid: "

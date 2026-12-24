@@ -10,6 +10,8 @@ import shutil
 import tempfile
 from pathlib import Path
 
+from source_progress import error_name
+
 
 class PromotionError(RuntimeError):
     """The candidate snapshot cannot be promoted safely."""
@@ -79,7 +81,8 @@ def main(argv: list[str] | None = None) -> int:
     try:
         promote(args.runtime, args.destination)
     except (PromotionError, OSError) as exc:
-        parser.exit(1, f"Jobs snapshot promotion failed: {exc}\n")
+        detail = exc if isinstance(exc, PromotionError) else error_name(exc)
+        parser.exit(1, f"Jobs snapshot promotion failed: {detail}\n")
     return 0
 
 

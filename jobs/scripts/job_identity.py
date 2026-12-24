@@ -17,6 +17,10 @@ from reconcile import (location_signature, merge_source_occurrences, _occurrence
 POLICY = Path(__file__).resolve().parents[1] / 'curation/job-identity-policy.json'
 
 
+class JobIdentityError(ValueError):
+    """The saved job identity history is not usable."""
+
+
 @lru_cache(maxsize=1)
 def policy():
     return json.loads(POLICY.read_text())["employers"]
@@ -67,7 +71,7 @@ def load_history(path):
         return empty_history()
     value = json.loads(Path(path).read_text())
     if value.get('schemaVersion') != 1 or not isinstance(value.get('records'), dict):
-        raise ValueError('Invalid job identity history')
+        raise JobIdentityError('Invalid job identity history')
     return value
 
 
