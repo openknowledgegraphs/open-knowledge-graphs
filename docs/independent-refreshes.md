@@ -207,9 +207,15 @@ the existing assembly and page-generation pipeline over the checked-in datasets.
 No source refresh, classification API call, publication, or ref update occurs.
 Offline page generation retains only verified, unchanged page membership from the
 published baseline; new or changed homepages still need live verification during
-publication. Candidate validation runs before its new manifests are sealed.
-Regression, jobs, API, and MCP tests run in this consistent candidate, followed by
-catalog, classification, and manifest checks. Source checkout files and published
+publication. The candidate is built once and shared as a workflow artifact.
+Private working records stay out of that artifact, and each job checks its SHA-256
+before unpacking it.
+Regression, API, and MCP tests, jobs tests, and the catalog, classification, and
+manifest checks then run against that same candidate in parallel jobs. The input
+checks run in their own job on the PR checkout. `--defer-checks` tells the builder
+that those jobs own these checks; without it, `prepare` runs them all itself.
+Each test job also confirms that its tests left the candidate unchanged. The
+`validate` job fails unless every needed job succeeded. Source checkout files and published
 snapshot files remain unchanged. UI/homepage-only validation keeps its own path.
 
 

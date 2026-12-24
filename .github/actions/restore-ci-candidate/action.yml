@@ -1,0 +1,45 @@
+name: Restore CI candidate
+description: Set up Python and unpack the rebuilt catalog candidate at the path where it was built.
+
+inputs:
+  base-sha:
+    description: Commit used for catalog comparisons
+    required: true
+  archive-sha256:
+    description: SHA-256 recorded when the candidate was packed
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+        cache: "pip"
+        cache-dependency-path: |
+          requirements.txt
+          jobs/requirements.txt
+
+    - name: Install dependencies
+      shell: bash
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+        pip install -r jobs/requirements.txt
+        pip install -r requirements-jobs-contract.txt
+
+    - name: Download candidate
+      uses: actions/download-artifact@v4
+      with:
+        name: ci-candidate
+        path: ${{ runner.temp }}/ci-candidate-archive
+
+    - name: Unpack candidate as a worktree of this revision
+      shell: bash
+      env:
+        BASE_SHA: ${{ inputs.base-sha }}
+        ARCHIVE_SHA256: ${{ inputs.archive-sha256 }}
+      run: |
+        git fetch --no-tags --depth=1 origin "$BASE_SHA"
+        python scripts/ci_catalog.py restore --archive "$RUNNER_TEMP/ci-candidate-archive/candidate.tar.gz" --destination "$RUNNER_TEMP/catalog-ci" --sha256 "$ARCHIVE_SHA256"

@@ -5471,3 +5471,19 @@
 <https://openknowledgegraphs.com/tag-decisions/fffc15bcc254eebef6ab831fad12e1ef495fa8f121fd4bf5806f2e524947656e> <https://openknowledgegraphs.com/ontology#tagDimension> "domains" .
 <https://openknowledgegraphs.com/tag-decisions/fffc15bcc254eebef6ab831fad12e1ef495fa8f121fd4bf5806f2e524947656e> <https://openknowledgegraphs.com/ontology#tagSubject> <https://openknowledgegraphs.com/resource/en-q138494955/> .
 <https://openknowledgegraphs.com/tag-decisions/fffc15bcc254eebef6ab831fad12e1ef495fa8f121fd4bf5806f2e524947656e> <https://openknowledgegraphs.com/ontology#tagTarget> <https://openknowledgegraphs.com/ontology#TechnologyWeb> .
+
+# Issue #769: Graph Modeler primary functional type.
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://openknowledgegraphs.com/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://openknowledgegraphs.com/tag-decisions/6d2aa484699b6dcccbe357d933d86132a84b460e9bde1d1ef1bf54622c23a269> a ns1:TagDecision ;
+    dcterms:date "2026-12-23"^^xsd:date ;
+    dcterms:source <https://github.com/graphmodeler/graphmodeler-releases/releases/tag/v1.10.2> ;
+    ns1:decisionReason "Graph Modeler builds nodes, edges and properties from structured data and exports independently consumable Knowledge Graph JSON. Select Knowledge Graph Construction as the primary type while retaining graph visualization as an activity; reviewed official release and issue #769." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "desktop software for graph modeling, visualization and structured graph export" ;
+    ns1:tagDimension "softwareType" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/software/graph-modeler/> ;
+    ns1:tagTarget ns1:KnowledgeGraphConstruction .

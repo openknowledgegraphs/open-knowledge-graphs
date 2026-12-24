@@ -1058,7 +1058,8 @@ kgjs:remotive a dcat:Dataset ;
 src:WikidataOntologyEligibilityPolicy a okg:SourceEligibilityPolicy ;
     okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
     okg:sourceDataset src:WikidataDataset ;
-    okg:sourceExclusion src:exclude-Q138493777,
+    okg:sourceExclusion src:exclude-Q138494588,
+        src:exclude-Q138493777,
         src:exclude-Q18159905,
         src:exclude-Q30079268,
         src:exclude-Q138494985,
@@ -3250,3 +3251,13 @@ src:exclude-Q18159905 a okg:SourceExclusion ;
     dcterms:source <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/505>,
         <https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/Glossary_of_Dorset_dialect_words> ;
     okg:sourceEntity wd:Q18159905 .
+
+# Issue #507: retain the canonical OBO Habronattus ontology, not its duplicate listing.
+src:exclude-Q138494588 a okg:SourceExclusion ;
+    dcterms:description "HC is the BioPortal listing of the same Habronattus californicus courtship ontology retained as Q114677889. The registry connects HC to the original Mesquite homepage; BioPortal has only a summary and KG-BioPortal reports no submission, not a distinct derived graph. Exclude this duplicate catalog identity without merging Wikidata items."@en ;
+    dcterms:source <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/507>,
+        <https://obofoundry.org/ontology/habronattus.html>,
+        <https://bioportal.bioontology.org/ontologies/HC>,
+        <https://neuinfo.org/data/record/nlx_144509-1/RRID%3ASCR_010334/resolver?i=rrid%3Ascr_010334&q=>,
+        <https://ncbo.github.io/kg-bioportal/graphs/resource/HC/> ;
+    okg:sourceEntity wd:Q138494588 .
