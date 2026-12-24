@@ -5648,3 +5648,30 @@
 <https://openknowledgegraphs.com/tag-decisions/fbf1c0e256d39355b08a246e017f5aaaaf9d881565a5915fd5394b8eba20a638> <https://openknowledgegraphs.com/ontology#tagDimension> "domains" .
 <https://openknowledgegraphs.com/tag-decisions/fbf1c0e256d39355b08a246e017f5aaaaf9d881565a5915fd5394b8eba20a638> <https://openknowledgegraphs.com/ontology#tagSubject> <https://openknowledgegraphs.com/resource/en-q138494506/> .
 <https://openknowledgegraphs.com/tag-decisions/fbf1c0e256d39355b08a246e017f5aaaaf9d881565a5915fd5394b8eba20a638> <https://openknowledgegraphs.com/ontology#tagTarget> <https://openknowledgegraphs.com/ontology#Healthcare> .
+
+# Issue #783: ProGraph, pending scheduled source import.
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://openknowledgegraphs.com/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://openknowledgegraphs.com/tag-decisions/52b307c3d2db57fe15e40e6096fc89f64bc092e0196a4fddaa72d99f50dd8819> a ns1:TagDecision ;
+    dcterms:date "2026-12-24"^^xsd:date ;
+    dcterms:source <https://pypi.org/project/prograph/1.5.0/> ;
+    ns1:decisionReason "Python software for semantic querying of database tables. Source review for issue #783." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "Python library for SPARQL and Cypher queries over virtual knowledge graphs backed by tabular data" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/software/prograph/> ;
+    ns1:tagTarget ns1:TechnologyWeb .
+
+<https://openknowledgegraphs.com/tag-decisions/9c114a2f020b98cdcba15cb817fc6b52e82becb109634f82cd4d23036b6330dc> a ns1:TagDecision ;
+    dcterms:date "2026-12-24"^^xsd:date ;
+    dcterms:source <https://pypi.org/project/prograph/1.5.0/> ;
+    ns1:decisionReason "Graph query execution and rewriting engine supporting SPARQL over virtual graphs; tables remain in the underlying database. Source review for issue #783." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "Python library for SPARQL and Cypher queries over virtual knowledge graphs backed by tabular data" ;
+    ns1:tagDimension "softwareType" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/software/prograph/> ;
+    ns1:tagTarget ns1:SparqlTooling .
