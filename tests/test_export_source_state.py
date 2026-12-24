@@ -595,3 +595,201 @@ def test_missing_storage_skips_automatic_runs_and_fails_otherwise(tmp_path, pres
         **{name: str(index < present).lower() for index, name in enumerate(names)}})
     assert result.returncode == code
     assert output.read_text() == (f'configured={configured}\n' if configured else '')
+
+
+# --- Installing a stored bundle --------------------------------------------
+
+@pytest.fixture
+def stored(case, storage, monkeypatch, tmp_path):
+    """A bundle in fake storage, and a runtime directory as a fresh checkout has it."""
+    storage()
+    case.build()
+    receipt = state.upload(case.output)
+    monkeypatch.setattr(state, 'pin_snapshot', lambda target: state.shutil.copytree(case.snapshot, target))
+    case.object, case.sha256 = receipt['object'], receipt['sha256']
+    case.fetched, case.target = tmp_path / 'fetched.tar.gz', tmp_path / 'fresh'
+    case.target.mkdir()
+    (case.target / '.gitignore').write_text('*\n')
+    return case
+
+
+def fetch_and_install(case):
+    return (state.main(['download', '--object', case.object, '--sha256', case.sha256,
+                        '--output', str(case.fetched)])
+            or state.main(['install', '--bundle', str(case.fetched), '--sha256', case.sha256,
+                           '--runtime', str(case.target)]))
+
+
+def test_a_good_bundle_is_installed_where_the_collector_reads_it(stored, tmp_path):
+    assert fetch_and_install(stored) == 0
+    for folder in state.STATE_FOLDERS:
+        assert ({path.name: path.read_bytes() for path in (stored.target / folder).iterdir()}
+                == {path.name: path.read_bytes() for path in (stored.runtime / folder).iterdir()})
+    assert {path.name for path in stored.target.iterdir()} == {'.gitignore', 'raw', 'run.json', 'sources'}
+    output = tmp_path / 'output'
+    state.subprocess.run([sys.executable, str(ROOT / 'jobs/scripts/restore_source_state.py'),
+                          '--runtime', str(stored.target), '--github-output', str(output)], check=True)
+    assert output.read_text() == 'needed=false\n'
+    # A second install must not mix two sets of state.
+    with pytest.raises(state.StateError, match='already holds'):
+        state.install(stored.fetched, stored.target, checksum=stored.sha256)
+
+
+def test_a_bundle_for_another_snapshot_is_not_installed(stored, capsys):
+    path = stored.snapshot / 'snapshot.json'
+    path.write_bytes(dump({**json.loads(path.read_bytes()), 'snapshotId': 'cd' * 32}))
+    assert fetch_and_install(stored) == 1
+    assert 'belongs to a different snapshot' in capsys.readouterr().err
+    assert [path.name for path in stored.target.iterdir()] == ['.gitignore']
+
+
+@pytest.mark.parametrize('recorded', [True, False])
+def test_a_damaged_stored_bundle_is_not_kept(stored, tmp_path, capsys, recorded):
+    """Refuse it by checksum, and by content even if its own checksum was given."""
+    rewrite(stored.output, tmp_path / 'object', corrupt)
+    if not recorded:
+        stored.sha256 = state.sha256_file(tmp_path / 'object')
+    assert fetch_and_install(stored) == 1
+    assert ('expected SHA-256' if recorded else 'Checksum mismatch') in capsys.readouterr().err
+    assert not stored.fetched.exists()
+    assert [path.name for path in stored.target.iterdir()] == ['.gitignore']
+
+
+def test_only_an_exact_object_name_and_checksum_are_accepted(stored, tmp_path):
+    log = tmp_path / 'object.log'
+    before = log.read_text()
+    for name in ('', 'latest', state.OBJECT_PREFIX, stored.object + '/../x', 'other/' + stored.object):
+        with pytest.raises(state.StateError, match='full object name'):
+            state.download(name, stored.sha256, stored.fetched)
+    with pytest.raises(state.StateError, match='64-character'):
+        state.download(stored.object, '', stored.fetched)
+    assert log.read_text() == before
+    with pytest.raises(state.StateError, match='another name'):
+        state.download(stored.object.replace('run1001', 'run1002'), stored.sha256, stored.fetched)
+
+
+def test_install_checks_the_given_checksum_itself(stored):
+    with pytest.raises(state.StateError, match='expected SHA-256'):
+        state.install(stored.output, stored.target, checksum='0' * 64)
+    assert [path.name for path in stored.target.iterdir()] == ['.gitignore']
+
+
+def test_a_snapshot_stored_during_the_install_is_noticed(stored, capsys):
+    assert fetch_and_install(stored) == 0
+    recheck = ['verify', '--head', '--bundle', str(stored.fetched), '--sha256', stored.sha256]
+    assert state.main(recheck) == 0
+    path = stored.snapshot / 'snapshot.json'
+    path.write_bytes(dump({**json.loads(path.read_bytes()), 'snapshotId': 'cd' * 32}))
+    assert state.main(recheck) == 1
+    assert 'belongs to a different snapshot' in capsys.readouterr().err
+
+
+INSTALL = 'install-jobs-state.yml'
+
+
+def run_step(marker, **env):
+    script = next(part for part in steps_of(INSTALL) if marker in part).split('run: |\n', 1)[1]
+    return state.subprocess.run(['bash', '-e', '-c', script], capture_output=True,
+                                env={'PATH': os.environ['PATH'], **env}).returncode
+
+
+def test_a_failed_state_check_stops_the_install():
+    assert run_step("if: steps.source_state.outputs.needed != 'false'") == 1
+
+
+@pytest.mark.parametrize('selected, code', [('restored-2-1', 0), ('', 1), ('1', 1), ('restored-2-10', 1)])
+def test_only_the_installed_cache_counts_as_success(selected, code):
+    assert run_step('INSTALLED:', SELECTED=selected, INSTALLED='restored-2-1') == code
+    step = next(part for part in steps_of(INSTALL) if 'INSTALLED:' in part)
+    assert 'SELECTED: ${{ steps.selected.outputs.cache-matched-key }}\n' in step
+    assert 'id: selected\n' in next(part for part in steps_of(INSTALL) if 'lookup-only: true' in part)
+
+
+def test_install_can_only_read_the_repository():
+    text = (WORKFLOWS / INSTALL).read_text()
+    assert '\npermissions:\n  contents: read\n  actions: read\n\n' in text
+    assert text.count('permissions:') == 1
+
+
+def test_install_uses_the_same_cache_actions_and_paths_as_the_refresh():
+    def cache_steps(name):
+        return {re.search(r'uses: (actions/cache\S*)', part).group(1): path_block(part)
+                for part in steps_of(name) if 'uses: actions/cache' in part}
+    assert cache_steps(INSTALL) == cache_steps('update-jobs.yml')
+    assert len(cache_steps(INSTALL)) == 2
+
+
+def test_the_refresh_would_select_the_installed_cache():
+    restore = next(text for text in steps_of('update-jobs.yml') if 'actions/cache/restore@' in text)
+    save = next(text for text in steps_of(INSTALL) if 'actions/cache/save@' in text)
+    probe = next(text for text in steps_of(INSTALL) if 'actions/cache/restore@' in text)
+    assert path_block(save) == path_block(restore) == path_block(probe)
+    # The lookup asks exactly as the refresh does, but downloads nothing.
+    asked = re.search(r'          key: .+\n          restore-keys: \|\n            .+\n', restore).group()
+    assert asked in probe and 'lookup-only: true' in probe
+    primary, prefix = re.search(r'key: (.+)\n.+\n            (.+)\n', asked).groups()
+    key = re.search(r'          key: (.+)\n', save).group(1)
+    assert key == prefix + 'restored-${{ github.run_id }}-${{ github.run_attempt }}'
+    # No refresh key, whatever its run ID, can be a prefix of the installed key.
+    assert primary == prefix + '${{ github.run_id }}'
+    confirm = next(text for text in steps_of(INSTALL) if 'INSTALLED:' in text)
+    assert f'INSTALLED: {key}\n' in confirm and 'exit 1' in confirm
+    for name in ('update-jobs.yml', INSTALL):
+        assert re.findall(r'runs-on: (.+)', (WORKFLOWS / name).read_text()) == ['ubuntu-latest']
+
+
+def test_install_saves_only_after_every_check_and_never_in_a_dry_run():
+    text, steps = (WORKFLOWS / INSTALL).read_text(), steps_of(INSTALL)
+    assert re.search(r'      dry_run:\n(?:        .+\n)*        default: true\n        type: boolean\n', text)
+    order = [next(i for i, part in enumerate(steps) if marker in part) for marker in (
+        'state.py download', 'state.py install', 'restore_source_state.py --runtime jobs/runtime',
+        "if: steps.source_state.outputs.needed != 'false'", 'state.py verify --head', 'actions/cache/save@', 'lookup-only: true', 'INSTALLED:')]
+    assert order == sorted(order)
+    for index in order[-3:]:
+        assert '\n        if: inputs.dry_run == false\n' in steps[index]
+    assert text.count('actions/cache/save@') == 1
+    assert text.count('uses: actions/cache') == 2
+    assert 'continue-on-error' not in text and 'always()' not in text
+
+
+def test_install_is_manual_private_and_never_collects():
+    text, steps = (WORKFLOWS / INSTALL).read_text(), steps_of(INSTALL)
+    triggers = re.search(r'\non:\n((?:  .+\n)+)', text).group(1)
+    assert re.findall(r'^  (\w+):', triggers, re.M) == ['workflow_dispatch']
+    assert "\n    if: github.ref == 'refs/heads/main'\n" in text
+    for absent in ('upload-artifact', 'set -x', ': write', 'task42_nightly', 'cache: ', 'ADZUNA', 'JOOBLE'):
+        assert absent not in text
+    for name in state.STORAGE_ENV:
+        holders = [part for part in steps if f'secrets.{name} }}}}' in part]
+        assert len(holders) == 1 and 'export_source_state.py download' in holders[0]
+    # Inputs reach the shell only as environment values.
+    for line in text.splitlines():
+        if 'inputs.' in line and ' if: ' not in line:
+            assert re.fullmatch(r'          BUNDLE_\w+: \$\{\{ inputs\.\w+ \}\}', line)
+
+
+def lock(name):
+    return re.search(r'\nconcurrency:\n  group: (.+)\n  cancel-in-progress: false\n  queue: max\n',
+                     (WORKFLOWS / name).read_text())
+
+
+def test_install_cannot_overlap_refresh_jobs_or_publication():
+    text = (WORKFLOWS / INSTALL).read_text()
+    assert lock(INSTALL).group(1) == lock('refresh-catalog-data.yml').group(1)
+    inner = re.search(r'\n    concurrency:\n      group: (.+)\n      cancel-in-progress: false\n      queue: max\n', text)
+    assert inner.group(1) == lock('update-jobs.yml').group(1)
+    publishers = {path.name for path in WORKFLOWS.glob('*.yml')
+                  if '\n  group: repository-publication\n' in path.read_text()}
+    assert set(re.search(r'for workflow in (.+); do', text).group(1).split()) == publishers
+
+
+@pytest.mark.parametrize('active, code', [('0', 0), ('1', 1), ('', 1)])
+def test_install_refuses_while_publication_is_active(tmp_path, active, code):
+    check = next(part for part in steps_of(INSTALL) if 'for workflow in' in part)
+    tool = tmp_path / 'gh'
+    tool.write_text(f'#!/bin/sh\n[ -n "{active}" ] || exit 1\necho "{active}"\n')
+    tool.chmod(0o755)
+    script = check.split('run: |\n', 1)[1]
+    result = state.subprocess.run(['bash', '-e', '-c', script], capture_output=True, env={
+        'PATH': f'{tmp_path}{os.pathsep}{os.environ["PATH"]}', 'GITHUB_REPOSITORY': REPOSITORY})
+    assert result.returncode == code
