@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export, store, verify and restore the jobs collector's saved source state.
+"""Export, store, verify, restore and install the jobs collector's saved source state.
 
 The stored jobs snapshot names no workflow run, and the newest Actions cache can
 come from a dry run or from a run that stored nothing. So the export starts from
@@ -67,6 +67,7 @@ KEYED_PATH = re.compile(r'jooble\.org(?::443)?/api/(?=[A-Za-z_-]*[0-9])[A-Za-z0-
 STORAGE_ENV = ('JOBS_STATE_S3_ENDPOINT', 'JOBS_STATE_S3_BUCKET',
                'JOBS_STATE_S3_ACCESS_KEY_ID', 'JOBS_STATE_S3_SECRET_ACCESS_KEY')
 OBJECT_PREFIX = 'jobs-source-state/v1/'
+OBJECT_NAME = re.compile(re.escape(OBJECT_PREFIX) + r'[0-9TZ]+-[0-9a-f]{16}-run[0-9]+\.tar\.gz')
 
 
 class StateError(RuntimeError):
@@ -191,20 +192,25 @@ def download_artifact(repository: str, record: dict, target: Path) -> None:
         raise StateError('The diagnostics artifact does not match its recorded SHA-256')
 
 
-def locate(repository: str, output: Path, *, download: bool = True, api=github_api) -> dict:
-    """Pin the stored snapshot once, then identify and fetch its run's evidence."""
+def pin_snapshot(target: Path) -> tuple[str, str, dict]:
+    """Extract and verify the head of the stored jobs snapshot branch."""
     sys.path.insert(0, str(REPO_ROOT / 'scripts'))
     import dataset_snapshots as snapshots
-    output.mkdir(parents=True)
     # A depth limit would truncate a full clone, so use one only where history is
     # already limited, as in the workflow's checkout.
     shallow = snapshots.git(REPO_ROOT, 'rev-parse', '--is-shallow-repository') == 'true'
     snapshots.git(REPO_ROOT, 'fetch', '--no-tags', *(['--depth=1'] if shallow else []),
                   'origin', SNAPSHOT_REF)
     commit = snapshots.git(REPO_ROOT, 'rev-parse', 'FETCH_HEAD')
-    snapshots.extract(REPO_ROOT, commit, output / 'snapshot')
-    manifest = snapshots.verify(output / 'snapshot', 'jobs')
-    committed_at = snapshots.git(REPO_ROOT, 'show', '-s', '--format=%cI', commit)
+    snapshots.extract(REPO_ROOT, commit, target)
+    manifest = snapshots.verify(target, 'jobs')
+    return commit, snapshots.git(REPO_ROOT, 'show', '-s', '--format=%cI', commit), manifest
+
+
+def locate(repository: str, output: Path, *, download: bool = True, api=github_api) -> dict:
+    """Pin the stored snapshot once, then identify and fetch its run's evidence."""
+    output.mkdir(parents=True)
+    commit, committed_at, manifest = pin_snapshot(output / 'snapshot')
     record = find_run(api, repository, manifest['createdAt'], committed_at)
     record['snapshotCommit'] = commit
     if download:
@@ -478,6 +484,29 @@ def restore(archive: Path, destination: Path, **checks) -> dict:
     return manifest
 
 
+def check_head(archive: Path, *, checksum: str | None = None) -> dict:
+    """Check a bundle against the stored snapshot branch as it is now."""
+    with tempfile.TemporaryDirectory() as directory:
+        pin_snapshot(Path(directory) / 'snapshot')
+        return check_bundle(archive, checksum=checksum,
+                            snapshot=Path(directory) / 'snapshot/snapshot.json')[0]
+
+
+def install(archive: Path, runtime: Path, *, checksum: str) -> dict:
+    """Put a bundle in the collector's runtime if it matches the stored snapshot's head."""
+    runtime = Path(runtime)
+    names = (*STATE_FOLDERS, 'run.json')
+    if any((runtime / name).exists() or (runtime / name).is_symlink() for name in names):
+        raise StateError('The runtime directory already holds collector state')
+    with tempfile.TemporaryDirectory() as directory:
+        snapshot, state = Path(directory) / 'snapshot', Path(directory) / 'state'
+        pin_snapshot(snapshot)
+        manifest = restore(archive, state, checksum=checksum, snapshot=snapshot / 'snapshot.json')
+        for name in names:
+            shutil.move(state / name, runtime / name)
+    return manifest
+
+
 # --- Private object storage ------------------------------------------------
 
 def object_key(manifest: dict) -> str:
@@ -535,6 +564,23 @@ def upload(archive: Path) -> dict:
     return {'object': key, 'sha256': checksum, 'size': archive.stat().st_size}
 
 
+def download(key: str, checksum: str, output: Path) -> dict:
+    """Fetch one named object; keep it only if it is the intact bundle of that name."""
+    if not OBJECT_NAME.fullmatch(key):
+        raise StateError('Give the full object name shown in the export log')
+    if not re.fullmatch(r'[0-9a-f]{64}', checksum):
+        raise StateError('Give the 64-character SHA-256 shown in the export log')
+    settings = storage_settings()
+    with tempfile.TemporaryDirectory() as directory:
+        copy = Path(directory) / 'bundle.tar.gz'
+        s3(settings, 'get-object', '--key', key, str(copy))
+        manifest, _ = check_bundle(copy, checksum=checksum)
+        if object_key(manifest) != key:
+            raise StateError('The stored object holds a bundle that belongs to another name')
+        shutil.move(copy, output)
+    return manifest
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest='command', required=True)
@@ -550,6 +596,14 @@ def main(argv: list[str] | None = None) -> int:
     command.add_argument('--check-env', action='append', default=[], metavar='NAME')
     command = commands.add_parser('upload', help='store a bundle and check the stored copy')
     command.add_argument('--bundle', type=Path, required=True)
+    command = commands.add_parser('download', help='fetch and check one named stored bundle')
+    command.add_argument('--object', required=True)
+    command.add_argument('--sha256', required=True)
+    command.add_argument('--output', type=Path, required=True)
+    command = commands.add_parser('install', help='place a bundle in a runtime directory that holds no state')
+    command.add_argument('--bundle', type=Path, required=True)
+    command.add_argument('--sha256', required=True)
+    command.add_argument('--runtime', type=Path, required=True)
     for name in ('verify', 'restore'):
         command = commands.add_parser(name, help=f'{name} a bundle')
         command.add_argument('--bundle', type=Path, required=True)
@@ -557,6 +611,8 @@ def main(argv: list[str] | None = None) -> int:
         command.add_argument('--snapshot', type=Path, help='snapshot.json the bundle must belong to')
         if name == 'restore':
             command.add_argument('--destination', type=Path, required=True)
+        else:
+            command.add_argument('--head', action='store_true', help='require the snapshot now at the branch head')
     args = parser.parse_args(argv)
     try:
         if args.command == 'locate':
@@ -575,6 +631,12 @@ def main(argv: list[str] | None = None) -> int:
                 snapshot=args.evidence / 'snapshot',
                 producer=load_json((args.evidence / 'producer.json').read_bytes(), 'producer.json'),
                 output=args.output, check_env=args.check_env)
+        elif args.command == 'download':
+            manifest = download(args.object, args.sha256, args.output)
+        elif args.command == 'install':
+            manifest = install(args.bundle, args.runtime, checksum=args.sha256)
+        elif args.command == 'verify' and args.head:
+            manifest = check_head(args.bundle, checksum=args.sha256)
         elif args.command == 'verify':
             manifest, _ = check_bundle(args.bundle, checksum=args.sha256, snapshot=args.snapshot)
         else:

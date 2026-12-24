@@ -52,7 +52,7 @@ After code review and approval to deploy:
 
 Initial provisioning used a disabled Worker. The December 13 cutover configuration enables Cloudflare after removing GitHub cron. Verify the deployed configuration and first natural nightly run; a merged PR alone does not establish that the scheduler is live.
 
-Credential owner: Steve Hedden. The dedicated token expires January 12, 2027; rotate it before that date using the same repository scope and Actions read/write permission.
+The maintainers own this credential. The dedicated token, replaced December 22, 2026, expires March 22, 2027; rotate it before that date using the same repository scope and Actions read/write permission.
 
 ## Recovery and rollback
 
