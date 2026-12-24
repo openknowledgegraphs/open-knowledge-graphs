@@ -3,6 +3,190 @@
   "dateSemantics": "Catalog inclusion is not proof of deployment. Release dates are never discovery dates.",
   "events": [
     {
+      "id": "https://openknowledgegraphs.com/catalog-events/c7b1ea08977493741f4ee5e7ee92b0dd90c5062a170f0eba69bb31096f3477c4",
+      "type": "new-to-okg",
+      "kind": "resource",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/resource/Q142887692",
+      "wikidataId": "http://www.wikidata.org/entity/Q142887692",
+      "title": "Information Objects ontology",
+      "url": "https://openknowledgegraphs.com/resource/information-objects-ontology/",
+      "date": "2026-12-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-24T06:52:28Z",
+      "eligible": true,
+      "dateBasis": "catalog-observation"
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/8f676202c51953018da73d6609f75544ea935983ad945543e62dbd6ff092a6d8",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q124653388",
+      "wikidataId": "http://www.wikidata.org/entity/Q124653388",
+      "title": "AtomicServer",
+      "url": "https://openknowledgegraphs.com/software/atomicserver/",
+      "date": "2026-12-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-24T06:52:28Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-24",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/5c60b453a3a64bce34c1b0b19df64351",
+            "precision": 11,
+            "value": "2026-12-24T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-24T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/7293af9858ab8b0aa57dfb27f6012f66d9d7994c": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.42.2",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-24T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-24T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/ontola/atomic-server/releases/tag/v0.42.2"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q124653388-5E556B57-BE0C-45D5-BA20-F1C6532C8AB1",
+        "version": "0.42.2"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/b9f2cc5b5f8c8f2845aa367475590268e91de7641f5f24af3920840a25db6ede"
+      ]
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/7fa08f23d566c8534413b21d186cf445f6ce9e4a091540bd7b6b946d18d9cf38",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q140639987",
+      "wikidataId": "http://www.wikidata.org/entity/Q140639987",
+      "title": "Cognee",
+      "url": "https://openknowledgegraphs.com/software/cognee/",
+      "date": "2026-12-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-24T06:52:28Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-24",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/5c60b453a3a64bce34c1b0b19df64351",
+            "precision": 11,
+            "value": "2026-12-24T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-24T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/34dad39c2d1cbc775d77c90a34deb3da16ec05b2": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 1.6.19",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-24T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-24T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/topoteretes/cognee/releases/tag/v1.6.19"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q140639987-64F1A469-3AA2-4407-AAF5-25FACF3CCB0D",
+        "version": "1.6.19"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/c7e39611cea23613e60dd74dc204d232d38cd2086d154fbb273d1c926eff31fa"
+      ]
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/7526392abb71cbc86eb17c62ee1b6809d2fcdfbcb07df93eabb1219fcb745b9b",
+      "type": "new-to-okg",
+      "kind": "resource",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/resource/Q142912898",
+      "wikidataId": "http://www.wikidata.org/entity/Q142912898",
+      "title": "RDF Interfaces",
+      "url": "https://openknowledgegraphs.com/resource/rdf-interfaces/",
+      "date": "2026-12-24",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-24T06:52:28Z",
+      "eligible": true,
+      "dateBasis": "catalog-observation"
+    },
+    {
       "id": "https://openknowledgegraphs.com/catalog-events/a4106d289982d9774dd27445b2f8ac7e801d1eb88d274519a6af1dbac6360560",
       "type": "new-to-okg",
       "kind": "resource",
@@ -15,6 +199,162 @@
       "discoveredAt": "2026-12-23T06:48:21Z",
       "eligible": true,
       "dateBasis": "catalog-observation"
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/99bc3cc267416b0a9c6f53813003d2eb64ee8b223725da4396ac17293772e249",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q141919776",
+      "wikidataId": "http://www.wikidata.org/entity/Q141919776",
+      "title": "LadybugDB",
+      "url": "https://openknowledgegraphs.com/software/ladybugdb/",
+      "date": "2026-12-23",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-24T06:52:28Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-23",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/a9bc13223493c14ded0123bd8fc2f02f",
+            "precision": 11,
+            "value": "2026-12-23T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-23T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/26cddbf3be485189a97a734a6db28adfca607338": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.24.1",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-23T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-24T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/LadybugDB/ladybug/releases/tag/v0.24.1"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q141919776-E223BB71-4A1A-4700-9EDD-7144299D496F",
+        "version": "0.24.1"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/47c86ae58f327b6a4d1bc933d04cd02ecf94ee81e882dad8c3b9404614975a46"
+      ]
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/1f56e6674bdecd93cbbbba0d8122a890bf389410e3c6fa625877b1284c87470a",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q124653439",
+      "wikidataId": "http://www.wikidata.org/entity/Q124653439",
+      "title": "LinkedDataHub",
+      "url": "https://openknowledgegraphs.com/software/linkeddatahub/",
+      "date": "2026-12-23",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-24T06:52:28Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-23",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/a9bc13223493c14ded0123bd8fc2f02f",
+            "precision": 11,
+            "value": "2026-12-23T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-23T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/724f5e840bbb805fd9e63b2774c5e150097ad655": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 6.8.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-23T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-24T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/AtomGraph/LinkedDataHub/releases/tag/linkeddatahub-6.8.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q124653439-242C0140-ECB7-4331-AFAE-F5765BDC25D8",
+        "version": "6.8.0"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/ca4791954268facda47d36caf60158e462ec93400bc5c5a2f07a7c4684aed667"
+      ]
     },
     {
       "id": "https://openknowledgegraphs.com/catalog-events/fa4a88b9c4c5b3d231984e22c91995726a2be56fa46ac9b9bad5350f4a9a92d9",
@@ -45,6 +385,79 @@
       "dateBasis": "catalog-observation"
     },
     {
+      "id": "https://openknowledgegraphs.com/catalog-events/cd69d137c4ee8820aa3ed9f43304ed79bcd19d622b56a698c5f31ac637d3f837",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q142241936",
+      "wikidataId": "http://www.wikidata.org/entity/Q142241936",
+      "title": "Graph Modeler",
+      "url": "https://openknowledgegraphs.com/software/graph-modeler/",
+      "date": "2026-12-22",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-24T06:52:28Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-22",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/0759e56ac6befc5ad5034de44dbd0756",
+            "precision": 11,
+            "value": "2026-12-22T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-22T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/c4ada8f4e94384605d9983ab78760090e78619b8": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-23T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/graphmodeler/graphmodeler-releases/releases/tag/v1.10.2"
+              }
+            ]
+          },
+          "http://www.wikidata.org/reference/e4959d94144b6649c5e9b7435a9e77401fbdd17c": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-23T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/769"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142241936-35170416-3BA1-435A-9102-A057858849D9",
+        "version": "1.10.2"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/69912530062a658bc60d4241e6407d99117bf9466594a3274f44621cc73e361c"
+      ]
+    },
+    {
       "id": "https://openknowledgegraphs.com/catalog-events/ac90312d05b7b715a500e5a30f16b301ea05abf19c72a25df6ac15b8f7ddb558",
       "type": "release",
       "kind": "software",
@@ -55,7 +468,7 @@
       "date": "2026-12-22",
       "datePrecision": "day",
       "discoveredAt": "2026-12-23T06:48:21Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-12-22",
@@ -283,6 +696,84 @@
       "discoveredAt": "2026-12-22T06:51:49Z",
       "eligible": true,
       "dateBasis": "catalog-observation"
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/40d85e197c32eee6dd66f9150c58539a4f0635d1d2d77db98bf1d2d7ee2fef85",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q142501825",
+      "wikidataId": "http://www.wikidata.org/entity/Q142501825",
+      "title": "RDF Viewer",
+      "url": "https://openknowledgegraphs.com/software/rdf-viewer/",
+      "date": "2026-12-22",
+      "datePrecision": "day",
+      "discoveredAt": "2026-12-24T06:52:28Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-22",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/0759e56ac6befc5ad5034de44dbd0756",
+            "precision": 11,
+            "value": "2026-12-22T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-22T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/b24c17ccebbefc3d36d188048303505e2ba9ebcb": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 1.13.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-22T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-23T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/doga/rdf-viewer-chrome-extension/releases/tag/1.13.0"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142501825-D7FFC84B-0BDB-469C-A1A5-CFD440305094",
+        "version": "1.13.0"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/1bdb7362c333ea6ebf8926fdc5d0311b538a3634380cc6fd676fe9218f96121f"
+      ]
     },
     {
       "id": "https://openknowledgegraphs.com/catalog-events/3d7961f83a243280e737917bdfb83caaf5fd77f54f05f0cb9543aab4474199b3",
@@ -861,7 +1352,7 @@
       "date": "2026-12-21",
       "datePrecision": "day",
       "discoveredAt": "2026-12-23T06:48:21Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-12-21",
@@ -1017,7 +1508,7 @@
       "date": "2026-12-20",
       "datePrecision": "day",
       "discoveredAt": "2026-12-23T06:48:21Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-12-20",
@@ -4663,7 +5154,7 @@
       "date": "2026-12-17",
       "datePrecision": "day",
       "discoveredAt": "2026-12-18T06:53:52Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-12-17",
@@ -11139,7 +11630,7 @@
       "date": "2026-12-07",
       "datePrecision": "day",
       "discoveredAt": "2026-12-08T18:54:13Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-12-07",
@@ -18963,7 +19454,7 @@
       "kind": "resource",
       "identity": "https://openknowledgegraphs.com/catalog-identities/resource/Q142261412",
       "wikidataId": "http://www.wikidata.org/entity/Q142261412",
-      "title": "Q142261412",
+      "title": "INTERPI",
       "url": "https://openknowledgegraphs.com/resource/q142261412/",
       "date": "2026-11-23",
       "datePrecision": "day",
@@ -20490,7 +20981,7 @@
       "date": "2026-11-20",
       "datePrecision": "day",
       "discoveredAt": "2026-11-22T12:41:58Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-11-20",
@@ -78996,7 +79487,7 @@
       "kind": "resource",
       "identity": "https://openknowledgegraphs.com/catalog-identities/resource/Q138455893",
       "wikidataId": "http://www.wikidata.org/entity/Q138455893",
-      "title": "HUGO Gene Nomenclature CommitteeÂ",
+      "title": "Bio2RDF HGNC",
       "url": "https://openknowledgegraphs.com/resource/en-q138455893/",
       "date": "2026-04-01",
       "datePrecision": "day",
@@ -81141,7 +81632,7 @@
       "kind": "resource",
       "identity": "https://openknowledgegraphs.com/catalog-identities/resource/Q138455895",
       "wikidataId": "http://www.wikidata.org/entity/Q138455895",
-      "title": "Integrated Protein Knowledgebase",
+      "title": "Bio2RDF iProClass",
       "url": "https://openknowledgegraphs.com/resource/en-q138455895/",
       "date": "2026-04-01",
       "datePrecision": "day",
@@ -81546,7 +82037,7 @@
       "kind": "resource",
       "identity": "https://openknowledgegraphs.com/catalog-identities/resource/Q138495068",
       "wikidataId": "http://www.wikidata.org/entity/Q138495068",
-      "title": "ICHOM Set Pregcy and Childbirth",
+      "title": "ICHOM Set Pregnancy and Childbirth",
       "url": "https://openknowledgegraphs.com/resource/en-q138495068/",
       "date": "2026-04-01",
       "datePrecision": "day",
@@ -81741,7 +82232,7 @@
       "kind": "resource",
       "identity": "https://openknowledgegraphs.com/catalog-identities/resource/Q138455894",
       "wikidataId": "http://www.wikidata.org/entity/Q138455894",
-      "title": "Integrated resource of protein families, domains and functional sites",
+      "title": "Bio2RDF InterPro",
       "url": "https://openknowledgegraphs.com/resource/en-q138455894/",
       "date": "2026-04-01",
       "datePrecision": "day",
@@ -83291,7 +83782,7 @@
       "date": "2026-04-01",
       "datePrecision": "day",
       "discoveredAt": "2026-04-01T03:33:52Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "catalog-commit",
       "historySource": "https://github.com/SteveHedden/open-knowledge-graphs/commit/b4378c70d45fe3140f5c1d0776619c6ed0f97169"
     },
@@ -85806,7 +86297,7 @@
       "kind": "resource",
       "identity": "https://openknowledgegraphs.com/catalog-identities/resource/Q138524193",
       "wikidataId": "http://www.wikidata.org/entity/Q138524193",
-      "title": "Healthcare Vocabulary",
+      "title": "Healthcare metadata / DICOM ontology",
       "url": "https://openknowledgegraphs.com/resource/en-q138524193/",
       "date": "2026-04-01",
       "datePrecision": "day",
@@ -87411,7 +87902,7 @@
       "kind": "resource",
       "identity": "https://openknowledgegraphs.com/catalog-identities/resource/Q138362430",
       "wikidataId": "http://www.wikidata.org/entity/Q138362430",
-      "title": "Healthcare Provider Ontology",
+      "title": "Hospital Vocabulary",
       "url": "https://openknowledgegraphs.com/resource/en-q138362430/",
       "date": "2026-04-01",
       "datePrecision": "day",
@@ -90206,7 +90697,7 @@
       "date": "2026-04-01",
       "datePrecision": "day",
       "discoveredAt": "2026-04-01T03:33:52Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "catalog-commit",
       "historySource": "https://github.com/SteveHedden/open-knowledge-graphs/commit/b4378c70d45fe3140f5c1d0776619c6ed0f97169"
     },
