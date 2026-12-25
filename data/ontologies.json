@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:26:15Z",
+  "generatedAt": "2026-12-25T06:27:34Z",
   "items": [
     {
       "aliases": [
@@ -48362,6 +48362,53 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q130947725"
+    },
+    {
+      "aliases": [],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/corpus-mute/",
+      "categories": [],
+      "description": "online catalogue of the issues of Mute magazine",
+      "detailStatements": [
+        {
+          "label": "https://corpus.metamute.org/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [
+            {
+              "label": "English",
+              "property": "http://www.wikidata.org/entity/P407",
+              "propertyLabel": "language of work or name",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q1860"
+              }
+            }
+          ],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142959222-F03902AD-AF18-4A4A-A17A-8EF5AF41F959",
+          "value": {
+            "type": "uri",
+            "value": "https://corpus.metamute.org/"
+          }
+        }
+      ],
+      "homepage": "https://corpus.metamute.org/",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "Corpus Mute",
+      "types": [
+        "KnowledgeGraph"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q142959222"
     },
     {
       "aliases": [
@@ -123883,7 +123930,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494307/",
-      "categories": [],
+      "categories": [
+        "Healthcare"
+      ],
+      "category": "Healthcare",
       "description": "ontology representing physical activity and sedentary behaviour guidelines",
       "detailStatements": [
         {
@@ -123908,7 +123958,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "HeLiFit-Ontology",
+              "reviewState": "reviewed",
+              "source": "https://wrap.warwick.ac.uk/id/eprint/162747/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#Healthcare",
+            "label": "Healthcare"
+          }
+        ],
         "tools": []
       },
       "title": "HeLiFit-Ontology",
@@ -124231,7 +124298,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138362296/",
-      "categories": [],
+      "categories": [
+        "Environment & Agriculture"
+      ],
+      "category": "Environment & Agriculture",
       "description": "ontology and image dataset for plant disease observations",
       "detailStatements": [
         {
@@ -124255,7 +124325,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "Hermos",
+              "reviewState": "reviewed",
+              "source": "https://github.com/mcbu-semanticweb-lab/hermos",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+            "label": "Environment & Agriculture"
+          }
+        ],
         "tools": []
       },
       "sourceRepo": "https://github.com/mcbu-semanticweb-lab/hermos",
@@ -124878,7 +124963,11 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494506/",
-      "categories": [],
+      "categories": [
+        "Environment & Agriculture",
+        "Healthcare"
+      ],
+      "category": "Environment & Agriculture",
       "description": "SKOS value sets for environmental health metadata templates in the HHEAR program",
       "detailStatements": [
         {
@@ -124903,7 +124992,38 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "HHEAR Value Sets",
+              "reviewState": "reviewed",
+              "source": "https://bioportal.bioontology.org/ontologies/HHEARVS",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+            "label": "Environment & Agriculture"
+          },
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "HHEAR Value Sets",
+              "reviewState": "reviewed",
+              "source": "https://bioportal.bioontology.org/ontologies/HHEARVS",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#Healthcare",
+            "label": "Healthcare"
+          }
+        ],
         "tools": []
       },
       "title": "HHEAR Value Sets",
@@ -125033,7 +125153,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494637/",
-      "categories": [],
+      "categories": [
+        "Technology & Web"
+      ],
+      "category": "Technology & Web",
       "description": "ontology of hierarchical data mining processes combining OntoKDD and DMWF",
       "detailStatements": [
         {
@@ -125058,7 +125181,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "HierarchicalDMProcessOnto",
+              "reviewState": "reviewed",
+              "source": "https://bioportal.bioontology.org/ontologies/HDMPONTO",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
+            "label": "Technology & Web"
+          }
+        ],
         "tools": []
       },
       "title": "HierarchicalDMProcessOnto",
@@ -125071,7 +125209,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138362429/",
-      "categories": [],
+      "categories": [
+        "Life sciences"
+      ],
+      "category": "Life sciences",
       "description": "ontology for describing brand-name drugs",
       "detailStatements": [
         {
@@ -125096,7 +125237,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "HIFM Ontology",
+              "reviewState": "reviewed",
+              "source": "https://lov.linkeddata.es/dataset/vocabs/hifm",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
+            "label": "Life sciences"
+          }
+        ],
         "tools": []
       },
       "title": "HIFM Ontology",
@@ -128793,7 +128951,10 @@
         "HINO"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/human-interaction-network-ontology/",
-      "categories": [],
+      "categories": [
+        "Life sciences"
+      ],
+      "category": "Life sciences",
       "description": "ontology of human molecular interactions and pathways",
       "detailStatements": [
         {
@@ -128817,7 +128978,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "Human Interaction Network Ontology",
+              "reviewState": "reviewed",
+              "source": "https://arxiv.org/abs/1311.3355",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
+            "label": "Life sciences"
+          }
+        ],
         "tools": []
       },
       "title": "Human Interaction Network Ontology",
@@ -129586,7 +129764,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/humord/",
-      "categories": [],
+      "categories": [
+        "Library & Cultural Heritage"
+      ],
+      "category": "Library & Cultural Heritage",
       "description": "general subject thesaurus for indexing and searching library collections",
       "detailStatements": [
         {
@@ -129621,7 +129802,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "Humord",
+              "reviewState": "reviewed",
+              "source": "https://www.ub.uio.no/bruk/sok-i-hele-biblioteket/emneord/index.html",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
+            "label": "Library & Cultural Heritage"
+          }
+        ],
         "tools": []
       },
       "title": "Humord",
@@ -130344,7 +130540,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494713/",
-      "categories": [],
+      "categories": [
+        "General / Cross-domain"
+      ],
+      "category": "General / Cross-domain",
       "description": "ontology for interoperable descriptions of observable properties and variables",
       "detailStatements": [
         {
@@ -130369,7 +130568,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "I-ADOPT Framework Ontology",
+              "reviewState": "reviewed",
+              "source": "https://i-adopt.github.io/ontology/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#GeneralCrossDomain",
+            "label": "General / Cross-domain"
+          }
+        ],
         "tools": []
       },
       "title": "I-ADOPT Framework Ontology",
@@ -133866,7 +134080,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494659/",
-      "categories": [],
+      "categories": [
+        "Life sciences"
+      ],
+      "category": "Life sciences",
       "description": "demonstration controlled vocabulary developed for the INCENTIVE community through Metadata for Machines workshops",
       "detailStatements": [
         {
@@ -133891,7 +134108,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "INCENTIVE Community Controlled Vocabulary",
+              "reviewState": "reviewed",
+              "source": "https://bioportal.bioontology.org/ontologies/INCENTIVE",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
+            "label": "Life sciences"
+          }
+        ],
         "tools": []
       },
       "title": "INCENTIVE Community Controlled Vocabulary",
@@ -133904,7 +134138,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494896/",
-      "categories": [],
+      "categories": [
+        "Life sciences"
+      ],
+      "category": "Life sciences",
       "description": "controlled vocabulary of variables developed for the INCENTIVE community",
       "detailStatements": [
         {
@@ -133929,7 +134166,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "INCENTIVE Variables",
+              "reviewState": "reviewed",
+              "source": "https://bioportal.bioontology.org/ontologies/INCENTIVE-VARS",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
+            "label": "Life sciences"
+          }
+        ],
         "tools": []
       },
       "title": "INCENTIVE Variables",
@@ -135267,7 +135521,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/infodata-thesaurus/",
-      "categories": [],
+      "categories": [
+        "Library & Cultural Heritage"
+      ],
+      "category": "Library & Cultural Heritage",
       "description": "thesaurus for information science and documentation",
       "detailStatements": [
         {
@@ -135302,7 +135559,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "INFODATA thesaurus",
+              "reviewState": "reviewed",
+              "source": "https://d-nb.info/017565227",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
+            "label": "Library & Cultural Heritage"
+          }
+        ],
         "tools": []
       },
       "title": "INFODATA thesaurus",
@@ -136596,7 +136868,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495126/",
-      "categories": [],
+      "categories": [
+        "Life sciences"
+      ],
+      "category": "Life sciences",
       "description": "NeuroMorpho.Org ontology of insect brain regions for annotating neuronal data",
       "detailStatements": [
         {
@@ -136621,7 +136896,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "insectH",
+              "reviewState": "reviewed",
+              "source": "https://bioportal.bioontology.org/ontologies/INSECTH",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
+            "label": "Life sciences"
+          }
+        ],
         "tools": []
       },
       "title": "insectH",
@@ -137920,60 +138212,6 @@
         }
       ],
       "wikidataId": "https://www.wikidata.org/wiki/Q55118418"
-    },
-    {
-      "aliases": [
-        "IPOP"
-      ],
-      "canonicalUrl": "https://openknowledgegraphs.com/resource/interdisciplinary-prostate-ontology-project/",
-      "categories": [],
-      "description": "research project applying biomedical ontologies to prostate cancer clinical reports",
-      "detailStatements": [
-        {
-          "label": "http://ipop.ontodev.com",
-          "property": "http://www.wikidata.org/entity/P856",
-          "propertyLabel": "official website",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q55118420-C3E54D9B-0546-4542-8BC8-63218A3FC6F0",
-          "value": {
-            "type": "uri",
-            "value": "http://ipop.ontodev.com"
-          }
-        }
-      ],
-      "documentation": [
-        "https://www.nature.com/articles/npre.2009.3570.1"
-      ],
-      "homepage": "http://ipop.ontodev.com",
-      "sharedTags": {
-        "activities": [],
-        "assessment": {
-          "limitedText": false,
-          "status": "pending",
-          "vocabularyVersion": "1.0.0"
-        },
-        "domains": [],
-        "tools": []
-      },
-      "title": "Interdisciplinary Prostate Ontology Project",
-      "types": [
-        "Ontology"
-      ],
-      "uses": [
-        {
-          "id": "http://www.wikidata.org/entity/Q4866972",
-          "sources": [
-            {
-              "kind": "wikidata",
-              "predicate": "http://www.wikidata.org/prop/direct/P2283",
-              "source": "https://www.wikidata.org/wiki/Q55118420",
-              "target": "http://www.wikidata.org/entity/Q4866972"
-            }
-          ]
-        }
-      ],
-      "wikidataId": "https://www.wikidata.org/wiki/Q55118420"
     },
     {
       "aliases": [],
@@ -141252,7 +141490,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/q142261412/",
-      "categories": [],
+      "categories": [
+        "Library & Cultural Heritage"
+      ],
+      "category": "Library & Cultural Heritage",
       "description": "knowledge database for interoperability among memory institutions",
       "detailStatements": [
         {
@@ -141276,7 +141517,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "INTERPI",
+              "reviewState": "reviewed",
+              "source": "https://search.interpi.cz/arl-interpi/en/index/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
+            "label": "Library & Cultural Heritage"
+          }
+        ],
         "tools": []
       },
       "title": "INTERPI",
@@ -141345,7 +141601,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494709/",
-      "categories": [],
+      "categories": [
+        "Social & Behavioral Sciences"
+      ],
+      "category": "Social & Behavioral Sciences",
       "description": "controlled vocabulary of interviewee types",
       "detailStatements": [
         {
@@ -141370,7 +141629,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "title",
+              "method": "human-review",
+              "phrase": "Interviewee Type",
+              "reviewState": "reviewed",
+              "source": "https://ncbo.github.io/kg-bioportal/graphs/resource/INTVEETYPE/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#SocialBehavioralSciences",
+            "label": "Social & Behavioral Sciences"
+          }
+        ],
         "tools": []
       },
       "title": "Interviewee Type",
@@ -144881,7 +145155,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/itrd-thesaurus/",
       "categories": [],
-      "description": "thesaurus for the ITRD database",
+      "description": "multilingual thesaurus for indexing and searching transport research literature",
       "detailStatements": [
         {
           "label": "copyrighted",
@@ -145409,35 +145683,17 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/journalisted-id/",
-      "categories": [
-        "Library & Cultural Heritage"
-      ],
-      "category": "Library & Cultural Heritage",
-      "description": "identifier for a person whse work is listed on Journalisted",
+      "categories": [],
+      "description": "identifier for a person whose work is listed on Journalisted",
       "partOf": "Journalisted",
       "sharedTags": {
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "human-review",
-              "phrase": "identifier for a person whse work is listed on Journalisted",
-              "reviewState": "reviewed",
-              "source": "https://openknowledgegraphs.com/resource/journalisted-id/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
-            "label": "Library & Cultural Heritage"
-          }
-        ],
+        "domains": [],
         "tools": []
       },
       "title": "Journalisted ID",
@@ -146005,6 +146261,7 @@
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/k-scholar/",
       "categories": [],
+      "description": "Korean national cooperation project for sharing researcher authority data and scholarly information",
       "detailStatements": [
         {
           "label": "http://www.scholar.go.kr",
@@ -146055,7 +146312,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -147081,40 +147338,22 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/kenom-controlled-vokabulary/",
-      "categories": [
-        "Library & Cultural Heritage"
-      ],
-      "category": "Library & Cultural Heritage",
-      "description": "The vocabulary is maintained in the VZG Terminology system, where it is divided into 42 individual vocabularies",
+      "categories": [],
+      "description": "controlled vocabularies for describing numismatic objects in KENOM",
       "documentation": [
         "https://uri.gbv.de/terminology/?publisher=KENOM%2C%20c%2Fo%20Frank%20D%C3%BChrkohp%2C%20Digitale%20Bibliothek%2C%20Verbundzentrale%20des%20GBV%20(VZG)"
       ],
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": false,
-          "status": "complete",
+          "limitedText": true,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "human-review",
-              "phrase": "The vocabulary is maintained in the VZG Terminology system, where it is divided into 42 individual vocabularies",
-              "reviewState": "reviewed",
-              "source": "https://openknowledgegraphs.com/resource/kenom-controlled-vokabulary/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
-            "label": "Library & Cultural Heritage"
-          }
-        ],
+        "domains": [],
         "tools": []
       },
-      "title": "KENOM (Controlled Vokabulary)",
+      "title": "KENOM (Controlled Vocabulary)",
       "types": [
         "ControlledVocabulary"
       ],
@@ -147253,7 +147492,7 @@
           "wikidataId": "https://www.wikidata.org/wiki/Q207817"
         }
       ],
-      "description": "earliest glossary of Hindustani",
+      "description": "glossary of Hindustani",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -148226,6 +148465,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494681/",
       "categories": [],
+      "description": "ontology of computable knowledge objects for biomedical knowledge management and sharing",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/KORO",
@@ -148245,7 +148485,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -148548,7 +148788,7 @@
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/koko-ontology/",
       "categories": [],
-      "description": "collection of Finnish ontologies",
+      "description": "collection integrating YSO and Finnish domain ontologies for cross-domain subject indexing",
       "detailStatements": [
         {
           "label": "917",
@@ -148616,7 +148856,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -149212,7 +149452,7 @@
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/kyoto/",
       "categories": [],
-      "description": "ontology suite",
+      "description": "ontology suite providing shared semantics for multilingual text mining",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -149246,7 +149486,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/kyoto-domain/",
       "categories": [],
-      "description": "domain ontology component of KYOTO",
+      "description": "KYOTO ontology layer representing ecology and environmental domain concepts",
       "detailStatements": [
         {
           "label": "http://www.kyoto-project.eu/ontologies/DomainKyoto2#",
@@ -149462,7 +149702,7 @@
         "activities": [],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -149494,7 +149734,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/kyoto-middle/",
       "categories": [],
-      "description": "mid-level ontology component of KYOTO",
+      "description": "KYOTO ontology layer linking domain concepts to upper-level ontology concepts",
       "detailStatements": [
         {
           "label": "http://www.kyoto-project.eu/ontologies/KYOTO3/KYOTO3Middle#",
@@ -149568,7 +149808,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -149746,6 +149986,7 @@
         "Environment & Agriculture"
       ],
       "category": "Environment & Agriculture",
+      "description": "machine-readable vocabulary of land-surface classifiers from the Australian Soil and Land Survey Field Handbook",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/LAND-SURFACE",
@@ -149765,8 +150006,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -149801,6 +150042,7 @@
         "Geospatial"
       ],
       "category": "Geospatial",
+      "description": "machine-readable vocabulary of landform classifiers from the Australian Soil and Land Survey Field Handbook",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/LANDFORM",
@@ -149820,8 +150062,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -149858,7 +150100,7 @@
         "Language & Linguistics"
       ],
       "category": "Language & Linguistics",
-      "description": "controlled vocabulary that list language names of the European Union",
+      "description": "EU Publications Office controlled vocabulary of world languages, language varieties and language groups",
       "detailStatements": [
         {
           "label": "https://op.europa.eu/web/eu-vocabularies/at-dataset/-/resource/dataset/language",
@@ -149888,8 +150130,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -150210,6 +150452,7 @@
         "Library & Cultural Heritage"
       ],
       "category": "Library & Cultural Heritage",
+      "description": "Library of Congress vocabulary extending BIBFRAME 2.0 for bibliographic description",
       "detailStatements": [
         {
           "label": "http://id.loc.gov/ontologies/bflc/",
@@ -150242,8 +150485,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -150459,6 +150702,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494076/",
       "categories": [],
+      "description": "taxonomy for describing educational and developmental science research projects in LDbase",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/LDBASE",
@@ -150478,7 +150722,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -151170,6 +151414,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494303/",
       "categories": [],
+      "description": "experimental ontology of legal concepts derived from the APA ontology",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/LEGALAPA",
@@ -151183,6 +151428,9 @@
             "value": "https://bioportal.bioontology.org/ontologies/LEGALAPA"
           }
         }
+      ],
+      "documentation": [
+        "https://eprints.whiterose.ac.uk/id/eprint/207346/1/Turbbo%20poster%20paper.pdf"
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/LEGALAPA",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
@@ -152234,11 +152482,11 @@
           "wikidataId": "https://www.wikidata.org/wiki/Q102035972"
         }
       ],
-      "description": "2020 book chapter",
+      "description": "2020 glossary chapter in a book about the Mbongui political and economic system proposed for Congo",
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -152770,6 +153018,7 @@
         "Library & Cultural Heritage"
       ],
       "category": "Library & Cultural Heritage",
+      "description": "Library of Congress vocabulary of carrier types for bibliographic resources",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/LC-CARRIERS",
@@ -152790,7 +153039,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -153515,6 +153764,7 @@
         "Library & Cultural Heritage"
       ],
       "category": "Library & Cultural Heritage",
+      "description": "Library of Congress vocabulary of media types for bibliographic resources",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/LC-MEDIA",
@@ -153535,7 +153785,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -155292,6 +155542,7 @@
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/lifewatch-italy-semantic-platform-ontology/",
       "categories": [],
+      "description": "ontology for integrating biodiversity and ecosystem datasets and their metadata in LifeWatch Italy",
       "detailStatements": [
         {
           "label": "Creative Commons Attribution 4.0 International",
@@ -155337,7 +155588,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -156257,6 +156508,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138362288/",
       "categories": [],
+      "description": "linked data representation of clinical trial records from ClinicalTrials.gov",
       "detailStatements": [
         {
           "label": "Open Database License",
@@ -156371,6 +156623,7 @@
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/linking-open-descriptions-of-events/",
       "categories": [],
+      "description": "ontology for publishing and interlinking event descriptions as linked data",
       "detailStatements": [
         {
           "label": "https://linkedevents.org/ontology/",
@@ -157082,114 +157335,16 @@
     },
     {
       "aliases": [
+        "LIPRO",
+        "LiPrO",
         "lipro"
       ],
-      "canonicalUrl": "https://openknowledgegraphs.com/resource/lipid-ontology/",
-      "categories": [
-        "Life sciences"
-      ],
-      "category": "Life sciences",
-      "description": "ontology part of OBOFoundry",
-      "partOf": "Open Biological and Biomedical Ontology Foundry Ontologies",
-      "sharedTags": {
-        "activities": [],
-        "assessment": {
-          "limitedText": true,
-          "status": "complete",
-          "vocabularyVersion": "1.0.0"
-        },
-        "domains": [
-          {
-            "broader": [
-              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
-            ],
-            "catalogPages": [],
-            "evidence": {
-              "field": "title",
-              "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
-              "phrase": "Lipid Ontology",
-              "reviewState": "automated",
-              "source": "https://openknowledgegraphs.com/resource/lipid-ontology/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
-            "label": "Life sciences"
-          }
-        ],
-        "tools": []
-      },
-      "title": "Lipid Ontology",
-      "types": [
-        "Ontology"
-      ],
-      "uses": [],
-      "wikidataId": "https://www.wikidata.org/wiki/Q114677891"
-    },
-    {
-      "aliases": [],
-      "canonicalUrl": "https://openknowledgegraphs.com/resource/bioportal-lipro/",
-      "categories": [
-        "Life sciences"
-      ],
-      "category": "Life sciences",
-      "detailStatements": [
-        {
-          "label": "http://bioportal.bioontology.org/ontologies/1183",
-          "property": "http://www.wikidata.org/entity/P856",
-          "propertyLabel": "official website",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q138358794-CDEB6827-83FA-46C6-AF6D-41DFD8CF60A8",
-          "value": {
-            "type": "uri",
-            "value": "http://bioportal.bioontology.org/ontologies/1183"
-          }
-        }
-      ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/1183",
-      "partOf": "BLOD: Biomedical Linked Open Datasets",
-      "sharedTags": {
-        "activities": [],
-        "assessment": {
-          "limitedText": true,
-          "status": "complete",
-          "vocabularyVersion": "1.0.0"
-        },
-        "domains": [
-          {
-            "broader": [
-              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
-            ],
-            "catalogPages": [],
-            "evidence": {
-              "field": "title",
-              "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
-              "phrase": "Lipid Ontology",
-              "reviewState": "automated",
-              "source": "https://openknowledgegraphs.com/resource/bioportal-lipro/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#LifeSciences",
-            "label": "Life sciences"
-          }
-        ],
-        "tools": []
-      },
-      "title": "Lipid Ontology",
-      "types": [
-        "KnowledgeGraph"
-      ],
-      "uses": [],
-      "wikidataId": "https://www.wikidata.org/wiki/Q138358794"
-    },
-    {
-      "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/lipid-ontology-q55118434/",
       "categories": [
         "Life sciences"
       ],
       "category": "Life sciences",
-      "description": "ontology",
+      "description": "ontology representing the LIPID MAPS classification of lipids",
       "detailStatements": [
         {
           "label": "http://bioportal.bioontology.org/ontologies/39503",
@@ -157214,14 +157369,30 @@
             "type": "literal",
             "value": "bioportal-lipro"
           }
+        },
+        {
+          "label": "http://bioportal.bioontology.org/ontologies/1183",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q55118434-AD951029-CD64-4840-BC45-AF11D05F994C",
+          "value": {
+            "type": "uri",
+            "value": "http://bioportal.bioontology.org/ontologies/1183"
+          }
         }
       ],
-      "homepage": "http://bioportal.bioontology.org/ontologies/39503",
+      "documentation": [
+        "https://obofoundry.org/ontology/lipro.html"
+      ],
+      "homepage": "http://bioportal.bioontology.org/ontologies/1183",
+      "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -157246,6 +157417,7 @@
       },
       "title": "Lipid Ontology",
       "types": [
+        "KnowledgeGraph",
         "Ontology"
       ],
       "uses": [
@@ -157811,10 +157983,7 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/list-of-italian-terms-in-used-in-music/",
-      "categories": [
-        "Library & Cultural Heritage"
-      ],
-      "category": "Library & Cultural Heritage",
+      "categories": [],
       "description": "Wikimedia glossary list article",
       "sharedTags": {
         "activities": [],
@@ -157823,25 +157992,10 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "title",
-              "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
-              "phrase": "list of Italian terms in used in music",
-              "reviewState": "automated",
-              "source": "https://openknowledgegraphs.com/resource/list-of-italian-terms-in-used-in-music/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
-            "label": "Library & Cultural Heritage"
-          }
-        ],
+        "domains": [],
         "tools": []
       },
-      "title": "list of Italian terms in used in music",
+      "title": "list of Italian musical terms",
       "types": [
         "ControlledVocabulary"
       ],
@@ -158982,6 +159136,7 @@
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "ontology representing patient profiles, disease classifications and treatments in liver cancer care",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/CONDOR",
@@ -159001,8 +159156,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -159039,6 +159194,7 @@
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "case-centric ontology for representing liver patient cases",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/LICO",
@@ -159059,7 +159215,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -159096,6 +159252,7 @@
         "Environment & Agriculture"
       ],
       "category": "Environment & Agriculture",
+      "description": "controlled vocabulary of livestock breeds",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/LBO",
@@ -159116,7 +159273,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -159151,6 +159308,7 @@
         "Environment & Agriculture"
       ],
       "category": "Environment & Agriculture",
+      "description": "controlled vocabulary of measurable and observable traits of livestock products",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/LPT",
@@ -159171,7 +159329,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -159203,6 +159361,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495014/",
       "categories": [],
+      "description": "ontology for classifying concepts related to human living conditions",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/LEO",
@@ -159239,10 +159398,7 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/llibre-verd-dels-feus/",
-      "categories": [
-        "Library & Cultural Heritage"
-      ],
-      "category": "Library & Cultural Heritage",
+      "categories": [],
       "creators": [
         {
           "name": "Guillem Bernat de Perles",
@@ -159250,7 +159406,7 @@
           "wikidataId": "https://www.wikidata.org/wiki/Q99430256"
         }
       ],
-      "description": "inventory from fiefs und tithes",
+      "description": "14th-century inventory of episcopal fiefs and tithes in the diocese of Girona",
       "detailStatements": [
         {
           "label": "/g/11bc6yxmwt",
@@ -159281,25 +159437,10 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "human-review",
-              "phrase": "inventory from fiefs und tithes",
-              "reviewState": "reviewed",
-              "source": "https://openknowledgegraphs.com/resource/llibre-verd-dels-feus/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
-            "label": "Library & Cultural Heritage"
-          }
-        ],
+        "domains": [],
         "tools": []
       },
       "title": "Llibre verd dels feus",
@@ -159495,11 +159636,11 @@
           "wikidataId": "https://www.wikidata.org/wiki/Q120758257"
         }
       ],
-      "description": "work by Han Schook and Lanri Terras",
+      "description": "glossary of the Occitan of Trièves and local culture by Han Schook and Lanri Terras",
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -160153,6 +160294,7 @@
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "Oxford–RCGP ontology for defining a long COVID phenotype in primary care records",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/LONGCOVID",
@@ -160172,8 +160314,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -160903,6 +161045,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138495064/",
       "categories": [],
+      "description": "vocabulary of educational and research-methodology terms in the M4M collection",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/M4M-CHAR",
@@ -160940,6 +161083,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494743/",
       "categories": [],
+      "description": "controlled vocabulary of psychology subjects developed for the M4M.20 FAIRware workshop",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/M4M-20-SUBJECTS",
@@ -160959,7 +161103,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -160977,6 +161121,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494915/",
       "categories": [],
+      "description": "controlled vocabulary of psychology variables developed for the M4M.20 FAIRware workshop",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/M4M-20-VARIABLES",
@@ -160996,7 +161141,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -161014,6 +161159,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494559/",
       "categories": [],
+      "description": "controlled vocabulary of neuroscience subjects developed for the M4M.21 FAIRware workshop",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/M4M-21-SUBJECTS",
@@ -161033,7 +161179,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -161051,6 +161197,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494553/",
       "categories": [],
+      "description": "controlled vocabulary of neuroscience variables developed for the M4M.21 FAIRware workshop",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/M4M-21-VARIABLES",
@@ -161070,7 +161217,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -161088,6 +161235,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494605/",
       "categories": [],
+      "description": "controlled vocabulary of climate-data subjects developed for the M4M.19 workshop",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/M4M19-SUBS",
@@ -161107,7 +161255,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -161125,6 +161273,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494762/",
       "categories": [],
+      "description": "controlled vocabulary of climate-data variables developed for the M4M.19 workshop",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/M4M19-VARS",
@@ -161144,7 +161293,7 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
+          "limitedText": false,
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
@@ -161260,6 +161409,7 @@
         "Technology & Web"
       ],
       "category": "Technology & Web",
+      "description": "mapping of controlled and natural-language terminology for machine learning methodologies",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/MLTX",
@@ -161279,8 +161429,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -161315,9 +161465,10 @@
         "Life sciences"
       ],
       "category": "Life sciences",
+      "description": "deprecated LifeWatch Italy thesaurus of macroalgal demographic and functional traits",
       "detailStatements": [
         {
-          "label": "https://bioportal.bioontology.org/ontologies/MACROALGAETRAITS",
+          "label": "https://ecoportal.lifewatch.eu/ontologies/MACROALGAETRAITS",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -161325,17 +161476,17 @@
           "statement": "http://www.wikidata.org/entity/statement/Q138494645-ADFE6C8C-BEA6-4E05-A608-7CAA5A07A9D7",
           "value": {
             "type": "uri",
-            "value": "https://bioportal.bioontology.org/ontologies/MACROALGAETRAITS"
+            "value": "https://ecoportal.lifewatch.eu/ontologies/MACROALGAETRAITS"
           }
         }
       ],
-      "homepage": "https://bioportal.bioontology.org/ontologies/MACROALGAETRAITS",
+      "homepage": "https://ecoportal.lifewatch.eu/ontologies/MACROALGAETRAITS",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -161426,6 +161577,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494289/",
       "categories": [],
+      "description": "OntoNeuroLOG ontology module for magnetic resonance imaging dataset acquisition",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/ONL-MR-DA",
@@ -161452,7 +161604,7 @@
         "domains": [],
         "tools": []
       },
-      "title": "Magnetic Resoce Dataset Acquisition Ontology",
+      "title": "Magnetic Resonance Dataset Acquisition Ontology",
       "types": [
         "KnowledgeGraph"
       ],
@@ -161468,7 +161620,7 @@
         "Environment & Agriculture"
       ],
       "category": "Environment & Agriculture",
-      "description": "ontology part of OBOFoundry",
+      "description": "deprecated controlled vocabulary of maize anatomy",
       "detailStatements": [
         {
           "label": "http://www.maizemap.org/",
@@ -161483,13 +161635,16 @@
           }
         }
       ],
+      "documentation": [
+        "https://obofoundry.org/ontology/zea.html"
+      ],
       "homepage": "http://www.maizemap.org/",
       "partOf": "Open Biological and Biomedical Ontology Foundry Ontologies",
       "sharedTags": {
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -161724,6 +161879,18 @@
           }
         },
         {
+          "label": "https://github.com/VEuPathDB-ontology/IDOMAL",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q55118437-A897FC5A-B4BE-4534-9F55-5DDD5AF6451C",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/VEuPathDB-ontology/IDOMAL"
+          }
+        },
+        {
           "label": "bioportal-idomal",
           "property": "http://www.wikidata.org/entity/P8605",
           "propertyLabel": "Linked Open Data Cloud ID",
@@ -161777,6 +161944,7 @@
         ],
         "tools": []
       },
+      "sourceRepo": "https://github.com/VEuPathDB-ontology/IDOMAL",
       "title": "Malaria Ontology",
       "types": [
         "ControlledVocabulary",
@@ -162202,6 +162370,7 @@
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "ontology for representing mammography screening recommendations for average-risk patients",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/MAMO-SCR-ONTO",
@@ -162221,8 +162390,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -162259,6 +162428,7 @@
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "educational ontology modeling American Cancer Society breast cancer screening recommendations",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/MSR",
@@ -162278,8 +162448,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -162486,6 +162656,7 @@
         "Life sciences"
       ],
       "category": "Life sciences",
+      "description": "mapping between drug names and the 2022 Medical Subject Headings vocabulary",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/MDM",
@@ -162506,7 +162677,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -162560,6 +162731,7 @@
         "Healthcare"
       ],
       "category": "Healthcare",
+      "description": "mapping of similar concepts across epilepsy ontologies",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/MEPO",
@@ -162580,7 +162752,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -162755,6 +162927,7 @@
         "Library & Cultural Heritage"
       ],
       "category": "Library & Cultural Heritage",
+      "description": "Library of Congress code list for relationships between agents and bibliographic resources",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/MARC-RELATORS",
@@ -162787,8 +162960,8 @@
       "sharedTags": {
         "activities": [],
         "assessment": {
-          "limitedText": true,
-          "status": "complete",
+          "limitedText": false,
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -162823,6 +162996,7 @@
         "Language & Linguistics"
       ],
       "category": "Language & Linguistics",
+      "description": "Library of Congress language code list for bibliographic records",
       "detailStatements": [
         {
           "label": "https://bioportal.bioontology.org/ontologies/MARC-LANGUAGES",
@@ -162843,7 +163017,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -201869,7 +202043,7 @@
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/logopedia/",
       "categories": [],
-      "description": "ontology",
+      "description": "version 1.8 of an ontology of units, quantities, measurements and dimensions",
       "detailStatements": [
         {
           "label": "bioportal-unitsontology",
@@ -286202,7 +286376,46 @@
             "type": "literal",
             "value": "ufo"
           }
+        },
+        {
+          "label": "copyrighted",
+          "property": "http://www.wikidata.org/entity/P6216",
+          "propertyLabel": "copyright status",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q99543632-e0063d72-4fab-8d36-949e-50f8847652bb",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q50423863"
+          }
+        },
+        {
+          "label": "21838–5",
+          "property": "http://www.wikidata.org/entity/P503",
+          "propertyLabel": "ISO standard",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q99543632-eee22d49-4384-64fa-0532-218a89d43a48",
+          "value": {
+            "type": "literal",
+            "value": "21838–5"
+          }
+        },
+        {
+          "label": "GNU General Public License, version 3.0",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q99543632-f9824f2b-4efc-94d4-7b36-bddcf94c264f",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q10513445"
+          }
         }
+      ],
+      "licenses": [
+        "GNU General Public License, version 3.0"
       ],
       "partOf": "Semantic Web",
       "sharedTags": {
@@ -289726,7 +289939,17 @@
           "label": "Універсальна_десяткова_класифікація",
           "property": "http://www.wikidata.org/entity/P9765",
           "propertyLabel": "Great Ukrainian Encyclopedia Online ID",
-          "qualifiers": [],
+          "qualifiers": [
+            {
+              "label": "41891",
+              "property": "http://www.wikidata.org/entity/P9675",
+              "propertyLabel": "MediaWiki page ID",
+              "value": {
+                "type": "literal",
+                "value": "41891"
+              }
+            }
+          ],
           "rank": "http://wikiba.se/ontology#NormalRank",
           "statement": "http://www.wikidata.org/entity/statement/Q243350-A99AE05C-4812-4A3B-AEB0-44EBBDB3731B",
           "value": {
