@@ -1,16 +1,16 @@
 {
-  "activeCount": 570,
+  "activeCount": 569,
   "classificationCounts": {
-    "not_match": 372,
+    "not_match": 377,
     "qualified": 568,
-    "review": 2
+    "review": 1
   },
   "completeSourceSnapshot": true,
-  "deduplicatedCount": 942,
+  "deduplicatedCount": 946,
   "fetchedCount": 147,
-  "publicSourceCount": 7,
+  "publicSourceCount": 11,
   "publicationPolicy": "aggregator-qualified-or-review",
-  "publishedCount": 570,
+  "publishedCount": 569,
   "queries": [
     "rdf",
     "ontology",
@@ -90,7 +90,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-rdf",
       "returnedCount": 20,
-      "totalCount": 238
+      "totalCount": 257
     },
     {
       "complete": true,
@@ -101,7 +101,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-ontology",
       "returnedCount": 20,
-      "totalCount": 1428
+      "totalCount": 1525
     },
     {
       "complete": true,
@@ -111,7 +111,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-sparql",
       "returnedCount": 20,
-      "totalCount": 184
+      "totalCount": 191
     },
     {
       "complete": true,
@@ -121,7 +121,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-skos",
       "returnedCount": 20,
-      "totalCount": 57
+      "totalCount": 66
     },
     {
       "complete": true,
@@ -131,7 +131,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-shacl",
       "returnedCount": 20,
-      "totalCount": 67
+      "totalCount": 80
     },
     {
       "complete": true,
@@ -151,7 +151,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-semantic-web",
       "returnedCount": 20,
-      "totalCount": 541195
+      "totalCount": 553470
     },
     {
       "complete": true,
@@ -161,16 +161,16 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-knowledge-graph",
       "returnedCount": 20,
-      "totalCount": 827850
+      "totalCount": 834667
     }
   ],
   "reconciliation": {
-    "aggregatorRecords": 546,
+    "aggregatorRecords": 550,
     "ambiguous": [],
     "firstPartyRecords": 396,
-    "inputRecords": 942,
+    "inputRecords": 946,
     "mergedAggregatorOccurrences": 0,
-    "outputRecords": 942,
+    "outputRecords": 946,
     "recurringIdentity": {
       "mergedRows": 0,
       "merges": [
@@ -182,7 +182,8 @@
         }
       ],
       "newDiscoveries": [
-        "jooble-7244227115660183877"
+        "jooble--4841717504044179533",
+        "jooble--6063475603007153085"
       ],
       "sourcePostingDateChanges": [],
       "unresolved": [
@@ -195,15 +196,8 @@
         },
         {
           "ids": [
-            "arbeitnow-senior-business-consultant-naarden-291607",
-            "arbeitnow-senior-business-consultant-naarden-414288"
-          ],
-          "reason": "similar title/location but distinct or unproven employer requisitions; retained separately"
-        },
-        {
-          "ids": [
-            "arbeitnow-staff-software-engineer-firefox-enterprise-13575",
-            "arbeitnow-staff-software-engineer-firefox-enterprise-44055"
+            "adzuna-5971366371",
+            "adzuna-6019593450"
           ],
           "reason": "similar title/location but distinct or unproven employer requisitions; retained separately"
         },
@@ -567,7 +561,6 @@
           "ids": [
             "adzuna-5907957084",
             "adzuna-5909850918",
-            "adzuna-5909901233",
             "adzuna-5909901379",
             "adzuna-5909951187"
           ],
@@ -582,9 +575,13 @@
         },
         {
           "ids": [
-            "adzuna-5971602670",
-            "adzuna-5971602676",
-            "adzuna-5971602695",
+            "adzuna-5971366371",
+            "adzuna-6019593450"
+          ],
+          "reason": "same employer/title/description across source ads; employer requisition unresolved"
+        },
+        {
+          "ids": [
             "adzuna-5971668358",
             "adzuna-5971668446",
             "adzuna-5971678909",
@@ -629,8 +626,15 @@
         },
         {
           "ids": [
-            "arbeitnow-supply-chain-analytics-business-lead-dusseldorf-north-rhine-westphalia-99345",
-            "arbeitnow-supply-chain-analytics-business-lead-hamburg-hamburg-6415"
+            "arbeitnow-principal-hardware-engineer-i-cambridge-united-kingdom-66048",
+            "arbeitnow-principal-hardware-engineer-i-milton-keynes-united-kingdom-157098"
+          ],
+          "reason": "same employer/title/description across source ads; employer requisition unresolved"
+        },
+        {
+          "ids": [
+            "arbeitnow-regional-director-south-west-bristol-44251",
+            "arbeitnow-regional-director-south-west-truro-493468"
           ],
           "reason": "same employer/title/description across source ads; employer requisition unresolved"
         },
@@ -646,20 +650,20 @@
   },
   "rejectedCount": 0,
   "requestCount": 8,
-  "retrievedAt": "2026-12-24T06:29:19Z",
-  "runId": "20261224T062919Z-c7562e9a1089",
+  "retrievedAt": "2026-12-25T06:28:05Z",
+  "runId": "20261225T062805Z-9d2810c3e124",
   "sourceAttributionUrl": "https://jooble.org/",
   "sourceClassificationCounts": {
     "not_match": 0,
-    "qualified": 7,
+    "qualified": 11,
     "review": 0
   },
   "sourceDataset": "https://openknowledgegraphs.com/jobs/source/jooble",
   "sourceKey": "jooble",
   "sourceName": "Jooble",
   "sourceRefreshes": {
-    "adzuna": "2026-12-24T06:29:19Z",
-    "arbeitnow": "2026-12-24T06:29:19Z",
+    "adzuna": "2026-12-25T06:28:05Z",
+    "arbeitnow": "2026-12-25T06:28:05Z",
     "first-party-accenture": "2026-11-11T10:26:17Z",
     "first-party-amazon": "2026-12-24T06:29:19Z",
     "first-party-artsy": "2026-12-24T06:29:19Z",
@@ -700,8 +704,8 @@
     "first-party-wikimedia": "2026-12-24T06:29:19Z",
     "first-party-wikimedia-deutschland": "2026-11-24T12:09:46Z",
     "himalayas": "2026-12-24T06:29:19Z",
-    "jobicy": "2026-12-24T06:29:19Z",
-    "jooble": "2026-12-24T06:29:19Z",
+    "jobicy": "2026-12-25T06:28:05Z",
+    "jooble": "2026-12-25T06:28:05Z",
     "retained-multi-source-recovery": "2026-09-17T08:21:53Z"
   }
 }
