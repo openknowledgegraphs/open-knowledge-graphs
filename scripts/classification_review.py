@@ -296,6 +296,13 @@ def prepare_record(root, r, terms, prior, results, overrides, bindings=None):
             accepted.append((key[1],{'field':field,'quote':quote}))
         if len(accepted)>1:raise ValueError('Conflicting primary software type corrections')
         if accepted:r['software_type'],r['software_type_evidence']=accepted[0]
+    # A stale review or a protected correction needs reconciliation. A fresh
+    # pattern match must never silently revive its invalidated assertions.
+    if (r['kind'] == 'jobs' and r['assessment_status'] == 'pending'
+            and not any(owner == r['subject'] for owner, _ in overrides)
+            and not any(review['subject'] == r['subject'] for review in results)):
+        from job_tagging import enrich
+        rows = enrich(r, rows, terms)
     rows.sort(key=lambda a:a['target'])
     r['vocabulary_context']={k:semantics(terms[k]) for k in ({a['target'] for a in rows}|set(r['candidates'])) if k in terms}
     r['key']=tags.digest([r['subject'],r['fields'],r['assessment_status'],rows,r.get('software_type'),r.get('applied_review'),r['vocabulary_context'],r['overrides'] if not r['overrides'] else sorted((list(k),v) for k,v in r['overrides'].items())])
