@@ -14,7 +14,7 @@ def load_migrations(root):
     rows = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(rows, list):
         raise ValueError("URI migrations must be a list")
-    identities, sources, targets = set(), set(), set()
+    identities, sources, targets = {}, set(), {}
     for row in rows:
         if (not isinstance(row, dict) or row.get("dataset") not in {"resource", "software"}
                 or not re.fullmatch(r"Q[1-9][0-9]*", row.get("qid", ""))
@@ -27,12 +27,17 @@ def load_migrations(root):
         identity = (row["dataset"], row["qid"])
         source = (row["dataset"], row["from"])
         target = (row["dataset"], row["to"])
-        if identity in identities or source in sources or target in targets:
-            raise ValueError("Duplicate URI migration")
-        identities.add(identity)
+        previous = identities.get(identity)
+        if (source in sources
+                or (previous is not None and not (
+                    "fromQid" in previous and "fromQid" in row
+                    and previous["to"] == row["to"]))
+                or (target in targets and targets[target] != identity)):
+            raise ValueError("Duplicate or conflicting URI migration")
+        identities[identity] = row
         sources.add(source)
-        targets.add(target)
-    if sources & targets:
+        targets[target] = identity
+    if sources & targets.keys():
         raise ValueError("Chained or cyclic URI migrations are not supported")
     return rows
 
