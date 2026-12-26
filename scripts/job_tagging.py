@@ -36,19 +36,24 @@ ACTIVITIES = {
     'GraphRAG': r'graph[ -]?rag',
     'Retrieval-augmented generation': r'retrieval[ -]augmented generation',
     'RDF data mapping': r'RDF (?:data )?mapping',
-    'Data governance': r'data governance',
+    'Data governance': r'(?<!master )data governance',
     'Provenance and lineage': r'data lineage',
 }
+CLAUSES = re.compile(
+    r'(?<=[!?;])\s+|(?<!e\.g\.)(?<!i\.e\.)(?<=\.)\s+|\s+[•●-]\s+|\s+(?=\d+\+? years )', re.I)
 ROLE = re.compile(
-    r'\b(?:you will|you[’\x27]ll|responsibilities|qualifications|requirements?|'
+    r"\b(?:you will|you[’']ll|responsibilities|qualifications|requirements?|"
     r'required|preferred|proficiency in|proficient in|experience (?:using|with|in)|'
     r'hands-on|skills?|expertise in|knowledge of|using|must have|'
+    r'fluency in|our stack|programming languages?|querying languages?|'
+    r'experience (?:building|designing|developing|coding)|'
     r'build|design|implement|maintain|develop|write|construct|populate)\b', re.I)
 EXCLUDE = re.compile(
     r'\b(?:no|never|not|without|unnecessary|unrelated|previously|'
     r'our (?:team|company|clients?|customers?|organization|platform)|'
     r'(?:the|this) (?:company|organization|department|team)|'
     r'about us|equal opportunity|trademarks?|copyright|benefits|'
+    r'customer environments|reseller partnership|territory plan|join (?:our|a) team|'
     r'we (?:are|use|build|provide|offer)|at neo4j)\b|[®™]|https?://', re.I)
 
 
@@ -109,7 +114,7 @@ def automatic_rows(record, terms, bindings):
                 if target in approved and approved[target] == tags.digest(tags.term_semantics(terms[target]))]
     found = {}
     for field, source in record['fields'].items():
-        for clause in re.split(r'(?<=[.!?;])\s+|\s+[•●]\s+', source):
+        for clause in CLAUSES.split(source):
             if not clause or len(clause) > 450 or EXCLUDE.search(clause):
                 continue
             for target, pattern in matchers:
@@ -117,6 +122,9 @@ def automatic_rows(record, terms, bindings):
                 if not match or target in found:
                     continue
                 if field == 'description' and not ROLE.search(clause):
+                    continue
+                # Titles and descriptions can contradict each other in aggregator feeds.
+                if field == 'title' and re.search(r'job title\s*:', record['fields'].get('description', ''), re.I):
                     continue
                 found[target] = assignment(target, terms[target]['dimension'], field, clause, RULE_METHOD)
     return list(found.values())

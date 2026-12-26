@@ -52,6 +52,17 @@ class JobTaggingTests(unittest.TestCase):
         self.r['fields']['description'] = 'Experience with spreadsheets.'
         self.assertEqual(jobs.enrich(self.r, rows, self.terms), [])
 
+    def test_examples_keep_the_requirement_context(self):
+        self.r['fields']['description'] = (
+            'Our company is hiring. • Experience with graph databases (e.g. Neo4j or Amazon Neptune).')
+        rows = jobs.enrich(self.r, [], self.terms)
+        self.assertEqual({a['target'] for a in rows}, {NEO, AWS})
+
+    def test_conflicting_title_and_sales_context(self):
+        self.r['fields'] = dict(title='Neo4j Engineer', description=(
+            'Job Title: Sales Manager. Develop a territory plan for Neo4j.'))
+        self.assertEqual(jobs.enrich(self.r, [], self.terms), [])
+
     def test_no_implicit_company_skills_or_ambiguous_aliases(self):
         for text in ['Our team uses Neo4j.', 'No Neo4j experience required.',
                      'At Neo4j, you will develop a product.', 'Neo4j® is a trademark.',
