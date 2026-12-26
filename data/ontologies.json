@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:27:34Z",
+  "generatedAt": "2026-12-26T06:28:18Z",
   "items": [
     {
       "aliases": [
@@ -61907,6 +61907,18 @@
           }
         },
         {
+          "label": "immunology-and-microbiology/disease-ontology",
+          "property": "http://www.wikidata.org/entity/P10376",
+          "propertyLabel": "ScienceDirect topic ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q5282129-03AEF1C1-CF41-47E6-9C41-08E67340F7EA",
+          "value": {
+            "type": "literal",
+            "value": "immunology-and-microbiology/disease-ontology"
+          }
+        },
+        {
           "label": "https://disease-ontology.org/",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
@@ -61950,6 +61962,30 @@
           "value": {
             "type": "uri",
             "value": "https://github.com/DiseaseOntology/HumanDiseaseOntology"
+          }
+        },
+        {
+          "label": "diseaseontology",
+          "property": "http://www.wikidata.org/entity/P1972",
+          "propertyLabel": "Open Hub ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q5282129-69078BAB-C984-4080-AF99-2D377F96A79E",
+          "value": {
+            "type": "literal",
+            "value": "diseaseontology"
+          }
+        },
+        {
+          "label": "biochemistry-genetics-and-molecular-biology/disease-ontology",
+          "property": "http://www.wikidata.org/entity/P10376",
+          "propertyLabel": "ScienceDirect topic ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q5282129-6AD53623-A37C-40FC-8E15-F4C1FA266EDC",
+          "value": {
+            "type": "literal",
+            "value": "biochemistry-genetics-and-molecular-biology/disease-ontology"
           }
         },
         {
@@ -62022,6 +62058,30 @@
           "value": {
             "type": "uri",
             "value": "https://github.com/IGS/disease-ontology"
+          }
+        },
+        {
+          "label": "nursing-and-health-professions/disease-ontology",
+          "property": "http://www.wikidata.org/entity/P10376",
+          "propertyLabel": "ScienceDirect topic ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q5282129-AFFBB81B-4983-4128-BD93-3E9466AA815E",
+          "value": {
+            "type": "literal",
+            "value": "nursing-and-health-professions/disease-ontology"
+          }
+        },
+        {
+          "label": "161075",
+          "property": "http://www.wikidata.org/entity/P6611",
+          "propertyLabel": "Semantic Scholar topic ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q5282129-CF36FE1C-9D22-4DCA-A0E7-251258BE7F93",
+          "value": {
+            "type": "literal",
+            "value": "161075"
           }
         },
         {
@@ -103728,7 +103788,7 @@
           "wikidataId": "https://www.wikidata.org/wiki/Q860051"
         }
       ],
-      "description": "multilingual glossary",
+      "description": "US multilingual glossary",
       "documentation": [
         "https://www.eac.gov/election-officials/glossaries-election-terminology"
       ],
@@ -145154,7 +145214,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/itrd-thesaurus/",
-      "categories": [],
+      "categories": [
+        "Transport & Mobility"
+      ],
+      "category": "Transport & Mobility",
       "description": "multilingual thesaurus for indexing and searching transport research literature",
       "detailStatements": [
         {
@@ -145180,7 +145243,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "multilingual thesaurus for indexing and searching transport research literature",
+              "reviewState": "reviewed",
+              "source": "https://www.itf-oecd.org/accessing-itrd-thesaurus",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#TransportMobility",
+            "label": "Transport & Mobility"
+          }
+        ],
         "tools": []
       },
       "title": "ITRD Thesaurus",
@@ -145679,29 +145757,6 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q65619994"
-    },
-    {
-      "aliases": [],
-      "canonicalUrl": "https://openknowledgegraphs.com/resource/journalisted-id/",
-      "categories": [],
-      "description": "identifier for a person whose work is listed on Journalisted",
-      "partOf": "Journalisted",
-      "sharedTags": {
-        "activities": [],
-        "assessment": {
-          "limitedText": true,
-          "status": "pending",
-          "vocabularyVersion": "1.0.0"
-        },
-        "domains": [],
-        "tools": []
-      },
-      "title": "Journalisted ID",
-      "types": [
-        "ControlledVocabulary"
-      ],
-      "uses": [],
-      "wikidataId": "https://www.wikidata.org/wiki/Q18575559"
     },
     {
       "aliases": [
@@ -146260,7 +146315,10 @@
         "scholarKR"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/k-scholar/",
-      "categories": [],
+      "categories": [
+        "Library & Cultural Heritage"
+      ],
+      "category": "Library & Cultural Heritage",
       "description": "Korean national cooperation project for sharing researcher authority data and scholarly information",
       "detailStatements": [
         {
@@ -146316,7 +146374,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "Korean national cooperation project for sharing researcher authority data and scholarly information",
+              "reviewState": "reviewed",
+              "source": "https://scholar.go.kr/en/eng_m1/view.do",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
+            "label": "Library & Cultural Heritage"
+          }
+        ],
         "tools": []
       },
       "title": "K-Scholar",
@@ -146970,48 +147043,6 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q104089764"
     },
     {
-      "aliases": [
-        "Kavita Kosh Poet Identifier"
-      ],
-      "canonicalUrl": "https://openknowledgegraphs.com/resource/kavita-kosh-id/",
-      "categories": [
-        "Library & Cultural Heritage"
-      ],
-      "category": "Library & Cultural Heritage",
-      "description": "Identifier for a poet on Kavita Kosh",
-      "sharedTags": {
-        "activities": [],
-        "assessment": {
-          "limitedText": true,
-          "status": "complete",
-          "vocabularyVersion": "1.0.0"
-        },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
-              "phrase": "Identifier for a poet on Kavita Kosh",
-              "reviewState": "automated",
-              "source": "https://openknowledgegraphs.com/resource/kavita-kosh-id/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
-            "label": "Library & Cultural Heritage"
-          }
-        ],
-        "tools": []
-      },
-      "title": "Kavita Kosh ID",
-      "types": [
-        "ControlledVocabulary"
-      ],
-      "uses": [],
-      "wikidataId": "https://www.wikidata.org/wiki/Q50598913"
-    },
-    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494073/",
       "categories": [],
@@ -147338,7 +147369,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/kenom-controlled-vokabulary/",
-      "categories": [],
+      "categories": [
+        "Library & Cultural Heritage"
+      ],
+      "category": "Library & Cultural Heritage",
       "description": "controlled vocabularies for describing numismatic objects in KENOM",
       "documentation": [
         "https://uri.gbv.de/terminology/?publisher=KENOM%2C%20c%2Fo%20Frank%20D%C3%BChrkohp%2C%20Digitale%20Bibliothek%2C%20Verbundzentrale%20des%20GBV%20(VZG)"
@@ -147350,7 +147384,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "controlled vocabularies for describing numismatic objects in KENOM",
+              "reviewState": "reviewed",
+              "source": "https://www.sesam-projekt.de/en/implementation/online-portals",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
+            "label": "Library & Cultural Heritage"
+          }
+        ],
         "tools": []
       },
       "title": "KENOM (Controlled Vocabulary)",
@@ -148464,7 +148513,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494681/",
-      "categories": [],
+      "categories": [
+        "Healthcare"
+      ],
+      "category": "Healthcare",
       "description": "ontology of computable knowledge objects for biomedical knowledge management and sharing",
       "detailStatements": [
         {
@@ -148489,7 +148541,24 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "ontology of computable knowledge objects for biomedical knowledge management and sharing",
+              "reviewState": "reviewed",
+              "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6508779/",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#Healthcare",
+            "label": "Healthcare"
+          }
+        ],
         "tools": []
       },
       "title": "Knowledge Object Reference Ontology",
@@ -148787,7 +148856,11 @@
         "KOKO"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/koko-ontology/",
-      "categories": [],
+      "categories": [
+        "General / Cross-domain",
+        "Library & Cultural Heritage"
+      ],
+      "category": "General / Cross-domain",
       "description": "collection integrating YSO and Finnish domain ontologies for cross-domain subject indexing",
       "detailStatements": [
         {
@@ -148860,7 +148933,36 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "collection integrating YSO and Finnish domain ontologies for cross-domain subject indexing",
+              "reviewState": "reviewed",
+              "source": "https://www.kiwi.fi/spaces/Finto/pages/229146691/KOKO+ontology",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#GeneralCrossDomain",
+            "label": "General / Cross-domain"
+          },
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "collection integrating YSO and Finnish domain ontologies for cross-domain subject indexing",
+              "reviewState": "reviewed",
+              "source": "https://www.kiwi.fi/spaces/Finto/pages/229146691/KOKO+ontology",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage",
+            "label": "Library & Cultural Heritage"
+          }
+        ],
         "tools": []
       },
       "title": "KOKO ontology",
@@ -149451,7 +149553,10 @@
         "Knowledge Yielding Ontologies for Transition-based Organization"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/kyoto/",
-      "categories": [],
+      "categories": [
+        "General / Cross-domain"
+      ],
+      "category": "General / Cross-domain",
       "description": "ontology suite providing shared semantics for multilingual text mining",
       "sharedTags": {
         "activities": [],
@@ -149460,7 +149565,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "ontology suite providing shared semantics for multilingual text mining",
+              "reviewState": "reviewed",
+              "source": "https://jarrar.info/publications/SIERA_D2.3.pdf",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#GeneralCrossDomain",
+            "label": "General / Cross-domain"
+          }
+        ],
         "tools": []
       },
       "title": "KYOTO",
@@ -149485,7 +149605,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/kyoto-domain/",
-      "categories": [],
+      "categories": [
+        "Environment & Agriculture"
+      ],
+      "category": "Environment & Agriculture",
       "description": "KYOTO ontology layer representing ecology and environmental domain concepts",
       "detailStatements": [
         {
@@ -149510,7 +149633,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "KYOTO ontology layer representing ecology and environmental domain concepts",
+              "reviewState": "reviewed",
+              "source": "https://jarrar.info/publications/SIERA_D2.3.pdf",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#EnvironmentAgriculture",
+            "label": "Environment & Agriculture"
+          }
+        ],
         "tools": []
       },
       "title": "KYOTO Domain",
@@ -149733,7 +149871,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/kyoto-middle/",
-      "categories": [],
+      "categories": [
+        "General / Cross-domain"
+      ],
+      "category": "General / Cross-domain",
       "description": "KYOTO ontology layer linking domain concepts to upper-level ontology concepts",
       "detailStatements": [
         {
@@ -149758,7 +149899,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "KYOTO ontology layer linking domain concepts to upper-level ontology concepts",
+              "reviewState": "reviewed",
+              "source": "https://jarrar.info/publications/SIERA_D2.3.pdf",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#GeneralCrossDomain",
+            "label": "General / Cross-domain"
+          }
+        ],
         "tools": []
       },
       "title": "KYOTO Middle",
@@ -150392,61 +150548,6 @@
     },
     {
       "aliases": [],
-      "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494939/",
-      "categories": [
-        "Technology & Web"
-      ],
-      "category": "Technology & Web",
-      "detailStatements": [
-        {
-          "label": "https://bioportal.bioontology.org/ontologies/BLLM",
-          "property": "http://www.wikidata.org/entity/P856",
-          "propertyLabel": "official website",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q138494939-0ED3CC42-60E5-4F8A-B964-14114B766CBF",
-          "value": {
-            "type": "uri",
-            "value": "https://bioportal.bioontology.org/ontologies/BLLM"
-          }
-        }
-      ],
-      "homepage": "https://bioportal.bioontology.org/ontologies/BLLM",
-      "partOf": "BLOD: Biomedical Linked Open Datasets",
-      "sharedTags": {
-        "activities": [],
-        "assessment": {
-          "limitedText": true,
-          "status": "complete",
-          "vocabularyVersion": "1.0.0"
-        },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "title",
-              "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
-              "phrase": "Large Language Model Ontology",
-              "reviewState": "automated",
-              "source": "https://openknowledgegraphs.com/resource/en-q138494939/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-            "label": "Technology & Web"
-          }
-        ],
-        "tools": []
-      },
-      "title": "Large Language Model Ontology",
-      "types": [
-        "KnowledgeGraph"
-      ],
-      "uses": [],
-      "wikidataId": "https://www.wikidata.org/wiki/Q138494939"
-    },
-    {
-      "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494523/",
       "categories": [
         "Library & Cultural Heritage"
@@ -150701,7 +150802,11 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494076/",
-      "categories": [],
+      "categories": [
+        "Education & Training",
+        "Social & Behavioral Sciences"
+      ],
+      "category": "Education & Training",
       "description": "taxonomy for describing educational and developmental science research projects in LDbase",
       "detailStatements": [
         {
@@ -150726,7 +150831,36 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "taxonomy for describing educational and developmental science research projects in LDbase",
+              "reviewState": "reviewed",
+              "source": "https://bioportal.bioontology.org/ontologies/LDBASE",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#EducationTraining",
+            "label": "Education & Training"
+          },
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "taxonomy for describing educational and developmental science research projects in LDbase",
+              "reviewState": "reviewed",
+              "source": "https://bioportal.bioontology.org/ontologies/LDBASE",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#SocialBehavioralSciences",
+            "label": "Social & Behavioral Sciences"
+          }
+        ],
         "tools": []
       },
       "title": "LDbase",
@@ -151413,7 +151547,10 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138494303/",
-      "categories": [],
+      "categories": [
+        "Government & Public Sector"
+      ],
+      "category": "Government & Public Sector",
       "description": "experimental ontology of legal concepts derived from the APA ontology",
       "detailStatements": [
         {
@@ -151441,7 +151578,22 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "experimental ontology of legal concepts derived from the APA ontology",
+              "reviewState": "reviewed",
+              "source": "https://aber-owl.net/media/ontologies/LEGALAPA/1/legalapa.owl",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#GovernmentPublicSector",
+            "label": "Government & Public Sector"
+          }
+        ],
         "tools": []
       },
       "title": "legalapa",
@@ -181068,6 +181220,37 @@
       "description": "ontology design pattern for inference contexts",
       "detailStatements": [
         {
+          "label": "https://github.com/jm-gimenez-garcia/NdFluents/",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [
+            {
+              "label": "Git",
+              "property": "http://www.wikidata.org/entity/P8423",
+              "propertyLabel": "version control system",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q186055"
+              }
+            },
+            {
+              "label": "GitHub",
+              "property": "http://www.wikidata.org/entity/P10627",
+              "propertyLabel": "web interface software",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q364"
+              }
+            }
+          ],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142409841-0b74979f-40d1-b7f3-9081-5dcff0f90ce4",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/jm-gimenez-garcia/NdFluents/"
+          }
+        },
+        {
           "label": "http://www.emse.fr/~zimmermann/Ontologies/ndfluents.ttl#",
           "property": "http://www.wikidata.org/entity/P7510",
           "propertyLabel": "XML namespace URL",
@@ -181106,6 +181289,7 @@
         ],
         "tools": []
       },
+      "sourceRepo": "https://github.com/jm-gimenez-garcia/NdFluents/",
       "title": "NdFluents",
       "types": [
         "Ontology"
@@ -205889,6 +206073,18 @@
           "value": {
             "type": "uri",
             "value": "https://github.com/danielnaber/openthesaurus"
+          }
+        },
+        {
+          "label": "1294811",
+          "property": "http://www.wikidata.org/entity/P6611",
+          "propertyLabel": "Semantic Scholar topic ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q473686-BB86DB0D-E01C-4C82-A2D9-297136F0A3A3",
+          "value": {
+            "type": "literal",
+            "value": "1294811"
           }
         },
         {
@@ -262720,14 +262916,14 @@
       ],
       "homepage": "https://w3id.org/sstim",
       "latestRelease": {
-        "date": "2026-11-01",
+        "date": "2026-12-24",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/8996a30d6b2f7c80e7e7919d1ba4b5c8",
+            "node": "http://www.wikidata.org/value/5c60b453a3a64bce34c1b0b19df64351",
             "precision": 11,
-            "value": "2026-11-01T00:00:00Z"
+            "value": "2026-12-24T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -262741,17 +262937,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-11-01T00:00:00Z"
+              "value": "2026-12-24T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/4fc50fe91ea09926f6078ecdc7be344b609d2f72": {
+          "http://www.wikidata.org/reference/ca48c628398b0dccb818676095faff574cda92c9": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.21.0",
+                "value": "Release 0.22.0",
                 "xml:lang": "en"
               }
             ],
@@ -262759,32 +262955,32 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-01T00:00:00Z"
+                "value": "2026-12-24T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-11-02T00:00:00Z"
+                "value": "2026-12-25T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/w3c-cg/sstim/releases/tag/v0.21.0"
+                "value": "https://github.com/w3c-cg/sstim/releases/tag/v0.22.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q141325360-EFCE01A1-052B-47FC-B0B5-1ABDD70F6285",
-        "version": "0.21.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q141325360-965E9511-CEF6-4242-B574-A0156FAC081A",
+        "version": "0.22.0"
       },
-      "latestVersion": "0.21.0",
+      "latestVersion": "0.22.0",
       "licenses": [
         "Creative Commons Attribution 4.0 International"
       ],
-      "releaseDate": "2026-11-01",
+      "releaseDate": "2026-12-24",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
