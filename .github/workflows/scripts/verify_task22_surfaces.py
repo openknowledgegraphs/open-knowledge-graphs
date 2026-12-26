@@ -38,6 +38,7 @@ def fetch_json(url: str, *, timeout: float = 30.0) -> dict[str, Any]:
             "Accept": "application/json",
             "Cache-Control": "no-cache",
             "User-Agent": "okg-task22-verifier/1.0",
+            "X-OKG-Client": "verifier",
         },
     )
     try:
@@ -157,7 +158,10 @@ async def verify_mcp_surfaces(pages_url: str, api_url: str, generation_id: str, 
 
     client.BASE_URL = api_url.rstrip("/")
     client.STATIC_URL = f"{pages_url.rstrip('/')}/data"
+    client.CLIENT_NAME = "verifier"
+    client.USER_AGENT_SUFFIX = "okg-task22-verifier"
     client._static_cache.clear()
+    await client.close_http_client()  # rebuild the shared client with the verifier's headers
     try:
         await verify_registered_mcp_tools(server.mcp, generation_id, allow_embedding_fallback)
     finally:
