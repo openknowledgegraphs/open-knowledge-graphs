@@ -5675,3 +5675,178 @@
     ns1:tagDimension "softwareType" ;
     ns1:tagSubject <https://openknowledgegraphs.com/software/prograph/> ;
     ns1:tagTarget ns1:SparqlTooling .
+
+# Issue #782: TwinPod, pending scheduled source import.
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://openknowledgegraphs.com/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://openknowledgegraphs.com/tag-decisions/3e87401c77fc609083e9d57333256cc2c34b5b458e0d2ec42b201b8a4eb9abb1> a ns1:TagDecision ;
+    dcterms:date "2026-12-24"^^xsd:date ;
+    dcterms:source <https://graphmetrix.com/TwinPod> ;
+    ns1:decisionReason "TwinPod Crosslink creates inferred SystemTwin objects from source documents and specifications, with RDF import and export. Source review for issue #782." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "semantic web software for constructing industrial digital twins from RDF data" ;
+    ns1:tagDimension "softwareType" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/software/twinpod/> ;
+    ns1:tagTarget ns1:KnowledgeGraphConstruction .
+
+<https://openknowledgegraphs.com/tag-decisions/4afa3272e7efff8c08ac964c2584512be02338b6f4de6d19375b2a769e711a68> a ns1:TagDecision ;
+    dcterms:date "2026-12-24"^^xsd:date ;
+    dcterms:source <https://graphmetrix.com/TwinPod> ;
+    ns1:decisionReason "Semantic web software using RDF and extensible ontologies. Source review for issue #782." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "semantic web software for constructing industrial digital twins from RDF data" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/software/twinpod/> ;
+    ns1:tagTarget ns1:TechnologyWeb .
+
+<https://openknowledgegraphs.com/tag-decisions/7642ba88cd024ae7726a29eef0adbba6fb1fe3d35cf05fc62b6f9e8769dabe29> a ns1:TagDecision ;
+    dcterms:date "2026-12-24"^^xsd:date ;
+    dcterms:source <https://graphmetrix.com/TwinPod> ;
+    ns1:decisionReason "Industrial digital twins model facilities, equipment and engineered systems. Source review for issue #782." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "semantic web software for constructing industrial digital twins from RDF data" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/software/twinpod/> ;
+    ns1:tagTarget ns1:EngineeringBuiltEnvironment .
+
+# Issue #510: reviewed resource domains after metadata refresh.
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://openknowledgegraphs.com/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://openknowledgegraphs.com/tag-decisions/1586a73727ac2e214a2f521ea6c25a2567dc7d26ad0e01046265e3e0ccdd5677> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://www.sesam-projekt.de/en/implementation/online-portals> ;
+    ns1:decisionReason "Controlled vocabularies describe coins and other numismatic collection objects. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "controlled vocabularies for describing numismatic objects in KENOM" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/kenom-controlled-vokabulary/> ;
+    ns1:tagTarget ns1:LibraryCulturalHeritage .
+
+<https://openknowledgegraphs.com/tag-decisions/28491f6a53de4503ae0faed5ffc214a80e86acd5748d3ec948abbc20fdd3079c> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://jarrar.info/publications/SIERA_D2.3.pdf> ;
+    ns1:decisionReason "Section 2.2 identifies the middle layer as general base concepts, units and qualities connecting domain terms to the upper ontology; ecology belongs to the separate domain layer. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "KYOTO ontology layer linking domain concepts to upper-level ontology concepts" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/kyoto-middle/> ;
+    ns1:tagTarget ns1:GeneralCrossDomain .
+
+<https://openknowledgegraphs.com/tag-decisions/492b34ea5e38e522b565cf4d95170d3cfc654cdf13140b13a9fcd421f380fee6> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://scholar.go.kr/en/eng_m1/view.do> ;
+    ns1:decisionReason "Researcher authority data and scholarly-information organization; publication metadata is not education-domain evidence. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "Korean national cooperation project for sharing researcher authority data and scholarly information" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/k-scholar/> ;
+    ns1:tagTarget ns1:LibraryCulturalHeritage .
+
+<https://openknowledgegraphs.com/tag-decisions/4c57ebd5fdbf6e7f3d5d1a1e3be1a7cf3f85734423121e0ba4c287d78bde2a34> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://bioportal.bioontology.org/ontologies/LDBASE> ;
+    ns1:decisionReason "Publisher describes taxonomy for educational and developmental science projects in a behavioral-research repository. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "taxonomy for describing educational and developmental science research projects in LDbase" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494076/> ;
+    ns1:tagTarget ns1:EducationTraining .
+
+<https://openknowledgegraphs.com/tag-decisions/5574f2841f51ae8cbb4f6536c11ac07815edb29fa48d2160553721d383c73e28> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://pmc.ncbi.nlm.nih.gov/articles/PMC6508779/> ;
+    ns1:decisionReason "Computable biomedical knowledge management for learning health systems and clinical knowledge-to-practice workflows. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology of computable knowledge objects for biomedical knowledge management and sharing" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494681/> ;
+    ns1:tagTarget ns1:Healthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/5eddada0f7413f3240af762ffadf6ad1f4fd8d1e6e5a4cdd7ddc74eeb805b345> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://www.kiwi.fi/spaces/Finto/pages/229146691/KOKO+ontology> ;
+    ns1:decisionReason "Integrates YSO and multiple subject ontologies for cross-domain indexing through the National Library Finto service. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "collection integrating YSO and Finnish domain ontologies for cross-domain subject indexing" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/koko-ontology/> ;
+    ns1:tagTarget ns1:LibraryCulturalHeritage .
+
+<https://openknowledgegraphs.com/tag-decisions/9d9af23ea44298d6f3e74f3030ffffdaddc02fa299531786e684baf1137ca38d> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://jarrar.info/publications/SIERA_D2.3.pdf> ;
+    ns1:decisionReason "Section 2.2 explicitly identifies the domain layer as terms and concepts pertinent to ecology. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "KYOTO ontology layer representing ecology and environmental domain concepts" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/kyoto-domain/> ;
+    ns1:tagTarget ns1:EnvironmentAgriculture .
+
+<https://openknowledgegraphs.com/tag-decisions/b6340f8c23288e15b05c0d003afc5efac69b41683e81b56316d47d8468e483bb> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://www.itf-oecd.org/accessing-itrd-thesaurus> ;
+    ns1:decisionReason "Publisher describes indexing and retrieval of transport research; multilingual format does not make linguistics the subject. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "multilingual thesaurus for indexing and searching transport research literature" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/itrd-thesaurus/> ;
+    ns1:tagTarget ns1:TransportMobility .
+
+<https://openknowledgegraphs.com/tag-decisions/c1d6be8f18feb7a6170e9ac68e5a93551048875234d237ff9c98aa6ccbebb063> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://bioportal.bioontology.org/ontologies/LDBASE> ;
+    ns1:decisionReason "Publisher describes taxonomy for educational and developmental science projects in a behavioral-research repository. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "taxonomy for describing educational and developmental science research projects in LDbase" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494076/> ;
+    ns1:tagTarget ns1:SocialBehavioralSciences .
+
+<https://openknowledgegraphs.com/tag-decisions/c37369e9fd46a2a773d15693bd225ed4eef60b1eafd031c7e09f59c911fa7dec> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://jarrar.info/publications/SIERA_D2.3.pdf> ;
+    ns1:decisionReason "Section 2.2 describes a coherent shared frame for different linguistic and research communities, with general abstract concepts and multiple ontology layers. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology suite providing shared semantics for multilingual text mining" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/kyoto/> ;
+    ns1:tagTarget ns1:GeneralCrossDomain .
+
+<https://openknowledgegraphs.com/tag-decisions/dfbe7c3d645d0dbf9885ddc3ddf0536e84c0aba4716b710ca6e42a3d08d90ee0> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://www.kiwi.fi/spaces/Finto/pages/229146691/KOKO+ontology> ;
+    ns1:decisionReason "Integrates YSO and multiple subject ontologies for cross-domain indexing through the National Library Finto service. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "collection integrating YSO and Finnish domain ontologies for cross-domain subject indexing" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/koko-ontology/> ;
+    ns1:tagTarget ns1:GeneralCrossDomain .
+
+<https://openknowledgegraphs.com/tag-decisions/fed1e67b6576ac785121ca89d2eef90e61d80b0f95477c2324ed5940678f9be8> a ns1:TagDecision ;
+    dcterms:date "2026-12-25"^^xsd:date ;
+    dcterms:source <https://aber-owl.net/media/ontologies/LEGALAPA/1/legalapa.owl> ;
+    ns1:decisionReason "Inspected OWL/XML contains legal personnel, criminal offences, adjudication and laws. Classification does not imply production readiness, complete import closure or a verified license. Reviewed for issue #510." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "experimental ontology of legal concepts derived from the APA ontology" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494303/> ;
+    ns1:tagTarget ns1:GovernmentPublicSector .

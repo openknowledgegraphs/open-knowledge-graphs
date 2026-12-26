@@ -1058,7 +1058,8 @@ kgjs:remotive a dcat:Dataset ;
 src:WikidataOntologyEligibilityPolicy a okg:SourceEligibilityPolicy ;
     okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
     okg:sourceDataset src:WikidataDataset ;
-    okg:sourceExclusion src:exclude-Q55118420, src:exclude-Q138494588,
+    okg:sourceExclusion src:exclude-Q138494939, src:exclude-Q18575559, src:exclude-Q50598913,
+        src:exclude-Q55118420, src:exclude-Q138494588,
         src:exclude-Q138493777,
         src:exclude-Q18159905,
         src:exclude-Q30079268,
@@ -3269,3 +3270,21 @@ src:exclude-Q55118420 a okg:SourceExclusion ;
         <https://www.nature.com/articles/npre.2009.3570.1>,
         <http://ipop.ontodev.com> ;
     okg:sourceEntity wd:Q55118420 .
+
+src:exclude-Q138494939 a okg:SourceExclusion ;
+    dcterms:description "BLLM has a public registration but no usable published submission, download or documentation was verified in the December 2026 review. Reconsider when a usable artifact is supplied."@en ;
+    dcterms:source <https://bioportal.bioontology.org/ontologies/BLLM>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/510> ;
+    okg:sourceEntity wd:Q138494939 .
+
+src:exclude-Q18575559 a okg:SourceExclusion ;
+    dcterms:description "Identifier scheme for people listed on Journalisted, not a standalone controlled vocabulary or authority resource. Preserve its Wikidata identity."@en ;
+    dcterms:source <https://www.wikidata.org/wiki/Q18575559>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/510> ;
+    okg:sourceEntity wd:Q18575559 .
+
+src:exclude-Q50598913 a okg:SourceExclusion ;
+    dcterms:description "Identifier scheme for poets listed on Kavita Kosh, not a standalone controlled vocabulary or authority resource. Preserve its Wikidata identity."@en ;
+    dcterms:source <https://www.wikidata.org/wiki/Q50598913>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/510> ;
+    okg:sourceEntity wd:Q50598913 .
