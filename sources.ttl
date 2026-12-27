@@ -3288,3 +3288,10 @@ src:exclude-Q50598913 a okg:SourceExclusion ;
     dcterms:source <https://www.wikidata.org/wiki/Q50598913>,
         <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/510> ;
     okg:sourceEntity wd:Q50598913 .
+
+# Issue #516: historical registers are not reusable vocabularies.
+src:exclude-Q2932600 a okg:SourceExclusion ;
+    dcterms:description "Historical French land-registration system, not a standalone ontology or controlled vocabulary. Preserve its truthful Wikidata cadastre classification."@en ;
+    dcterms:source <https://www.data.gouv.fr/datasets/planches-du-cadastre-napoleonien>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/516> ;
+    okg:sourceEntity wd:Q2932600 .
