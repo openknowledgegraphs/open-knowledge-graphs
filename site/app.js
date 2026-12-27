@@ -1,6 +1,7 @@
 (function () {
   "use strict";
 
+  const unified = Boolean(document.getElementById("tab-all"));
   const jobsBoard = window.location.pathname === "/jobs/" || window.location.pathname === "/jobs/index.html";
   const workplaceModes = ["remote", "hybrid", "onsite"];
   const DATA_PATHS = {
@@ -30,7 +31,7 @@
   let tagSelections = {tools: [], activities: [], domains: []};
 
   const DEFAULT_STATE = {
-    tab: "ontologies",
+    tab: unified ? "all" : "ontologies",
     q: "",
     category: "all",
     softwareType: "all",
@@ -63,6 +64,8 @@
   let SOFTWARE_TYPE_ID_TO_LABEL = new Map([["all", "All"]]);
 
   const TAB_DEFAULT_SORT = {
+    all: { sort: "title", order: "asc" },
+    datasets: { sort: "title", order: "asc" },
     ontologies: { sort: "documentationScore", order: "desc" },
     software: { sort: "releaseDate", order: "desc" },
     jobs: { sort: "firstSeenAt", order: "desc" },
@@ -78,6 +81,8 @@
   };
 
   const SORT_FIELDS = {
+    all: new Set(["title"]),
+    datasets: new Set(["title"]),
     ontologies: new Set(["title", "types", "licenses", "partOf", "documentationScore", "releaseDate"]),
     software: new Set(["title", "licenses", "latestVersion", "releaseDate"]),
     jobs: new Set(["title", "employer", "location", "remote", "firstSeenAt", "datePosted", "salary"]),
@@ -102,18 +107,22 @@
   };
 
   const PANEL_IDS = {
+    all: "panel-all",
+    datasets: "panel-datasets",
     ontologies: "panel-ontologies",
     software: "panel-software",
     jobs: "panel-jobs",
   };
 
   const TAB_IDS = {
+    all: "tab-all",
+    datasets: "tab-datasets",
     ontologies: "tab-ontologies",
     software: "tab-software",
     jobs: "tab-jobs",
   };
 
-  const TAB_ORDER = ["ontologies", "software", "jobs"];
+  const TAB_ORDER = unified ? ["all", "ontologies", "software", "datasets"] : ["ontologies", "software", "jobs"];
   const PAGE_SIZE = 50;
   const RESPONSIVE_QUERY = "(max-width: 760px)";
   const SEARCH_DEBOUNCE_MS = 180;
@@ -213,8 +222,8 @@
     });
   }
 
-  function configureResourceTypes() {
-    const types = [...new Set(store.ontologies.flatMap(item => item.types))].sort();
+  function configureResourceTypes(tab = "ontologies") {
+    const types = [...new Set(store[tab].flatMap(item => item.types))].sort();
     RESOURCE_TYPE_IDS = new Set(["all", ...types]);
     renderFilterOptions(dom.resourceTypeSelect,
       [{ id: "all", label: "All resource types" }, ...types.map(type => ({
@@ -365,7 +374,7 @@
   }
 
   function isValidTab(tab) {
-    return tab === "ontologies" || tab === "software" || tab === "jobs";
+    return TAB_ORDER.includes(tab);
   }
 
   function isValidOrder(order) {
@@ -556,10 +565,14 @@
       ...(Array.isArray(item.licenses) ? item.licenses.flatMap(label => [label, shortLicenseName(label)]) : []),
       ...item.programmingLanguages,
       ...creatorValues,
-      ...relatedValues,
+      ...(unified ? [] : relatedValues),
     ];
     parts.push(...["tools", "activities", "domains"].flatMap(dim => (item.sharedTags?.[dim] || []).map(tag => tag.label)));
+    // Shared hostnames otherwise make "knowledge graph" and "Wikidata" match every record.
     return parts
+      .map(value => unified && typeof value === "string"
+        ? value.replace(/^https?:\/\/(?:www\.)?(?:openknowledgegraphs\.com|wikidata\.org)\/(?:resource|software|entity|wiki)\//i, "")
+        : value)
       .filter((value) => typeof value === "string" && value.trim())
       .join(" ")
       .toLowerCase();
@@ -803,6 +816,7 @@
   }
 
   function searchState(rawValue) {
+    if (unified) return { ...DEFAULT_STATE, q: rawValue };
     return { ...state, q: rawValue, sort: "relevance", order: "desc", page: 1 };
   }
 
@@ -851,12 +865,12 @@
     return sorted;
   }
 
-  function filterItems(allItems) {
+  function filterItems(allItems, tab = state.tab) {
     const items = state.tab === "jobs" && !state.includeUnconfirmed
       ? allItems.filter((item) => !item.unconfirmed)
       : allItems;
     const categoryFiltered =
-      state.tab === "ontologies" && state.category !== DEFAULT_STATE.category
+      ["ontologies", "datasets"].includes(tab) && tab === state.tab && state.category !== DEFAULT_STATE.category
         ? items.filter((item) => {
             if (tagIndex && item.sharedTags) {
               const term = [...tagIndex.values()].find(t => t.dimension === "domains" && t.slug === state.category);
@@ -867,13 +881,13 @@
         : items;
 
     const softwareTypeFiltered =
-      state.tab === "software" && state.softwareType !== DEFAULT_STATE.softwareType
+      tab === "software" && tab === state.tab && state.softwareType !== DEFAULT_STATE.softwareType
         ? categoryFiltered.filter(
             (item) => item.softwareType === SOFTWARE_TYPE_ID_TO_LABEL.get(state.softwareType)
           )
         : categoryFiltered;
 
-    const resourceTypeFiltered = state.tab === "ontologies" && state.resourceType !== "all"
+    const resourceTypeFiltered = ["ontologies", "datasets"].includes(tab) && tab === state.tab && state.resourceType !== "all"
       ? softwareTypeFiltered.filter(item => item.types.includes(state.resourceType))
       : softwareTypeFiltered;
     if (!state.q) {
@@ -917,7 +931,7 @@
   }
 
   function hasActiveCategoryFilter() {
-    return state.tab === "ontologies" && state.category !== DEFAULT_STATE.category;
+    return ["ontologies", "datasets"].includes(state.tab) && state.category !== DEFAULT_STATE.category;
   }
 
   function hasActiveSoftwareTypeFilter() {
@@ -1616,6 +1630,8 @@
 
   function updateResultsMeta(pageInfo, matchingCount, totalCount) {
     const label =
+      state.tab === "all" ? "catalog entries" :
+      state.tab === "datasets" ? "datasets and knowledge graphs" :
       state.tab === "ontologies"
         ? "resources"
         : state.tab === "jobs"
@@ -1665,6 +1681,9 @@
         return;
       }
 
+      const count = document.getElementById("count-" + tabName);
+      if (count) count.textContent = store.loadStatus[tabName] === "ready"
+        ? filterItems(store[tabName], tabName).length.toLocaleString() : "—";
       tabButton.classList.toggle("is-active", isActive);
       tabButton.setAttribute("aria-selected", isActive ? "true" : "false");
       tabButton.setAttribute("tabindex", isActive ? "0" : "-1");
@@ -1673,7 +1692,7 @@
   }
 
   function updateCategoryUi() {
-    const isResourceTab = state.tab === "ontologies";
+    const isResourceTab = ["ontologies", "datasets"].includes(state.tab);
     if (dom.categoryFilters) dom.categoryFilters.hidden = !isResourceTab;
     if (dom.resourceTypeFilters) dom.resourceTypeFilters.hidden = !isResourceTab;
     if (dom.categorySelect) dom.categorySelect.value = state.category;
@@ -1736,6 +1755,74 @@
     return isCardView();
   }
 
+  function splitCatalog() {
+    const records = store.ontologies;
+    const isDataset = item => item.types.some(type => type === "KnowledgeGraph" || type === "Dataset");
+    store.datasets = records.filter(isDataset);
+    store.ontologies = records.filter(item => !isDataset(item));
+    store.loadStatus.datasets = store.loadStatus.ontologies;
+    store.loadStatus.all = [store.loadStatus.ontologies, store.loadStatus.software].includes("ready") ? "ready" : "error";
+
+    const titles = new Map(records.map(item => [itemQid(item), item.title]));
+    const combined = new Map();
+    for (const tab of ["ontologies", "datasets", "software"]) {
+      for (const item of store[tab]) {
+        const key = itemQid(item) || item;
+        item._tab = tab;
+        item._uses = (Array.isArray(item.uses) ? item.uses : [])
+          .map(edge => titles.get(String(edge.id || "").split("/").pop())).filter(Boolean);
+        const types = item.types.map(type => type.replace(/([a-z])([A-Z])/g, "$1 $2"));
+        item._searchText += " " + [...types, ...item._uses].join(" ").toLowerCase();
+        const existing = combined.get(key);
+        if (existing) {
+          combined.set(key, { ...existing, _also: item,
+            _searchText: existing._searchText + " " + item._searchText });
+        } else {
+          combined.set(key, item);
+        }
+      }
+    }
+    store.all = [...combined.values()];
+  }
+
+  function renderMatches(page, total) {
+    const panel = document.getElementById(PANEL_IDS[state.tab]);
+    clearChildren(panel);
+    const labels = { ontologies: "Resource", software: "Software", datasets: "Dataset" };
+    function add(parent, tag, className, text = "") {
+      const child = document.createElement(tag);
+      child.className = className;
+      child.textContent = text;
+      parent.appendChild(child);
+      return child;
+    }
+    if (!total) add(panel, "p", "empty", "No matches. Try another search or select All.");
+    page.items.forEach((item, index) => {
+      const row = add(panel, "article", "match");
+      const info = add(row, "div", "info");
+      const title = add(info, "h3", "");
+      const qid = itemQid(item);
+      const wiki = qid && "https://www.wikidata.org/wiki/" + qid;
+      const href = getDetailPageUrl(item, item._tab) || wiki;
+      if (href) title.appendChild(createResultTitleLink(item, href, item._tab, page.start + index + 1, total));
+      else title.textContent = item.title;
+      if (item.description) add(info, "p", "", item.description);
+      if (item._uses.length) add(info, "p", "uses", "Uses " + item._uses.join(", "));
+      const aux = add(row, "div", "aux");
+      for (const record of [item, item._also].filter(Boolean)) {
+        const url = getDetailPageUrl(record, record._tab);
+        const label = record.types.includes("KnowledgeGraph") ? "Knowledge graph"
+          : record._tab === "ontologies" && record.types.length
+            ? record.types[0].replace(/([a-z])([A-Z])/g, "$1 $2") : labels[record._tab];
+        const chip = add(aux, url ? "a" : "strong", "chip " + record._tab, label);
+        if (url) chip.href = url;
+      }
+      const category = item.category || item.softwareType;
+      if (category) add(aux, "span", "", category);
+      if (wiki) add(row, "a", "qid", qid + " ↗").href = wiki;
+    });
+  }
+
   function render() {
     clearAllPresentations();
     updateTabUi();
@@ -1747,6 +1834,7 @@
     const allItems = store[state.tab] || [];
     if (store.loadStatus[state.tab] === "error") {
       const message =
+        ["datasets", "all"].includes(state.tab) ? "Catalog data unavailable. Please try again later." :
         state.tab === "ontologies"
           ? "Unable to load ontologies and vocabularies. The rest of the catalog remains available."
           : state.tab === "jobs"
@@ -1766,7 +1854,9 @@
 
     const matchingItems = getActiveItems();
     const pageInfo = paginateItems(matchingItems);
-    if (shouldRenderCards()) {
+    if (["all", "datasets"].includes(state.tab)) {
+      renderMatches(pageInfo, matchingItems.length);
+    } else if (shouldRenderCards()) {
       renderCards(pageInfo.items, pageInfo.start, matchingItems.length);
     } else {
       renderTable(pageInfo.items, pageInfo.start, matchingItems.length);
@@ -1788,6 +1878,9 @@
   }
 
   function applyState(nextState, historyAction = "push") {
+    if (unified && state.tab !== nextState.tab && ["ontologies", "datasets"].includes(nextState.tab)) {
+      configureResourceTypes(nextState.tab);
+    }
     state = normalizeState(nextState);
     tabSorts.set(state.tab, { sort: state.sort, order: state.order, q: state.q.trim() });
     syncSearchInput();
@@ -1835,7 +1928,7 @@
     const sorting = remembered && remembered.q === state.q.trim()
       ? remembered
       : state.q.trim() ? { sort: "relevance", order: "desc" } : TAB_DEFAULT_SORT[nextTab];
-    const nextState = { ...state, tab: nextTab, sort: sorting.sort, order: sorting.order, page: 1 };
+    const nextState = { ...(unified ? DEFAULT_STATE : state), q: state.q, tab: nextTab, sort: sorting.sort, order: sorting.order, page: 1 };
     applyState(nextState);
     trackAnalyticsEvent("tab_switch", {
       fromTab: previousTab,
@@ -2105,7 +2198,7 @@
   }
 
   // Editorial selections are independent of catalog refreshes.
-  let featured = { resources: [], software: [] };
+  let featured = { datasets: [], resources: [], software: [] };
   const FEATURED_BADGES = {
     popular: ["popular", "↗", "Popular"],
     metadata: ["metadata", "✎", "Metadata updated"],
@@ -2199,7 +2292,7 @@
 
   function renderFeaturedEntries(list, tab) {
     const software = tab === "software";
-    const selections = software ? featured.software : featured.resources;
+    const selections = tab === "datasets" ? featured.datasets : software ? featured.software : featured.resources;
     const records = new Map(store[tab].map((item) =>
       [(item.wikidataId || "").split("/").pop(), item]));
     forgetFeaturedCards(list);
@@ -2216,7 +2309,7 @@
       link.href = getDetailPageUrl(item, tab) || `https://www.wikidata.org/wiki/${qid}`;
       link.className = "activity-item";
       link.dataset.qid = qid;
-      link.dataset.featuredKind = software ? "software" : "resource";
+      link.dataset.featuredKind = tab === "datasets" ? "dataset" : software ? "software" : "resource";
       link.dataset.featuredPosition = String(position);
       link.dataset.featuredCategory = item.category || "none";
       link.dataset.featuredBadge = Object.hasOwn(FEATURED_BADGES, selection.badge) ? selection.badge : "none";
@@ -2252,7 +2345,7 @@
         description.textContent = item.description;
         link.appendChild(description);
       }
-      const badge = FEATURED_BADGES[selection.badge];
+      const badge = tab !== "datasets" && FEATURED_BADGES[selection.badge];
       if (badge) {
         const signals = document.createElement("div");
         signals.className = "activity-signals";
@@ -2284,7 +2377,7 @@
     for (const tab of TAB_ORDER) {
       const list = document.getElementById(`new-${tab}`);
       if (!list) continue;
-      if (tab === "ontologies" || tab === "software") {
+      if (tab === "ontologies" || tab === "software" || tab === "datasets") {
         renderFeaturedEntries(list, tab);
         continue;
       }
@@ -2410,14 +2503,14 @@
         // Jobs refresh independently of the catalog generation. Revalidate
         // its ETag on every page load so a previously cached snapshot cannot
         // survive a successful jobs publication.
-        fetchJsonWithFallback(DATA_PATHS.jobs, { cache: "no-cache" }),
-        fetchJsonWithFallback(DATA_PATHS.events),
+        unified ? null : fetchJsonWithFallback(DATA_PATHS.jobs, { cache: "no-cache" }),
+        unified ? { payload: null } : fetchJsonWithFallback(DATA_PATHS.events),
         fetchJsonWithFallback(["./featured.json"], { cache: "no-cache" }),
       ]);
 
     if (featuredResult.status === "fulfilled") {
       const config = featuredResult.value.payload;
-      for (const kind of ["resources", "software"]) {
+      for (const kind of ["resources", "software", "datasets"]) {
         featured[kind] = Array.isArray(config?.[kind])
           ? config[kind].filter(entry => /^Q[1-9][0-9]*$/.test(entry?.qid)).slice(0, 5) : [];
       }
@@ -2446,7 +2539,8 @@
       }
     }
 
-    configureResourceTypes();
+    if (unified) splitCatalog();
+    configureResourceTypes(unified && state.tab === "datasets" ? "datasets" : "ontologies");
 
     const pathSource =
       ontologyResult.status === "fulfilled"
@@ -2475,7 +2569,7 @@
       console.warn("Catalog freshness metadata unavailable", manifestResult.reason);
     }
 
-    setJobs(jobsResult);
+    if (!unified) setJobs(jobsResult);
     renderRecentActivity(eventsResult);
 
     if (globalThis.OKGTags) {

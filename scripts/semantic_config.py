@@ -188,6 +188,7 @@ class SourceClassMapping:
     required_subject_ids: tuple[str, ...] = ()
     review_purpose_ids: tuple[str, ...] = ()
     review_source_property_id: str | None = None
+    exclude_class_items: bool = False
 
 
 @dataclass(frozen=True)
@@ -392,6 +393,9 @@ def load_source_mappings(path: Path = SOURCES_PATH) -> SourceMappings:
         traversal = _optional_literal(graph, subject, OKG.includeSubclasses)
         if traversal not in (None, "true", "false", "1", "0"):
             raise SemanticConfigError(f"Invalid includeSubclasses for {source_class_id}: {traversal}")
+        exclude_classes = _optional_literal(graph, subject, OKG.excludeClassItems)
+        if exclude_classes not in (None, "true", "false", "1", "0"):
+            raise SemanticConfigError(f"Invalid excludeClassItems for {source_class_id}")
         excluded_subclasses = tuple(sorted(
             str(value) for value in graph.objects(subject, OKG.excludedSubclassId)
         ))
@@ -444,6 +448,7 @@ def load_source_mappings(path: Path = SOURCES_PATH) -> SourceMappings:
                 required_target_types=target_types,
                 required_purpose_id=purpose,
                 excluded_subclass_ids=excluded_subclasses,
+                exclude_class_items=exclude_classes in ("true", "1"),
                 required_subject_ids=subjects,
                 review_purpose_ids=review_purposes,
                 review_source_property_id=review_property,

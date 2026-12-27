@@ -984,3 +984,46 @@ html[data-color-family="artifact"] .detail-page .detail-category { background:rg
 }
 .board .cards { grid-template-columns: minmax(0, 1fr); }
 .board .card { min-width: 0; overflow-wrap: anywhere; }
+
+/* Unified catalog */
+#recent-activity[hidden], .catalog-matches[hidden] { display: none; }
+body:not(.board) #catalog-controls {
+  .controls-row { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+  .search-wrap { max-width: none; flex: 1 1 320px; min-width: 0; }
+  .tabs { display: flex; flex-wrap: wrap; align-items: center; }
+  .tab { display: flex; align-items: center; gap: 6px; min-width: 0; padding: 12px 14px; }
+  .tab span { font-size: .8em; opacity: .79; font-variant-numeric: tabular-nums; }
+  @media (min-width: 1001px) {
+    .tab span { min-width: 2.7em; text-align: center; }
+  }
+  @media (max-width: 1000px) {
+    .tabs { width: 100%; justify-content: center; }
+    .tab { flex: auto; justify-content: center; }
+  }
+  @media (max-width: 690px) {
+    .tab { font-size: 14px; padding: 10px 4px; gap: 4px; }
+    .search-field input { min-width: 0; }
+  }
+}
+.catalog-matches {
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  .match { display: grid; grid-template-columns: minmax(0,1fr) minmax(170px,23%) 112px; gap: 22px; padding: 21px 23px; align-items: start; overflow-wrap: anywhere; }
+  .match + .match { border-top: 1px solid var(--line-soft); }
+  h3 { font: inherit; font-weight: 650; margin: 0; font-size: 1.09rem; }
+  p, .qid { font-size: .92rem; line-height: 1.45; margin: 5px 0 0; }
+  p { color: var(--text-muted); }
+  .uses { font-size: .85rem; color: inherit; }
+  .aux { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 4px; }
+  .aux span { width: 100%; color: var(--text-muted); font-size: .88rem; }
+  .qid { justify-self: end; font-size: .83rem; }
+  .chip { font-size: .78rem; line-height: 1.35; font-weight: 650; padding: 3px 9px; border-radius: 5px; text-decoration: none; }
+  .chip.ontologies { background: #e1edff; color: #244d7b; }
+  .chip.software { background: #eee7fa; color: #5d4081; }
+  .chip.datasets { background: #dcefe6; color: #17583d; }
+  .empty { margin: 20px; }
+  @media (max-width: 690px) {
+    .match { grid-template-columns: 1fr auto; gap: 14px; padding: 16px; }
+    .info { grid-column: 1/-1; }
+  }
+}

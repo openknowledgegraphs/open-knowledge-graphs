@@ -206,13 +206,14 @@ def discovery_classifications():
             if label:
                 labels[str(concept)] = str(label)
         result[key] = labels
+    from rdflib.paths import OneOrMore
     # Only maintained resource kinds qualify, never the abstract Resource base
     # or Software. Keep this fallback distinct from specific Wikidata classes.
     ontology = Graph().parse(root.parent / 'ontology.ttl')
     result['shared_resource_type'] = {
         str(kind): str(ontology.value(kind, RDFS.label))
-        for kind in ontology.subjects(RDFS.subClassOf, OKG.Resource)
-        if kind != OKG.Software and (kind, RDF.type, RDFS.Class) in ontology
+        for kind in ontology.subjects(RDFS.subClassOf * OneOrMore, OKG.Resource)
+        if kind not in (OKG.Software, OKG.StructuredKnowledgeSource) and (kind, RDF.type, RDFS.Class) in ontology
     }
     return result
 

@@ -110,6 +110,23 @@ class SelectionTests(unittest.TestCase):
         self.config['software'][0]['badge'] = 'metadata'
         self.assertEqual(self.validate(), self.config)
 
+    def test_dataset_highlights_have_matching_types_and_no_badges(self):
+        self.config['datasets'] = [{'qid': f'Q{i}'} for i in range(20, 25)]
+        path = self.root / 'data/ontologies.json'
+        catalog = json.loads(path.read_text())
+        catalog['items'].extend(
+            {'wikidataId': 'http://www.wikidata.org/entity/' + entry['qid'],
+             'types': ['Dataset'] if index else ['KnowledgeGraph', 'Ontology']}
+            for index, entry in enumerate(self.config['datasets']))
+        write(path, json.dumps(catalog))
+        self.assertEqual(self.validate(), self.config)
+        self.config['datasets'][0]['badge'] = 'popular'
+        with self.assertRaisesRegex(ValueError, 'badges'):
+            self.validate()
+        self.config['datasets'][0] = {'qid': 'Q1'}
+        with self.assertRaisesRegex(ValueError, 'unknown'):
+            self.validate()
+
     def test_each_badge_is_unique_per_column(self):
         for kind in ('resources', 'software'):
             self.config[kind][0]['badge'] = 'metadata'

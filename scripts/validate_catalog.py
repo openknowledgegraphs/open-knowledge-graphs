@@ -101,6 +101,7 @@ DATASET_SPECS = {
             OKG.ControlledVocabulary,
             OKG.Taxonomy,
             OKG.KnowledgeGraph,
+            OKG.Dataset,
             OKG.OntologyLanguage,
             OKG.Standard,
             OKG.Schema,

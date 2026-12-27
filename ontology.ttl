@@ -41,8 +41,22 @@ okg:Taxonomy a rdfs:Class ;
     rdfs:label "Taxonomy" ;
     rdfs:comment "Taxonomic classification resource." .
 
-okg:KnowledgeGraph a rdfs:Class ;
+okg:StructuredKnowledgeSource a rdfs:Class ;
     rdfs:subClassOf okg:Resource ;
+    rdfs:label "Structured knowledge source" ;
+    rdfs:comment "A collection of identifiable domain records organized using categories, relationships or a schema." .
+
+okg:Dataset a rdfs:Class ;
+    rdfs:subClassOf okg:StructuredKnowledgeSource ;
+    rdfs:label "Dataset" .
+
+okg:excludeClassItems a rdf:Property ;
+    rdfs:domain okg:SourceClassMapping ;
+    rdfs:range xsd:boolean ;
+    rdfs:label "Exclude items with direct instances" .
+
+okg:KnowledgeGraph a rdfs:Class ;
+    rdfs:subClassOf okg:StructuredKnowledgeSource ;
     rdfs:label "Knowledge Graph" ;
     rdfs:comment "Knowledge graph resource." .
 
@@ -491,6 +505,10 @@ okg:ControlledVocabularyShape a sh:NodeShape ;
 
 okg:TaxonomyShape a sh:NodeShape ;
     sh:targetClass okg:Taxonomy ;
+    sh:node okg:ResourceShape .
+
+okg:DatasetShape a sh:NodeShape ;
+    sh:targetClass okg:Dataset ;
     sh:node okg:ResourceShape .
 
 okg:KnowledgeGraphShape a sh:NodeShape ;
