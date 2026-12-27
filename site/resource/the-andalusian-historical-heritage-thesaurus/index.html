@@ -13,11 +13,11 @@
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>The Andalusian Historical Heritage Thesaurus - Open Knowledge Graphs</title>
-    <meta name="description" content="published by the Andalusian Institute of Historical Heritage (IAPH)">
+    <meta name="description" content="interdisciplinary thesaurus for describing and retrieving historical heritage information">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
     <meta property="og:title" content="The Andalusian Historical Heritage Thesaurus - Open Knowledge Graphs">
-    <meta property="og:description" content="published by the Andalusian Institute of Historical Heritage (IAPH)">
+    <meta property="og:description" content="interdisciplinary thesaurus for describing and retrieving historical heritage information">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/resource/the-andalusian-historical-heritage-thesaurus/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
@@ -26,7 +26,7 @@
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="The Andalusian Historical Heritage Thesaurus - Open Knowledge Graphs">
-    <meta name="twitter:description" content="published by the Andalusian Institute of Historical Heritage (IAPH)">
+    <meta name="twitter:description" content="interdisciplinary thesaurus for describing and retrieving historical heritage information">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
     <link rel="stylesheet" href="../../style.css">
@@ -36,7 +36,7 @@
   "@type": "DefinedTermSet",
   "@id": "https://openknowledgegraphs.com/resource/the-andalusian-historical-heritage-thesaurus/",
   "name": "The Andalusian Historical Heritage Thesaurus",
-  "description": "published by the Andalusian Institute of Historical Heritage (IAPH)",
+  "description": "interdisciplinary thesaurus for describing and retrieving historical heritage information",
   "url": "https://guiadigital.iaph.es/tesauro-patrimonio-historico-andalucia",
   "sameAs": "https://www.wikidata.org/wiki/Q97322747",
   "alternateName": "TPHA",
@@ -51,6 +51,11 @@
     "sameAs": "https://www.wikidata.org/wiki/Q5917182"
   },
   "mentions": [
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/cultural-heritage-thesaurus/",
+      "name": "Cultural Heritage Thesaurus"
+    },
     {
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/aiatsis-subject-thesaurus/",
@@ -70,21 +75,29 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/archer/",
       "name": "ARCHER"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/art-architecture-thesaurus/",
-      "name": "Art & Architecture Thesaurus"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/the-andalusian-historical-heritage-thesaurus/#recommendation-b40ee70716438e1c19ee",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/cultural-heritage-thesaurus/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Cultural Heritage Thesaurus",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/the-andalusian-historical-heritage-thesaurus/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cultural-heritage-thesaurus/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/the-andalusian-historical-heritage-thesaurus/#recommendation-bfd2897eab05e7ff709d",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/aiatsis-subject-thesaurus/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "AIATSIS Subject Thesaurus",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/the-andalusian-historical-heritage-thesaurus/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/aiatsis-subject-thesaurus/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -97,7 +110,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "American Folklore Society Ethnographic Thesaurus",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/the-andalusian-historical-heritage-thesaurus/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -110,7 +123,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/arab-art-authority-file/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Arab Art Authority File",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/the-andalusian-historical-heritage-thesaurus/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/arab-art-authority-file/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -123,22 +136,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/archer/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ARCHER",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/the-andalusian-historical-heritage-thesaurus/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/archer/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/the-andalusian-historical-heritage-thesaurus/#recommendation-ab20abd5a3d19075e8f4",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/art-architecture-thesaurus/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Art & Architecture Thesaurus",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/the-andalusian-historical-heritage-thesaurus/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/art-architecture-thesaurus/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
@@ -408,7 +408,7 @@
         <a href="https://openknowledgegraphs.com/?category=library-cultural-heritage" class="detail-category">Library &amp; Cultural Heritage</a>
 
       </div>
-      <p class="detail-description">published by the Andalusian Institute of Historical Heritage (IAPH)</p>
+      <p class="detail-description">interdisciplinary thesaurus for describing and retrieving historical heritage information</p>
 
 
       <div class="detail-links">
@@ -423,7 +423,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/aiatsis-subject-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">AIATSIS Subject Thesaurus</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">American Folklore Society Ethnographic Thesaurus</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/arab-art-authority-file/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Arab Art Authority File</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/archer/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ARCHER</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/art-architecture-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Art &amp; Architecture Thesaurus</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cultural-heritage-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Cultural Heritage Thesaurus</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/aiatsis-subject-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">AIATSIS Subject Thesaurus</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">American Folklore Society Ethnographic Thesaurus</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/arab-art-authority-file/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Arab Art Authority File</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/archer/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ARCHER</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

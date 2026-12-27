@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-color-family="blue">
+<html lang="en" data-color-family="neutral">
   <head>
     <script>
       try {
@@ -13,11 +13,11 @@
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Security Vocabulary - Open Knowledge Graphs</title>
-    <meta name="description" content="ontology to describe cybersecurity ciphers and their properties">
+    <meta name="description" content="vocabulary for digital proofs, verification methods and cryptographic keys">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
     <meta property="og:title" content="Security Vocabulary - Open Knowledge Graphs">
-    <meta property="og:description" content="ontology to describe cybersecurity ciphers and their properties">
+    <meta property="og:description" content="vocabulary for digital proofs, verification methods and cryptographic keys">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/resource/security-vocabulary/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
@@ -26,7 +26,7 @@
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Security Vocabulary - Open Knowledge Graphs">
-    <meta name="twitter:description" content="ontology to describe cybersecurity ciphers and their properties">
+    <meta name="twitter:description" content="vocabulary for digital proofs, verification methods and cryptographic keys">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
     <link rel="stylesheet" href="../../style.css">
@@ -36,8 +36,8 @@
   "@type": "DefinedTermSet",
   "@id": "https://openknowledgegraphs.com/resource/security-vocabulary/",
   "name": "Security Vocabulary",
-  "description": "ontology to describe cybersecurity ciphers and their properties",
-  "url": "https://w3c.github.io/vc-data-integrity/",
+  "description": "vocabulary for digital proofs, verification methods and cryptographic keys",
+  "url": "https://w3id.org/security",
   "sameAs": "https://www.wikidata.org/wiki/Q120642197",
   "alternateName": "Security Ontology",
   "isPartOf": {
@@ -48,43 +48,82 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/academic-institution-internal-structure-ontology/",
+      "name": "Academic Institution Internal Structure Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/acgt-master-ontology/",
+      "name": "ACGT Master Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/actionable-intelligence-retrieval-system/",
       "name": "Actionable Intelligence Retrieval System"
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/aeros-building-ontology/",
+      "name": "aerOS Building ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/aeros-continuum-ontology/",
       "name": "aerOS Continuum Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/agent-contract-ontology/",
-      "name": "Agent Contract Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/ai-risk-ontology/",
-      "name": "AI Risk Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/algorithm-implementation-execution-ontology-design-pattern/",
-      "name": "Algorithm-Implementation-Execution Ontology Design Pattern"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/security-vocabulary/#recommendation-c7d512da7040ef84c340",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/academic-institution-internal-structure-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Academic Institution Internal Structure Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/security-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/academic-institution-internal-structure-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/security-vocabulary/#recommendation-526a6ab5e6fcfa5e0162",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/acgt-master-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "ACGT Master Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/security-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/acgt-master-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/security-vocabulary/#recommendation-eb0a6c80cf266b40c56e",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/actionable-intelligence-retrieval-system/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Actionable Intelligence Retrieval System",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/security-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/actionable-intelligence-retrieval-system/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/security-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/actionable-intelligence-retrieval-system/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/security-vocabulary/#recommendation-89c64bb530f01a84499c",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/aeros-building-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "aerOS Building ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/security-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/aeros-building-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/security-vocabulary/#recommendation-d070cc839cc54d3573b1",
@@ -92,51 +131,12 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/aeros-continuum-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "aerOS Continuum Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/security-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/aeros-continuum-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/security-vocabulary/#recommendation-11bc5042074ecee7687b",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/agent-contract-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Agent Contract Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/security-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/agent-contract-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/security-vocabulary/#recommendation-f5845183dcda63afa7c9",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/ai-risk-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "AI Risk Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/security-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ai-risk-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/security-vocabulary/#recommendation-9e7970f8f14f24f884a5",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/algorithm-implementation-execution-ontology-design-pattern/"
-      },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Algorithm-Implementation-Execution Ontology Design Pattern",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/security-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/algorithm-implementation-execution-ontology-design-pattern/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "aerOS Continuum Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/security-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/aeros-continuum-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
     }
   ],
   "subjectOf": [
@@ -149,7 +149,7 @@
     },
     {
       "@type": "WebSite",
-      "url": "https://w3c.github.io/vc-data-integrity/",
+      "url": "https://w3id.org/security",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/security-vocabulary/"
       }
@@ -173,8 +173,8 @@
     "citation": [
       {
         "@type": "WebPage",
-        "url": "http://www.wikidata.org/entity/statement/Q120642197-b174fa7f-905c-49c1-893b-bf467713f564",
-        "description": "official website: https://w3c.github.io/vc-data-integrity/"
+        "url": "http://www.wikidata.org/entity/statement/Q120642197-2C34DAB6-3589-421C-8860-CB104A5F7117",
+        "description": "official website: https://w3id.org/security"
       },
       {
         "@type": "WebPage",
@@ -395,14 +395,14 @@
       <p class="detail-field"><strong>Also known as:</strong> Security Ontology</p>
       <div class="detail-meta">
         <span class="detail-tag">Ontology</span>
-        <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
+
 
       </div>
-      <p class="detail-description">ontology to describe cybersecurity ciphers and their properties</p>
+      <p class="detail-description">vocabulary for digital proofs, verification methods and cryptographic keys</p>
 
 
       <div class="detail-links">
-        <a href="https://w3c.github.io/vc-data-integrity/" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
+        <a href="https://w3id.org/security" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q120642197" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/w3c/vc-data-integrity" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
@@ -414,14 +414,14 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/actionable-intelligence-retrieval-system/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Actionable Intelligence Retrieval System</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/aeros-continuum-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">aerOS Continuum Ontology</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/agent-contract-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Agent Contract Ontology</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ai-risk-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">AI Risk Ontology</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/algorithm-implementation-execution-ontology-design-pattern/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Algorithm-Implementation-Execution Ontology Design Pattern</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/academic-institution-internal-structure-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Academic Institution Internal Structure Ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/acgt-master-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">ACGT Master Ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/actionable-intelligence-retrieval-system/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Actionable Intelligence Retrieval System</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/aeros-building-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">aerOS Building ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/aeros-continuum-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">aerOS Continuum Ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=Security%20Ontology">See job postings mentioning Security Vocabulary &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://w3c.github.io/vc-data-integrity/" target="_blank" rel="noopener noreferrer">https://w3c.github.io/vc-data-integrity/</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q120642197-b174fa7f-905c-49c1-893b-bf467713f564">Wikidata statement</a></li></ul></dd></div>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://w3id.org/security" target="_blank" rel="noopener noreferrer">https://w3id.org/security</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q120642197-2C34DAB6-3589-421C-8860-CB104A5F7117">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/w3c/vc-data-integrity" target="_blank" rel="noopener noreferrer">https://github.com/w3c/vc-data-integrity</a><ul class="detail-qualifiers"><li>version control system: <a href="http://www.wikidata.org/entity/Q186055" target="_blank" rel="noopener noreferrer">Git</a></li><li>web interface software: <a href="http://www.wikidata.org/entity/Q364" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q120642197-d480e501-4b25-a70e-b730-5c5b9306f1e3">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>

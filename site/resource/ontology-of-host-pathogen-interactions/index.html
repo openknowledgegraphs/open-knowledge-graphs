@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-color-family="cream">
+<html lang="en" data-color-family="neutral">
   <head>
     <script>
       try {
@@ -13,11 +13,11 @@
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Ontology of Host Pathogen Interactions - Open Knowledge Graphs</title>
-    <meta name="description" content="ontology describing interactions between hosts and pathogenic organisms">
+    <meta name="description" content="ontology representing host-pathogen interactions, virulence factors and attenuated microbial mutants">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
     <meta property="og:title" content="Ontology of Host Pathogen Interactions - Open Knowledge Graphs">
-    <meta property="og:description" content="ontology describing interactions between hosts and pathogenic organisms">
+    <meta property="og:description" content="ontology representing host-pathogen interactions, virulence factors and attenuated microbial mutants">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
@@ -26,7 +26,7 @@
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Ontology of Host Pathogen Interactions - Open Knowledge Graphs">
-    <meta name="twitter:description" content="ontology describing interactions between hosts and pathogenic organisms">
+    <meta name="twitter:description" content="ontology representing host-pathogen interactions, virulence factors and attenuated microbial mutants">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
     <link rel="stylesheet" href="../../style.css">
@@ -36,10 +36,13 @@
   "@type": "DefinedTermSet",
   "@id": "https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/",
   "name": "Ontology of Host Pathogen Interactions",
-  "description": "ontology describing interactions between hosts and pathogenic organisms",
+  "description": "ontology representing host-pathogen interactions, virulence factors and attenuated microbial mutants",
   "url": "https://github.com/OHPI/ohpi",
   "sameAs": "https://www.wikidata.org/wiki/Q113012674",
-  "alternateName": "ohpi",
+  "alternateName": [
+    "Ontology of Host-Pathogen Interactions",
+    "ohpi"
+  ],
   "isPartOf": {
     "@type": "DataCatalog",
     "name": "Open Knowledge Graphs",
@@ -48,95 +51,95 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/c-elegans-development-ontology/",
-      "name": "C. elegans development ontology"
+      "@id": "https://openknowledgegraphs.com/resource/agronomy-ontology/",
+      "name": "Agronomy Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/",
-      "name": "C. elegans Gross Anatomy Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/",
+      "name": "Alzheimer's Disease Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/drug-ontology/",
-      "name": "Drug Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/",
+      "name": "Antibiotic Resistance Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/glycan-naming-and-subsumption-ontology-gnome/",
-      "name": "Glycan Naming and Subsumption Ontology (GNOme)"
+      "@id": "https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/",
+      "name": "Apollo Structured Vocabulary"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/mass-spectrometry-ontology/",
-      "name": "Mass spectrometry ontology"
+      "@id": "https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/",
+      "name": "Ascomycete phenotype ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/#recommendation-27af0928134c6de63220",
+      "@id": "https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/#recommendation-5c832b62122341339b34",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/c-elegans-development-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/agronomy-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "C. elegans development ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/c-elegans-development-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Agronomy Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/agronomy-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/#recommendation-0777f55cdb199cbd3fe4",
+      "@id": "https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/#recommendation-d1fb69a63b7a2775df8a",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "C. elegans Gross Anatomy Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Alzheimer's Disease Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/#recommendation-86bbd51e5391204d6252",
+      "@id": "https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/#recommendation-a68fc8aa9142967148db",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/drug-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Drug Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/drug-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Antibiotic Resistance Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/#recommendation-ec3312d35c1a67919139",
+      "@id": "https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/#recommendation-9c5778529dccdfd63102",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/glycan-naming-and-subsumption-ontology-gnome/"
+        "@id": "https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Glycan Naming and Subsumption Ontology (GNOme)",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/glycan-naming-and-subsumption-ontology-gnome/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Apollo Structured Vocabulary",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/#recommendation-a5048a3925ea2617eaff",
+      "@id": "https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/#recommendation-4b025f46985e0035136e",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/mass-spectrometry-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Mass spectrometry ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/mass-spectrometry-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Ascomycete phenotype ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-host-pathogen-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     }
   ],
   "license": {
@@ -395,13 +398,13 @@
         <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
       </nav>
       <h1 class="detail-title">Ontology of Host Pathogen Interactions</h1>
-      <p class="detail-field"><strong>Also known as:</strong> ohpi</p>
+      <p class="detail-field"><strong>Also known as:</strong> Ontology of Host-Pathogen Interactions, ohpi</p>
       <div class="detail-meta">
-        <span class="detail-tag">Ontology</span>
-        <a href="https://openknowledgegraphs.com/?category=life-sciences" class="detail-category">Life sciences</a>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
+
 
       </div>
-      <p class="detail-description">ontology describing interactions between hosts and pathogenic organisms</p>
+      <p class="detail-description">ontology representing host-pathogen interactions, virulence factors and attenuated microbial mutants</p>
 
 
       <div class="detail-links">
@@ -416,7 +419,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/c-elegans-development-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">C. elegans development ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">C. elegans Gross Anatomy Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/drug-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Drug Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/glycan-naming-and-subsumption-ontology-gnome/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Glycan Naming and Subsumption Ontology (GNOme)</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/mass-spectrometry-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Mass spectrometry ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/agronomy-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Agronomy Ontology</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Alzheimer&#x27;s Disease Ontology</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Antibiotic Resistance Ontology</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Apollo Structured Vocabulary</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Ascomycete phenotype ontology</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

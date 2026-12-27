@@ -47,6 +47,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/md-term-tags/",
+      "name": "md:term tags"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/australian-education-vocabularies/",
       "name": "Australian education vocabularies"
     },
@@ -57,28 +62,36 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/rda-onix-framework-value-vocabularies/",
+      "name": "RDA/ONIX framework value vocabularies"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/",
       "name": "American Folklore Society Ethnographic Thesaurus"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/",
-      "name": "Anatomical Therapeutic Chemical Classification System"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/australian-and-new-zealand-standard-classification-of-occupations-identifier/",
-      "name": "Australian and New Zealand Standard Classification of Occupations identifier"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/md-term/#recommendation-13ef1d22c0ff1ad9b459",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/md-term-tags/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "md:term tags",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q126950953\",\"predicate\":\"http://purl.org/dc/terms/isPartOf\",\"subject\":\"https://openknowledgegraphs.com/resource/md-term-tags/\"},{\"object\":\"https://www.wikidata.org/wiki/Q126950953\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/md-term/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "has_part",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Has part"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/md-term/#recommendation-a904aef4baa874bbc7ce",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/australian-education-vocabularies/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Australian education vocabularies",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/md-term/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/australian-education-vocabularies/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
@@ -91,9 +104,22 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/kenom-controlled-vokabulary/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "KENOM (Controlled Vocabulary)",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/md-term/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/kenom-controlled-vokabulary/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Controlled Vocabulary"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/md-term/#recommendation-1245848e68cec8a2c879",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/rda-onix-framework-value-vocabularies/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "RDA/ONIX framework value vocabularies",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/md-term/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-onix-framework-value-vocabularies/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Controlled Vocabulary"
@@ -104,35 +130,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "American Folklore Society Ethnographic Thesaurus",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/md-term/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Controlled Vocabulary"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/md-term/#recommendation-e173778f5812ecac4040",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Anatomical Therapeutic Chemical Classification System",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/md-term/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Controlled Vocabulary"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/md-term/#recommendation-8f416f534191b54a02b4",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/australian-and-new-zealand-standard-classification-of-occupations-identifier/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Australian and New Zealand Standard Classification of Occupations identifier",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/md-term/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#ControlledVocabulary\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/australian-and-new-zealand-standard-classification-of-occupations-identifier/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Controlled Vocabulary"
@@ -399,7 +399,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/australian-education-vocabularies/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Australian education vocabularies</span><span class="detail-related-context">Controlled Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/kenom-controlled-vokabulary/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">KENOM (Controlled Vocabulary)</span><span class="detail-related-context">Controlled Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">American Folklore Society Ethnographic Thesaurus</span><span class="detail-related-context">Controlled Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Anatomical Therapeutic Chemical Classification System</span><span class="detail-related-context">Controlled Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/australian-and-new-zealand-standard-classification-of-occupations-identifier/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Australian and New Zealand Standard Classification of Occupations identifier</span><span class="detail-related-context">Controlled Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/md-term-tags/"><span class="detail-related-reason">Has part</span><span class="detail-related-title">md:term tags</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/australian-education-vocabularies/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Australian education vocabularies</span><span class="detail-related-context">Controlled Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/kenom-controlled-vokabulary/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">KENOM (Controlled Vocabulary)</span><span class="detail-related-context">Controlled Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-onix-framework-value-vocabularies/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">RDA/ONIX framework value vocabularies</span><span class="detail-related-context">Controlled Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">American Folklore Society Ethnographic Thesaurus</span><span class="detail-related-context">Controlled Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

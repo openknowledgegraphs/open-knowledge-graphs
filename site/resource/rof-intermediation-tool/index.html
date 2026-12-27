@@ -52,6 +52,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/rda-onix-framework-value-vocabularies/",
+      "name": "RDA/ONIX framework value vocabularies"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/rof-intermediation-tool-for-rda/",
       "name": "ROF intermediation tool for RDA"
     },
@@ -69,21 +74,29 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/rof-extension-requirement/",
       "name": "ROF extension requirement"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/rof-extension-termination/",
-      "name": "ROF extension termination"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/rof-intermediation-tool/#recommendation-1245848e68cec8a2c879",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/rda-onix-framework-value-vocabularies/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "RDA/ONIX framework value vocabularies",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q104533647\",\"predicate\":\"http://purl.org/dc/terms/isPartOf\",\"subject\":\"https://openknowledgegraphs.com/resource/rof-intermediation-tool/\"},{\"object\":\"https://www.wikidata.org/wiki/Q104533647\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-onix-framework-value-vocabularies/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "part_of",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Part of"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/rof-intermediation-tool/#recommendation-5e8fc99d2bda483795ae",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/rof-intermediation-tool-for-rda/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ROF intermediation tool for RDA",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q104538499\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/rof-intermediation-tool-for-rda/\"},{\"object\":\"https://www.wikidata.org/wiki/Q104538499\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/rof-intermediation-tool/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
@@ -97,7 +110,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/rof-character/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ROF character",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rof-intermediation-tool/\"},{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rof-character/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
@@ -110,7 +123,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/rof-extension-mode/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ROF extension mode",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rof-intermediation-tool/\"},{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rof-extension-mode/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
@@ -123,22 +136,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/rof-extension-requirement/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ROF extension requirement",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rof-intermediation-tool/\"},{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rof-extension-requirement/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/rof-intermediation-tool/#recommendation-95be1890f6b4d2e7dd3c",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/rof-extension-termination/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ROF extension termination",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rof-intermediation-tool/\"},{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rof-extension-termination/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
@@ -409,7 +409,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rof-intermediation-tool-for-rda/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">ROF intermediation tool for RDA</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rof-character/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">ROF character</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rof-extension-mode/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">ROF extension mode</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rof-extension-requirement/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">ROF extension requirement</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rof-extension-termination/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">ROF extension termination</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-onix-framework-value-vocabularies/"><span class="detail-related-reason">Part of</span><span class="detail-related-title">RDA/ONIX framework value vocabularies</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rof-intermediation-tool-for-rda/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">ROF intermediation tool for RDA</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rof-character/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">ROF character</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rof-extension-mode/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">ROF extension mode</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rof-extension-requirement/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">ROF extension requirement</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
