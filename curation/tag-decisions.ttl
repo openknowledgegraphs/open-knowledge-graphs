@@ -4260,12 +4260,12 @@
     okg:tagTarget okg:DataValidation .
 
 <https://openknowledgegraphs.com/tag-decisions/0905d910f2ff9451934c65b43003fd17a5f49ce41e3612aee0eed31597ddb878> a okg:TagDecision ;
-    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:date "2026-12-26"^^xsd:date ;
     dcterms:source <https://relweb.cs.aau.dk/qse/shactor/> ;
-    okg:decisionReason "Extracts, analyzes and cleans SHACL constraints and helps find/correct graph errors. Include constraint-generation workflows explicitly before assigning." ;
+    okg:decisionReason "Extracts, analyzes and cleans SHACL constraints and helps find/correct graph errors. Constraint generation supports Data Quality & Validation; re-reviewed for #539." ;
     okg:reviewState "reviewed" ;
     okg:sourceField "description" ;
-    okg:supportingText "software for improving the quality of large-scale knowledge graphs" ;
+    okg:supportingText "software for extracting and analyzing SHACL shapes from large knowledge graphs" ;
     okg:tagDimension "softwareType" ;
     okg:tagSubject <https://openknowledgegraphs.com/software/shactor/> ;
     okg:tagTarget okg:DataValidation .
@@ -9634,4 +9634,130 @@
     ns1:supportingText "ontology of concepts and relationships concerning sepsis and related diseases" ;
     ns1:tagDimension "domains" ;
     ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494333/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+# Issue #539: reviewed domains bound to corrected descriptions.
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://openknowledgegraphs.com/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://openknowledgegraphs.com/tag-decisions/119a2c6b5d580820048a00f7fd6fd0c9878e8ed1b2e67e16cca557c4570f53f8> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://www.library.wales/news/article/reimagining-cultural-heritage-data> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #539." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "Wikibase repository of Welsh cultural heritage authority data maintained by the National Library of Wales" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/snarc/> ;
+    ns1:tagTarget ns1:LibraryCulturalHeritage .
+
+<https://openknowledgegraphs.com/tag-decisions/32c50e75657ac6260c51107b735b612689ca1fc4b1e35b4e5db565e3bfc7ce49> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://corescholar.libraries.wright.edu/cse/164/> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #539." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "integrated SmartWeb ontology combining domain models with the SmartSUMO foundation" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/smartweb-integrated-ontology/> ;
+    ns1:tagTarget ns1:TechnologyWeb .
+
+<https://openknowledgegraphs.com/tag-decisions/8b1684113f3c4b0a7528825f9774cfa412631fff755c3a11ca0070694627e9ba> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://bioportal.bioontology.org/ontologies/SNPO> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #539." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "OWL ontology representing genomic variations across species" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138362269/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/967994d9456d8643742ad0d42b4967c1b5631fbf31583847ad7cc946e9a9e9c4> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://bioportal.bioontology.org/ontologies/SP_ONTOLOGY> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #539." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology supporting prescribing and deprescribing decisions for complex chronic patients" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494651/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/a37c2fb1a61c0ad3929488d816895af8d5cea240da0a736f637eb29906099a6c> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://bioportal.bioontology.org/ontologies/SLEEP> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #539." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology for collecting patient-generated data about sleep patterns and behaviors" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494922/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/a3b8d02ef4fb660f1e8b17e734bc45e6baf28fd5f4ab904850c308f889dd588c> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://semanticweb.cs.vu.nl/2009/11/sem/> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #539." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology for describing events, their participants, places and times across subject domains" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/the-simple-event-model-ontology/> ;
+    ns1:tagTarget ns1:GeneralCrossDomain .
+
+<https://openknowledgegraphs.com/tag-decisions/d420696d09b422374299a1a41330ae128e00a86da7a84eb4ccc388fc19c48d9a> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://github.com/ncbo/kg-bioportal/releases/download/data-2026.09.14-32/SD3.tar.gz> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #539." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "taxonomy of delivery and documentation deviations in high-fidelity medical simulations" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494478/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/d609ab89338b1bbe305454213c00842f01de332572995b0066ffdb4d0aadd5ed> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://ix.cs.uoregon.edu/~dou/research/papers/acmbcb15.pdf> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #539." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology representing physical activity, social networks and health data" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494285/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/e3f575513962ccbcb122bd878febbe2a5c59c235ff40dfd8d0fd85c221e89866> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://github.com/mdebellis/SIMON-A-Simple-Measurement-Vocabulary/blob/e2535b9089828846453a6cfa51912747c4db2e8d/README.md> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #539." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology for representing measurements and their units" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494036/> ;
+    ns1:tagTarget ns1:PhysicalSciencesMathematics .
+
+<https://openknowledgegraphs.com/tag-decisions/e82127745cb1e00121181fae79e99105ba9f207c5f9f277fb18823070c40fa7a> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://github.com/ncbo/kg-bioportal/releases/download/data-2026.09.14-32/SPO.tar.gz> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #539." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology representing skin anatomy and physiology" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/skin-physiology-ontology/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/f42998eaacc714c1a710edb06031713dbb28cf410a9a9b67738b19ad6a27efdf> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://bioportal.bioontology.org/ontologies/SDO> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #539." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "application ontology for the domain of sleep medicine" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/sleep-domain-ontology/> ;
     ns1:tagTarget ns1:LifeSciencesHealthcare .
