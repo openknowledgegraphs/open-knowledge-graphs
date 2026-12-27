@@ -3884,12 +3884,12 @@
     okg:tagTarget okg:EngineeringBuiltEnvironment .
 
 <https://openknowledgegraphs.com/tag-decisions/e7bb919c671032b31b957264373f65de4ae2c90011aa6f515935ad05e2a2ffff> a okg:TagDecision ;
-    dcterms:date "2026-12-21"^^xsd:date ;
-    dcterms:source <https://github.com/mdaquin/OWBO> ;
-    okg:decisionReason "Ontology White Board is an editor for conceptual semantic networks." ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://github.com/mdaquin/OWBO/blob/32ea9c8c7142742bf80c2557cdb1f2bc57b5dc3a/README.md> ;
+    okg:decisionReason "Semantic network editing and RDF Schema export support Ontology Engineering; evidence re-reviewed for #527." ;
     okg:reviewState "reviewed" ;
     okg:sourceField "description" ;
-    okg:supportingText "Ontology White Board" ;
+    okg:supportingText "browser-based semantic network diagram editor with RDF Schema export" ;
     okg:tagDimension "softwareType" ;
     okg:tagSubject <https://openknowledgegraphs.com/software/owbo-ontology-white-board/> ;
     okg:tagTarget okg:OntologyEngineering .
@@ -7979,4 +7979,130 @@
     ns1:supportingText "SKOS vocabulary for outpatient department register information" ;
     ns1:tagDimension "domains" ;
     ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494799/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+# Issue #527: reviewed domains bound to corrected descriptions.
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://openknowledgegraphs.com/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://openknowledgegraphs.com/tag-decisions/033cc4566fad6b7953e59b4ef252340d3e15334de3f9d39424c01959d1b2788c> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://github.com/PICO-ontology/PICO> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #527." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "application ontology for standardizing pathogen-related informed consent data" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138524162/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/1f6e57ca1c7df549562060689a8e48a334ac4db54f13f3a00ce5fea7e5a399d9> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://en.wikipedia.org/w/index.php?title=Outline_of_metalworking&oldid=1348215414> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #527." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "Wikipedia outline organizing metalworking terms by processes, tools and material properties" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/outline-of-metalworking-terminology/> ;
+    ns1:tagTarget ns1:EngineeringBuiltEnvironment .
+
+<https://openknowledgegraphs.com/tag-decisions/251b286ad98be1c5be05e4f4be440b1c50d0ad04b5d9e39ea91d5ddb5deea52a> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://github.com/innovamol/PaCCO/blob/600a55a73d201a56ad5d144d52ad29b9aa4b0949/README.md> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #527." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology organizing preclinical animal-study and clinical pharmaceutical concepts" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138493821/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/56c1e7327debf4e89b605ac8916a68ee4b56f5c2e06c0f75c9d72181ba75f540> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://github.com/cmungall/chemessence/blob/6467ed6ccf9abae41b248466321ae285c9d2eb22/src/ontology/components/ogco.obo> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #527." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "historical ontology classifying chemical compounds, developed by Michael Ashburner and Pankaj Jaiswal" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494991/> ;
+    ns1:tagTarget ns1:PhysicalSciencesMathematics .
+
+<https://openknowledgegraphs.com/tag-decisions/5cd95c5c481604989c4ca3a0787895aaf5db67f25fc20eb9b2d938062938f0b9> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://pmc.ncbi.nlm.nih.gov/articles/PMC4580356/> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #527." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology representing molecular, clinical and other biomedical aspects of Parkinson’s disease" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494745/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/839efc0e146406bc2e0cfab9f9947eb0b14c059ef89d350ab22c88a5e8101558> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://wiki.aiisc.ai/index.php?title=Parasite_Experiment_ontology> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #527." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology describing parasite experiments and the provenance of their results" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/parasite-experiment-ontology/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/d2152b284b9c0522a3f37e78f08491437c782be6aaeb97c111b15b33401ada3c> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://paekupu.co.nz/> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #527." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "terminology dictionary for the Te Marautanga o Aotearoa Māori-medium curriculum" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/paekupu/> ;
+    ns1:tagTarget ns1:EducationTraining .
+
+<https://openknowledgegraphs.com/tag-decisions/d4a86c1d1c56006ac18fe57edaf9eb740b10e9e80934d053c365f73aee406156> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://www.semantic-web-journal.net/system/files/swj280_2.pdf> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #527." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "linked data dataset connecting orthologous genes with human genetic diseases" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138455881/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/ddc90e425b5b3bad4d4fdc2d2aaefbf38dee5b5dc8216c8dc28b0eda81b72d93> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://bioportal.bioontology.org/ontologies/PMDO> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #527." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology of parkinsonian disorders covering neurological findings, treatment plans and assessment instruments" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494098/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/f98038baf3fa3c64342e7704b08b7c00d0c8771d84fc78e765335492aad7672e> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://bioportal.bioontology.org/ontologies/OGROUP> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #527." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "ontology for representing orthologous groups and supporting inference of functional annotations" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494062/> ;
+    ns1:tagTarget ns1:LifeSciencesHealthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/f9f6390639debc27b9ae6561eda19b2cb6bf02a422ce329f6f0ef7c0477b2b5e> a ns1:TagDecision ;
+    dcterms:date "2026-12-26"^^xsd:date ;
+    dcterms:source <https://bioportal.bioontology.org/ontologies/PAINO> ;
+    ns1:decisionReason "The reviewed original resource scope and corrected description support this subject domain. Reviewed for issue #527." ;
+    ns1:reviewState "reviewed" ;
+    ns1:sourceField "description" ;
+    ns1:supportingText "lexicon of pain terminology reviewed by clinicians and people with lived experience of chronic pain" ;
+    ns1:tagDimension "domains" ;
+    ns1:tagSubject <https://openknowledgegraphs.com/resource/en-q138494260/> ;
     ns1:tagTarget ns1:LifeSciencesHealthcare .
