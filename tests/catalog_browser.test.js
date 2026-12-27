@@ -2064,3 +2064,29 @@ test("link and page events never throw when the tracker fails", async () => {
     assert.equal(new URLSearchParams(app.window.location.search).get("page"), "2");
   }
 });
+
+test("jobs board deep links filter workplace and only fetch jobs", async () => {
+  const payloads = defaultPayloads([], []);
+  payloads.jobs = ["remote", "hybrid", "onsite", "unknown"].map(workplaceMode => ({
+    id: workplaceMode, title: workplaceMode + " engineer", workplaceMode,
+    canonicalUrl: "https://example.test/" + workplaceMode, classification: "qualified",
+  }));
+  for (const mode of ["remote", "hybrid", "onsite", "all"]) {
+    const app = await createApp({
+      payloads, search: "?workplace=" + mode,
+      setup: window => { window.location.pathname = "/jobs/"; },
+    });
+    assert.deepEqual(app.fetchRequests.map(r => r.path), ["/data/jobs/jobs.json"]);
+    const rows = app.document.getElementById("jobs-table-body");
+    assert.equal(rows.children.length, mode === "all" ? 4 : 1);
+    if (mode !== "all") assert.ok(rows.textContent.includes(mode + " engineer"));
+  }
+});
+
+test("legacy job links keep search and freshness on the dedicated board", () => {
+  const redirect = SITE_SOURCE.match(/<script>\s*(const legacyJobs[\s\S]*?)<\/script>/)[1];
+  let target;
+  const location = {search: "?tab=jobs&q=graph+engineer&unconfirmed=include", hash: "#catalog-results", replace: url => { target = url; }};
+  vm.runInNewContext(redirect, {location, URLSearchParams});
+  assert.equal(target, "/jobs/?q=graph+engineer&unconfirmed=include#catalog-results");
+});

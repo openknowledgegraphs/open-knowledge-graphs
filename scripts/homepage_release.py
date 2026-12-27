@@ -15,7 +15,7 @@ import catalog_snapshot as catalog
 from publication_privacy import is_private_path
 
 ASSETS = ('index.html', 'app.js', 'style.css', 'featured.json', 'contribute.js')
-OPTIONAL_ASSETS = ('about.html', 'og-image.png')
+OPTIONAL_ASSETS = ('about.html', 'og-image.png', 'jobs/index.html')
 
 def assets(source):
     return ASSETS + tuple(n for n in OPTIONAL_ASSETS if (source / 'site' / n).exists())
@@ -90,7 +90,7 @@ def pin_shared_analytics(destination):
     reference it must not run ahead of what is deployed.
     """
     shared = destination / 'site/analytics.js'
-    for name in ('index.html', 'about.html'):
+    for name in ('index.html', 'about.html', 'jobs/index.html'):
         page = destination / 'site' / name
         if not page.is_file():
             continue
@@ -129,16 +129,21 @@ def stage(source, baseline, destination):
     before = protected(baseline)
     catalog.prepare_staging(baseline, destination)
     for name in assets(source):
+        (destination / 'site' / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source / 'site' / name, destination / 'site' / name)
-    index = destination / 'site/index.html'
-    content = index.read_text()
-    for name in ('app.js', 'style.css', 'contribute.js'):
-        digest = catalog.sha256_file(destination / 'site' / name)[:12]
-        content, count = re.subn(r'(\./' + re.escape(name) + r')(?:\?v=[^"\s]+)?',
-                                lambda m: m[1] + '?v=' + digest, content)
-        if count != 1:
-            raise ValueError(f'Expected one homepage reference to {name}, found {count}')
-    index.write_text(content)
+    for page in ('index.html', 'jobs/index.html'):
+        if page not in assets(source):
+            continue
+        index = destination / 'site' / page
+        content = index.read_text()
+        scripts = ('app.js', 'style.css') if page == 'jobs/index.html' else ('app.js', 'style.css', 'contribute.js')
+        for name in scripts:
+            digest = catalog.sha256_file(destination / 'site' / name)[:12]
+            content, count = re.subn(r'(\./' + re.escape(name) + r')(?:\?v=[^"\s]+)?',
+                                    lambda m: m[1] + '?v=' + digest, content)
+            if count != 1:
+                raise ValueError(f'Expected one homepage reference to {name}, found {count}')
+        index.write_text(content)
     pin_shared_analytics(destination)
     if protected(destination) != before:
         raise ValueError('Homepage release changed protected catalog data or detail pages')

@@ -212,6 +212,18 @@ class IsolationTests(unittest.TestCase):
         with self.assertRaises(catalog.SnapshotError):
             catalog.verify_all_manifests(self.dest)
 
+    def test_jobs_board_uses_live_assets_and_is_verified(self):
+        page = 'site/jobs/index.html'
+        write(self.source / page, '<script src="../analytics.js"></script><link href="../style.css"><script src="../app.js"></script>')
+        release.stage(self.source, self.baseline, self.dest)
+        for name in ('analytics.js', 'style.css', 'app.js'):
+            digest = catalog.sha256_file(self.dest / 'site' / name)[:12]
+            self.assertIn('../' + name + '?v=' + digest, (self.dest / page).read_text())
+        catalog.verify_all_manifests(self.dest)
+        write(self.dest / page, 'tampered')
+        with self.assertRaises(catalog.SnapshotError):
+            catalog.verify_all_manifests(self.dest)
+
     def test_overlay_cannot_hide_catalog_or_homepage_corruption(self):
         release.stage(self.source, self.baseline, self.dest)
         for name in ('data/software.json', 'site/app.js'):

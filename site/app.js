@@ -1,6 +1,8 @@
 (function () {
   "use strict";
 
+  const jobsBoard = window.location.pathname === "/jobs/" || window.location.pathname === "/jobs/index.html";
+  const workplaceModes = ["remote", "hybrid", "onsite"];
   const DATA_PATHS = {
     ontologies: ["./data/ontologies.json", "../data/ontologies.json"],
     software: ["./data/software.json", "../data/software.json"],
@@ -394,7 +396,8 @@
   function parseStateFromUrl() {
     const params = new URLSearchParams(window.location.search);
     return {
-      tab: params.get("tab"),
+      tab: jobsBoard ? "jobs" : params.get("tab"),
+      workplace: params.get("workplace"),
       q: params.get("q"),
       category: params.get("category"),
       softwareType: params.get("softwareType"),
@@ -415,6 +418,7 @@
 
     const normalized = {
       tab: normalizedTab,
+      workplace: jobsBoard && workplaceModes.includes(rawState.workplace) ? rawState.workplace : "all",
       q: String(rawState.q || ""),
       category: isValidCategoryId(rawState.category)
         ? rawState.category
@@ -443,7 +447,8 @@
 
   function updateUrlFromState(historyAction = "replace") {
     const params = new URLSearchParams();
-    params.set("tab", state.tab);
+    if (!jobsBoard) params.set("tab", state.tab);
+    if (state.workplace !== "all") params.set("workplace", state.workplace);
     params.set("q", state.q);
     params.set("category", state.category);
     params.set("softwareType", state.softwareType);
@@ -885,7 +890,10 @@
 
   function getActiveItems() {
     const active = store[state.tab] || [];
-    return sortItems(filterItems(active));
+    const selected = jobsBoard && state.workplace !== "all"
+      ? active.filter(item => item.workplaceMode === state.workplace)
+      : active;
+    return sortItems(filterItems(selected));
   }
 
   function paginateItems(items) {
@@ -1534,7 +1542,8 @@
 
     if (items.length === 0) {
       const noResultsMessage =
-        state.q || hasActiveCategoryFilter()
+        jobsBoard ? "No jobs match these filters. Try All jobs or change your search."
+          : state.q || hasActiveCategoryFilter()
           ? "No matching resources for the current filters."
           : state.tab === "jobs"
           ? "No KG job postings are available right now."
@@ -1572,7 +1581,8 @@
       placeholder.className = "card card-placeholder";
       const heading = document.createElement("h3");
       heading.textContent =
-        state.q || hasActiveCategoryFilter()
+        jobsBoard ? "No jobs match these filters. Try All jobs or change your search."
+          : state.q || hasActiveCategoryFilter()
           ? "No matching resources for the current filters."
           : "No resources available.";
       placeholder.appendChild(heading);
@@ -1641,6 +1651,11 @@
   }
 
   function updateTabUi() {
+    for (const button of document.querySelectorAll("[data-mode]")) {
+      const selected = button.dataset.mode === state.workplace;
+      button.classList.toggle("is-active", selected);
+      button.setAttribute("aria-pressed", String(selected));
+    }
     TAB_ORDER.forEach((tabName) => {
       const tabButton = document.getElementById(TAB_IDS[tabName]);
       const panel = document.getElementById(PANEL_IDS[tabName]);
@@ -1805,6 +1820,13 @@
 
   function switchTab(nextTab) {
     if (!isValidTab(nextTab)) return;
+    const destination = document.getElementById(TAB_IDS[nextTab])?.dataset.destination;
+    if (destination) {
+      const url = new URL(destination, window.location.href);
+      if (state.q) url.searchParams.set("q", state.q);
+      window.location.assign(url.href);
+      return;
+    }
     catalogBrowsing = true;
     syncSearchInput();
     if (nextTab === state.tab) return;
@@ -1836,6 +1858,13 @@
   }
 
   function bindEvents() {
+    for (const button of document.querySelectorAll("[data-mode]")) {
+      button.addEventListener("click", () => {
+        if (state.workplace !== button.dataset.mode) {
+          applyState({ ...state, workplace: button.dataset.mode, page: 1 });
+        }
+      });
+    }
     dom.tabs.forEach((tabButton) => {
       tabButton.addEventListener("click", () => {
         const nextTab = tabButton.dataset.tab;
@@ -2342,8 +2371,34 @@
     }
   }
 
+  function setJobs(jobsResult) {
+    // jobs.json is a bare array of records (all classifications), not the
+    // {items, generatedAt} shape ontologies/software use, so it needs its
+    // own handling rather than joining the generic per-tab loop above.
+    if (jobsResult.status === "fulfilled" && Array.isArray(jobsResult.value.payload)) {
+      store.jobs = jobsResult.value.payload
+        .filter((record) => !isTemporarilyHiddenJob(record))
+        .filter((record) => record.active !== false && (!record.validThrough || record.validThrough.slice(0, 10) >= new Date().toISOString().slice(0, 10)) && (record.classification === "qualified" || record.classification === "review"))
+        .map(normalizeJobItem);
+      store.loadStatus.jobs = "ready";
+    } else {
+      store.jobs = [];
+      store.loadStatus.jobs = "error";
+      console.warn("jobs catalog unavailable", jobsResult.reason || "Invalid payload");
+    }
+  }
+
   async function init() {
     setLoadingState();
+    if (jobsBoard) {
+      const [jobsResult] = await Promise.allSettled([
+        fetchJsonWithFallback(["/data/jobs/jobs.json"], { cache: "no-cache" }),
+      ]);
+      setJobs(jobsResult);
+      bindEvents();
+      applyState(state, "none");
+      return;
+    }
 
     const [ontologyResult, softwareResult, vocabularyResult, qidResult, manifestResult, jobsResult, eventsResult, featuredResult] =
       await Promise.allSettled([
@@ -2420,21 +2475,7 @@
       console.warn("Catalog freshness metadata unavailable", manifestResult.reason);
     }
 
-    // jobs.json is a bare array of records (all classifications), not the
-    // {items, generatedAt} shape ontologies/software use, so it needs its
-    // own handling rather than joining the generic per-tab loop above.
-    if (jobsResult.status === "fulfilled" && Array.isArray(jobsResult.value.payload)) {
-      store.jobs = jobsResult.value.payload
-        .filter((record) => !isTemporarilyHiddenJob(record))
-        .filter((record) => record.active !== false && (!record.validThrough || record.validThrough.slice(0, 10) >= new Date().toISOString().slice(0, 10)) && (record.classification === "qualified" || record.classification === "review"))
-        .map(normalizeJobItem);
-      store.loadStatus.jobs = "ready";
-    } else {
-      store.jobs = [];
-      store.loadStatus.jobs = "error";
-      console.warn("jobs catalog unavailable", jobsResult.reason || "Invalid payload");
-    }
-
+    setJobs(jobsResult);
     renderRecentActivity(eventsResult);
 
     if (globalThis.OKGTags) {

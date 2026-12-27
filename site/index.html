@@ -4,6 +4,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <script>
+      const legacyJobs = new URLSearchParams(location.search);
+      if (legacyJobs.get("tab") === "jobs") {
+        legacyJobs.delete("tab");
+        const query = legacyJobs.toString();
+        location.replace("/jobs/" + (query ? "?" + query : "") + location.hash);
+      }
+    </script>
+    <script>
       // Set theme and entry before paint; explicit links and history win.
       let visited = false;
       try {
@@ -98,7 +106,7 @@
     }
     </script>
   <link rel="stylesheet" href="./shared-tags.css?v=a323037e901c">
-    <link rel="stylesheet" href="./style.css?v=571698c791c5">
+    <link rel="stylesheet" href="./style.css?v=410d491ef018">
   </head>
   <body>
     <a class="skip-link" href="#catalog">Skip to catalog</a>
@@ -129,6 +137,7 @@
     </section>
 <div id="catalog">
     <nav class="catalog-navigation" aria-label="Project links">
+      <a href="/jobs/">Jobs</a>
       <a href="about.html">About</a>
       <a href="https://stevehedden.substack.com/">Newsletter</a>
       <a href="https://api.openknowledgegraphs.com/">API</a>
@@ -192,6 +201,7 @@
               aria-controls="panel-jobs"
               tabindex="-1"
               data-tab="jobs"
+              data-destination="/jobs/"
               type="button"
             >
               Jobs
@@ -232,7 +242,7 @@
           <article class="activity-column" aria-labelledby="new-jobs-heading">
             <h3 id="new-jobs-heading">New jobs</h3>
             <ul id="new-jobs" class="activity-list"><li>Loading recent activity…</li></ul>
-            <a class="activity-browse" href="?tab=jobs#catalog-results">Browse all jobs</a>
+            <a class="activity-browse" href="/jobs/">Browse all jobs</a>
           </article>
         </div>
       </section>
@@ -472,6 +482,6 @@
     </script>
     <script src="./contribute.js?v=a5bdfab72db5" defer></script>
     <script src="./shared-tags.js?v=5cc362186aa8" defer></script>
-    <script src="./app.js?v=c671ebeee078" defer></script>
+    <script src="./app.js?v=d5bd725d05fd" defer></script>
   </body>
 </html>

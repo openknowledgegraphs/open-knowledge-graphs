@@ -963,3 +963,24 @@ html[data-color-family] .detail-page .detail-category:hover { background:var(--h
 html[data-color-family]:not([data-color-family="neutral"]) .detail-related-links a.detail-related-card { border-top:3px solid var(--resource-accent); }
 html[data-color-family] .detail-related-links a.detail-related-card:hover { background:var(--hover); border-color:var(--resource-accent); }
 html[data-color-family="artifact"] .detail-page .detail-category { background:rgba(138,106,50,.12); }
+
+/* Dedicated jobs board */
+.board .catalog-navigation a[aria-current] { text-decoration: underline; text-underline-offset: 6px; }
+.board .theme-toggle { min-height: 34px; padding: 6px 14px; }
+.board .site-header { display: block; }
+.board .site-header h1 { margin: 0; font-size: 32px; }
+.board .site-subtitle { max-width: 100%; margin-top: 14px; }
+.board .catalog-search-area { margin-top: 22px; }
+.board .controls-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 22px; }
+.board .search-wrap { flex: 1 1 290px; max-width: none; }
+.board .workplace { display: flex; flex-wrap: wrap; justify-content: center; }
+.board .workplace .tab { min-width: 0; padding-inline: 22px; }
+@media (max-width: 760px) {
+  .catalog-navigation { display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: center; min-height: auto; }
+  .catalog-navigation a { min-height: 34px; }
+  .board .workplace { width: 100%; }
+  .board .workplace .tab { padding: 8px 10px; flex: 1 0 auto; }
+  .board .site-header h1 { font-size: 26px; }
+}
+.board .cards { grid-template-columns: minmax(0, 1fr); }
+.board .card { min-width: 0; overflow-wrap: anywhere; }
