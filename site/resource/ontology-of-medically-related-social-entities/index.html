@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-color-family="cream">
+<html lang="en" data-color-family="neutral">
   <head>
     <script>
       try {
@@ -12,12 +12,12 @@
     <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Ontology of Medically Related Social Entities - Open Knowledge Graphs</title>
-    <meta name="description" content="ontology for social entities relevant to medical and healthcare contexts">
+    <title>Ontology for Modeling and Representation of Social Entities - Open Knowledge Graphs</title>
+    <meta name="description" content="ontology representing social acts, roles, groups and organizations">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
-    <meta property="og:title" content="Ontology of Medically Related Social Entities - Open Knowledge Graphs">
-    <meta property="og:description" content="ontology for social entities relevant to medical and healthcare contexts">
+    <meta property="og:title" content="Ontology for Modeling and Representation of Social Entities - Open Knowledge Graphs">
+    <meta property="og:description" content="ontology representing social acts, roles, groups and organizations">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
@@ -25,8 +25,8 @@
     <meta property="og:image:height" content="1200">
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Ontology of Medically Related Social Entities - Open Knowledge Graphs">
-    <meta name="twitter:description" content="ontology for social entities relevant to medical and healthcare contexts">
+    <meta name="twitter:title" content="Ontology for Modeling and Representation of Social Entities - Open Knowledge Graphs">
+    <meta name="twitter:description" content="ontology representing social acts, roles, groups and organizations">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
     <link rel="stylesheet" href="../../style.css">
@@ -35,11 +35,14 @@
   "@context": "https://schema.org",
   "@type": "DefinedTermSet",
   "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/",
-  "name": "Ontology of Medically Related Social Entities",
-  "description": "ontology for social entities relevant to medical and healthcare contexts",
-  "url": "https://github.com/ufbmi/OMRSE/wiki/OMRSE-Overview",
+  "name": "Ontology for Modeling and Representation of Social Entities",
+  "description": "ontology representing social acts, roles, groups and organizations",
+  "url": "https://github.com/mcwdsi/OMRSE",
   "sameAs": "https://www.wikidata.org/wiki/Q55118551",
-  "alternateName": "OMRSE",
+  "alternateName": [
+    "OMRSE",
+    "Ontology of Medically Related Social Entities"
+  ],
   "isPartOf": {
     "@type": "DataCatalog",
     "name": "Open Knowledge Graphs",
@@ -48,28 +51,28 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/",
-      "name": "Behaviour Change Intervention Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/",
       "name": "Basic Formal Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/core-emotion-framework/",
-      "name": "Core Emotion Framework"
+      "@id": "https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/",
+      "name": "Behaviour Change Intervention Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/drug-ontology/",
-      "name": "Drug Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/agent-contract-ontology/",
+      "name": "Agent Contract Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/nci-thesaurus-obo-edition/",
-      "name": "NCI Thesaurus OBO Edition"
+      "@id": "https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/",
+      "name": "Agriculture Product Types Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/ai-risk-ontology/",
+      "name": "AI Risk Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -79,26 +82,12 @@
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/#recommendation-045ee63e41219e79c1fe",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Behaviour Change Intervention Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118551\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118551\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q141432239\",\"target\":\"http://www.wikidata.org/entity/Q55118551\"}]"
-    },
-    {
       "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/#recommendation-4f295c53f7b7c4b9b57d",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Basic Formal Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/\"},{\"object\":\"https://www.wikidata.org/wiki/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/basic-formal-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
@@ -107,43 +96,57 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118551\",\"target\":\"http://www.wikidata.org/entity/Q4866972\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/#recommendation-6bfa3df80482e5cae7c5",
+      "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/#recommendation-045ee63e41219e79c1fe",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/core-emotion-framework/"
+        "@id": "https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Behaviour Change Intervention Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118551\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118551\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q141432239\",\"target\":\"http://www.wikidata.org/entity/Q55118551\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/#recommendation-11bc5042074ecee7687b",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/agent-contract-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Core Emotion Framework",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SocialBehavioralSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SocialBehavioralSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/core-emotion-framework/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Agent Contract Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/agent-contract-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Social & Behavioral Sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/#recommendation-86bbd51e5391204d6252",
+      "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/#recommendation-982c89cce58be1e18ceb",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/drug-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Drug Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/drug-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Agriculture Product Types Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/#recommendation-caede82ab1b33a61d27a",
+      "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/#recommendation-f5845183dcda63afa7c9",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/nci-thesaurus-obo-edition/"
+        "@id": "https://openknowledgegraphs.com/resource/ai-risk-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "NCI Thesaurus OBO Edition",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/nci-thesaurus-obo-edition/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "AI Risk Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ai-risk-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
     }
   ],
   "license": {
@@ -153,8 +156,23 @@
   },
   "subjectOf": [
     {
+      "@type": "WebPage",
+      "url": "https://mcwdsi.github.io/OMRSE/modeling/Home/",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/"
+      }
+    },
+    {
       "@type": "WebSite",
-      "url": "https://github.com/ufbmi/OMRSE/wiki/OMRSE-Overview",
+      "url": "https://github.com/mcwdsi/OMRSE",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/mcwdsi/OMRSE",
+      "name": "Source repository",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/ontology-of-medically-related-social-entities/"
       }
@@ -188,8 +206,13 @@
       },
       {
         "@type": "WebPage",
-        "url": "http://www.wikidata.org/entity/statement/Q55118551-C52F3214-75C5-4C7D-A003-29A20D41FC7D",
-        "description": "official website: https://github.com/ufbmi/OMRSE/wiki/OMRSE-Overview"
+        "url": "http://www.wikidata.org/entity/statement/Q55118551-B19ACF1D-5694-4A4A-9BB1-3FD4694D1A59",
+        "description": "source code repository URL: https://github.com/mcwdsi/OMRSE"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q55118551-E217D26E-737A-4BF6-B33F-E8E718E5C74E",
+        "description": "official website: https://github.com/mcwdsi/OMRSE"
       }
     ]
   }
@@ -396,43 +419,45 @@
     </style>
   </head>
   <body>
-    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="Ontology of Medically Related Social Entities" data-qid="Q55118551">
+    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="Ontology for Modeling and Representation of Social Entities" data-qid="Q55118551">
       <nav class="detail-navigation" aria-label="Resource navigation">
         <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
         <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
       </nav>
-      <h1 class="detail-title">Ontology of Medically Related Social Entities</h1>
-      <p class="detail-field"><strong>Also known as:</strong> OMRSE</p>
+      <h1 class="detail-title">Ontology for Modeling and Representation of Social Entities</h1>
+      <p class="detail-field"><strong>Also known as:</strong> OMRSE, Ontology of Medically Related Social Entities</p>
       <div class="detail-meta">
         <span class="detail-tag">Ontology</span>
-        <a href="https://openknowledgegraphs.com/?category=healthcare" class="detail-category">Healthcare</a>
+
 
       </div>
-      <p class="detail-description">ontology for social entities relevant to medical and healthcare contexts</p>
+      <p class="detail-description">ontology representing social acts, roles, groups and organizations</p>
 
 
       <div class="detail-links">
-        <a href="https://github.com/ufbmi/OMRSE/wiki/OMRSE-Overview" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
+        <a href="https://github.com/mcwdsi/OMRSE" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q55118551" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
-
+        <a href="https://github.com/mcwdsi/OMRSE" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
       <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons Attribution 4.0 International</dd></div></dl>
 
+      <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://mcwdsi.github.io/OMRSE/modeling/Home/" target="_blank" rel="noopener noreferrer">mcwdsi.github.io/OMRSE/modeling/Home &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Behaviour Change Intervention Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/core-emotion-framework/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Core Emotion Framework</span><span class="detail-related-context">Social &amp; Behavioral Sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/drug-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Drug Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/nci-thesaurus-obo-edition/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">NCI Thesaurus OBO Edition</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/behaviour-change-intervention-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Behaviour Change Intervention Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/agent-contract-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Agent Contract Ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/agriculture-product-types-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Agriculture Product Types Ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ai-risk-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">AI Risk Ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
-        <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=OMRSE">See job postings mentioning Ontology of Medically Related Social Entities &rarr;</a>
+        <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=OMRSE">See job postings mentioning Ontology for Modeling and Representation of Social Entities &rarr;</a>
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Catalog identifiers</dt><dd><ul><li>Linked Open Data Cloud ID: bioportal-omrse <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118551-87FED8AA-B40B-408E-BB85-5CEDFDE9F4EB">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q20007257" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118551-9EB4D3B5-BBCA-4427-BAFE-41BDA3CC3165">Wikidata statement</a></li></ul></dd></div>
-<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/ufbmi/OMRSE/wiki/OMRSE-Overview" target="_blank" rel="noopener noreferrer">https://github.com/ufbmi/OMRSE/wiki/OMRSE-Overview</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118551-C52F3214-75C5-4C7D-A003-29A20D41FC7D">Wikidata statement</a></li></ul></dd></div></dl></details>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/mcwdsi/OMRSE" target="_blank" rel="noopener noreferrer">https://github.com/mcwdsi/OMRSE</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118551-E217D26E-737A-4BF6-B33F-E8E718E5C74E">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/mcwdsi/OMRSE" target="_blank" rel="noopener noreferrer">https://github.com/mcwdsi/OMRSE</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118551-B19ACF1D-5694-4A4A-9BB1-3FD4694D1A59">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

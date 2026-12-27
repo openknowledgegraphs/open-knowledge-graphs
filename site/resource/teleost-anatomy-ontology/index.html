@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-color-family="cream">
+<html lang="en" data-color-family="neutral">
   <head>
     <script>
       try {
@@ -13,11 +13,11 @@
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Teleost Anatomy Ontology - Open Knowledge Graphs</title>
-    <meta name="description" content="Multispecies fish anatomy ontology. Originally seeded from ZFA, but intended to cover terms relevant to other taxa">
+    <meta name="description" content="historical multispecies teleost fish anatomy ontology merged into Uberon">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
     <meta property="og:title" content="Teleost Anatomy Ontology - Open Knowledge Graphs">
-    <meta property="og:description" content="Multispecies fish anatomy ontology. Originally seeded from ZFA, but intended to cover terms relevant to other taxa">
+    <meta property="og:description" content="historical multispecies teleost fish anatomy ontology merged into Uberon">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
@@ -26,7 +26,7 @@
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Teleost Anatomy Ontology - Open Knowledge Graphs">
-    <meta name="twitter:description" content="Multispecies fish anatomy ontology. Originally seeded from ZFA, but intended to cover terms relevant to other taxa">
+    <meta name="twitter:description" content="historical multispecies teleost fish anatomy ontology merged into Uberon">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
     <link rel="stylesheet" href="../../style.css">
@@ -36,8 +36,8 @@
   "@type": "DefinedTermSet",
   "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/",
   "name": "Teleost Anatomy Ontology",
-  "description": "Multispecies fish anatomy ontology. Originally seeded from ZFA, but intended to cover terms relevant to other taxa",
-  "url": "https://sourceforge.net/p/phenoscape/code/",
+  "description": "historical multispecies teleost fish anatomy ontology merged into Uberon",
+  "url": "https://wiki.phenoscape.org/wiki/Teleost_Anatomy_Ontology",
   "sameAs": "https://www.wikidata.org/wiki/Q99546885",
   "isPartOf": {
     "@type": "DataCatalog",
@@ -47,98 +47,105 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/academic-institution-internal-structure-ontology/",
+      "name": "Academic Institution Internal Structure Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/acgt-master-ontology/",
       "name": "ACGT Master Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/bioreactor-fermentation-process-ontology/",
-      "name": "Bioreactor Fermentation Process Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/actionable-intelligence-retrieval-system/",
+      "name": "Actionable Intelligence Retrieval System"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/c-elegans-development-ontology/",
-      "name": "C. elegans development ontology"
+      "@id": "https://openknowledgegraphs.com/resource/aeros-building-ontology/",
+      "name": "aerOS Building ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/",
-      "name": "C. elegans Gross Anatomy Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/cardiac-electrophysiology-ontology/",
-      "name": "Cardiac Electrophysiology Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/aeros-continuum-ontology/",
+      "name": "aerOS Continuum Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/#recommendation-c7d512da7040ef84c340",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/academic-institution-internal-structure-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Academic Institution Internal Structure Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/academic-institution-internal-structure-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/#recommendation-526a6ab5e6fcfa5e0162",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/acgt-master-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ACGT Master Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/acgt-master-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/#recommendation-88ecbafb6dcd269c695c",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/bioreactor-fermentation-process-ontology/"
-      },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Bioreactor Fermentation Process Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bioreactor-fermentation-process-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "ACGT Master Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/acgt-master-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/#recommendation-27af0928134c6de63220",
+      "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/#recommendation-eb0a6c80cf266b40c56e",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/c-elegans-development-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/actionable-intelligence-retrieval-system/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "C. elegans development ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/c-elegans-development-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Actionable Intelligence Retrieval System",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/actionable-intelligence-retrieval-system/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/#recommendation-0777f55cdb199cbd3fe4",
+      "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/#recommendation-89c64bb530f01a84499c",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/aeros-building-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "C. elegans Gross Anatomy Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "aerOS Building ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/aeros-building-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/#recommendation-f4d98472fa7cb7877424",
+      "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/#recommendation-d070cc839cc54d3573b1",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/cardiac-electrophysiology-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/aeros-continuum-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Cardiac Electrophysiology Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cardiac-electrophysiology-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "aerOS Continuum Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/aeros-continuum-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
     }
   ],
   "subjectOf": [
+    {
+      "@type": "WebSite",
+      "url": "https://wiki.phenoscape.org/wiki/Teleost_Anatomy_Ontology",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/"
+      }
+    },
     {
       "@type": "WebPage",
       "url": "https://sourceforge.net/p/phenoscape/code/",
@@ -164,6 +171,11 @@
       "@id": "https://openknowledgegraphs.com/resource/teleost-anatomy-ontology/"
     },
     "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q99546885-43953928-CF04-4487-8FA1-77939E898FFC",
+        "description": "official website: https://wiki.phenoscape.org/wiki/Teleost_Anatomy_Ontology"
+      },
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q99546885-5EC086AF-B037-4621-8072-E576002D8230",
@@ -388,14 +400,14 @@
 
       <div class="detail-meta">
         <span class="detail-tag">Ontology</span>
-        <a href="https://openknowledgegraphs.com/?category=life-sciences" class="detail-category">Life sciences</a>
+
 
       </div>
-      <p class="detail-description">Multispecies fish anatomy ontology. Originally seeded from ZFA, but intended to cover terms relevant to other taxa</p>
+      <p class="detail-description">historical multispecies teleost fish anatomy ontology merged into Uberon</p>
 
 
       <div class="detail-links">
-
+        <a href="https://wiki.phenoscape.org/wiki/Teleost_Anatomy_Ontology" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q99546885" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://sourceforge.net/p/phenoscape/code/" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
@@ -406,7 +418,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/acgt-master-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ACGT Master Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bioreactor-fermentation-process-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bioreactor Fermentation Process Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/c-elegans-development-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">C. elegans development ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">C. elegans Gross Anatomy Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cardiac-electrophysiology-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Cardiac Electrophysiology Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/academic-institution-internal-structure-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Academic Institution Internal Structure Ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/acgt-master-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">ACGT Master Ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/actionable-intelligence-retrieval-system/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Actionable Intelligence Retrieval System</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/aeros-building-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">aerOS Building ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/aeros-continuum-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">aerOS Continuum Ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -414,6 +426,7 @@
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=Teleost%20Anatomy%20Ontology">See job postings mentioning Teleost Anatomy Ontology &rarr;</a>
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Catalog identifiers</dt><dd><ul><li>Linked Open Data Cloud ID: bioportal-tao <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q99546885-5EC086AF-B037-4621-8072-E576002D8230">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://wiki.phenoscape.org/wiki/Teleost_Anatomy_Ontology" target="_blank" rel="noopener noreferrer">https://wiki.phenoscape.org/wiki/Teleost_Anatomy_Ontology</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q99546885-43953928-CF04-4487-8FA1-77939E898FFC">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://sourceforge.net/p/phenoscape/code/" target="_blank" rel="noopener noreferrer">https://sourceforge.net/p/phenoscape/code/</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q99546885-A14A70BE-E9E7-42EF-A41A-D15D94225C7D">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>

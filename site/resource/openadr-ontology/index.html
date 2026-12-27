@@ -54,6 +54,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/ontology-for-energy-investigations/",
+      "name": "Ontology for Energy Investigations"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/petrochemical-ontology/",
       "name": "Petrochemical Ontology"
     },
@@ -66,11 +71,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138493741/",
       "name": "DIAMOND"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138493747/",
-      "name": "OSDU Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -94,12 +94,25 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"assignment\":\"https://openknowledgegraphs.com/tag-assignments/bf1467423c4c9e21b32941ded1703748a633f0ab206f15229b11bc71e4b5fd72\",\"field\":\"description\",\"kind\":\"classification\",\"method\":\"human-review\",\"quote\":\"OWL ontology describing the OpenADR Profile B protocol for electrical demand response\",\"relation\":\"uses\",\"reviewState\":\"reviewed\",\"source\":\"https://openknowledgegraphs.com/resource/openadr-ontology/\",\"target\":\"https://openknowledgegraphs.com/resource/web-ontology-language/\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/openadr-ontology/#recommendation-ea6e2b5f81744fcbafbe",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/ontology-for-energy-investigations/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology for Energy Investigations",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/openadr-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-energy-investigations/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Energy & Utilities"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/openadr-ontology/#recommendation-aae0238f34c59a2843e6",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/petrochemical-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Petrochemical Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/openadr-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/petrochemical-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -112,7 +125,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/open-energy-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Open Energy Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/openadr-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/open-energy-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -125,22 +138,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138493741/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "DIAMOND",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/openadr-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493741/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Energy & Utilities"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/openadr-ontology/#recommendation-246167781820eb892578",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138493747/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "OSDU Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/openadr-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493747/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Energy & Utilities"
@@ -443,7 +443,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/web-ontology-language/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Web Ontology Language</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/petrochemical-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Petrochemical Ontology</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/open-energy-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Open Energy Ontology</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138493741/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">DIAMOND</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138493747/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">OSDU Ontology</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/web-ontology-language/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Web Ontology Language</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontology-for-energy-investigations/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Ontology for Energy Investigations</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/petrochemical-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Petrochemical Ontology</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/open-energy-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Open Energy Ontology</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138493741/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">DIAMOND</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-color-family="cream">
+<html lang="en" data-color-family="neutral">
   <head>
     <script>
       try {
@@ -12,12 +12,12 @@
     <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>planaria-ontology - Open Knowledge Graphs</title>
-    <meta name="description" content="ontology for the anatomy and developmental stages of the planaria (Schmidtea mediterranea.)">
+    <title>Planarian Anatomy Ontology - Open Knowledge Graphs</title>
+    <meta name="description" content="ontology of the anatomy and developmental stages of the planarian Schmidtea mediterranea">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
-    <meta property="og:title" content="planaria-ontology - Open Knowledge Graphs">
-    <meta property="og:description" content="ontology for the anatomy and developmental stages of the planaria (Schmidtea mediterranea.)">
+    <meta property="og:title" content="Planarian Anatomy Ontology - Open Knowledge Graphs">
+    <meta property="og:description" content="ontology of the anatomy and developmental stages of the planarian Schmidtea mediterranea">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/resource/planaria-ontology/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
@@ -25,8 +25,8 @@
     <meta property="og:image:height" content="1200">
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="planaria-ontology - Open Knowledge Graphs">
-    <meta name="twitter:description" content="ontology for the anatomy and developmental stages of the planaria (Schmidtea mediterranea.)">
+    <meta name="twitter:title" content="Planarian Anatomy Ontology - Open Knowledge Graphs">
+    <meta name="twitter:description" content="ontology of the anatomy and developmental stages of the planarian Schmidtea mediterranea">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
     <link rel="stylesheet" href="../../style.css">
@@ -35,11 +35,15 @@
   "@context": "https://schema.org",
   "@type": "DefinedTermSet",
   "@id": "https://openknowledgegraphs.com/resource/planaria-ontology/",
-  "name": "planaria-ontology",
-  "description": "ontology for the anatomy and developmental stages of the planaria (Schmidtea mediterranea.)",
+  "name": "Planarian Anatomy Ontology",
+  "description": "ontology of the anatomy and developmental stages of the planarian Schmidtea mediterranea",
   "url": "https://github.com/obophenotype/planaria-ontology",
   "sameAs": "https://www.wikidata.org/wiki/Q81661781",
-  "alternateName": "plana",
+  "alternateName": [
+    "PLANA",
+    "plana",
+    "planaria-ontology"
+  ],
   "isPartOf": {
     "@type": "DataCatalog",
     "name": "Open Knowledge Graphs",
@@ -48,95 +52,95 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/human-developmental-stages-q81661653/",
-      "name": "Human Developmental Stages"
+      "@id": "https://openknowledgegraphs.com/resource/mouse-developmental-stages/",
+      "name": "Mouse Developmental Stages"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/zebrafish-developmental-stages-ontology/",
-      "name": "Zebrafish developmental stages ontology"
+      "@id": "https://openknowledgegraphs.com/resource/planarian-phenotype-ontology/",
+      "name": "Planarian Phenotype Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/clytia-hemisphaerica-development-and-anatomy-ontology/",
-      "name": "Clytia hemisphaerica Development and Anatomy Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/",
+      "name": "An ontology of core ecological entities"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/mass-spectrometry-ontology/",
-      "name": "Mass spectrometry ontology"
+      "@id": "https://openknowledgegraphs.com/resource/biological-spatial-ontology/",
+      "name": "Biological Spatial Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/medaka-developmental-stages/",
-      "name": "Medaka Developmental Stages"
+      "@id": "https://openknowledgegraphs.com/resource/compositional-dietary-nutrition-ontology/",
+      "name": "Compositional Dietary Nutrition Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/planaria-ontology/#recommendation-bba8fa06b221b2b013f9",
+      "@id": "https://openknowledgegraphs.com/resource/planaria-ontology/#recommendation-fe5cbb1d616450809416",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/human-developmental-stages-q81661653/"
+        "@id": "https://openknowledgegraphs.com/resource/mouse-developmental-stages/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Human Developmental Stages",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/planaria-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/human-developmental-stages-q81661653/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Mouse Developmental Stages",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/planaria-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/mouse-developmental-stages/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/planaria-ontology/#recommendation-4731330e3c113b0658b1",
+      "@id": "https://openknowledgegraphs.com/resource/planaria-ontology/#recommendation-64f7168428e28d8476af",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/zebrafish-developmental-stages-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/planarian-phenotype-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Zebrafish developmental stages ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/planaria-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/zebrafish-developmental-stages-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Planarian Phenotype Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/planaria-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/planarian-phenotype-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/planaria-ontology/#recommendation-1d5df9594a6284e0a8cd",
+      "@id": "https://openknowledgegraphs.com/resource/planaria-ontology/#recommendation-6ab1f5da1b40d4cc0e4d",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/clytia-hemisphaerica-development-and-anatomy-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Clytia hemisphaerica Development and Anatomy Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/planaria-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/clytia-hemisphaerica-development-and-anatomy-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "An ontology of core ecological entities",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/planaria-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/planaria-ontology/#recommendation-a5048a3925ea2617eaff",
+      "@id": "https://openknowledgegraphs.com/resource/planaria-ontology/#recommendation-0bc68bdf4d60cfeb7ef5",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/mass-spectrometry-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/biological-spatial-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Mass spectrometry ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/planaria-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/mass-spectrometry-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Biological Spatial Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/planaria-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/biological-spatial-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/planaria-ontology/#recommendation-02dbf90a6af70f07f7c7",
+      "@id": "https://openknowledgegraphs.com/resource/planaria-ontology/#recommendation-752148cd511d5622b40b",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/medaka-developmental-stages/"
+        "@id": "https://openknowledgegraphs.com/resource/compositional-dietary-nutrition-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Medaka Developmental Stages",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/planaria-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/medaka-developmental-stages/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Compositional Dietary Nutrition Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/planaria-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/compositional-dietary-nutrition-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     }
   ],
   "license": {
@@ -376,19 +380,19 @@
     </style>
   </head>
   <body>
-    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="planaria-ontology" data-qid="Q81661781">
+    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="Planarian Anatomy Ontology" data-qid="Q81661781">
       <nav class="detail-navigation" aria-label="Resource navigation">
         <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
         <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
       </nav>
-      <h1 class="detail-title">planaria-ontology</h1>
-      <p class="detail-field"><strong>Also known as:</strong> plana</p>
+      <h1 class="detail-title">Planarian Anatomy Ontology</h1>
+      <p class="detail-field"><strong>Also known as:</strong> PLANA, plana, planaria-ontology</p>
       <div class="detail-meta">
-        <span class="detail-tag">Ontology</span>
-        <a href="https://openknowledgegraphs.com/?category=life-sciences" class="detail-category">Life sciences</a>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
+
 
       </div>
-      <p class="detail-description">ontology for the anatomy and developmental stages of the planaria (Schmidtea mediterranea.)</p>
+      <p class="detail-description">ontology of the anatomy and developmental stages of the planarian Schmidtea mediterranea</p>
 
 
       <div class="detail-links">
@@ -403,12 +407,12 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/human-developmental-stages-q81661653/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Human Developmental Stages</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/zebrafish-developmental-stages-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Zebrafish developmental stages ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/clytia-hemisphaerica-development-and-anatomy-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Clytia hemisphaerica Development and Anatomy Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/mass-spectrometry-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Mass spectrometry ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/medaka-developmental-stages/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Medaka Developmental Stages</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/mouse-developmental-stages/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Mouse Developmental Stages</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/planarian-phenotype-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Planarian Phenotype Ontology</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">An ontology of core ecological entities</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/biological-spatial-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Biological Spatial Ontology</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/compositional-dietary-nutrition-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Compositional Dietary Nutrition Ontology</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
-        <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=plana">See job postings mentioning planaria-ontology &rarr;</a>
+        <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=PLANA">See job postings mentioning Planarian Anatomy Ontology &rarr;</a>
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q14947546" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 3.0 Unported</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661781-A1F62948-A8C5-4C89-ABC5-A7775027953B">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/obophenotype/planaria-ontology" target="_blank" rel="noopener noreferrer">https://github.com/obophenotype/planaria-ontology</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661781-1ED5C5C6-B100-4560-8ED8-1FAF70A5C909">Wikidata statement</a></li></ul></dd></div></dl></details>

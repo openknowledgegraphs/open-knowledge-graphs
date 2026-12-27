@@ -523,6 +523,13 @@ def run(root=ROOT,history=None,cache_path=None,allow_llm=False,only=None,workers
         write_json(root/'data/controlled_vocabularies.json',controlled_vocabulary_projection(categories,software_types))
     write_json(root/'build/tagging-audit.json',audit);write_json(root/'build/tagging-suggestions.json',suggestions)
     summary={'version':VERSION,'method':METHOD,'processedRecords':len(records),'publicRecords':sum(r['public'] for r in records),'historicalRecords':sum(not r['public'] for r in records),'unpublishedSuggestions':len(suggestions),'coverage':{kind:{dim:sum(bool(row['sharedTags'][dim]) for row in rows) for dim in DIMS} for kind,rows in outputs.items()}}
+    if 'jobs' in outputs:
+        pending = [row['sharedTags'] for row in outputs['jobs']
+                   if row['sharedTags']['assessment']['status'] == 'pending']
+        summary['jobReview'] = {
+            'pending': len(pending),
+            'pendingUntagged': sum(not any(row[d] for d in DIMS) for row in pending),
+        }
     build_backlog(root)
     write_json(root/'build/tagging-summary.json',summary)
     print(json.dumps(summary),flush=True)

@@ -100,3 +100,29 @@ class MergedIdentityRedirectTests(unittest.TestCase):
             for source in ['Q123','invalid','../Q456']:
                 (root/'validation/uri-migrations.json').write_text(json.dumps([{**self.row,'fromQid':source}]))
                 with self.assertRaises(ValueError): migrations.load_migrations(root)
+
+
+class MultipleMergedIdentityTests(unittest.TestCase):
+    def test_two_sources_to_one_target_preserve_history_and_gate_independently(self):
+        rows = [{**ROW, 'fromQid':'Q456'},
+                {**ROW, 'fromQid':'Q789', 'from':'other-old-name'}]
+        registry = {'resource':{'Q123':'new-name','Q456':'old-name','Q789':'other-old-name'}}
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory); (root/'validation').mkdir()
+            path=root/'validation/uri-migrations.json'; path.write_text(json.dumps(rows))
+            self.assertEqual(migrations.load_migrations(root),rows)
+            migrations.apply_migrations(registry,rows)
+            self.assertEqual(len(registry['resource']),3)
+            pages={'resource':{'Q123':'new-name'}}
+            self.assertEqual(migrations.active_redirects(rows,registry,pages,
+                             {'resource':{'Q123','Q789'}}),rows[:1])
+            active=migrations.active_redirects(rows,registry,pages,{'resource':{'Q123'}})
+            self.assertEqual(active,rows)
+            migrations.write_redirects(root,active)
+            for row in rows:
+                self.assertIn('/resource/new-name/',(root/'resource'/row['from']/'index.html').read_text())
+            # Shared targets are only allowed for merges into the same identity.
+            for bad in [rows+[rows[0]], [rows[0],{**rows[1],'qid':'Q999'}],
+                        [ROW,rows[1]], [rows[0],{**rows[1],'to':'another-target'}]]:
+                path.write_text(json.dumps(bad))
+                with self.assertRaises(ValueError): migrations.load_migrations(root)

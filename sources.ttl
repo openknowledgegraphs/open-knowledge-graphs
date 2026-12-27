@@ -1058,7 +1058,8 @@ kgjs:remotive a dcat:Dataset ;
 src:WikidataOntologyEligibilityPolicy a okg:SourceEligibilityPolicy ;
     okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
     okg:sourceDataset src:WikidataDataset ;
-    okg:sourceExclusion src:exclude-Q138494588,
+    okg:sourceExclusion src:exclude-Q138494939, src:exclude-Q18575559, src:exclude-Q50598913,
+        src:exclude-Q55118420, src:exclude-Q138494588,
         src:exclude-Q138493777,
         src:exclude-Q18159905,
         src:exclude-Q30079268,
@@ -3261,3 +3262,36 @@ src:exclude-Q138494588 a okg:SourceExclusion ;
         <https://neuinfo.org/data/record/nlx_144509-1/RRID%3ASCR_010334/resolver?i=rrid%3Ascr_010334&q=>,
         <https://ncbo.github.io/kg-bioportal/graphs/resource/HC/> ;
     okg:sourceEntity wd:Q138494588 .
+
+# Issue #509: a research project is not a standalone ontology artifact.
+src:exclude-Q55118420 a okg:SourceExclusion ;
+    dcterms:description "IPOP is a research project applying existing biomedical ontologies to prostate cancer clinical reports, not an independently identified ontology artifact. Its former homepage now redirects to the unrelated Knotation tool. Preserve the historical Wikidata item."@en ;
+    dcterms:source <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/509>,
+        <https://www.nature.com/articles/npre.2009.3570.1>,
+        <http://ipop.ontodev.com> ;
+    okg:sourceEntity wd:Q55118420 .
+
+src:exclude-Q138494939 a okg:SourceExclusion ;
+    dcterms:description "BLLM has a public registration but no usable published submission, download or documentation was verified in the December 2026 review. Reconsider when a usable artifact is supplied."@en ;
+    dcterms:source <https://bioportal.bioontology.org/ontologies/BLLM>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/510> ;
+    okg:sourceEntity wd:Q138494939 .
+
+src:exclude-Q18575559 a okg:SourceExclusion ;
+    dcterms:description "Identifier scheme for people listed on Journalisted, not a standalone controlled vocabulary or authority resource. Preserve its Wikidata identity."@en ;
+    dcterms:source <https://www.wikidata.org/wiki/Q18575559>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/510> ;
+    okg:sourceEntity wd:Q18575559 .
+
+src:exclude-Q50598913 a okg:SourceExclusion ;
+    dcterms:description "Identifier scheme for poets listed on Kavita Kosh, not a standalone controlled vocabulary or authority resource. Preserve its Wikidata identity."@en ;
+    dcterms:source <https://www.wikidata.org/wiki/Q50598913>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/510> ;
+    okg:sourceEntity wd:Q50598913 .
+
+# Issue #516: historical registers are not reusable vocabularies.
+src:exclude-Q2932600 a okg:SourceExclusion ;
+    dcterms:description "Historical French land-registration system, not a standalone ontology or controlled vocabulary. Preserve its truthful Wikidata cadastre classification."@en ;
+    dcterms:source <https://www.data.gouv.fr/datasets/planches-du-cadastre-napoleonien>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/516> ;
+    okg:sourceEntity wd:Q2932600 .
