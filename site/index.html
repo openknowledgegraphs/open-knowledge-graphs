@@ -31,7 +31,7 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="./favicon.png">
     <meta property="og:title" content="Open Knowledge Graphs">
-    <meta property="og:description" content="Browse ontologies, vocabularies, taxonomies, data standards, and semantic software from a daily-refreshed RDF catalog.">
+    <meta property="og:description" content="Explore ontologies, vocabularies, standards, software, datasets and knowledge graphs.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png?v=20261210">
@@ -40,7 +40,7 @@
     <meta property="og:image:alt" content="Open Knowledge Graphs — knowledge built together">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Open Knowledge Graphs">
-    <meta name="twitter:description" content="Browse ontologies, vocabularies, taxonomies, data standards, and semantic software from a daily-refreshed RDF catalog.">
+    <meta name="twitter:description" content="Explore ontologies, vocabularies, standards, software, datasets and knowledge graphs.">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png?v=20261210">
     <script>/* Fallback until analytics.js loads: mask q values. */window.okgBeforeSend=function(t,p){try{if(!p||typeof p!=="object")return p;var r=Object.assign({},p);["url","referrer","message","stack"].forEach(function(k){if(typeof r[k]==="string")r[k]=r[k].replace(/([?&#]q=)[^&#\r\n]+/g,"$1_")});return r}catch(e){return p}};</script>
     <script defer src="./analytics.js?v=67baae9eddef"></script>
@@ -106,7 +106,7 @@
     }
     </script>
   <link rel="stylesheet" href="./shared-tags.css?v=a323037e901c">
-    <link rel="stylesheet" href="./style.css?v=410d491ef018">
+    <link rel="stylesheet" href="./style.css?v=2ef7a68849bc">
   </head>
   <body>
     <a class="skip-link" href="#catalog">Skip to catalog</a>
@@ -159,7 +159,7 @@
   </svg>
 </svg>Open Knowledge Graphs</a></h2>
       <p class="site-subtitle">
-        Browse ontologies, vocabularies, taxonomies, data standards, and semantic software from a daily-refreshed RDF catalog.
+        Explore ontologies, vocabularies, standards, software, datasets and knowledge graphs.
       </p>
       <button id="contribute-button" class="contribute-button" type="button" aria-haspopup="dialog" aria-controls="contribute-dialog">Add or update your project</button>
     </header>
@@ -169,42 +169,21 @@
       <section id="catalog-controls" class="catalog-search-area" aria-label="Catalog controls">
         <form id="catalog-search-form" class="controls-row" role="search">
           <div class="tabs" role="tablist" aria-label="Resource views">
-            <button
-              id="tab-ontologies"
-              class="tab is-active"
-              role="tab"
-              aria-selected="true"
-              aria-controls="panel-ontologies"
-              tabindex="0"
-              data-tab="ontologies"
-              type="button"
-            >
-              Ontologies, Vocabularies &amp; Standards
+            <button id="tab-all" class="tab" role="tab" aria-selected="false"
+              aria-controls="panel-all" tabindex="-1" data-tab="all" type="button">
+              All <span id="count-all"></span>
             </button>
-            <button
-              id="tab-software"
-              class="tab"
-              role="tab"
-              aria-selected="false"
-              aria-controls="panel-software"
-              tabindex="-1"
-              data-tab="software"
-              type="button"
-            >
-              Software
+            <button id="tab-ontologies" class="tab" role="tab" aria-selected="false"
+              aria-controls="panel-ontologies" tabindex="-1" data-tab="ontologies" type="button">
+              Resources <span id="count-ontologies"></span>
             </button>
-            <button
-              id="tab-jobs"
-              class="tab"
-              role="tab"
-              aria-selected="false"
-              aria-controls="panel-jobs"
-              tabindex="-1"
-              data-tab="jobs"
-              data-destination="/jobs/"
-              type="button"
-            >
-              Jobs
+            <button id="tab-software" class="tab" role="tab" aria-selected="false"
+              aria-controls="panel-software" tabindex="-1" data-tab="software" type="button">
+              Software <span id="count-software"></span>
+            </button>
+            <button id="tab-datasets" class="tab" role="tab" aria-selected="false"
+              aria-controls="panel-datasets" tabindex="-1" data-tab="datasets" type="button">
+              Datasets &amp; KGs <span id="count-datasets"></span>
             </button>
           </div>
           <div class="search-wrap">
@@ -213,7 +192,7 @@
               id="catalog-search"
               name="q"
               type="search"
-              placeholder="Search"
+              placeholder="Search the entire catalog"
               autocomplete="off"
             ><button class="search-submit" type="submit">Search</button></div>
           </div>
@@ -224,7 +203,7 @@
         <div class="whats-new-header">
           <div>
             <h2 id="whats-new-heading">Catalog highlights</h2>
-            <p class="card-description">Featured resources and software, plus job postings from the past 90 days.</p>
+            <p class="card-description">Featured resources, software and datasets from across the catalog.</p>
           </div>
           <a class="newsletter-link" href="https://stevehedden.substack.com/" target="_blank" rel="noopener noreferrer">Read the OKG newsletter <span aria-hidden="true">↗</span></a>
         </div>
@@ -239,10 +218,10 @@
             <ul id="new-software" class="activity-list"><li>Loading recent activity…</li></ul>
             <a class="activity-browse" href="?tab=software#catalog-results">Browse all software</a>
           </article>
-          <article class="activity-column" aria-labelledby="new-jobs-heading">
-            <h3 id="new-jobs-heading">New jobs</h3>
-            <ul id="new-jobs" class="activity-list"><li>Loading recent activity…</li></ul>
-            <a class="activity-browse" href="/jobs/">Browse all jobs</a>
+          <article class="activity-column" aria-labelledby="new-datasets-heading">
+            <h3 id="new-datasets-heading">Datasets &amp; Knowledge Graphs</h3>
+            <ul id="new-datasets" class="activity-list"><li>Loading recent activity…</li></ul>
+            <a class="activity-browse" href="?tab=datasets#catalog-results">Browse all datasets &amp; KGs</a>
           </article>
         </div>
       </section>
@@ -262,14 +241,7 @@
             <select id="catalog-software-type"><option value="all">All software types</option></select>
           </div>
         </div>
-        <div id="job-freshness-filters" class="category-filters job-freshness-filters" hidden>
-          <span class="category-filters-label">Freshness</span>
-          <label class="job-freshness-toggle">
-            <input id="include-unconfirmed-jobs" type="checkbox">
-            Include unconfirmed postings
-          </label>
-          <span id="unconfirmed-jobs-note" class="job-freshness-note"></span>
-        </div>
+        <button id="activity-sort" type="button" hidden>Activity score</button>
         <p id="results-meta" class="results-meta" aria-live="polite">Loading catalog data...</p>
       </section>
 
@@ -368,62 +340,98 @@
       </section>
 
       <section
-        id="panel-jobs"
-        class="panel"
+        id="panel-all"
+        class="panel" hidden
         role="tabpanel"
-        aria-labelledby="tab-jobs"
-        data-panel="jobs"
-        hidden
+        aria-labelledby="tab-all"
+        data-panel="all"
       >
-        <h2 class="sr-only">Jobs</h2>
+        <h2 class="sr-only">All catalog entries</h2>
         <div class="table-shell">
           <table class="resource-table">
             <caption class="sr-only">
-              Knowledge-graph-related job postings, aggregated from public job boards.
+              All catalog entries.
             </caption>
             <thead>
               <tr>
                 <th scope="col">
-                  <button class="sort-button" data-sort="title" aria-label="Sort by job title" type="button">
-                    Job Title
+                  <button class="sort-button" data-sort="title" aria-label="Sort by title" type="button">
+                    Title
+                  </button>
+                </th>
+                <th scope="col">Description</th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="types" aria-label="Sort by resource type" type="button">
+                    Type
                   </button>
                 </th>
                 <th scope="col">
-                  <button class="sort-button" data-sort="employer" aria-label="Sort by employer" type="button">
-                    Employer
+                  <button class="sort-button" data-sort="licenses" aria-label="Sort by license" type="button">
+                    License
                   </button>
                 </th>
                 <th scope="col">
-                  <button class="sort-button" data-sort="location" aria-label="Sort by location" type="button">
-                    Location
+                  <button class="sort-button" data-sort="partOf" aria-label="Sort by parent project" type="button">
+                    Part Of
                   </button>
                 </th>
                 <th scope="col">
-                  <button class="sort-button" data-sort="remote" aria-label="Sort by workplace" type="button">
-                    Workplace
-                  </button>
-                </th>
-                <th scope="col">
-                  <button class="sort-button" data-sort="firstSeenAt" aria-label="Sort by date added to OKG" type="button">Added to OKG</button>
-                </th>
-                <th scope="col">
-                  <button class="sort-button" data-sort="datePosted" aria-label="Sort by date posted" type="button">
-                    Posted
-                  </button>
-                </th>
-                <th scope="col">
-                  <button class="sort-button" data-sort="salary" aria-label="Sort by salary" type="button">
-                    Salary
-                  </button>
+                  <button class="sort-button" data-sort="releaseDate" aria-label="Sort by latest release date" type="button">Latest release</button>
                 </th>
                 <th scope="col">Links</th>
               </tr>
             </thead>
-            <tbody id="jobs-table-body"></tbody>
+            <tbody id="all-table-body"></tbody>
           </table>
         </div>
-        <div id="jobs-cards" class="cards" aria-label="Job posting cards"></div>
+        <div id="all-cards" class="cards" aria-label="All catalog entries cards"></div>
       </section>
+      <section
+        id="panel-datasets"
+        class="panel" hidden
+        role="tabpanel"
+        aria-labelledby="tab-datasets"
+        data-panel="datasets"
+      >
+        <h2 class="sr-only">Datasets and knowledge graphs</h2>
+        <div class="table-shell">
+          <table class="resource-table">
+            <caption class="sr-only">
+              Datasets and knowledge graphs.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">
+                  <button class="sort-button" data-sort="title" aria-label="Sort by title" type="button">
+                    Title
+                  </button>
+                </th>
+                <th scope="col">Description</th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="types" aria-label="Sort by resource type" type="button">
+                    Type
+                  </button>
+                </th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="uses" aria-label="Sort by uses" type="button">Uses</button>
+                </th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="licenses" aria-label="Sort by license" type="button">
+                    License
+                  </button>
+                </th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="releaseDate" aria-label="Sort by latest release date" type="button">Latest release</button>
+                </th>
+                <th scope="col">Links</th>
+              </tr>
+            </thead>
+            <tbody id="datasets-table-body"></tbody>
+          </table>
+        </div>
+        <div id="datasets-cards" class="cards" aria-label="Datasets and knowledge graphs cards"></div>
+      </section>
+
 
       <nav id="catalog-pagination" class="pagination" aria-label="Catalog pages" hidden>
         <button id="previous-page" type="button" aria-label="Go to previous catalog page">
@@ -482,6 +490,6 @@
     </script>
     <script src="./contribute.js?v=a5bdfab72db5" defer></script>
     <script src="./shared-tags.js?v=5cc362186aa8" defer></script>
-    <script src="./app.js?v=d5bd725d05fd" defer></script>
+    <script src="./app.js?v=9c149ea0df4d" defer></script>
   </body>
 </html>

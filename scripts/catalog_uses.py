@@ -12,7 +12,9 @@ from rdflib import Graph, URIRef, Literal
 from rdflib.namespace import RDF, OWL, DCTERMS
 from semantic_config import OKG
 
-VERSION = '1'
+import use_roles
+
+VERSION = '2'
 CATALOG = ('https://openknowledgegraphs.com/resource/', 'https://openknowledgegraphs.com/software/')
 
 
@@ -210,9 +212,11 @@ def assignment_status(graph, assignment, fields, term):
     if field=='programmingLanguages':return 'supported'
     return description_status(quote, fields[field], aliases)
 
-def normalize(graph, identities=None, terms=None):
+def normalize(graph, identities=None, terms=None, roles=None, *, legacy=False):
     """Replace only derived use assertions, keeping all original evidence intact."""
     identities=identities or Identities(graph);terms=terms or {}
+    roles = roles or {}
+    use_roles.clear(graph)
     audit=[]
     owners={s for s in graph.subjects(OKG.wikidataId,None) if str(s).startswith(CATALOG)}
     for owner in sorted(owners,key=str):
@@ -258,11 +262,20 @@ def normalize(graph, identities=None, terms=None):
             for key,pred in [('field',OKG.sourceField),('quote',OKG.supportingText),('reviewState',OKG.reviewState),('method',OKG.classificationMethod),('relation',OKG.relationContext),('source',DCTERMS.source)]:
                 evidence[key]=str(graph.value(assignment,pred) or '')
             supports.setdefault(canonical,[]).append(evidence)
+        entries = roles.get(identities.canonical(owner), [])
+        if entries and str(owner).startswith(CATALOG[0]):
+            use_roles.enrich(entries, supports, identities)
         for target,sources in sorted(supports.items()):
+            if not legacy:
+                sources.sort(key=lambda source: json.dumps(source, sort_keys=True))
             node=URIRef(str(owner)+'#use-'+hashlib.sha256(target.encode()).hexdigest()[:20])
             graph.add((owner,OKG.uses,URIRef(target)));graph.add((owner,OKG.useAssertion,node))
             graph.add((node,RDF.type,OKG.UseAssertion));graph.add((node,OKG.useTarget,URIRef(target)))
             graph.add((node,OKG.useEvidence,Literal(json.dumps(sources,sort_keys=True,separators=(',',':')))))
+            for source in sources:
+                if source['kind'] == 'reviewedRole':
+                    use_roles.emit(graph, owner, node, URIRef(target), source)
+    use_roles.bind_targets([graph], identities, roles)
     return audit
 
 
@@ -284,20 +297,43 @@ def normalize_catalogs(root,graphs=None,terms=None):
     corpus=registry_graph(terms)
     for graph in graphs.values():corpus+=graph
     identities=Identities(corpus);audit=[]
-    for graph in graphs.values():audit+=normalize(graph,identities,terms)
+    roles = use_roles.load(root)
+    for graph in graphs.values():audit+=normalize(graph,identities,terms,roles)
     return graphs,audit
+
+
+def project_item(graph, owner, item):
+    uses = projection(graph, owner)
+    if uses is not None:
+        item['uses'] = uses
+        if str(graph.value(owner, OKG.usesProjectionVersion)) == VERSION:
+            from catalog_section import section
+            item['catalogSection'] = 'software' if str(owner).startswith(CATALOG[1]) else section(item)
 
 
 def projection(graph,owner):
     if not graph.value(owner,OKG.usesProjectionVersion):return None
-    return [{'id':str(target),'sources':sources_for(graph,owner,target)}
-            for target in sorted(graph.objects(owner,OKG.uses),key=str)]
+    result = []
+    for target in sorted(graph.objects(owner, OKG.uses), key=str):
+        sources = sources_for(graph, owner, target)
+        edge = {'id': str(target), 'sources': sources}
+        roles = sorted({s['role'] for s in sources if s.get('kind') == 'reviewedRole'})
+        if roles:
+            edge['relationships'] = roles
+        result.append(edge)
+    return result
 
 
-def validate(graph,identities,terms):
+def validate(graph,identities,terms,root=None):
     expected=Graph()
     for triple in graph:expected.add(triple)
-    normalize(expected,identities,terms)
+    current = (None, OKG.usesProjectionVersion, Literal(VERSION)) in graph
+    roles = use_roles.load(root) if root and current else {}
+    normalize(expected,identities,terms,roles,legacy=not current)
+    for pred in [OKG.roleEntity, OKG.roleEvidence, *(OKG[r] for r in use_roles.ROLES)]:
+        assert set(graph.subject_objects(pred)) == set(expected.subject_objects(pred)), pred
+    for node in expected.objects(None, OKG.roleEvidence):
+        assert set(graph.predicate_objects(node)) == set(expected.predicate_objects(node)), node
     owners={s for s in graph.subjects(OKG.usesProjectionVersion,None)}
     for owner in owners:
         for predicate in (OKG.uses,OKG.mentionsResource,OKG.useAssertion):

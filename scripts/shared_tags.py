@@ -477,9 +477,9 @@ def run(root=ROOT,history=None,cache_path=None,allow_llm=False,only=None,workers
     if catalog_graphs:
         catalog_graphs,use_audit=normalize_catalogs(root,catalog_graphs,terms)
         write_json(root/'build/use-normalization-audit.json',use_audit)
-        from catalog_uses import projection as use_projection
+        from catalog_uses import project_item
         for kind,graph in catalog_graphs.items():
-            for row in outputs[kind]:row['uses']=use_projection(graph,URIRef(row['canonicalUrl']))
+            for row in outputs[kind]:project_item(graph, URIRef(row['canonicalUrl']), row)
 
     # Pending/deferred are valid states; serialize accepted evidence only.
     for kind,rows in outputs.items():

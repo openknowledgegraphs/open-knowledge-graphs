@@ -175,16 +175,18 @@ def wikidata_class_membership(mappings: SourceMappings, catalog: URIRef, class_i
     still matches through any other direct type under the mapped class.
     """
     mapping = next(m for m in mappings.class_mappings_for(catalog) if m.source_class_id == class_id)
-    if not mapping.excluded_subclass_ids:
-        return f"?item {wikidata_class_path(mappings, catalog, class_id)} wd:{class_id} ."
     instance_of = wikidata_property(mappings, "instanceOf", catalog, "iri")
+    class_filter = (f" FILTER NOT EXISTS {{ ?member wdt:{instance_of} ?item . }}"
+                    if mapping.exclude_class_items else "")
+    if not mapping.excluded_subclass_ids:
+        return f"?item {wikidata_class_path(mappings, catalog, class_id)} wd:{class_id} ." + class_filter
     subclass_of = wikidata_property(mappings, "subclassOf", catalog, "iri")
     excluded = " ".join(f"wd:{qid}" for qid in mapping.excluded_subclass_ids)
     return (
         f"?item wdt:{instance_of} ?sourceMemberType . "
         f"?sourceMemberType wdt:{subclass_of}* wd:{class_id} . "
         f"FILTER NOT EXISTS {{ VALUES ?excludedSourceClass {{ {excluded} }} "
-        f"?sourceMemberType wdt:{subclass_of}* ?excludedSourceClass . }}"
+        f"?sourceMemberType wdt:{subclass_of}* ?excludedSourceClass . }}{class_filter}"
     )
 
 
@@ -1693,9 +1695,8 @@ def extract_items_from_graph(
             else:
                 item.pop("category", None)
 
-        from catalog_uses import projection as use_projection
-        uses = use_projection(graph, subject)
-        if uses is not None: item["uses"] = uses
+        from catalog_uses import project_item
+        project_item(graph, subject, item)
 
         from benchmark_capabilities import projection as capability_projection
         capabilities = capability_projection(graph, subject)

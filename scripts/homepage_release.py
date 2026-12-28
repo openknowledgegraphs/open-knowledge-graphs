@@ -12,6 +12,7 @@ import subprocess
 import sys
 
 import catalog_snapshot as catalog
+from catalog_section import section
 from publication_privacy import is_private_path
 
 ASSETS = ('index.html', 'app.js', 'style.css', 'featured.json', 'contribute.js')
@@ -48,14 +49,19 @@ def rollback_baseline(repository):
 
 def validate_selection(source, baseline):
     config = json.loads((source / 'site/featured.json').read_text())
-    if set(config) != {'reviewedOn', 'resources', 'software'}:
+    if set(config) - {'datasets'} != {'reviewedOn', 'resources', 'software'}:
         raise ValueError('Featured configuration must contain reviewedOn, resources, software')
     date.fromisoformat(config['reviewedOn'])
-    for kind, filename in [('resources', 'ontologies'), ('software', 'software')]:
+    for kind, filename in [('resources', 'ontologies'), ('software', 'software'), ('datasets', 'ontologies')]:
+        if kind == 'datasets' and kind not in config:
+            continue
         entries = config[kind]
         if not isinstance(entries, list) or len(entries) != 5:
             raise ValueError(f'{kind}: select exactly five entries')
         records = json.loads((baseline / f'data/{filename}.json').read_text())['items']
+        if 'datasets' in config and kind != 'software':
+            records = [r for r in records
+                       if section(r) == kind]
         ids = {r.get('wikidataId', '').rsplit('/', 1)[-1] for r in records}
         seen = set()
         seen_badges = set()
@@ -65,6 +71,8 @@ def validate_selection(source, baseline):
             qid = entry.get('qid', '')
             if not re.fullmatch(r'Q[1-9][0-9]*', qid) or qid not in ids or qid in seen:
                 raise ValueError(f'{kind}: unknown or duplicate live catalog ID {qid}')
+            if kind == 'datasets' and 'badge' in entry:
+                raise ValueError('Dataset highlights do not support badges yet')
             if 'badge' in entry and entry['badge'] not in BADGES:
                 raise ValueError(f'{kind}: unknown badge {entry["badge"]}')
             if "badge" in entry:

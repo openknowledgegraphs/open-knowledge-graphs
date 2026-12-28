@@ -146,6 +146,27 @@ three inclusion routes remain available when this class-based route does not app
 | Q7247749 | ControlledVocabulary (product classification) |
 | Q2976602 | Taxonomy (industry classification scheme) |
 
+The Datasets & Knowledge Graphs tab shares the resource import, stable URLs and
+eligibility checks. All imported types remain searchable. By default a KnowledgeGraph or Dataset
+with a conceptual type appears under Resources until an accepted indexing,
+classification or schema role establishes use on domain records. Other KGs and
+datasets appear under Datasets & KGs. This affects browsing only. Both classes specialize
+StructuredKnowledgeSource. WDQS discovers datasets from these mappings.
+
+| Wikidata class | Rule |
+|---|---|
+| Protein structure database (Q7251500) | Direct instances |
+| Crystallographic database (Q5191437) | Direct instances |
+| Geographical census data (Q124842935) | Direct instances |
+| Digital terrain model (Q2788747) | Direct instances |
+| Administrative boundary vector data (Q122096037) | Direct instances |
+| WorldView satellite imagery (Q124423623) | Direct instances |
+| Digital elevation model (Q640492) | Recursive, excluding items with direct instances |
+
+The last rule uses `okg:excludeClassItems true` to omit families that act as
+classes. This can also omit legitimate datasets. A match on any other route
+still qualifies. A uses (P2283) statement is optional.
+
 Subclass traversal can be cut at a named branch with `okg:excludedSubclassId` on the
 class mapping. An item then matches only through a direct type outside that branch.
 `Q1469824` excludes `Q1128340` (subject heading). A subject heading is a term in a

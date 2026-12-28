@@ -25,3 +25,65 @@ Catalog RDF consumers should migrate from `okg:usesResource` to `okg:uses` for a
 `relatedTools` keeps its existing structure, with optional `reason.sources` for use evidence. RDF recommendations and embedded JSON-LD carry the matching `okg:evidenceSources` JSON literal. Page JSON-LD also contains all canonical `okg:uses` targets, including those outside the five displayed suggestions. Resource/software technology links are displayed only in Related resources; category/software-type badges and Jobs pills remain unchanged.
 
 Publication is a separate step; local catalog replays are not production deployments.
+
+## Specific use roles (ontology 0.5.0)
+
+The ontology defines a publication contract. Existing general edges remain valid.
+Keep the general triple for non-reasoning consumers, including both directions
+of the **Uses** / **Used by** recommendation. Count each subject-target pair once.
+A P2283 statement alone does not establish a specific role. Only project roles
+supported by reviewed evidence about the identified artifact and release.
+
+Each role is an OWL object property under `okg:uses`. Use the domain and range
+in ontology.ttl to check the endpoints before inference. A class mismatch calls
+for review, never automatic retyping. Standard is cross-cutting. Benchmark
+datasets and suites share Benchmark, while a benchmark runner is Software.
+These class definitions do not expand admission, change fetched types or
+select a homepage column.
+
+Example with illustrative identifiers, extending an existing canonical assertion:
+
+```turtle
+@prefix okg: <https://openknowledgegraphs.com/ontology#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <https://example.org/> .
+
+ex:registry a okg:Registry ;
+    okg:uses ex:terms ;
+    okg:indexedUsing ex:terms ;
+    okg:useAssertion [
+        a okg:UseAssertion ;
+        okg:useTarget ex:terms ;
+        okg:useEvidence """[{"source":"https://example.org/manual"}]""" ;
+        okg:roleEvidence [
+            a okg:UseRoleEvidence ;
+            okg:useRole okg:indexedUsing ;
+            dcterms:source ex:manual ;
+            dcterms:description "The condition index assigns thesaurus terms to registry records."
+        ]
+    ] .
+ex:terms a okg:Thesaurus .
+```
+
+Use separate role evidence nodes for different roles or sources. Preserve
+the existing general evidence list. Do not publish private review paths,
+unresolved leads, mappings, mere mentions or incidental tooling as specific uses.
+The reviewed input is `curation/accepted-use-roles.json`. It is public. Copy only
+verified publication-safe evidence, preserving subjectQid, targetQid, role,
+sourceUrl, scope and evidence. Set status to accepted only after review. Never
+import worker directories or automatically promote a supported candidate.
+The initial scope is resource subjects. The subject must be present in that
+catalog. A role is independent of P2283 and is never exported as a Wikidata edit.
+
+Every assembled refresh replays this file. Removing a row retires its support
+without removing independent P2283 or classification evidence. The RDF role
+target is the same normalized entity as the general edge. okg:roleEntity
+connects it to its typed page for validation. Resource records expose the
+specific keys in uses[].relationships and the corresponding role, quote, scope
+and source URL in uses[].sources. General-only edges omit relationships.
+The API returns these fields in full search results. The detail page embeds
+both predicates in JSON-LD and displays only Uses or Used by.
+
+The additive catalogSection field controls default browsing. It preserves
+the original types array. Compare candidate and published counts, membership,
+overlaps and evidence with `python scripts/catalog_migration.py CANDIDATE BASELINE`.

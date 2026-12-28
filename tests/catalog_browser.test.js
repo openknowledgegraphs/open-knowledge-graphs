@@ -10,6 +10,7 @@ const ROOT = path.resolve(__dirname, "..");
 const APP_SOURCE = fs.readFileSync(path.join(ROOT, "site", "app.js"), "utf8");
 const ANALYTICS_SOURCE = fs.readFileSync(path.join(ROOT, "site", "analytics.js"), "utf8");
 const STYLE_SOURCE = fs.readFileSync(path.join(ROOT, "site", "style.css"), "utf8");
+const BOARD_SOURCE = fs.readFileSync(path.join(ROOT, "site", "jobs", "index.html"), "utf8");
 const SITE_SOURCE = fs.readFileSync(path.join(ROOT, "site", "index.html"), "utf8");
 const STANDALONE_SOURCE = fs.readFileSync(path.join(ROOT, "jobs", "site", "index.html"), "utf8");
 
@@ -878,7 +879,7 @@ test("job catalog mentions render as accessible linked chips in rows and mobile 
 });
 
 test("Task 44 workplace, combined compensation, and language tags render in both main layouts", async () => {
-  assert.match(SITE_SOURCE, />\s*Workplace\s*<\/button>/);
+  assert.match(BOARD_SOURCE, />\s*Workplace\s*<\/button>/);
   const payloads = defaultPayloads(syntheticItems(1, "Resource"), syntheticItems(1, "Software"));
   const expectedModes = [
     ["A Remote", "remote", "Remote available"],
@@ -1382,11 +1383,11 @@ test("featured configuration changes order without changing application code", a
 });
 
 test("jobs not confirmed by their source for 14 days are hidden by default and shown on request", async () => {
-  // The fake DOM is hand-built, so check the real homepage carries the same controls.
+  // The fake DOM is hand-built, so check the real jobs board carries the same controls.
   for (const id of ["job-freshness-filters", "include-unconfirmed-jobs", "unconfirmed-jobs-note"]) {
-    assert.match(SITE_SOURCE, new RegExp(`id="${id}"`));
+    assert.match(BOARD_SOURCE, new RegExp(`id="${id}"`));
   }
-  assert.match(SITE_SOURCE, /<input id="include-unconfirmed-jobs" type="checkbox">/);
+  assert.match(BOARD_SOURCE, /<input id="include-unconfirmed-jobs" type="checkbox">/);
   const daysAgo = (days) => new Date(Date.now() - days * 86400000).toISOString().replace(/\.\d+Z$/, "Z");
   const today = new Date().toISOString().slice(0, 10);
   const job = (id, extra) => ({
@@ -2089,4 +2090,68 @@ test("legacy job links keep search and freshness on the dedicated board", () => 
   const location = {search: "?tab=jobs&q=graph+engineer&unconfirmed=include", hash: "#catalog-results", replace: url => { target = url; }};
   vm.runInNewContext(redirect, {location, URLSearchParams});
   assert.equal(target, "/jobs/?q=graph+engineer&unconfirmed=include#catalog-results");
+});
+
+test("a new search spans all catalog types and counts each Wikidata ID once", async () => {
+  const resources = syntheticItems(3, "Resource");
+  resources[1].types = ["KnowledgeGraph", "Ontology"];
+  resources[1].catalogSection = "datasets";
+  resources[1].uses = [{ id: resources[0].wikidataId }];
+  resources[2].types = ["Dataset"];
+  const software = [{ ...resources[0], title: "Alternative name" }];
+  const app = await createApp({
+    search: "?tab=software",
+    payloads: defaultPayloads(resources, software),
+    setup(window, document) {
+      for (const key of ["all", "datasets"]) {
+        append(document, document.root, "button", { id: "tab-" + key, attributes: { role: "tab" } }).dataset.tab = key;
+        const panel = append(document, document.root, "section", { id: "panel-" + key });
+        append(document, panel, "tbody", { id: key + "-table-body" });
+      }
+      for (const key of ["all", "ontologies", "datasets", "software"]) {
+        append(document, document.root, "span", { id: "count-" + key });
+      }
+    },
+  });
+  const get = id => app.document.getElementById(id);
+  assert.equal(get("count-all").textContent, "3");
+  assert.equal(get("count-datasets").textContent, "2");
+  assert.equal(get("count-ontologies").textContent, "1");
+  const input = get("catalog-search");
+  input.value = "knowledge graph";
+  input.dispatch("input");
+  assert.equal(get("panel-all").hidden, false);
+  assert.equal(get("count-all").textContent, "1");
+  assert.equal(get("count-software").textContent, "0");
+  assert.equal(get("count-datasets").textContent, "1");
+  assert.ok(!app.fetchRequests.some(r => r.path.includes("jobs.json")));
+  assert.equal(get("all-table-body").children[0].children.length, 7);
+  get("tab-datasets").dispatch("click");
+  const cells = get("datasets-table-body").children[0].children;
+  assert.equal(cells.length, 7);
+  assert.equal(cells[2].textContent, "Knowledge Graph, Ontology");
+  assert.equal(cells[3].textContent, resources[0].title);
+});
+
+test("activity sort keeps zero above missing scores and preserves search relevance", async () => {
+  const resources = syntheticItems(3, "Resource");
+  const app = await createApp({
+    payloads: defaultPayloads(resources, []),
+    setup(window, document) {
+      append(document, document.root, "button", { id: "tab-all" });
+      append(document, document.root, "section", { id: "panel-all" });
+      append(document, document.root, "tbody", { id: "all-table-body" });
+      append(document, document.root, "button", { id: "activity-sort" });
+      append(document, document.root, "script", { id: "activity-ranking" }).textContent =
+        JSON.stringify({ Resource: { Q1000001: 0, Q1000002: 90 } });
+    },
+  });
+  const get = id => app.document.getElementById(id);
+  const order = () => Array.from(get("all-table-body").children, row => row.children[0].children[0].textContent);
+  assert.deepEqual(order(), [resources[2].title, resources[1].title, resources[0].title]);
+  get("activity-sort").dispatch("click");
+  assert.deepEqual(order(), [resources[1].title, resources[2].title, resources[0].title]);
+  searchFor(app, "Resource 00000");
+  assert.equal(order()[0], resources[0].title);
+  assert.equal(get("activity-sort").getAttribute("aria-pressed"), "false");
 });

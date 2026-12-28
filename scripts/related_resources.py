@@ -206,13 +206,14 @@ def discovery_classifications():
             if label:
                 labels[str(concept)] = str(label)
         result[key] = labels
+    from rdflib.paths import OneOrMore
     # Only maintained resource kinds qualify, never the abstract Resource base
     # or Software. Keep this fallback distinct from specific Wikidata classes.
     ontology = Graph().parse(root.parent / 'ontology.ttl')
     result['shared_resource_type'] = {
         str(kind): str(ontology.value(kind, RDFS.label))
-        for kind in ontology.subjects(RDFS.subClassOf, OKG.Resource)
-        if kind != OKG.Software and (kind, RDF.type, RDFS.Class) in ontology
+        for kind in ontology.subjects(RDFS.subClassOf * OneOrMore, OKG.Resource)
+        if kind not in (OKG.Software, OKG.StructuredKnowledgeSource) and (kind, RDF.type, RDFS.Class) in ontology
     }
     return result
 
@@ -971,8 +972,8 @@ def refresh_recommendations(root: Path, eligible_urls: set[str] | None = None):
         diagnostics.append(add_related_resources(graph,kind,context=context,candidate_graph=corpus,eligible_urls=eligible_urls))
         path=root/f'data/{stems[kind]}.json';payload=json.loads(path.read_text())
         for item in payload['items']:
-            from catalog_uses import projection as use_projection
-            item['uses']=use_projection(graph,URIRef(item['canonicalUrl']))
+            from catalog_uses import project_item
+            project_item(graph, URIRef(item['canonicalUrl']), item)
             capabilities = capability_projection(graph, URIRef(item['canonicalUrl']))
             if capabilities: item['evaluatesCapabilities'] = capabilities
             else: item.pop('evaluatesCapabilities', None)

@@ -45,7 +45,7 @@ class SubclassExclusion(unittest.TestCase):
                 query = f.build_type_base_query(mapping.source_class_id, self.mappings)
                 path = f.wikidata_class_path(self.mappings, f.ONTOLOGIES_DATASET, mapping.source_class_id)
                 self.assertIn(f'?item {path} wd:{mapping.source_class_id} .', query)
-                self.assertNotIn('FILTER NOT EXISTS', query)
+                self.assertEqual('FILTER NOT EXISTS' in query, mapping.exclude_class_items)
 
     def test_invalid_exclusions_rejected(self):
         exclusion = f'okg:excludedSubclassId "{SUBJECT_HEADING}" ;'
