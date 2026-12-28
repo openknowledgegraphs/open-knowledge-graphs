@@ -53,6 +53,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138362276/",
+      "name": "PGxLOD"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138524160/",
       "name": "OLOBO: Ontology for Linking and Integrating Open Biological and Biomedical Ontologies"
     },
@@ -65,11 +70,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/",
       "name": "EDDA Study Designs Taxonomy"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138362307/",
-      "name": "National Drug Data File"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -93,12 +93,25 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118432\",\"target\":\"http://www.wikidata.org/entity/Q4866972\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/knowledge-base-of-biomedicine/#recommendation-8f58c026e7669b141006",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138362276/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "PGxLOD",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/knowledge-base-of-biomedicine/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362276/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/knowledge-base-of-biomedicine/#recommendation-de58e47d98f29a5c08af",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138524160/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "OLOBO: Ontology for Linking and Integrating Open Biological and Biomedical Ontologies",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/knowledge-base-of-biomedicine/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524160/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -111,7 +124,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/bioportal/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "BioPortal",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/knowledge-base-of-biomedicine/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bioportal/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -124,22 +137,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "EDDA Study Designs Taxonomy",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/knowledge-base-of-biomedicine/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/knowledge-base-of-biomedicine/#recommendation-a201fd97f2cbe949871a",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138362307/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "National Drug Data File",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/knowledge-base-of-biomedicine/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362307/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
@@ -420,7 +420,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138524160/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">OLOBO: Ontology for Linking and Integrating Open Biological and Biomedical Ontologies</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bioportal/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BioPortal</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">EDDA Study Designs Taxonomy</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362307/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">National Drug Data File</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362276/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PGxLOD</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138524160/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">OLOBO: Ontology for Linking and Integrating Open Biological and Biomedical Ontologies</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bioportal/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BioPortal</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">EDDA Study Designs Taxonomy</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

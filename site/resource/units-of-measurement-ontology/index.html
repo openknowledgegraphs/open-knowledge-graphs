@@ -13,11 +13,11 @@
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Units of measurement ontology - Open Knowledge Graphs</title>
-    <meta name="description" content="ontology of metrical units, couplet to the PATO ontology">
+    <meta name="description" content="ontology of units of measurement for scientific data annotation">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
     <meta property="og:title" content="Units of measurement ontology - Open Knowledge Graphs">
-    <meta property="og:description" content="ontology of metrical units, couplet to the PATO ontology">
+    <meta property="og:description" content="ontology of units of measurement for scientific data annotation">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/resource/units-of-measurement-ontology/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
@@ -26,7 +26,7 @@
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Units of measurement ontology - Open Knowledge Graphs">
-    <meta name="twitter:description" content="ontology of metrical units, couplet to the PATO ontology">
+    <meta name="twitter:description" content="ontology of units of measurement for scientific data annotation">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
     <link rel="stylesheet" href="../../style.css">
@@ -36,21 +36,19 @@
   "@type": "DefinedTermSet",
   "@id": "https://openknowledgegraphs.com/resource/units-of-measurement-ontology/",
   "name": "Units of measurement ontology",
-  "description": "ontology of metrical units, couplet to the PATO ontology",
-  "url": "https://github.com/bio-ontology-research-group/unit-ontology",
+  "description": "ontology of units of measurement for scientific data annotation",
+  "url": "http://bioportal.bioontology.org/ontologies/1112",
   "sameAs": "https://www.wikidata.org/wiki/Q81661826",
-  "alternateName": "uo",
+  "alternateName": [
+    "Units of measurement",
+    "uo"
+  ],
   "isPartOf": {
     "@type": "DataCatalog",
     "name": "Open Knowledge Graphs",
     "url": "https://openknowledgegraphs.com"
   },
   "mentions": [
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/software-ontology/",
-      "name": "Software Ontology"
-    },
     {
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/agronomy-ontology/",
@@ -63,37 +61,28 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/software-ontology/",
+      "name": "Software Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/radiation-biology-ontology/",
       "name": "Radiation Biology Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/cell-markers-ontology/",
-      "name": "Cell Markers Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/bioportal-rex/",
+      "name": "Physico-chemical process"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
-    {
-      "@id": "https://openknowledgegraphs.com/resource/units-of-measurement-ontology/#recommendation-0e5d502b61e1aac7dece",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/software-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Software Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q81661826\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/software-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q81661826\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/units-of-measurement-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118620\",\"target\":\"http://www.wikidata.org/entity/Q81661826\"}]"
-    },
     {
       "@id": "https://openknowledgegraphs.com/resource/units-of-measurement-ontology/#recommendation-5c832b62122341339b34",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/agronomy-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Agronomy Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q81661826\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/agronomy-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q81661826\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/units-of-measurement-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
@@ -107,13 +96,27 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/information-artifact-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Information Artifact Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q81661826\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/information-artifact-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q81661826\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/units-of-measurement-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
       "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118415\",\"target\":\"http://www.wikidata.org/entity/Q81661826\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/units-of-measurement-ontology/#recommendation-0e5d502b61e1aac7dece",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/software-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Software Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q81661826\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/software-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q81661826\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/units-of-measurement-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118620\",\"target\":\"http://www.wikidata.org/entity/Q81661826\"}]"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/units-of-measurement-ontology/#recommendation-f0b321f6247f974d9b35",
@@ -130,17 +133,17 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q113014438\",\"target\":\"http://www.wikidata.org/entity/Q81661826\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/units-of-measurement-ontology/#recommendation-1b9259eafc6a93127dbf",
+      "@id": "https://openknowledgegraphs.com/resource/units-of-measurement-ontology/#recommendation-8f52360edc3ed4360c6a",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/cell-markers-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/bioportal-rex/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Cell Markers Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/units-of-measurement-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Ontology\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-markers-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Physico-chemical process",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/units-of-measurement-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bioportal-rex/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Ontology"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
     }
   ],
   "license": {
@@ -149,6 +152,20 @@
     "sameAs": "http://www.wikidata.org/entity/Q20007257"
   },
   "subjectOf": [
+    {
+      "@type": "WebSite",
+      "url": "https://github.com/bio-ontology-research-group/unit-ontology",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/units-of-measurement-ontology/"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "url": "http://bioportal.bioontology.org/ontologies/1112",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/units-of-measurement-ontology/"
+      }
+    },
     {
       "@type": "WebPage",
       "url": "https://github.com/bio-ontology-research-group/unit-ontology",
@@ -183,6 +200,11 @@
     "citation": [
       {
         "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q81661826-079E9F41-B8BA-42AF-BF15-9248793D144C",
+        "description": "official website: https://github.com/bio-ontology-research-group/unit-ontology"
+      },
+      {
+        "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q81661826-252ca8fc-45c4-ede6-10f3-f29f6339acb8",
         "description": "copyright status: copyrighted"
       },
@@ -205,6 +227,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q81661826-8d4c0e0c-4e13-55ab-390f-958dc9da37d9",
         "description": "source code repository URL: https://github.com/bio-ontology-research-group/unit-ontology; version control system: Git; web interface software: GitHub"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q81661826-9DEEA1F4-50CD-4F56-80CB-EE0C67CCF9D2",
+        "description": "official website: http://bioportal.bioontology.org/ontologies/1112"
       }
     ]
   }
@@ -417,17 +444,17 @@
         <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
       </nav>
       <h1 class="detail-title">Units of measurement ontology</h1>
-      <p class="detail-field"><strong>Also known as:</strong> uo</p>
+      <p class="detail-field"><strong>Also known as:</strong> Units of measurement, uo</p>
       <div class="detail-meta">
-        <span class="detail-tag">Ontology</span>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
         <a href="https://openknowledgegraphs.com/?category=general-cross-domain" class="detail-category">General / Cross-domain</a>
 
       </div>
-      <p class="detail-description">ontology of metrical units, couplet to the PATO ontology</p>
+      <p class="detail-description">ontology of units of measurement for scientific data annotation</p>
 
 
       <div class="detail-links">
-
+        <a href="http://bioportal.bioontology.org/ontologies/1112" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q81661826" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/bio-ontology-research-group/unit-ontology" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
@@ -438,7 +465,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/software-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Software Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/agronomy-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Agronomy Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/information-artifact-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Information Artifact Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/radiation-biology-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Radiation Biology Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cell-markers-ontology/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Cell Markers Ontology</span><span class="detail-related-context">Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/agronomy-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Agronomy Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/information-artifact-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Information Artifact Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/software-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Software Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/radiation-biology-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Radiation Biology Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bioportal-rex/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Physico-chemical process</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -448,6 +475,7 @@
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Catalog identifiers</dt><dd><ul><li>Ontobee ID: UO <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661826-27f2a81c-43b3-3b7f-3933-91010d38223a">Wikidata statement</a></li><li>Linked Open Data Cloud ID: bioportal-uo <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661826-7B493D95-F4BC-467D-BC15-5A60A6BC8E21">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Copyright status</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q50423863" target="_blank" rel="noopener noreferrer">copyrighted</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661826-252ca8fc-45c4-ede6-10f3-f29f6339acb8">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q20007257" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661826-554FF74A-171D-408C-8DED-66DBECED3F1B">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/bio-ontology-research-group/unit-ontology" target="_blank" rel="noopener noreferrer">https://github.com/bio-ontology-research-group/unit-ontology</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661826-079E9F41-B8BA-42AF-BF15-9248793D144C">Wikidata statement</a></li><li><a href="http://bioportal.bioontology.org/ontologies/1112" target="_blank" rel="noopener noreferrer">http://bioportal.bioontology.org/ontologies/1112</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661826-9DEEA1F4-50CD-4F56-80CB-EE0C67CCF9D2">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/bio-ontology-research-group/unit-ontology" target="_blank" rel="noopener noreferrer">https://github.com/bio-ontology-research-group/unit-ontology</a><ul class="detail-qualifiers"><li>version control system: <a href="http://www.wikidata.org/entity/Q186055" target="_blank" rel="noopener noreferrer">Git</a></li><li>web interface software: <a href="http://www.wikidata.org/entity/Q364" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661826-8d4c0e0c-4e13-55ab-390f-958dc9da37d9">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
