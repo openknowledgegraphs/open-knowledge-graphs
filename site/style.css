@@ -1011,3 +1011,7 @@ body:not(.board) #catalog-controls {
 :is(#panel-all, #panel-datasets) .resource-table .link-cell { min-width: 6.5rem; }
 :is(#panel-all, #panel-datasets) .resource-table td:nth-child(3) { min-width: 7.75rem; overflow-wrap: normal; }
 #panel-datasets .resource-table td:nth-child(4) { width: 15%; }
+
+#activity-sort { float: right; margin: 1rem; padding: 0; background: none; color: var(--text-main); font: inherit; border: 0; cursor: pointer; text-decoration: underline; text-underline-offset: .22em; }
+.activity-value { display: block; margin-top: .35rem; color: var(--text-muted); font-size: .85rem; font-weight: 400; }
+@media (max-width: 760px) { #activity-sort { float: none; margin-bottom: 0; } }

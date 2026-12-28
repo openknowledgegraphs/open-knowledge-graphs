@@ -74,7 +74,7 @@
   const tabSorts = new Map();
   const SORT_LABELS = {
     title: "Title", uses: "Uses", types: "Resource type", licenses: "License", partOf: "Parent project",
-    documentationScore: "Metadata completeness", releaseDate: "Latest release",
+    activityScore: "Activity score", documentationScore: "Metadata completeness", releaseDate: "Latest release",
     latestVersion: "Latest version", employer: "Employer", location: "Location",
     remote: "Workplace", firstSeenAt: "Added to OKG", datePosted: "Date posted",
     salary: "Salary", relevance: "Relevance",
@@ -87,6 +87,16 @@
     software: new Set(["title", "licenses", "latestVersion", "releaseDate"]),
     jobs: new Set(["title", "employer", "location", "remote", "firstSeenAt", "datePosted", "salary"]),
   };
+
+  // Optional static snapshot. Only the score for each catalog identity is needed.
+  const activity = unified ? document.getElementById("activity-ranking") : null;
+  const scores = activity ? JSON.parse(activity.textContent) : null;
+  if (scores) {
+    for (const tab of ["all", "ontologies", "datasets", "software"]) {
+      SORT_FIELDS[tab].add("activityScore");
+      TAB_DEFAULT_SORT[tab] = { sort: "activityScore", order: "desc" };
+    }
+  }
 
   const TABLE_BODY_IDS = {
     all: "all-table-body",
@@ -763,6 +773,7 @@
       const hasLicense = Array.isArray(item.licenses) && item.licenses.length ? 1 : 0;
       return hasHomepage + hasSourceRepo + hasLicense;
     }
+    if (key === "activityScore") return item._activity ?? null;
     if (key === "uses") return item._uses.join(", ");
     if (key === "types") {
       return Array.isArray(item.types) && item.types.length ? item.types.join(", ") : "";
@@ -791,7 +802,7 @@
   }
 
   function compareValues(aValue, bValue, key) {
-    if (key === "documentationScore" || key === "remote" || key === "salary") {
+    if (key === "activityScore" || key === "documentationScore" || key === "remote" || key === "salary") {
       return Number(aValue) - Number(bValue);
     }
     if (key === "releaseDate" || key === "datePosted" || key === "firstSeenAt") {
@@ -1022,6 +1033,14 @@
     container.appendChild(link);
   }
 
+  function appendScore(container, item) {
+    if (!scores) return;
+    const line = document.createElement("small");
+    line.className = "activity-value";
+    line.textContent = item._activity == null ? "Unscored" : "Activity score " + item._activity.toFixed(1);
+    container.appendChild(line);
+  }
+
   function typeText(item) {
     return item.types.map(type => type.replace(/([a-z])([A-Z])/g, "$1 $2")).join(", ");
   }
@@ -1042,6 +1061,7 @@
     }
     appendAlternateLink(titleCell, item, result);
     row.appendChild(titleCell);
+    appendScore(titleCell, item);
 
     const descriptionCell = document.createElement("td");
     descriptionCell.className = "description-cell";
@@ -1132,6 +1152,7 @@
       titleCell.textContent = item.title;
     }
     row.appendChild(titleCell);
+    appendScore(titleCell, item);
 
     const descriptionCell = document.createElement("td");
     descriptionCell.className = "description-cell";
@@ -1389,6 +1410,7 @@
     }
     appendAlternateLink(title, item, result);
     card.appendChild(title);
+    appendScore(card, item);
     appendCardDescription(card, item.description || "");
 
     appendCardMetaLine(card, "Type", typeText(item));
@@ -1454,6 +1476,7 @@
       title.textContent = item.title;
     }
     card.appendChild(title);
+    appendScore(card, item);
     appendCardDescription(card, item.description || "");
 
     appendCardMetaLine(
@@ -1758,6 +1781,13 @@
   }
 
   function updateSortUi() {
+    const button = document.getElementById("activity-sort");
+    if (scores && button) {
+      const active = state.sort === "activityScore";
+      button.hidden = false;
+      button.textContent = "Activity score " + (active ? (state.order === "desc" ? "↓" : "↑") : "↕");
+      button.setAttribute("aria-pressed", String(active));
+    }
     dom.sortButtons.forEach((button) => {
       const panel = button.closest("[data-panel]");
       if (!panel) {
@@ -1804,13 +1834,17 @@
       for (const item of store[tab]) {
         const key = itemQid(item) || item;
         item._tab = tab;
+        const score = scores?.[tab === "software" ? "Software" : "Resource"]?.[key];
+        if (Number.isFinite(score)) item._activity = score;
         item._uses = (Array.isArray(item.uses) ? item.uses : [])
           .map(edge => titles.get(String(edge.id || "").split("/").pop())).filter(Boolean);
         const types = item.types.map(type => type.replace(/([a-z])([A-Z])/g, "$1 $2"));
         item._searchText += " " + [...types, ...item._uses].join(" ").toLowerCase();
         const existing = combined.get(key);
         if (existing) {
-          combined.set(key, { ...existing, _also: item, types: [...new Set([...existing.types, ...item.types])],
+          combined.set(key, { ...existing, _also: item,
+            _activity: (item._activity ?? -1) > (existing._activity ?? -1) ? item._activity : existing._activity,
+            types: [...new Set([...existing.types, ...item.types])],
             _searchText: existing._searchText + " " + item._searchText });
         } else {
           combined.set(key, item);
@@ -1893,7 +1927,7 @@
       nextState.order = nextState.order === "asc" ? "desc" : "asc";
     } else {
       nextState.sort = sortKey;
-      nextState.order = "asc";
+      nextState.order = sortKey === "activityScore" ? "desc" : "asc";
     }
     const normalizedNextState = normalizeState(nextState);
     applyState(normalizedNextState);
@@ -1946,6 +1980,7 @@
   }
 
   function bindEvents() {
+    if (scores) document.getElementById("activity-sort")?.addEventListener("click", () => toggleSort("activityScore"));
     for (const button of document.querySelectorAll("[data-mode]")) {
       button.addEventListener("click", () => {
         if (state.workplace !== button.dataset.mode) {

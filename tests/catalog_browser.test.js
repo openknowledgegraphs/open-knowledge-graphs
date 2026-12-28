@@ -2131,3 +2131,26 @@ test("a new search spans all catalog types and counts each Wikidata ID once", as
   assert.equal(cells[2].textContent, "Knowledge Graph, Ontology");
   assert.equal(cells[3].textContent, resources[0].title);
 });
+
+test("activity sort keeps zero above missing scores and preserves search relevance", async () => {
+  const resources = syntheticItems(3, "Resource");
+  const app = await createApp({
+    payloads: defaultPayloads(resources, []),
+    setup(window, document) {
+      append(document, document.root, "button", { id: "tab-all" });
+      append(document, document.root, "section", { id: "panel-all" });
+      append(document, document.root, "tbody", { id: "all-table-body" });
+      append(document, document.root, "button", { id: "activity-sort" });
+      append(document, document.root, "script", { id: "activity-ranking" }).textContent =
+        JSON.stringify({ Resource: { Q1000001: 0, Q1000002: 90 } });
+    },
+  });
+  const get = id => app.document.getElementById(id);
+  const order = () => Array.from(get("all-table-body").children, row => row.children[0].children[0].textContent);
+  assert.deepEqual(order(), [resources[2].title, resources[1].title, resources[0].title]);
+  get("activity-sort").dispatch("click");
+  assert.deepEqual(order(), [resources[1].title, resources[2].title, resources[0].title]);
+  searchFor(app, "Resource 00000");
+  assert.equal(order()[0], resources[0].title);
+  assert.equal(get("activity-sort").getAttribute("aria-pressed"), "false");
+});
