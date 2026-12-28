@@ -291,7 +291,7 @@ function buildDocument() {
   }
 
   const sortFields = {
-    ontologies: ["title", "types", "licenses", "partOf", "releaseDate"],
+    ontologies: ["title", "types", "licenses", "releaseDate"],
     software: ["title", "licenses", "latestVersion", "releaseDate"],
     jobs: ["title", "employer", "location", "remote", "firstSeenAt", "datePosted", "salary"],
   };
@@ -1053,18 +1053,19 @@ test("job catalog chip hover text meets WCAG AA contrast", () => {
 
 test("resource release sorting and mobile dates preserve missing and coarse precision", async () => {
   const resources = [
-    { title: "Undated", wikidataId: "https://www.wikidata.org/wiki/Q700001", types: ["Ontology"], latestVersion: "1" },
+    { title: "Undated", partOf: "Parent Project", wikidataId: "https://www.wikidata.org/wiki/Q700001", types: ["Ontology"], latestVersion: "1" },
     { title: "Year release", wikidataId: "https://www.wikidata.org/wiki/Q700002", types: ["Ontology"], latestVersion: "2", releaseDate: "2024" },
     { title: "Month release", wikidataId: "https://www.wikidata.org/wiki/Q700003", types: ["Ontology"], latestVersion: "3", releaseDate: "2025-07" },
   ];
   const app = await createApp({ payloads: defaultPayloads(resources, []), search: "?tab=ontologies&sort=releaseDate&order=desc" });
   const rows = app.document.getElementById("ontologies-table-body").children;
   assert.deepEqual(rows.map(row => row.children[0].textContent), ["Month release", "Year release", "Undated"]);
-  assert.match(rows[0].children[5].textContent, /3.*Jul.*2025/);
-  assert.equal(rows[1].children[5].textContent, "2 · 2024");
-  assert.equal(rows[2].children[5].textContent, "1");
+  assert.match(rows[0].children[4].textContent, /3.*Jul.*2025/);
+  assert.equal(rows[1].children[4].textContent, "2 · 2024");
+  assert.equal(rows[2].children[4].textContent, "1");
   const mobile = await createApp({ payloads: defaultPayloads(resources, []), width: 400 });
   const text = mobile.document.getElementById("ontologies-cards").textContent;
+  assert.doesNotMatch(text, /Part Of|Parent Project/);
   assert.match(text, /2024/); assert.doesNotMatch(text, /Jan 1, 2024|Jul 1, 2025/);
 });
 
@@ -2125,7 +2126,8 @@ test("a new search spans all catalog types and counts each Wikidata ID once", as
   assert.equal(get("count-software").textContent, "0");
   assert.equal(get("count-datasets").textContent, "1");
   assert.ok(!app.fetchRequests.some(r => r.path.includes("jobs.json")));
-  assert.equal(get("all-table-body").children[0].children.length, 7);
+  assert.doesNotMatch(SITE_SOURCE, /data-sort="partOf"/);
+  assert.equal(get("all-table-body").children[0].children.length, 6);
   get("tab-datasets").dispatch("click");
   const cells = get("datasets-table-body").children[0].children;
   assert.equal(cells.length, 7);
