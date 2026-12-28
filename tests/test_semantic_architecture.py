@@ -163,6 +163,8 @@ class SemanticArchitectureTests(unittest.TestCase):
                     or (subject in date_values and str(predicate).startswith("http://wikiba.se/ontology#"))
                     or predicate == DCTERMS.isPartOf
                     or (predicate == DCTERMS.source and (subject, RDF.type, OKG.TagAssignment) in graph)
+                    or ((subject, RDF.type, OKG.UseRoleEvidence) in graph
+                        and predicate in {DCTERMS.source, DCTERMS.description, DCTERMS.coverage})
                     or ((subject, RDF.type, OKG.BenchmarkCapabilityReview) in graph
                         and predicate in {DCTERMS.source, DCTERMS.description, DCTERMS.date, PROV.wasAttributedTo})
                     or str(predicate).startswith(allowed_predicate_namespaces)
@@ -456,7 +458,13 @@ class SemanticArchitectureTests(unittest.TestCase):
                 optional.add("evaluatesCapabilities")
             if dataset == "software":
                 optional.add("releaseStatus")
-            self.assertTrue(fields <= required | optional)
+            if "catalogSection" in fields:
+                from catalog_section import section
+                for item in payload["items"]:
+                    expected = "software" if dataset == "software" else section(item)
+                    self.assertEqual(item["catalogSection"], expected, item["wikidataId"])
+                optional.add("catalogSection")
+            self.assertTrue(fields <= required | optional, fields - required - optional)
 
     def test_catalog_json_is_a_deterministic_rdf_projection(self):
         type_labels = self.source_mappings.projection_type_labels
