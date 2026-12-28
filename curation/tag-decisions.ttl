@@ -4167,12 +4167,12 @@
     okg:tagTarget okg:PhysicalSciencesMathematics .
 
 <https://openknowledgegraphs.com/tag-decisions/7624d3a8149ad08edf3de1029811aa78d9abf66c4de18abb6a3ae826ea70d77b> a okg:TagDecision ;
-    dcterms:date "2026-12-21"^^xsd:date ;
+    dcterms:date "2026-12-28"^^xsd:date ;
     dcterms:source <https://ec.europa.eu/eurostat/statistics-explained/index.php?title=NACE_background> ;
-    okg:decisionReason "NACE Rev. 1.1 classifies economic activities; Eurostat documents the historical versions." ;
+    okg:decisionReason "Re-reviewed NACE Rev. 1.1 economic-activity classification after restoring edition metadata in issue #799." ;
     okg:reviewState "reviewed" ;
-    okg:sourceField "description" ;
-    okg:supportingText "NACE 1.1." ;
+    okg:sourceField "title" ;
+    okg:supportingText "NACE Rev. 1.1 — Statistical Classification of Economic Activities in the European Community (2002)" ;
     okg:tagDimension "domains" ;
     okg:tagSubject <https://openknowledgegraphs.com/resource/statistical-classification-of-economic-activities-in-the-european-community-rev-1-1-2002/> ;
     okg:tagTarget okg:FinanceBusiness .
@@ -11147,3 +11147,74 @@
     ns1:tagDimension "domains" ;
     ns1:tagSubject <https://openknowledgegraphs.com/resource/xa-extended-authorities/> ;
     ns1:tagTarget ns1:LibraryCulturalHeritage .
+
+# Reviewed restored edition domains, issue 799.
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix okg: <https://openknowledgegraphs.com/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://openknowledgegraphs.com/tag-decisions/1049c8813e0f0499e48152d28feabf6238295af9803d86677f4839739e3dd11f> a okg:TagDecision ;
+    dcterms:date "2026-12-28"^^xsd:date ;
+    dcterms:source <https://github.com/sparontologies/fabio/commit/ef229d3397ac875466ec689f8532f47f971acac9> ;
+    okg:decisionReason "Retain the independently reviewed edition domain after restoration in #799. FaBiO 2.0 is a versioned ontology artifact released on 2018-05-02; the pinned source commit explicitly identifies version 2.0. Retain its identity separately from the evolving FaBiO work." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "title" ;
+    okg:supportingText "FRBR-aligned Bibliographic Ontology 2.0" ;
+    okg:tagDimension "domains" ;
+    okg:tagSubject <https://openknowledgegraphs.com/resource/frbr-aligned-bibliographic-ontology/> ;
+    okg:tagTarget okg:LibraryCulturalHeritage .
+
+<https://openknowledgegraphs.com/tag-decisions/30bda359b28667a0f0338446cef1ad4599e968e5acfc69b761e7e4328453c625> a okg:TagDecision ;
+    dcterms:date "2026-12-28"^^xsd:date ;
+    dcterms:source <https://www.insee.fr/fr/information/8617910> ;
+    okg:decisionReason "Retain the independently reviewed edition domain after restoration in #799. NAF 2025 is a separately documented revision with its own classification structure and correspondence tables, not a duplicate of the general NAF work." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "title" ;
+    okg:supportingText "French classification of activities 2025" ;
+    okg:tagDimension "domains" ;
+    okg:tagSubject <https://openknowledgegraphs.com/resource/french-classification-of-activities-2025/> ;
+    okg:tagTarget okg:FinanceBusiness .
+
+<https://openknowledgegraphs.com/tag-decisions/331c57212fbeb437dc7fb49f623574e519773cddeab94b4aada8c68a139f6895> a okg:TagDecision ;
+    dcterms:date "2026-12-28"^^xsd:date ;
+    dcterms:source <https://www.eac.gov/sites/default/files/glossary_files/Glossary_French.pdf> ;
+    okg:decisionReason "Retain the independently reviewed edition domain after restoration in #799. The EAC French election glossary is an independently usable English-French terminology resource with its own official downloadable publication." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "title" ;
+    okg:supportingText "Glossary of Election Terminology - French" ;
+    okg:tagDimension "domains" ;
+    okg:tagSubject <https://openknowledgegraphs.com/resource/glossary-of-election-terminology-french/> ;
+    okg:tagTarget okg:GovernmentPublicSector .
+
+<https://openknowledgegraphs.com/tag-decisions/a026c3ae4ba9e44bb4663390709b5a3c10f0d76c0e3273ca88b3f2f946284afe> a okg:TagDecision ;
+    dcterms:date "2026-12-28"^^xsd:date ;
+    dcterms:source <https://www.cdc.gov/nchs/icd/icd-10-cm/index.html> ;
+    okg:decisionReason "Retain the independently reviewed edition domain after restoration in #799. ICD-10-CM is the US clinical modification maintained by NCHS for morbidity coding, with additional clinical detail. It is not interchangeable with the broader ICD-10 classification." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "title" ;
+    okg:supportingText "ICD-10 Clinical Modification" ;
+    okg:tagDimension "domains" ;
+    okg:tagSubject <https://openknowledgegraphs.com/resource/icd-10-clinical-modification/> ;
+    okg:tagTarget okg:Healthcare .
+
+<https://openknowledgegraphs.com/tag-decisions/bda0943315d24f78d186f351cc59a1d611a3c6074e9b1a470011e3f92883d09c> a okg:TagDecision ;
+    dcterms:date "2026-12-28"^^xsd:date ;
+    dcterms:source <https://www.insee.fr/fr/information/2120875> ;
+    okg:decisionReason "Retain the independently reviewed edition domain after restoration in #799. NAF revision 2 is a distinct French economic-activity classification used for historical statistics; its codes and correspondence tables remain useful independently of the parent work." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "title" ;
+    okg:supportingText "Nomenclature d'activités française, rév. 2" ;
+    okg:tagDimension "domains" ;
+    okg:tagSubject <https://openknowledgegraphs.com/resource/nomenclature-d-activites-francaise-rev-2/> ;
+    okg:tagTarget okg:FinanceBusiness .
+
+<https://openknowledgegraphs.com/tag-decisions/ed8d11f86ce7f3e967274c1eaa0467daaddae12a82ff2d83556150fb62e0fd3c> a okg:TagDecision ;
+    dcterms:date "2026-12-28"^^xsd:date ;
+    dcterms:source <https://publications.gc.ca/collections/collection_2012/tpsgc-pwgsc/S52-2-176-2012.pdf> ;
+    okg:decisionReason "Retain the independently reviewed edition domain after restoration in #799. The second edition of the Canadian geographical generic-terms glossary is an independently usable bilingual terminology publication, with an official 2012 artifact." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "title" ;
+    okg:supportingText "Glossary of Generic Terms in Canada's Geographical Names, Second Edition" ;
+    okg:tagDimension "domains" ;
+    okg:tagSubject <https://openknowledgegraphs.com/resource/glossary-of-generic-terms-in-canada-s-geographical-names-second-edition/> ;
+    okg:tagTarget okg:Geospatial .

@@ -3365,3 +3365,102 @@ src:exclude-Q2932600 a okg:SourceExclusion ;
     dcterms:source <https://www.data.gouv.fr/datasets/planches-du-cadastre-napoleonien>,
         <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/516> ;
     okg:sourceEntity wd:Q2932600 .
+
+# Reviewed edition retained independently of its parent, issue 799.
+src:include-Q112111570 a okg:SourceInclusion ;
+    dcterms:description "NAF revision 2 is a distinct French economic-activity classification used for historical statistics; its codes and correspondence tables remain useful independently of the parent work. Edition-only Wikidata typing is preserved; this reviewed inclusion does not admit other editions automatically."@en ;
+    dcterms:source <https://www.insee.fr/fr/information/2120875>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/799> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Taxonomy" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q112111570 ;
+    okg:targetTerm okg:Taxonomy .
+
+# Reviewed edition retained independently of its parent, issue 799.
+src:include-Q137714138 a okg:SourceInclusion ;
+    dcterms:description "NAF 2025 is a separately documented revision with its own classification structure and correspondence tables, not a duplicate of the general NAF work. Edition-only Wikidata typing is preserved; this reviewed inclusion does not admit other editions automatically."@en ;
+    dcterms:source <https://www.insee.fr/fr/information/8617910>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/799> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Taxonomy" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q137714138 ;
+    okg:targetTerm okg:Taxonomy .
+
+# Reviewed edition retained independently of its parent, issue 799.
+src:include-Q115570007 a okg:SourceInclusion ;
+    dcterms:description "NACE 1970 is a historical economic-activity classification with a distinct code structure used through 1990; retain its identity for interpreting historical statistics. Edition-only Wikidata typing is preserved; this reviewed inclusion does not admit other editions automatically."@en ;
+    dcterms:source <https://ec.europa.eu/eurostat/documents/3859598/9501897/KA-26-99-069-EN-N.pdf/01fe6c28-5962-4b31-8420-d15eebf6fc79>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/799> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Taxonomy" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q115570007 ;
+    okg:targetTerm okg:Taxonomy .
+
+# Reviewed edition retained independently of its parent, issue 799.
+src:include-Q115569976 a okg:SourceInclusion ;
+    dcterms:description "NACE revision 1 is a separately published economic-activity classification with explanatory notes and conversion keys to the 1970 classification. Edition-only Wikidata typing is preserved; this reviewed inclusion does not admit other editions automatically."@en ;
+    dcterms:source <https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ca-80-93-436>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/799> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Taxonomy" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q115569976 ;
+    okg:targetTerm okg:Taxonomy .
+
+# Reviewed edition retained independently of its parent, issue 799.
+src:include-Q26698591 a okg:SourceInclusion ;
+    dcterms:description "NACE revision 1.1 is a separately published 2002 economic-activity classification needed to interpret the statistics coded against that revision. Edition-only Wikidata typing is preserved; this reviewed inclusion does not admit other editions automatically."@en ;
+    dcterms:source <https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-44-02-610-1f>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/799> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Taxonomy" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q26698591 ;
+    okg:targetTerm okg:Taxonomy .
+
+# Reviewed edition retained independently of its parent, issue 799.
+src:include-Q131323408 a okg:SourceInclusion ;
+    dcterms:description "The EAC French election glossary is an independently usable English-French terminology resource with its own official downloadable publication. Edition-only Wikidata typing is preserved; this reviewed inclusion does not admit other editions automatically."@en ;
+    dcterms:source <https://www.eac.gov/sites/default/files/glossary_files/Glossary_French.pdf>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/799> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "ControlledVocabulary" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q131323408 ;
+    okg:targetTerm okg:ControlledVocabulary .
+
+# Reviewed edition retained independently of its parent, issue 799.
+src:include-Q141440669 a okg:SourceInclusion ;
+    dcterms:description "The second edition of the Canadian geographical generic-terms glossary is an independently usable bilingual terminology publication, with an official 2012 artifact. Edition-only Wikidata typing is preserved; this reviewed inclusion does not admit other editions automatically."@en ;
+    dcterms:source <https://publications.gc.ca/collections/collection_2012/tpsgc-pwgsc/S52-2-176-2012.pdf>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/799> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "ControlledVocabulary" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q141440669 ;
+    okg:targetTerm okg:ControlledVocabulary .
+
+# Reviewed edition retained independently of its parent, issue 799.
+src:include-Q44955004 a okg:SourceInclusion ;
+    dcterms:description "FaBiO 2.0 is a versioned ontology artifact released on 2018-05-02; the pinned source commit explicitly identifies version 2.0. Retain its identity separately from the evolving FaBiO work. Edition-only Wikidata typing is preserved; this reviewed inclusion does not admit other editions automatically."@en ;
+    dcterms:source <https://github.com/sparontologies/fabio/commit/ef229d3397ac875466ec689f8532f47f971acac9>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/799> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Ontology" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q44955004 ;
+    okg:targetTerm okg:Ontology .
+
+# Reviewed edition retained independently of its parent, issue 799.
+src:include-Q5969475 a okg:SourceInclusion ;
+    dcterms:description "ICD-10-CM is the US clinical modification maintained by NCHS for morbidity coding, with additional clinical detail. It is not interchangeable with the broader ICD-10 classification. Edition-only Wikidata typing is preserved; this reviewed inclusion does not admit other editions automatically."@en ;
+    dcterms:source <https://www.cdc.gov/nchs/icd/icd-10-cm/index.html>,
+        <https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/799> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/ontologies> ;
+    okg:projectionValue "Taxonomy" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q5969475 ;
+    okg:targetTerm okg:Taxonomy .
