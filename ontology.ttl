@@ -17,8 +17,8 @@
     dcterms:title "Open Knowledge Graphs structural ontology"@en ;
     dcterms:description "Stable structural classes, properties, alignments, and SHACL policy for the Open Knowledge Graphs catalog."@en ;
     dcterms:issued "2026-08-13"^^xsd:date ;
-    dcterms:modified "2026-08-24"^^xsd:date ;
-    owl:versionInfo "0.4.0" ;
+    dcterms:modified "2026-12-28"^^xsd:date ;
+    owl:versionInfo "0.5.0" ;
     vann:preferredNamespacePrefix "okg" ;
     vann:preferredNamespaceUri "https://openknowledgegraphs.com/ontology#" .
 
@@ -26,18 +26,83 @@ okg:Resource a rdfs:Class ;
     rdfs:label "Resource" ;
     rdfs:comment "Abstract base class for all catalog entries." .
 
-okg:Ontology a rdfs:Class ;
+okg:FormalLanguage a rdfs:Class ;
     rdfs:subClassOf okg:Resource ;
+    rdfs:label "Formal language" ;
+    rdfs:comment "A language with defined syntax and semantics for expressing statements or structures." .
+
+okg:ConceptualStructure a rdfs:Class ;
+    rdfs:subClassOf okg:Resource ;
+    rdfs:label "Conceptual structure" ;
+    rdfs:comment "A definition or organization of concepts, categories, fields or relations, distinct from the records that apply them." .
+
+okg:Specification a rdfs:Class ;
+    rdfs:subClassOf okg:Resource ;
+    rdfs:label "Specification" ;
+    rdfs:comment "A document or artifact defining requirements, procedures or evaluation criteria." .
+
+okg:Thesaurus a rdfs:Class ;
+    rdfs:subClassOf okg:ControlledVocabulary ;
+    rdfs:label "Thesaurus" ;
+    rdfs:comment "A controlled vocabulary organizing terms through equivalence, hierarchical or associative relationships." .
+
+okg:CodeList a rdfs:Class ;
+    rdfs:subClassOf okg:ControlledVocabulary ;
+    rdfs:label "Code list" ;
+    rdfs:comment "A controlled set of codes and their meanings." .
+
+okg:Database a rdfs:Class ;
+    rdfs:subClassOf okg:StructuredKnowledgeSource ;
+    rdfs:label "Database" ;
+    rdfs:comment "An organized collection of domain records, distinct from the software managing it." .
+
+okg:Registry a rdfs:Class ;
+    rdfs:subClassOf okg:StructuredKnowledgeSource ;
+    rdfs:label "Registry" ;
+    rdfs:comment "A collection recording the registration of identifiable domain entities." .
+
+okg:BenchmarkDataset a rdfs:Class ;
+    rdfs:subClassOf okg:Dataset, okg:Benchmark ;
+    rdfs:label "Benchmark dataset" ;
+    rdfs:comment "A collection of test records for evaluating systems." .
+
+okg:BenchmarkSuite a rdfs:Class ;
+    rdfs:subClassOf okg:Specification, okg:Benchmark ;
+    rdfs:label "Benchmark suite" ;
+    rdfs:comment "A specification of evaluation tasks, procedures and measures." .
+
+okg:BenchmarkTool a rdfs:Class ;
+    rdfs:subClassOf okg:Software ;
+    rdfs:label "Benchmark tool" ;
+    rdfs:comment "Software for running or scoring benchmark tasks." .
+
+okg:InferenceEngine a rdfs:Class ;
+    rdfs:subClassOf okg:Software ;
+    rdfs:label "Inference engine" ;
+    rdfs:comment "Software that derives conclusions using rules or formal semantics." .
+
+okg:GraphDatabaseSoftware a rdfs:Class ;
+    rdfs:subClassOf okg:Software ;
+    rdfs:label "Graph database software" ;
+    rdfs:comment "Software managing graph databases." .
+
+okg:OntologyEditor a rdfs:Class ;
+    rdfs:subClassOf okg:Software ;
+    rdfs:label "Ontology editor" ;
+    rdfs:comment "Software for authoring or maintaining ontologies." .
+
+okg:Ontology a rdfs:Class ;
+    rdfs:subClassOf okg:Resource, okg:ConceptualStructure ;
     rdfs:label "Ontology" ;
     rdfs:comment "Formal ontology resource." .
 
 okg:ControlledVocabulary a rdfs:Class ;
-    rdfs:subClassOf okg:Resource ;
+    rdfs:subClassOf okg:Resource, okg:ConceptualStructure ;
     rdfs:label "Controlled Vocabulary" ;
     rdfs:comment "Controlled vocabulary resource." .
 
 okg:Taxonomy a rdfs:Class ;
-    rdfs:subClassOf okg:Resource ;
+    rdfs:subClassOf okg:Resource, okg:ControlledVocabulary ;
     rdfs:label "Taxonomy" ;
     rdfs:comment "Taxonomic classification resource." .
 
@@ -48,7 +113,8 @@ okg:StructuredKnowledgeSource a rdfs:Class ;
 
 okg:Dataset a rdfs:Class ;
     rdfs:subClassOf okg:StructuredKnowledgeSource ;
-    rdfs:label "Dataset" .
+    rdfs:label "Dataset" ;
+    rdfs:comment "A collection of data records treated as a unit." .
 
 okg:excludeClassItems a rdf:Property ;
     rdfs:domain okg:SourceClassMapping ;
@@ -58,10 +124,10 @@ okg:excludeClassItems a rdf:Property ;
 okg:KnowledgeGraph a rdfs:Class ;
     rdfs:subClassOf okg:StructuredKnowledgeSource ;
     rdfs:label "Knowledge Graph" ;
-    rdfs:comment "Knowledge graph resource." .
+    rdfs:comment "A graph of identifiable domain entities and factual relationships. Graph serialization alone is insufficient." .
 
 okg:OntologyLanguage a rdfs:Class ;
-    rdfs:subClassOf okg:Resource ;
+    rdfs:subClassOf okg:Resource, okg:FormalLanguage ;
     rdfs:label "Ontology Language" ;
     rdfs:comment "A formal language used to define and represent ontologies." .
 
@@ -272,7 +338,7 @@ okg:relatedTo a rdf:Property ;
     rdfs:label "related to" ;
     rdfs:comment "Links a cataloged resource to another related cataloged resource." .
 
-okg:uses a rdf:Property ;
+okg:uses a rdf:Property, owl:ObjectProperty ;
     rdfs:domain okg:Resource ;
     rdfs:range rdfs:Resource ;
     rdfs:subPropertyOf dcterms:relation ;
@@ -737,9 +803,9 @@ okg:statementMetadata a rdf:Property ;
     rdfs:comment "Deterministic source statement projection containing property, value, English labels, rank and statement-specific qualifiers, including date precision and calendar where supplied." .
 
 okg:Schema a rdfs:Class ;
-    rdfs:subClassOf okg:Resource ;
+    rdfs:subClassOf okg:Resource, okg:ConceptualStructure ;
     rdfs:label "Schema" ;
-    rdfs:comment "A schema or schema language for structuring and validating data." .
+    rdfs:comment "A definition of fields, relationships or constraints for data. A language for writing schemas is a formal language." .
 
 okg:includeSubclasses a rdf:Property ;
     rdfs:domain okg:SourceClassMapping ;
@@ -800,6 +866,124 @@ okg:requiredTargetType a rdf:Property ;
 okg:sourceUses a rdf:Property ; rdfs:label "source uses" ; rdfs:range rdfs:Resource ; rdfs:comment "Original imported P2283 target, retained independently of the normalized union." .
 okg:mentionsResource a rdf:Property ; rdfs:label "resource tag metadata" ; rdfs:range rdfs:Resource ; rdfs:comment "Accepted classification metadata that does not establish an asserted use relationship." .
 okg:usesProjectionVersion a rdf:Property ; rdfs:label "uses projection version" ; rdfs:range xsd:string .
+# Specific use is additive. Keep the explicit general edge for non-reasoning clients.
+okg:indexedUsing a rdf:Property, owl:ObjectProperty ;
+    rdfs:subPropertyOf okg:uses ;
+    rdfs:domain okg:StructuredKnowledgeSource ;
+    rdfs:range okg:ConceptualStructure ;
+    rdfs:label "indexed using" ;
+    rdfs:comment "Terms from the target index domain records for retrieval." .
+
+okg:indexedUsingShape a sh:NodeShape ;
+    sh:targetSubjectsOf okg:indexedUsing ;
+    sh:class okg:StructuredKnowledgeSource ;
+    sh:property [ sh:path okg:indexedUsing ; sh:nodeKind sh:IRI ; sh:class okg:ConceptualStructure ] .
+
+okg:schematizedUsing a rdf:Property, owl:ObjectProperty ;
+    rdfs:subPropertyOf okg:uses ;
+    rdfs:domain okg:StructuredKnowledgeSource ;
+    rdfs:range okg:ConceptualStructure ;
+    rdfs:label "schematized using" ;
+    rdfs:comment "The target defines the structure or relations of the domain records." .
+
+okg:schematizedUsingShape a sh:NodeShape ;
+    sh:targetSubjectsOf okg:schematizedUsing ;
+    sh:class okg:StructuredKnowledgeSource ;
+    sh:property [ sh:path okg:schematizedUsing ; sh:nodeKind sh:IRI ; sh:class okg:ConceptualStructure ] .
+
+okg:classifiedUsing a rdf:Property, owl:ObjectProperty ;
+    rdfs:subPropertyOf okg:uses ;
+    rdfs:domain okg:StructuredKnowledgeSource ;
+    rdfs:range okg:ConceptualStructure ;
+    rdfs:label "classified using" ;
+    rdfs:comment "The target supplies categories assigned to domain records." .
+
+okg:classifiedUsingShape a sh:NodeShape ;
+    sh:targetSubjectsOf okg:classifiedUsing ;
+    sh:class okg:StructuredKnowledgeSource ;
+    sh:property [ sh:path okg:classifiedUsing ; sh:nodeKind sh:IRI ; sh:class okg:ConceptualStructure ] .
+
+okg:formulatedIn a rdf:Property, owl:ObjectProperty ;
+    rdfs:subPropertyOf okg:uses ;
+    rdfs:domain okg:ConceptualStructure ;
+    rdfs:range okg:FormalLanguage ;
+    rdfs:label "formulated in" ;
+    rdfs:comment "The conceptual structure is expressed in the target formal language." .
+
+okg:formulatedInShape a sh:NodeShape ;
+    sh:targetSubjectsOf okg:formulatedIn ;
+    sh:class okg:ConceptualStructure ;
+    sh:property [ sh:path okg:formulatedIn ; sh:nodeKind sh:IRI ; sh:class okg:FormalLanguage ] .
+
+okg:importsOntology a rdf:Property, owl:ObjectProperty ;
+    rdfs:subPropertyOf okg:uses ;
+    rdfs:domain okg:Ontology ;
+    rdfs:range okg:Ontology ;
+    rdfs:label "imports ontology" ;
+    rdfs:comment "The subject directly imports the target ontology." .
+
+okg:importsOntologyShape a sh:NodeShape ;
+    sh:targetSubjectsOf okg:importsOntology ;
+    sh:class okg:Ontology ;
+    sh:property [ sh:path okg:importsOntology ; sh:nodeKind sh:IRI ; sh:class okg:Ontology ] .
+
+okg:serializedUsing a rdf:Property, owl:ObjectProperty ;
+    rdfs:subPropertyOf okg:uses ;
+    rdfs:domain okg:Resource ;
+    rdfs:range okg:Resource ;
+    rdfs:label "serialized using" ;
+    rdfs:comment "The subject has an evidenced representation encoded in the target format." .
+
+okg:serializedUsingShape a sh:NodeShape ;
+    sh:targetSubjectsOf okg:serializedUsing ;
+    sh:class okg:Resource ;
+    sh:property [ sh:path okg:serializedUsing ; sh:nodeKind sh:IRI ; sh:class okg:Resource ] .
+
+okg:validatedUsing a rdf:Property, owl:ObjectProperty ;
+    rdfs:subPropertyOf okg:uses ;
+    rdfs:domain okg:Resource ;
+    rdfs:range okg:Resource ;
+    rdfs:label "validated using" ;
+    rdfs:comment "The subject is checked against the target rules or using the target validator." .
+
+okg:validatedUsingShape a sh:NodeShape ;
+    sh:targetSubjectsOf okg:validatedUsing ;
+    sh:class okg:Resource ;
+    sh:property [ sh:path okg:validatedUsing ; sh:nodeKind sh:IRI ; sh:class okg:Resource ] .
+
+# One evidence node per role and source on the existing subject-target assertion.
+okg:UseRoleEvidence a rdfs:Class ; rdfs:label "Evidence for a specific use" .
+okg:roleEvidence a rdf:Property ; rdfs:domain okg:UseAssertion ; rdfs:range okg:UseRoleEvidence ;
+    rdfs:label "role evidence" .
+okg:useRole a rdf:Property ; rdfs:domain okg:UseRoleEvidence ; rdfs:range rdf:Property ;
+    rdfs:label "specific use predicate" .
+
+okg:UseRoleEvidenceShape a sh:NodeShape ;
+    sh:targetObjectsOf okg:roleEvidence ;
+    sh:class okg:UseRoleEvidence ;
+    sh:property [ sh:path okg:useRole ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( okg:indexedUsing okg:schematizedUsing okg:classifiedUsing okg:formulatedIn okg:importsOntology okg:serializedUsing okg:validatedUsing ) ] ;
+    sh:property [ sh:path dcterms:source ; sh:minCount 1 ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path dcterms:description ; sh:minCount 1 ; sh:datatype xsd:string ; sh:minLength 1 ] .
+
+okg:SpecificUseShape a sh:NodeShape ;
+    sh:targetSubjectsOf okg:indexedUsing, okg:schematizedUsing, okg:classifiedUsing, okg:formulatedIn, okg:importsOntology, okg:serializedUsing, okg:validatedUsing ;
+    sh:sparql [
+        sh:message "Each specific use requires a distinct target, matching general use and evidence for this role and target." ;
+        sh:select """
+            PREFIX okg: <https://openknowledgegraphs.com/ontology#>
+            SELECT $this ?path ?value WHERE {
+                $this ?path ?value .
+                FILTER (?path IN (okg:indexedUsing, okg:schematizedUsing, okg:classifiedUsing, okg:formulatedIn, okg:importsOntology, okg:serializedUsing, okg:validatedUsing))
+                FILTER ($this = ?value || NOT EXISTS {
+                    $this okg:uses ?value ; okg:useAssertion ?assertion .
+                    ?assertion a okg:UseAssertion ; okg:useTarget ?value ;
+                        okg:roleEvidence/okg:useRole ?path .
+                })
+            }
+        """
+    ] .
+
 okg:UseAssertion a rdfs:Class ; rdfs:label "Evidenced use assertion" .
 okg:useAssertion a rdf:Property ; rdfs:range okg:UseAssertion ; rdfs:label "use assertion" .
 okg:useTarget a rdf:Property ; rdfs:range rdfs:Resource ; rdfs:label "canonical use target" .
