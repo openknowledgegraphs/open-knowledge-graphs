@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:01:52Z",
+  "generatedAt": "2026-12-28T20:13:00Z",
   "items": [
     {
       "aliases": [
@@ -11721,6 +11721,18 @@
             "type": "uri",
             "value": "https://github.com/DataONEorg/sem-prov-ontologies"
           }
+        },
+        {
+          "label": "Creative Commons Attribution 4.0 International",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q141717168-EB8092F2-69AE-4907-973D-14F95BA8AD0E",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q20007257"
+          }
         }
       ],
       "homepage": "https://bioportal.bioontology.org/ontologies/ARCRC",
@@ -11786,6 +11798,9 @@
         "version": "1.0.1"
       },
       "latestVersion": "1.0.1",
+      "licenses": [
+        "Creative Commons Attribution 4.0 International"
+      ],
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "releaseDate": "2021-09-14",
       "releaseDatePrecision": "day",
@@ -11820,7 +11835,19 @@
         "KnowledgeGraph",
         "Ontology"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q5533918",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q141717168",
+              "target": "http://www.wikidata.org/entity/Q5533918"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q141717168"
     },
     {
@@ -22449,7 +22476,19 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q12159796",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138358777",
+              "target": "http://www.wikidata.org/entity/Q12159796"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q138358777"
     },
     {
@@ -22511,7 +22550,30 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q12159796",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138358778",
+              "target": "http://www.wikidata.org/entity/Q12159796"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q81661689",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138358778",
+              "target": "http://www.wikidata.org/entity/Q81661689"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q138358778"
     },
     {
@@ -22766,7 +22828,11 @@
         }
       ],
       "documentation": [
+        "https://download.bio2rdf.org/files/release/3/sabiork/sabiork.html",
         "https://github.com/bio2rdf/bio2rdf-scripts/wiki"
+      ],
+      "downloads": [
+        "https://download.bio2rdf.org/files/release/3/sabiork/sabiork.nq.gz"
       ],
       "homepage": "http://sabiork.bio2rdf.org/",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
@@ -22801,7 +22867,41 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q12159796",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138358783",
+              "target": "http://www.wikidata.org/entity/Q12159796"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q2377160",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138358783",
+              "target": "http://www.wikidata.org/entity/Q2377160"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q4914639",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138358783",
+              "target": "http://www.wikidata.org/entity/Q4914639"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q138358783"
     },
     {
@@ -22890,7 +22990,12 @@
         }
       ],
       "documentation": [
+        "https://download.bio2rdf.org/files/release/3/wormbase/wormbase.html",
         "https://github.com/bio2rdf/bio2rdf-scripts/wiki"
+      ],
+      "downloads": [
+        "https://download.bio2rdf.org/files/release/3/wormbase/wormbase.gene_associations.nq.gz",
+        "https://download.bio2rdf.org/files/release/3/wormbase/wormbase.phenotype_associations.nq.gz"
       ],
       "homepage": "http://wormbase.bio2rdf.org/",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
@@ -22925,7 +23030,52 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q12159796",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138358786",
+              "target": "http://www.wikidata.org/entity/Q12159796"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q135085",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138358786",
+              "target": "http://www.wikidata.org/entity/Q135085"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q28445410",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138358786",
+              "target": "http://www.wikidata.org/entity/Q28445410"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q81660503",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138358786",
+              "target": "http://www.wikidata.org/entity/Q81660503"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q138358786"
     },
     {
@@ -25104,7 +25254,52 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q135085",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494471",
+              "target": "http://www.wikidata.org/entity/Q135085"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q1406710",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494471",
+              "target": "http://www.wikidata.org/entity/Q1406710"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q55118569",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494471",
+              "target": "http://www.wikidata.org/entity/Q55118569"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q902623",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494471",
+              "target": "http://www.wikidata.org/entity/Q902623"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q138494471"
     },
     {
@@ -30718,6 +30913,44 @@
       "wikidataId": "https://www.wikidata.org/wiki/Q2928743"
     },
     {
+      "aliases": [
+        "BSP-RDM",
+        "Buy Ship Pay Reference Data Model"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/buy-ship-pay-reference-data-model/",
+      "catalogSection": "resources",
+      "categories": [],
+      "creators": [
+        {
+          "name": "UN/CEFACT",
+          "type": "Organization",
+          "wikidataId": "https://www.wikidata.org/wiki/Q1023321"
+        }
+      ],
+      "description": "UN/CEFACT semantic data model for international trade and supply-chain information exchange",
+      "documentation": [
+        "https://unece.org/trade/documents/2019/08/brs-buy-ship-pay-reference-data-model-bsp-rdm",
+        "https://unece.org/trade/uncefact/rdm",
+        "https://vocabulary.uncefact.org/about"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "Buy-Ship-Pay Reference Data Model",
+      "types": [
+        "Schema"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q143235469"
+    },
+    {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/bwmd-ontology/",
       "catalogSection": "resources",
@@ -31857,6 +32090,7 @@
         }
       ],
       "documentation": [
+        "https://caligraph.org/resources.html",
         "https://github.com/nheist/CaLiGraph",
         "https://madoc.bib.uni-mannheim.de/70765/1/heist-paulheim-2025-caligraph-a-knowledge-graph-from-wikipedia-categories-and-lists.pdf"
       ],
@@ -31955,7 +32189,19 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q138362428",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q125730463",
+              "target": "http://www.wikidata.org/entity/Q138362428"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q125730463"
     },
     {
@@ -34575,6 +34821,18 @@
           }
         },
         {
+          "label": "Creative Commons Attribution 3.0 Unported",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q55118272-5D19B5B5-DBB3-4FE5-B41E-BFF72A828092",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q14947546"
+          }
+        },
+        {
           "label": "http://cbo.biocomplexity.indiana.edu",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
@@ -34588,6 +34846,38 @@
         }
       ],
       "homepage": "http://cbo.biocomplexity.indiana.edu",
+      "latestRelease": {
+        "dates": [],
+        "qualifiers": {},
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/734aefff968d38a5db2c7fa1bf7f1b32e39a9b57": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-28T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://cbo.biocomplexity.indiana.edu/"
+              },
+              {
+                "type": "uri",
+                "value": "https://cbo.biocomplexity.indiana.edu/svn/cbo/trunk/CBO_1_1_2.owl"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q55118272-1E1AE654-3792-4259-93BE-4CC7B2E6D7B2",
+        "version": "1.1.2"
+      },
+      "latestVersion": "1.1.2",
+      "licenses": [
+        "Creative Commons Attribution 3.0 Unported"
+      ],
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -34622,6 +34912,17 @@
         "Ontology"
       ],
       "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q28729320",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q55118272",
+              "target": "http://www.wikidata.org/entity/Q28729320"
+            }
+          ]
+        },
         {
           "id": "http://www.wikidata.org/entity/Q4866972",
           "sources": [
@@ -35239,7 +35540,7 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/cell-line-ontology-hpscreg/",
-      "catalogSection": "datasets",
+      "catalogSection": "resources",
       "categories": [
         "Life sciences"
       ],
@@ -35325,9 +35626,165 @@
       "sourceRepo": "https://github.com/CLO-ontology/hPSCreg-CLO",
       "title": "Cell Line Ontology - hPSCreg",
       "types": [
-        "KnowledgeGraph"
+        "KnowledgeGraph",
+        "Ontology"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q114667913",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q114667913"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q1406710",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q1406710"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q16251642",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q16251642"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q19404626",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q19404626"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q21039006",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q21039006"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q28729320",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q28729320"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q4836352",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q4836352"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q5282129",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q5282129"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q55118285",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q55118285"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q55118569",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q55118569"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q55118584",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q55118584"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q7876491",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q7876491"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q81661736",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q81661736"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q81661752",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138494162",
+              "target": "http://www.wikidata.org/entity/Q81661752"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q138494162"
     },
     {
@@ -151875,6 +152332,7 @@
         "Library & Cultural Heritage"
       ],
       "category": "Library & Cultural Heritage",
+      "description": "knowledge graph of Irish historical people, places, offices and organizations",
       "detailStatements": [
         {
           "label": "https://kg.virtualtreasury.ie/",
@@ -151908,7 +152366,7 @@
         "activities": [],
         "assessment": {
           "limitedText": true,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -151933,7 +152391,19 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q624005",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q135184770",
+              "target": "http://www.wikidata.org/entity/Q624005"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q135184770"
     },
     {
@@ -152322,6 +152792,9 @@
           }
         }
       ],
+      "documentation": [
+        "https://knowwheregraph.github.io/"
+      ],
       "homepage": "https://knowwheregraph.org/",
       "sharedTags": {
         "activities": [],
@@ -152352,7 +152825,41 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q5533918",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q133862523",
+              "target": "http://www.wikidata.org/entity/Q5533918"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q62210191",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q133862523",
+              "target": "http://www.wikidata.org/entity/Q62210191"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q62211950",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q133862523",
+              "target": "http://www.wikidata.org/entity/Q62211950"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q133862523"
     },
     {
@@ -167785,9 +168292,34 @@
             "type": "uri",
             "value": "https://portal.mardi4nfdi.de"
           }
+        },
+        {
+          "label": "Creative Commons Attribution-ShareAlike 4.0 International",
+          "property": "http://www.wikidata.org/entity/P275",
+          "propertyLabel": "copyright license",
+          "qualifiers": [
+            {
+              "label": "data",
+              "property": "http://www.wikidata.org/entity/P518",
+              "propertyLabel": "applies to part",
+              "value": {
+                "type": "uri",
+                "value": "http://www.wikidata.org/entity/Q42848"
+              }
+            }
+          ],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142216594-6B6E9476-629A-4BBB-B94C-4C7C35977FE7",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q18199165"
+          }
         }
       ],
       "homepage": "https://portal.mardi4nfdi.de",
+      "licenses": [
+        "Creative Commons Attribution-ShareAlike 4.0 International"
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -167817,7 +168349,19 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q967960",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142216594",
+              "target": "http://www.wikidata.org/entity/Q967960"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q142216594"
     },
     {
@@ -169312,7 +169856,19 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q967960",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q829984",
+              "target": "http://www.wikidata.org/entity/Q967960"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q829984"
     },
     {
@@ -185356,7 +185912,41 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q12159796",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q20641742",
+              "target": "http://www.wikidata.org/entity/Q12159796"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q135085",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q20641742",
+              "target": "http://www.wikidata.org/entity/Q135085"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q741108",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q20641742",
+              "target": "http://www.wikidata.org/entity/Q741108"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q20641742"
     },
     {
@@ -205959,7 +206549,7 @@
     {
       "aliases": [],
       "canonicalUrl": "https://openknowledgegraphs.com/resource/en-q138524227/",
-      "catalogSection": "datasets",
+      "catalogSection": "resources",
       "categories": [
         "Life Sciences & Healthcare"
       ],
@@ -205977,9 +206567,49 @@
             "type": "uri",
             "value": "https://github.com/odnae"
           }
+        },
+        {
+          "label": "https://github.com/odnae/odnae",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q138524227-7382613A-6BC5-4CEA-BBDC-EDF7B204ED09",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/odnae/odnae"
+          }
         }
       ],
+      "downloads": [
+        "https://raw.githubusercontent.com/odnae/odnae/master/src/ontology/odnae_merged.owl"
+      ],
       "homepage": "https://github.com/odnae",
+      "latestRelease": {
+        "dates": [],
+        "qualifiers": {},
+        "rank": "http://wikiba.se/ontology#NormalRank",
+        "references": {
+          "http://www.wikidata.org/reference/f1cdcf6cdaf608ab0a02c3e852b575a77e49853f": {
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-28T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/odnae/odnae/blob/dd98ee819d59c6fb208de1c1764d14be6c45bc71/src/ontology/odnae_merged.owl"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q138524227-76C0B005-970D-49BA-A0C0-0EC70D181E09",
+        "version": "Vision Release; 1.0.13"
+      },
+      "latestVersion": "Vision Release; 1.0.13",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -206006,11 +206636,102 @@
         ],
         "tools": []
       },
+      "sourceRepo": "https://github.com/odnae/odnae",
       "title": "Ontology of Drug Neuropathy Adverse Events",
       "types": [
-        "KnowledgeGraph"
+        "KnowledgeGraph",
+        "Ontology"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q135085",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138524227",
+              "target": "http://www.wikidata.org/entity/Q135085"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q21008030",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138524227",
+              "target": "http://www.wikidata.org/entity/Q21008030"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q28729320",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138524227",
+              "target": "http://www.wikidata.org/entity/Q28729320"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q4866972",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138524227",
+              "target": "http://www.wikidata.org/entity/Q4866972"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q55118360",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138524227",
+              "target": "http://www.wikidata.org/entity/Q55118360"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q55118497",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138524227",
+              "target": "http://www.wikidata.org/entity/Q55118497"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q7095051",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138524227",
+              "target": "http://www.wikidata.org/entity/Q7095051"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q902623",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138524227",
+              "target": "http://www.wikidata.org/entity/Q902623"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q138524227"
     },
     {
@@ -211324,7 +212045,30 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q11739703",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q109498259",
+              "target": "http://www.wikidata.org/entity/Q11739703"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q7649586",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q109498259",
+              "target": "http://www.wikidata.org/entity/Q7649586"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q109498259"
     },
     {
@@ -216890,7 +217634,63 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q12159796",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q7144881",
+              "target": "http://www.wikidata.org/entity/Q12159796"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q135085",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q7144881",
+              "target": "http://www.wikidata.org/entity/Q135085"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q138524178",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q7144881",
+              "target": "http://www.wikidata.org/entity/Q138524178"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q4914639",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q7144881",
+              "target": "http://www.wikidata.org/entity/Q4914639"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q902623",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q7144881",
+              "target": "http://www.wikidata.org/entity/Q902623"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q7144881"
     },
     {
@@ -218906,7 +219706,19 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q138494065",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138362276",
+              "target": "http://www.wikidata.org/entity/Q138494065"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q138362276"
     },
     {
@@ -224452,6 +225264,18 @@
       "description": "controlled vocabulary of over 10,000 subject area terms covering the wide range of research topics included the PLOS (Public Library of Science) journals",
       "detailStatements": [
         {
+          "label": "https://github.com/PLOS/plos-thesaurus",
+          "property": "http://www.wikidata.org/entity/P1324",
+          "propertyLabel": "source code repository URL",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q111585368-03786BA6-2D72-4130-AF2D-A317D5150E9A",
+          "value": {
+            "type": "uri",
+            "value": "https://github.com/PLOS/plos-thesaurus"
+          }
+        },
+        {
           "label": "https://bioportal.bioontology.org/ontologies/PLOSTHES",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
@@ -224622,12 +225446,25 @@
         ],
         "tools": []
       },
+      "sourceRepo": "https://github.com/PLOS/plos-thesaurus",
       "title": "PLOS Thesaurus",
       "types": [
         "ControlledVocabulary",
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q142068781",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q111585368",
+              "target": "http://www.wikidata.org/entity/Q142068781"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q111585368"
     },
     {
@@ -230481,7 +231318,52 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q55118298",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138362305",
+              "target": "http://www.wikidata.org/entity/Q55118298"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q55118609",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138362305",
+              "target": "http://www.wikidata.org/entity/Q55118609"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q81661826",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138362305",
+              "target": "http://www.wikidata.org/entity/Q81661826"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q902623",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q138362305",
+              "target": "http://www.wikidata.org/entity/Q902623"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q138362305"
     },
     {
@@ -262175,6 +263057,17 @@
       ],
       "uses": [
         {
+          "id": "http://www.wikidata.org/entity/Q44955364",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q136023607",
+              "target": "http://www.wikidata.org/entity/Q44955364"
+            }
+          ]
+        },
+        {
           "id": "http://www.wikidata.org/entity/Q54872",
           "sources": [
             {
@@ -269260,8 +270153,21 @@
             "type": "literal",
             "value": "bioportal-soy"
           }
+        },
+        {
+          "label": "https://www.soybase.org/tools/ontology/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q99543619-DEFB2E1A-AC82-4A45-BFE8-8FE54652A286",
+          "value": {
+            "type": "uri",
+            "value": "https://www.soybase.org/tools/ontology/"
+          }
         }
       ],
+      "homepage": "https://www.soybase.org/tools/ontology/",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -271718,9 +272624,24 @@
       ],
       "category": "Government & Public Sector",
       "description": "standardized Japanese-English dictionary for terms used in Japanese statutes",
+      "detailStatements": [
+        {
+          "label": "https://www.japaneselawtranslation.go.jp/en/dicts",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q114354772-AEB438C7-9444-43CC-99A0-441FD9E61673",
+          "value": {
+            "type": "uri",
+            "value": "https://www.japaneselawtranslation.go.jp/en/dicts"
+          }
+        }
+      ],
       "downloads": [
         "https://www.japaneselawtranslation.go.jp/ja/dicts/download"
       ],
+      "homepage": "https://www.japaneselawtranslation.go.jp/en/dicts",
       "partOf": "Japanese Law Translation",
       "sharedTags": {
         "activities": [],
@@ -272666,7 +273587,8 @@
         }
       ],
       "documentation": [
-        "http://stadtplan.bonn.de/strassenkataster.html"
+        "http://stadtplan.bonn.de/strassenkataster.html",
+        "https://www.govdata.de/suche/daten/strassenliste-strassenamen-strassenverzeichnis-bestehende-strassen"
       ],
       "licenses": [
         "Creative Commons CC0 License"
@@ -273734,6 +274656,9 @@
             "value": "bioportal-shr"
           }
         }
+      ],
+      "documentation": [
+        "https://bioportal.bioontology.org/ontologies/SHR"
       ],
       "sharedTags": {
         "activities": [],
@@ -276337,7 +277262,30 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q106976593",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q141370105",
+              "target": "http://www.wikidata.org/entity/Q106976593"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q7865431",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q141370105",
+              "target": "http://www.wikidata.org/entity/Q7865431"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q141370105"
     },
     {
@@ -276567,7 +277515,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.2bef88401628a355d4f7a3ac/1529494123614/Nyord%201990k.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c27f/1620582672814/Nyordslistan%201990.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -276613,7 +277561,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.2bef88401628a355d4f7a3ad/1529494123627/Nyord%201991k.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c27e/1620582672789/Nyordslistan%201991.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -276659,7 +277607,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.2bef88401628a355d4f7a3ae/1529494123511/Nyord%201992k.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c27d/1620582672756/Nyordslistan%201992.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -276705,7 +277653,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.2bef88401628a355d4f7a3af/1529494123528/Nyord%201993k.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c27c/1620582672707/Nyordslistan%201993.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -276751,7 +277699,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.2bef88401628a355d4f7a3b0/1529494123432/Nyord%201994k.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c27b/1620582672674/Nyordslistan%201994.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -276797,7 +277745,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.2bef88401628a355d4f7a3b1/1529494123495/Nyord%201995k.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c27a/1620582672641/Nyordslistan%201995.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -276843,7 +277791,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.2bef88401628a355d4f7a3b2/1529494123349/Nyord%201996k.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c279/1620582672567/Nyordslistan%201996.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -276889,7 +277837,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.2bef88401628a355d4f7a3b3/1529494123372/Nyord%201997k.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c278/1620582672530/Nyordslistan%201997.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -276935,7 +277883,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.2bef88401628a355d4f7a3b4/1529494123390/Nyord%201998k.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c277/1620582672454/Nyordslistan%201998.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -276981,7 +277929,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.2bef88401628a355d4f7a3b5/1529494123408/Nyord%201999k.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c276/1620582672412/Nyordslistan%201999.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -277027,7 +277975,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.5e02b54a144bbda8e9b2b3/1529494353495/nyord2001.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c274/1620582672374/Nyordslistan%202001.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -277073,7 +278021,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.5e02b54a144bbda8e9b2b1/1529494353447/nyord2002.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c273/1620582672360/Nyordslistan%202002.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -277119,7 +278067,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.5e02b54a144bbda8e9b2af/1529494353602/nyord2003.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c272/1620582672346/Nyordslistan%202003.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -277165,7 +278113,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.5e02b54a144bbda8e9b2ad/1529494353576/nyord2004.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c271/1620582672326/Nyordslistan%202004.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -277211,7 +278159,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.5e02b54a144bbda8e9b2a8/1529494353771/nyord2006.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c26f/1620582672287/Nyordslistan%202006.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -277257,7 +278205,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.5e02b54a144bbda8e9b2a6/1529494353779/nyord%202007.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c26e/1620582672275/Nyordslistan%202007.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -277303,7 +278251,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.5e02b54a144bbda8e9b2a4/1529494353726/Nyord%202008.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c26d/1620582672263/Nyordslistan%202008.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -277349,7 +278297,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.5e02b54a144bbda8e9b2a2/1529494353765/nyord%202009.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c26c/1620582672251/Nyordslistan%202009.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -277395,7 +278343,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.5e02b54a144bbda8e9b2a0/1529494353716/Spr%C3%A5kr%C3%A5dets%20nyordslista%202010%20webb2.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c26b/1620582672234/Nyordslistan%202010.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -277441,7 +278389,7 @@
       "category": "Language & Linguistics",
       "description": "annual list of new Swedish words and expressions, published by the Swedish Language Council",
       "downloads": [
-        "https://www.isof.se/download/18.5e02b54a144bbda8e9b29e/1529494403789/nyordslista2011.pdf"
+        "https://www.isof.se/download/18.5d2bf5ad1791d0816f4c26a/1620582672218/Nyordslistan%202011.pdf"
       ],
       "sharedTags": {
         "activities": [],
@@ -278055,6 +279003,21 @@
       ],
       "category": "Finance & Business",
       "description": "Swedish industry standard economic classification system",
+      "detailStatements": [
+        {
+          "label": "https://www.scb.se/en/documentation/classifications-and-standards/swedish-standard-industrial-classification-sni/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q124654519-F7A3040E-2A0D-4434-93DF-A2092E4EB325",
+          "value": {
+            "type": "uri",
+            "value": "https://www.scb.se/en/documentation/classifications-and-standards/swedish-standard-industrial-classification-sni/"
+          }
+        }
+      ],
+      "homepage": "https://www.scb.se/en/documentation/classifications-and-standards/swedish-standard-industrial-classification-sni/",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -278110,8 +279073,21 @@
             "type": "literal",
             "value": "/m/04yf5xc"
           }
+        },
+        {
+          "label": "https://www.scb.se/en/documentation/classifications-and-standards/swedish-standard-industrial-classification-sni/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q7654861-181C931A-72BD-4601-B0DE-CC3F58E0D833",
+          "value": {
+            "type": "uri",
+            "value": "https://www.scb.se/en/documentation/classifications-and-standards/swedish-standard-industrial-classification-sni/"
+          }
         }
       ],
+      "homepage": "https://www.scb.se/en/documentation/classifications-and-standards/swedish-standard-industrial-classification-sni/",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -278519,6 +279495,9 @@
             "value": "bioportal-sso"
           }
         }
+      ],
+      "documentation": [
+        "https://bioportal.bioontology.org/ontologies/SSO"
       ],
       "sharedTags": {
         "activities": [],
@@ -281192,6 +282171,21 @@
       ],
       "category": "Technology & Web",
       "description": "Thesaurus developed by the Vienna Museum of Science and Technology",
+      "detailStatements": [
+        {
+          "label": "https://term.museum-digital.de/technikthesaurus/tag/tree",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q126952454-872B4B12-6EF8-41CC-924B-B4C0CF78AA4A",
+          "value": {
+            "type": "uri",
+            "value": "https://term.museum-digital.de/technikthesaurus/tag/tree"
+          }
+        }
+      ],
+      "homepage": "https://term.museum-digital.de/technikthesaurus/tag/tree",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -282887,8 +283881,8 @@
       "category": "Life Sciences & Healthcare",
       "description": "international standards for human anatomic terminology",
       "documentation": [
-        "http://www.unifr.ch/ifaa/",
         "https://fipat.library.dal.ca/TA2/",
+        "https://ifaa.unifr.ch/",
         "https://www.ifaa.net/committees/anatomical-terminology-fipat/",
         "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740970/"
       ],
@@ -283043,7 +284037,7 @@
         }
       ],
       "downloads": [
-        "https://www4.unifr.ch/ifaa/Public/EntryPage/TH08Book.html"
+        "https://ifaa.unifr.ch/Public/EntryPage/TH08Book.html"
       ],
       "sharedTags": {
         "activities": [],
@@ -283995,7 +284989,7 @@
       "description": "controlled vocabulary used for describing items of museum collections",
       "detailStatements": [
         {
-          "label": "http://www.tesauromuseus.com.br",
+          "label": "https://www.redarte.org.br/tesauros/",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [
@@ -284013,11 +285007,11 @@
           "statement": "http://www.wikidata.org/entity/statement/Q97732428-fdb07154-47c1-39c8-ed8a-8d0a3f675dd7",
           "value": {
             "type": "uri",
-            "value": "http://www.tesauromuseus.com.br"
+            "value": "https://www.redarte.org.br/tesauros/"
           }
         }
       ],
-      "homepage": "http://www.tesauromuseus.com.br",
+      "homepage": "https://www.redarte.org.br/tesauros/",
       "partOf": "Museum of the City of Rio de Janeiro",
       "sharedTags": {
         "activities": [],
@@ -284349,6 +285343,9 @@
             "value": "哲学字彙"
           }
         }
+      ],
+      "documentation": [
+        "https://www2.ninjal.ac.jp/textdb_dataset/en/tgzi/"
       ],
       "sharedTags": {
         "activities": [],
@@ -285804,6 +286801,21 @@
       ],
       "category": "Life Sciences & Healthcare",
       "description": "an ontology to fill the gap in formal semantics for the definition of types of associations described between a gene and a disease in biological databases",
+      "detailStatements": [
+        {
+          "label": "https://www.disgenet.com/docs?section=assoctypeont",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q19671214-5BE77CB4-CB28-4FD2-891B-75DF7B4269E1",
+          "value": {
+            "type": "uri",
+            "value": "https://www.disgenet.com/docs?section=assoctypeont"
+          }
+        }
+      ],
+      "homepage": "https://www.disgenet.com/docs?section=assoctypeont",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -286511,7 +287523,30 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q106976593",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q104955565",
+              "target": "http://www.wikidata.org/entity/Q106976593"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q136339826",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q104955565",
+              "target": "http://www.wikidata.org/entity/Q136339826"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q104955565"
     },
     {
@@ -289930,6 +290965,9 @@
       ],
       "category": "Library & Cultural Heritage",
       "description": "list of terms describing the roles a person can have in a source",
+      "documentation": [
+        "https://terms.personsincontext.org/ThesaurusHistorischePersoonsgegevens/44"
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -289971,6 +291009,9 @@
       ],
       "category": "Library & Cultural Heritage",
       "description": "list of terms for the type of source in which a person is mentioned",
+      "documentation": [
+        "https://terms.personsincontext.org/ThesaurusHistorischePersoonsgegevens/523"
+      ],
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -291553,7 +292594,7 @@
       "description": "ontology for the anatomy of the tick families Ixodidae and Argassidae",
       "detailStatements": [
         {
-          "label": "https://www.vectorbase.org/ontology-browser",
+          "label": "https://github.com/VEuPathDB-ontology/TADS",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -291561,11 +292602,11 @@
           "statement": "http://www.wikidata.org/entity/statement/Q81661811-6BFB3430-9EE6-4392-83BA-A322D7BBF03B",
           "value": {
             "type": "uri",
-            "value": "https://www.vectorbase.org/ontology-browser"
+            "value": "https://github.com/VEuPathDB-ontology/TADS"
           }
         }
       ],
-      "homepage": "https://www.vectorbase.org/ontology-browser",
+      "homepage": "https://github.com/VEuPathDB-ontology/TADS",
       "partOf": "BLOD: Biomedical Linked Open Datasets",
       "sharedTags": {
         "activities": [],
@@ -292275,6 +293316,43 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q138493776"
+    },
+    {
+      "aliases": [
+        "UN/CEFACT Recommendation 24",
+        "UNECE Recommendation 24 code list"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/trade-and-transport-status-codes/",
+      "catalogSection": "resources",
+      "categories": [],
+      "creators": [
+        {
+          "name": "UN/CEFACT",
+          "type": "Organization",
+          "wikidataId": "https://www.wikidata.org/wiki/Q1023321"
+        }
+      ],
+      "description": "UN/CEFACT code list for transport status information under UNECE Recommendation 24",
+      "documentation": [
+        "https://service.unece.org/trade/uncefact/vocabulary/rec24/",
+        "https://unece.org/trade/uncefact/cl-recommendations"
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "Trade and Transport Status Codes",
+      "types": [
+        "ControlledVocabulary"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q143235474"
     },
     {
       "aliases": [],
@@ -293765,7 +294843,19 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q3475322",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q142575363",
+              "target": "http://www.wikidata.org/entity/Q3475322"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q142575363"
     },
     {
@@ -295582,6 +296672,90 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q96232765"
+    },
+    {
+      "aliases": [
+        "Common Locale Data Repository",
+        "UNLOCODE",
+        "United Nations Code for Trade and Transport Locations"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/resource/un-locode/",
+      "catalogSection": "resources",
+      "categories": [],
+      "description": "geographic coding scheme",
+      "detailStatements": [
+        {
+          "label": "/m/01klxt",
+          "property": "http://www.wikidata.org/entity/P646",
+          "propertyLabel": "Freebase ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q499348-406510C5-3712-4EFC-BC4A-B4B284E0544A",
+          "value": {
+            "type": "literal",
+            "value": "/m/01klxt"
+          }
+        },
+        {
+          "label": "https://unlocode.unece.org/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q499348-C9BA2D7A-977B-441B-8D37-C51EA2A0052A",
+          "value": {
+            "type": "uri",
+            "value": "https://unlocode.unece.org/"
+          }
+        },
+        {
+          "label": "UNLOCODE",
+          "property": "http://www.wikidata.org/entity/P8408",
+          "propertyLabel": "KBpedia ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q499348-F43C34A6-A815-4836-AFFB-A967368A769E",
+          "value": {
+            "type": "literal",
+            "value": "UNLOCODE"
+          }
+        }
+      ],
+      "documentation": [
+        "https://unlocode.unece.org/docs/skos-vocabulary/"
+      ],
+      "downloads": [
+        "https://unlocode.unece.org/downloads/unlocode-skos-latest.zip"
+      ],
+      "homepage": "https://unlocode.unece.org/",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": true,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "UN/LOCODE",
+      "types": [
+        "ControlledVocabulary"
+      ],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q142068781",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q499348",
+              "target": "http://www.wikidata.org/entity/Q142068781"
+            }
+          ]
+        }
+      ],
+      "wikidataId": "https://www.wikidata.org/wiki/Q499348"
     },
     {
       "aliases": [],
@@ -299225,11 +300399,24 @@
             "type": "literal",
             "value": "/m/0gfm40"
           }
+        },
+        {
+          "label": "https://www.ons.gov.uk/methodology/classificationsandstandards/ukstandardindustrialclassificationofeconomicactivities",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q17027708-B183C7BF-8575-4886-8C7E-E73A9FE31EE3",
+          "value": {
+            "type": "uri",
+            "value": "https://www.ons.gov.uk/methodology/classificationsandstandards/ukstandardindustrialclassificationofeconomicactivities"
+          }
         }
       ],
       "documentation": [
         "https://www.ons.gov.uk/methodology/classificationsandstandards/ukstandardindustrialclassificationofeconomicactivities/uksic2007"
       ],
+      "homepage": "https://www.ons.gov.uk/methodology/classificationsandstandards/ukstandardindustrialclassificationofeconomicactivities",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -300242,7 +301429,19 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q830106",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q141412248",
+              "target": "http://www.wikidata.org/entity/Q830106"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q141412248"
     },
     {
@@ -304409,18 +305608,6 @@
       "description": "ontology for vital signs measurement and physiological monitoring",
       "detailStatements": [
         {
-          "label": "http://www.heppnetz.de/ontologies/vso/ns.owl",
-          "property": "http://www.wikidata.org/entity/P856",
-          "propertyLabel": "official website",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q55118648-28BF6211-B225-40DE-9C11-7C0BF0BD5998",
-          "value": {
-            "type": "uri",
-            "value": "http://www.heppnetz.de/ontologies/vso/ns.owl"
-          }
-        },
-        {
           "label": "705",
           "property": "http://www.wikidata.org/entity/P2689",
           "propertyLabel": "BARTOC ID",
@@ -306356,6 +307543,18 @@
       "description": "Germany's statistical goods classification for foreign trade statistics, maintained by the Statistisches Bundesamt, based on the EU Combined Nomenclature and ultimately derived from the Harmonized System",
       "detailStatements": [
         {
+          "label": "https://www.destatis.de/DE/Methoden/Klassifikationen/Aussenhandel/warenverzeichnis-aussenhandel-db-reguvis.html",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q1407516-2C00B805-5F6D-4AB6-888A-C85E847C57A0",
+          "value": {
+            "type": "uri",
+            "value": "https://www.destatis.de/DE/Methoden/Klassifikationen/Aussenhandel/warenverzeichnis-aussenhandel-db-reguvis.html"
+          }
+        },
+        {
           "label": "/g/1222z843",
           "property": "http://www.wikidata.org/entity/P2671",
           "propertyLabel": "Google Knowledge Graph ID",
@@ -306368,6 +307567,7 @@
           }
         }
       ],
+      "homepage": "https://www.destatis.de/DE/Methoden/Klassifikationen/Aussenhandel/warenverzeichnis-aussenhandel-db-reguvis.html",
       "sharedTags": {
         "activities": [],
         "assessment": {
@@ -312233,18 +313433,6 @@
       "detailStatements": [
         {
           "label": "https://www.i3s.unice.fr/~fmichel/xr2rml_specification.html",
-          "property": "http://www.wikidata.org/entity/P1324",
-          "propertyLabel": "source code repository URL",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q140706305-15924D41-20EE-46EF-AA45-F6B49F8E8B3F",
-          "value": {
-            "type": "uri",
-            "value": "https://www.i3s.unice.fr/~fmichel/xr2rml_specification.html"
-          }
-        },
-        {
-          "label": "https://www.i3s.unice.fr/~fmichel/xr2rml_specification.html",
           "property": "http://www.wikidata.org/entity/P856",
           "propertyLabel": "official website",
           "qualifiers": [],
@@ -312316,7 +313504,6 @@
           }
         ]
       },
-      "sourceRepo": "https://www.i3s.unice.fr/~fmichel/xr2rml_specification.html",
       "title": "xR2RML",
       "types": [
         "Ontology"
@@ -312920,7 +314107,19 @@
       "types": [
         "KnowledgeGraph"
       ],
-      "uses": [],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q3475322",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q8045810",
+              "target": "http://www.wikidata.org/entity/Q3475322"
+            }
+          ]
+        }
+      ],
       "wikidataId": "https://www.wikidata.org/wiki/Q8045810"
     },
     {
