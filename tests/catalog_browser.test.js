@@ -2095,6 +2095,7 @@ test("legacy job links keep search and freshness on the dedicated board", () => 
 test("a new search spans all catalog types and counts each Wikidata ID once", async () => {
   const resources = syntheticItems(3, "Resource");
   resources[1].types = ["KnowledgeGraph", "Ontology"];
+  resources[1].uses = [{ id: resources[0].wikidataId }];
   resources[2].types = ["Dataset"];
   const software = [{ ...resources[0], title: "Alternative name" }];
   const app = await createApp({
@@ -2102,8 +2103,9 @@ test("a new search spans all catalog types and counts each Wikidata ID once", as
     payloads: defaultPayloads(resources, software),
     setup(window, document) {
       for (const key of ["all", "datasets"]) {
-        append(document, document.root, "button", { id: "tab-" + key, attributes: { "data-tab": key } });
-        append(document, document.root, "section", { id: "panel-" + key });
+        append(document, document.root, "button", { id: "tab-" + key, attributes: { role: "tab" } }).dataset.tab = key;
+        const panel = append(document, document.root, "section", { id: "panel-" + key });
+        append(document, panel, "tbody", { id: key + "-table-body" });
       }
       for (const key of ["all", "ontologies", "datasets", "software"]) {
         append(document, document.root, "span", { id: "count-" + key });
@@ -2122,4 +2124,10 @@ test("a new search spans all catalog types and counts each Wikidata ID once", as
   assert.equal(get("count-software").textContent, "0");
   assert.equal(get("count-datasets").textContent, "1");
   assert.ok(!app.fetchRequests.some(r => r.path.includes("jobs.json")));
+  assert.equal(get("all-table-body").children[0].children.length, 7);
+  get("tab-datasets").dispatch("click");
+  const cells = get("datasets-table-body").children[0].children;
+  assert.equal(cells.length, 7);
+  assert.equal(cells[2].textContent, "Knowledge Graph, Ontology");
+  assert.equal(cells[3].textContent, resources[0].title);
 });

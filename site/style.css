@@ -986,7 +986,7 @@ html[data-color-family="artifact"] .detail-page .detail-category { background:rg
 .board .card { min-width: 0; overflow-wrap: anywhere; }
 
 /* Unified catalog */
-#recent-activity[hidden], .catalog-matches[hidden] { display: none; }
+#recent-activity[hidden] { display: none; }
 body:not(.board) #catalog-controls {
   .controls-row { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
   .search-wrap { max-width: none; flex: 1 1 320px; min-width: 0; }
@@ -1005,25 +1005,9 @@ body:not(.board) #catalog-controls {
     .search-field input { min-width: 0; }
   }
 }
-.catalog-matches {
-  border: 1px solid var(--line-soft);
-  border-radius: 10px;
-  .match { display: grid; grid-template-columns: minmax(0,1fr) minmax(170px,23%) 112px; gap: 22px; padding: 21px 23px; align-items: start; overflow-wrap: anywhere; }
-  .match + .match { border-top: 1px solid var(--line-soft); }
-  h3 { font: inherit; font-weight: 650; margin: 0; font-size: 1.09rem; }
-  p, .qid { font-size: .92rem; line-height: 1.45; margin: 5px 0 0; }
-  p { color: var(--text-muted); }
-  .uses { font-size: .85rem; color: inherit; }
-  .aux { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 4px; }
-  .aux span { width: 100%; color: var(--text-muted); font-size: .88rem; }
-  .qid { justify-self: end; font-size: .83rem; }
-  .chip { font-size: .78rem; line-height: 1.35; font-weight: 650; padding: 3px 9px; border-radius: 5px; text-decoration: none; }
-  .chip.ontologies { background: #e1edff; color: #244d7b; }
-  .chip.software { background: #eee7fa; color: #5d4081; }
-  .chip.datasets { background: #dcefe6; color: #17583d; }
-  .empty { margin: 20px; }
-  @media (max-width: 690px) {
-    .match { grid-template-columns: 1fr auto; gap: 14px; padding: 16px; }
-    .info { grid-column: 1/-1; }
-  }
-}
+:is(#panel-all, #panel-datasets) .resource-table td { overflow-wrap: anywhere; }
+:is(#panel-all, #panel-datasets) .resource-table td:first-child { width: 17%; }
+:is(#panel-all, #panel-datasets) .resource-table .description-cell { width: 23%; }
+:is(#panel-all, #panel-datasets) .resource-table .link-cell { min-width: 6.5rem; }
+:is(#panel-all, #panel-datasets) .resource-table td:nth-child(3) { min-width: 7.75rem; overflow-wrap: normal; }
+#panel-datasets .resource-table td:nth-child(4) { width: 15%; }

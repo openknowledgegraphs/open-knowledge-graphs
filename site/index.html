@@ -106,7 +106,7 @@
     }
     </script>
   <link rel="stylesheet" href="./shared-tags.css?v=a323037e901c">
-    <link rel="stylesheet" href="./style.css?v=a02e77078cd1">
+    <link rel="stylesheet" href="./style.css?v=3a7f57efb3c0">
   </head>
   <body>
     <a class="skip-link" href="#catalog">Skip to catalog</a>
@@ -338,8 +338,98 @@
         <div id="software-cards" class="cards" aria-label="Software cards"></div>
       </section>
 
-      <section id="panel-all" role="tabpanel" aria-labelledby="tab-all" class="catalog-matches" hidden></section>
-      <section id="panel-datasets" role="tabpanel" aria-labelledby="tab-datasets" class="catalog-matches" hidden></section>
+      <section
+        id="panel-all"
+        class="panel" hidden
+        role="tabpanel"
+        aria-labelledby="tab-all"
+        data-panel="all"
+      >
+        <h2 class="sr-only">All catalog entries</h2>
+        <div class="table-shell">
+          <table class="resource-table">
+            <caption class="sr-only">
+              All catalog entries.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">
+                  <button class="sort-button" data-sort="title" aria-label="Sort by title" type="button">
+                    Title
+                  </button>
+                </th>
+                <th scope="col">Description</th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="types" aria-label="Sort by resource type" type="button">
+                    Type
+                  </button>
+                </th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="licenses" aria-label="Sort by license" type="button">
+                    License
+                  </button>
+                </th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="partOf" aria-label="Sort by parent project" type="button">
+                    Part Of
+                  </button>
+                </th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="releaseDate" aria-label="Sort by latest release date" type="button">Latest release</button>
+                </th>
+                <th scope="col">Links</th>
+              </tr>
+            </thead>
+            <tbody id="all-table-body"></tbody>
+          </table>
+        </div>
+        <div id="all-cards" class="cards" aria-label="All catalog entries cards"></div>
+      </section>
+      <section
+        id="panel-datasets"
+        class="panel" hidden
+        role="tabpanel"
+        aria-labelledby="tab-datasets"
+        data-panel="datasets"
+      >
+        <h2 class="sr-only">Datasets and knowledge graphs</h2>
+        <div class="table-shell">
+          <table class="resource-table">
+            <caption class="sr-only">
+              Datasets and knowledge graphs.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">
+                  <button class="sort-button" data-sort="title" aria-label="Sort by title" type="button">
+                    Title
+                  </button>
+                </th>
+                <th scope="col">Description</th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="types" aria-label="Sort by resource type" type="button">
+                    Type
+                  </button>
+                </th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="uses" aria-label="Sort by uses" type="button">Uses</button>
+                </th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="licenses" aria-label="Sort by license" type="button">
+                    License
+                  </button>
+                </th>
+                <th scope="col">
+                  <button class="sort-button" data-sort="releaseDate" aria-label="Sort by latest release date" type="button">Latest release</button>
+                </th>
+                <th scope="col">Links</th>
+              </tr>
+            </thead>
+            <tbody id="datasets-table-body"></tbody>
+          </table>
+        </div>
+        <div id="datasets-cards" class="cards" aria-label="Datasets and knowledge graphs cards"></div>
+      </section>
 
 
       <nav id="catalog-pagination" class="pagination" aria-label="Catalog pages" hidden>
@@ -399,6 +489,6 @@
     </script>
     <script src="./contribute.js?v=a5bdfab72db5" defer></script>
     <script src="./shared-tags.js?v=5cc362186aa8" defer></script>
-    <script src="./app.js?v=03b99acfffc7" defer></script>
+    <script src="./app.js?v=2dc9517f4539" defer></script>
   </body>
 </html>

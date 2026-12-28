@@ -64,8 +64,8 @@
   let SOFTWARE_TYPE_ID_TO_LABEL = new Map([["all", "All"]]);
 
   const TAB_DEFAULT_SORT = {
-    all: { sort: "title", order: "asc" },
-    datasets: { sort: "title", order: "asc" },
+    all: { sort: "documentationScore", order: "desc" },
+    datasets: { sort: "documentationScore", order: "desc" },
     ontologies: { sort: "documentationScore", order: "desc" },
     software: { sort: "releaseDate", order: "desc" },
     jobs: { sort: "firstSeenAt", order: "desc" },
@@ -73,7 +73,7 @@
 
   const tabSorts = new Map();
   const SORT_LABELS = {
-    title: "Title", types: "Resource type", licenses: "License", partOf: "Parent project",
+    title: "Title", uses: "Uses", types: "Resource type", licenses: "License", partOf: "Parent project",
     documentationScore: "Metadata completeness", releaseDate: "Latest release",
     latestVersion: "Latest version", employer: "Employer", location: "Location",
     remote: "Workplace", firstSeenAt: "Added to OKG", datePosted: "Date posted",
@@ -81,26 +81,32 @@
   };
 
   const SORT_FIELDS = {
-    all: new Set(["title"]),
-    datasets: new Set(["title"]),
+    all: new Set(["title", "types", "licenses", "partOf", "releaseDate", "documentationScore"]),
+    datasets: new Set(["title", "types", "uses", "licenses", "releaseDate", "documentationScore"]),
     ontologies: new Set(["title", "types", "licenses", "partOf", "documentationScore", "releaseDate"]),
     software: new Set(["title", "licenses", "latestVersion", "releaseDate"]),
     jobs: new Set(["title", "employer", "location", "remote", "firstSeenAt", "datePosted", "salary"]),
   };
 
   const TABLE_BODY_IDS = {
+    all: "all-table-body",
+    datasets: "datasets-table-body",
     ontologies: "ontologies-table-body",
     software: "software-table-body",
     jobs: "jobs-table-body",
   };
 
   const CARD_CONTAINER_IDS = {
+    all: "all-cards",
+    datasets: "datasets-cards",
     ontologies: "ontologies-cards",
     software: "software-cards",
     jobs: "jobs-cards",
   };
 
   const COLUMN_COUNTS = {
+    all: 7,
+    datasets: 7,
     ontologies: 7,
     software: 6,
     jobs: 8,
@@ -757,6 +763,7 @@
       const hasLicense = Array.isArray(item.licenses) && item.licenses.length ? 1 : 0;
       return hasHomepage + hasSourceRepo + hasLicense;
     }
+    if (key === "uses") return item._uses.join(", ");
     if (key === "types") {
       return Array.isArray(item.types) && item.types.length ? item.types.join(", ") : "";
     }
@@ -870,7 +877,7 @@
       ? allItems.filter((item) => !item.unconfirmed)
       : allItems;
     const categoryFiltered =
-      ["ontologies", "datasets"].includes(tab) && tab === state.tab && state.category !== DEFAULT_STATE.category
+      ["all", "ontologies", "datasets"].includes(tab) && tab === state.tab && state.category !== DEFAULT_STATE.category
         ? items.filter((item) => {
             if (tagIndex && item.sharedTags) {
               const term = [...tagIndex.values()].find(t => t.dimension === "domains" && t.slug === state.category);
@@ -887,7 +894,7 @@
           )
         : categoryFiltered;
 
-    const resourceTypeFiltered = ["ontologies", "datasets"].includes(tab) && tab === state.tab && state.resourceType !== "all"
+    const resourceTypeFiltered = ["all", "ontologies", "datasets"].includes(tab) && tab === state.tab && state.resourceType !== "all"
       ? softwareTypeFiltered.filter(item => item.types.includes(state.resourceType))
       : softwareTypeFiltered;
     if (!state.q) {
@@ -931,7 +938,7 @@
   }
 
   function hasActiveCategoryFilter() {
-    return ["ontologies", "datasets"].includes(state.tab) && state.category !== DEFAULT_STATE.category;
+    return ["all", "ontologies", "datasets"].includes(state.tab) && state.category !== DEFAULT_STATE.category;
   }
 
   function hasActiveSoftwareTypeFilter() {
@@ -1004,19 +1011,36 @@
     return row;
   }
 
+  function appendAlternateLink(container, item, result) {
+    if (!item._also) return;
+    const other = item._also;
+    const url = getDetailPageUrl(other, other._tab);
+    if (!url) return;
+    const link = createResultTitleLink(other, url, other._tab, result.rank, result.count);
+    link.textContent = "Software page";
+    container.appendChild(document.createElement("br"));
+    container.appendChild(link);
+  }
+
+  function typeText(item) {
+    return item.types.map(type => type.replace(/([a-z])([A-Z])/g, "$1 $2")).join(", ");
+  }
+
   function renderOntologyRow(item, result = {}) {
     const row = document.createElement("tr");
     row.dataset.record = "true";
 
     const titleCell = document.createElement("td");
-    const detailUrl = getDetailPageUrl(item, "ontologies");
+    const tab = item._tab || "ontologies";
+    const detailUrl = getDetailPageUrl(item, tab);
     if (detailUrl) {
       titleCell.appendChild(
-        createResultTitleLink(item, detailUrl, "ontologies", result.rank, result.count)
+        createResultTitleLink(item, detailUrl, tab, result.rank, result.count)
       );
     } else {
       titleCell.textContent = item.title;
     }
+    appendAlternateLink(titleCell, item, result);
     row.appendChild(titleCell);
 
     const descriptionCell = document.createElement("td");
@@ -1025,19 +1049,27 @@
     row.appendChild(descriptionCell);
 
     const typeCell = document.createElement("td");
-    typeCell.textContent = item.types.join(", ");
+    typeCell.textContent = typeText(item);
     row.appendChild(typeCell);
+
+    if (state.tab === "datasets") {
+      const usesCell = document.createElement("td");
+      usesCell.textContent = item._uses.join(", ") || "—";
+      row.appendChild(usesCell);
+    }
 
     const licenseCell = document.createElement("td");
     fillLicenseCell(licenseCell, item.licenses);
     row.appendChild(licenseCell);
 
-    const partOfCell = document.createElement("td");
-    partOfCell.textContent = item.partOf || "—";
-    row.appendChild(partOfCell);
+    if (state.tab !== "datasets") {
+      const partOfCell = document.createElement("td");
+      partOfCell.textContent = item.partOf || "—";
+      row.appendChild(partOfCell);
+    }
 
     const releaseCell = document.createElement("td");
-    releaseCell.textContent = [item.latestVersion, item.releaseDate ? formatDate(item.releaseDate) : ""].filter(Boolean).join(" · ") || "—";
+    releaseCell.textContent = [softwareVersionText(item), item.releaseDate ? formatDate(item.releaseDate) : ""].filter(Boolean).join(" · ") || "—";
     row.appendChild(releaseCell);
 
     const linksCell = document.createElement("td");
@@ -1046,7 +1078,7 @@
       createLink(item.wikidataId, "Wikidata", {
         linkType: "wikidata",
         resourceTitle: item.title,
-        tab: "ontologies",
+        tab,
         qid: itemQid(item),
       })
     );
@@ -1058,7 +1090,7 @@
         createLink(item.homepage, "Website", {
           linkType: "homepage",
           resourceTitle: item.title,
-          tab: "ontologies",
+          tab,
           qid: itemQid(item),
         })
       );
@@ -1071,7 +1103,7 @@
         createLink(item.sourceRepo, "Source", {
           linkType: "source_repo",
           resourceTitle: item.title,
-          tab: "ontologies",
+          tab,
           qid: itemQid(item),
         })
       );
@@ -1346,24 +1378,27 @@
     card.dataset.record = "true";
 
     const title = document.createElement("h3");
-    const detailUrl = getDetailPageUrl(item, "ontologies");
+    const tab = item._tab || "ontologies";
+    const detailUrl = getDetailPageUrl(item, tab);
     if (detailUrl) {
       title.appendChild(
-        createResultTitleLink(item, detailUrl, "ontologies", result.rank, result.count)
+        createResultTitleLink(item, detailUrl, tab, result.rank, result.count)
       );
     } else {
       title.textContent = item.title;
     }
+    appendAlternateLink(title, item, result);
     card.appendChild(title);
     appendCardDescription(card, item.description || "");
 
-    appendCardMetaLine(card, "Type", item.types.join(", "));
+    appendCardMetaLine(card, "Type", typeText(item));
     appendCardMetaLine(
       card,
       "License",
       item.licenses.length ? item.licenses.map(licenseDisplayName).join(", ") : ""
     );
-    appendCardMetaLine(card, "Part Of", item.partOf || "");
+    if (state.tab === "datasets") appendCardMetaLine(card, "Uses", item._uses.join(", "));
+    else appendCardMetaLine(card, "Part Of", item.partOf || "");
     appendCardMetaLine(card, "Version", softwareVersionText(item));
     appendCardMetaLine(card, "Released", item.releaseDate ? formatDate(item.releaseDate) : "");
 
@@ -1373,7 +1408,7 @@
       createLink(item.wikidataId, "Wikidata", {
         linkType: "wikidata",
         resourceTitle: item.title,
-        tab: "ontologies",
+        tab,
         qid: itemQid(item),
       })
     );
@@ -1383,7 +1418,7 @@
         createLink(item.homepage, "Website", {
           linkType: "homepage",
           resourceTitle: item.title,
-          tab: "ontologies",
+          tab,
           qid: itemQid(item),
         })
       );
@@ -1394,7 +1429,7 @@
         createLink(item.sourceRepo, "Source", {
           linkType: "source_repo",
           resourceTitle: item.title,
-          tab: "ontologies",
+          tab,
           qid: itemQid(item),
         })
       );
@@ -1572,7 +1607,7 @@
     }
 
     const rowRenderer =
-      state.tab === "ontologies"
+      ["all", "ontologies", "datasets"].includes(state.tab)
         ? renderOntologyRow
         : state.tab === "jobs"
         ? renderJobRow
@@ -1605,7 +1640,7 @@
     }
 
     const cardRenderer =
-      state.tab === "ontologies"
+      ["all", "ontologies", "datasets"].includes(state.tab)
         ? renderOntologyCard
         : state.tab === "jobs"
         ? renderJobCard
@@ -1692,7 +1727,7 @@
   }
 
   function updateCategoryUi() {
-    const isResourceTab = ["ontologies", "datasets"].includes(state.tab);
+    const isResourceTab = ["all", "ontologies", "datasets"].includes(state.tab);
     if (dom.categoryFilters) dom.categoryFilters.hidden = !isResourceTab;
     if (dom.resourceTypeFilters) dom.resourceTypeFilters.hidden = !isResourceTab;
     if (dom.categorySelect) dom.categorySelect.value = state.category;
@@ -1763,7 +1798,7 @@
     store.loadStatus.datasets = store.loadStatus.ontologies;
     store.loadStatus.all = [store.loadStatus.ontologies, store.loadStatus.software].includes("ready") ? "ready" : "error";
 
-    const titles = new Map(records.map(item => [itemQid(item), item.title]));
+    const titles = new Map([...store.software, ...records].map(item => [itemQid(item), item.title]));
     const combined = new Map();
     for (const tab of ["ontologies", "datasets", "software"]) {
       for (const item of store[tab]) {
@@ -1775,7 +1810,7 @@
         item._searchText += " " + [...types, ...item._uses].join(" ").toLowerCase();
         const existing = combined.get(key);
         if (existing) {
-          combined.set(key, { ...existing, _also: item,
+          combined.set(key, { ...existing, _also: item, types: [...new Set([...existing.types, ...item.types])],
             _searchText: existing._searchText + " " + item._searchText });
         } else {
           combined.set(key, item);
@@ -1783,44 +1818,6 @@
       }
     }
     store.all = [...combined.values()];
-  }
-
-  function renderMatches(page, total) {
-    const panel = document.getElementById(PANEL_IDS[state.tab]);
-    clearChildren(panel);
-    const labels = { ontologies: "Resource", software: "Software", datasets: "Dataset" };
-    function add(parent, tag, className, text = "") {
-      const child = document.createElement(tag);
-      child.className = className;
-      child.textContent = text;
-      parent.appendChild(child);
-      return child;
-    }
-    if (!total) add(panel, "p", "empty", "No matches. Try another search or select All.");
-    page.items.forEach((item, index) => {
-      const row = add(panel, "article", "match");
-      const info = add(row, "div", "info");
-      const title = add(info, "h3", "");
-      const qid = itemQid(item);
-      const wiki = qid && "https://www.wikidata.org/wiki/" + qid;
-      const href = getDetailPageUrl(item, item._tab) || wiki;
-      if (href) title.appendChild(createResultTitleLink(item, href, item._tab, page.start + index + 1, total));
-      else title.textContent = item.title;
-      if (item.description) add(info, "p", "", item.description);
-      if (item._uses.length) add(info, "p", "uses", "Uses " + item._uses.join(", "));
-      const aux = add(row, "div", "aux");
-      for (const record of [item, item._also].filter(Boolean)) {
-        const url = getDetailPageUrl(record, record._tab);
-        const label = record.types.includes("KnowledgeGraph") ? "Knowledge graph"
-          : record._tab === "ontologies" && record.types.length
-            ? record.types[0].replace(/([a-z])([A-Z])/g, "$1 $2") : labels[record._tab];
-        const chip = add(aux, url ? "a" : "strong", "chip " + record._tab, label);
-        if (url) chip.href = url;
-      }
-      const category = item.category || item.softwareType;
-      if (category) add(aux, "span", "", category);
-      if (wiki) add(row, "a", "qid", qid + " ↗").href = wiki;
-    });
   }
 
   function render() {
@@ -1854,9 +1851,7 @@
 
     const matchingItems = getActiveItems();
     const pageInfo = paginateItems(matchingItems);
-    if (["all", "datasets"].includes(state.tab)) {
-      renderMatches(pageInfo, matchingItems.length);
-    } else if (shouldRenderCards()) {
+    if (shouldRenderCards()) {
       renderCards(pageInfo.items, pageInfo.start, matchingItems.length);
     } else {
       renderTable(pageInfo.items, pageInfo.start, matchingItems.length);
@@ -1878,7 +1873,7 @@
   }
 
   function applyState(nextState, historyAction = "push") {
-    if (unified && state.tab !== nextState.tab && ["ontologies", "datasets"].includes(nextState.tab)) {
+    if (unified && state.tab !== nextState.tab && ["all", "ontologies", "datasets"].includes(nextState.tab)) {
       configureResourceTypes(nextState.tab);
     }
     state = normalizeState(nextState);
@@ -2540,7 +2535,7 @@
     }
 
     if (unified) splitCatalog();
-    configureResourceTypes(unified && state.tab === "datasets" ? "datasets" : "ontologies");
+    configureResourceTypes(unified && state.tab !== "software" ? state.tab : "ontologies");
 
     const pathSource =
       ontologyResult.status === "fulfilled"
