@@ -73,7 +73,7 @@
 
   const tabSorts = new Map();
   const SORT_LABELS = {
-    title: "Title", uses: "Uses", types: "Resource type", licenses: "License", partOf: "Parent project",
+    title: "Title", uses: "Uses", types: "Resource type", licenses: "License",
     activityScore: "Activity score", documentationScore: "Metadata completeness", releaseDate: "Latest release",
     latestVersion: "Latest version", employer: "Employer", location: "Location",
     remote: "Workplace", firstSeenAt: "Added to OKG", datePosted: "Date posted",
@@ -81,9 +81,9 @@
   };
 
   const SORT_FIELDS = {
-    all: new Set(["title", "types", "licenses", "partOf", "releaseDate", "documentationScore"]),
+    all: new Set(["title", "types", "licenses", "releaseDate", "documentationScore"]),
     datasets: new Set(["title", "types", "uses", "licenses", "releaseDate", "documentationScore"]),
-    ontologies: new Set(["title", "types", "licenses", "partOf", "documentationScore", "releaseDate"]),
+    ontologies: new Set(["title", "types", "licenses", "documentationScore", "releaseDate"]),
     software: new Set(["title", "licenses", "latestVersion", "releaseDate"]),
     jobs: new Set(["title", "employer", "location", "remote", "firstSeenAt", "datePosted", "salary"]),
   };
@@ -115,9 +115,9 @@
   };
 
   const COLUMN_COUNTS = {
-    all: 7,
+    all: 6,
     datasets: 7,
-    ontologies: 7,
+    ontologies: 6,
     software: 6,
     jobs: 8,
   };
@@ -1075,12 +1075,6 @@
     fillLicenseCell(licenseCell, item.licenses);
     row.appendChild(licenseCell);
 
-    if (state.tab !== "datasets") {
-      const partOfCell = document.createElement("td");
-      partOfCell.textContent = item.partOf || "—";
-      row.appendChild(partOfCell);
-    }
-
     const releaseCell = document.createElement("td");
     releaseCell.textContent = [softwareVersionText(item), item.releaseDate ? formatDate(item.releaseDate) : ""].filter(Boolean).join(" · ") || "—";
     row.appendChild(releaseCell);
@@ -1411,7 +1405,6 @@
       item.licenses.length ? item.licenses.map(licenseDisplayName).join(", ") : ""
     );
     if (state.tab === "datasets") appendCardMetaLine(card, "Uses", item._uses.join(", "));
-    else appendCardMetaLine(card, "Part Of", item.partOf || "");
     appendCardMetaLine(card, "Version", softwareVersionText(item));
     appendCardMetaLine(card, "Released", item.releaseDate ? formatDate(item.releaseDate) : "");
 
