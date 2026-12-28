@@ -1695,9 +1695,8 @@ def extract_items_from_graph(
             else:
                 item.pop("category", None)
 
-        from catalog_uses import projection as use_projection
-        uses = use_projection(graph, subject)
-        if uses is not None: item["uses"] = uses
+        from catalog_uses import project_item
+        project_item(graph, subject, item)
 
         from benchmark_capabilities import projection as capability_projection
         capabilities = capability_projection(graph, subject)

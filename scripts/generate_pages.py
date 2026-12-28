@@ -599,6 +599,9 @@ def make_json_ld(item, dataset):
         ld[str(OKG.evaluatesCapability)] = [{'@id':c['iri']} for c in item['evaluatesCapabilities']]
     if item.get('uses'):
         ld[str(OKG.uses)] = [{'@id':edge['id']} for edge in item['uses']]
+        for edge in item['uses']:
+            for role in edge.get('relationships', []):
+                ld.setdefault(str(OKG[role]), []).append({'@id':edge['id']})
     explanations = [recommendation_jsonld(e) for e in related_tools if 'reason' in e]
     if explanations:
         ld[str(OKG.recommendation)] = explanations

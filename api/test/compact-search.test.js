@@ -15,6 +15,8 @@ function fixture(t) {
   const items=Array.from({length:180},(_,n)=>({title:`Resource ${n}`,aliases:[`alias${n}`],description:n%2?'RDF knowledge graph':'ontology',
     wikidataId:`https://www.wikidata.org/wiki/Q${n+1}`,canonicalUrl:`https://okg.test/resource/${n}/`,categories:['Healthcare'],
     sharedTags:{tools:[{id:'tool:rdf',label:'RDF'}],domains:[{id:'domain:health',label:'Healthcare'}]},
+    catalogSection:'datasets',uses:[{id:'http://www.wikidata.org/entity/Q900',
+      relationships:['indexedUsing'],sources:[{kind:'reviewedRole',role:'indexedUsing',source:'https://example.org/index'}]}],
     relatedTools:[{title:'Related ontology',reason:{sources:[{quote:'Evidence retained'}]}}],detailStatements:[{value:'Preserve complete metadata'}]}));
   for (const [name,rows] of [['ontologies',items],['software',[]]]) fs.writeFileSync(path.join(root,`data/${name}.json`),JSON.stringify({items:rows}));
   buildApiSearch(root);

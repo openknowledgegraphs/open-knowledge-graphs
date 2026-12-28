@@ -50,7 +50,7 @@ def validate(root=ROOT,baseline=None):
             from catalog_uses import Identities, validate as validate_uses, projection as use_projection
             from shared_tags import registry_graph
             identities=Identities(g+registry_graph(terms))
-            validate_uses(g,identities,terms)
+            validate_uses(g,identities,terms,root)
             for row in rows:assert row.get('uses')==use_projection(g,URIRef(row['canonicalUrl'])),(row['canonicalUrl'],'use JSON parity')
         if baseline:assert {r.get('id') or r['canonicalUrl'] for r in rows}==set(old),(kind,'membership changed')
     print(json.dumps({'result':'passed','records':checked,'acceptedAssignments':assignments,'checks':['RDF/JSON and direct triple parity','allowed targets','exact source excerpts','no internal metadata in public JSON','no self-use','original descriptions and job eligibility/membership preserved']},indent=2))

@@ -116,7 +116,7 @@ class SelectionTests(unittest.TestCase):
         catalog = json.loads(path.read_text())
         catalog['items'].extend(
             {'wikidataId': 'http://www.wikidata.org/entity/' + entry['qid'],
-             'types': ['Dataset'] if index else ['KnowledgeGraph', 'Ontology']}
+             'types': ['Dataset'] if index else ['KnowledgeGraph']}
             for index, entry in enumerate(self.config['datasets']))
         write(path, json.dumps(catalog))
         self.assertEqual(self.validate(), self.config)

@@ -238,8 +238,10 @@
     });
   }
 
+  const sourceTypes = new Set(["KnowledgeGraph", "Dataset", "StructuredKnowledgeSource", "BenchmarkDataset", "Database", "Registry"]);
   function configureResourceTypes(tab = "ontologies") {
-    const types = [...new Set(store[tab].flatMap(item => item.types))].sort();
+    const types = [...new Set(store[tab].flatMap(item => item.types))]
+      .filter(type => tab === "all" || sourceTypes.has(type) === (tab === "datasets")).sort();
     RESOURCE_TYPE_IDS = new Set(["all", ...types]);
     renderFilterOptions(dom.resourceTypeSelect,
       [{ id: "all", label: "All resource types" }, ...types.map(type => ({
@@ -1810,7 +1812,10 @@
 
   function splitCatalog() {
     const records = store.ontologies;
-    const isDataset = item => item.types.some(type => type === "KnowledgeGraph" || type === "Dataset");
+    // Old snapshots lack the section. Preserve all original types for All and search.
+    const isDataset = item => item.catalogSection ? item.catalogSection === "datasets" :
+      item.types.some(type => sourceTypes.has(type)) &&
+      !item.types.some(type => ["ConceptualStructure", "Ontology", "ControlledVocabulary", "Taxonomy", "Thesaurus", "CodeList", "Schema"].includes(type));
     store.datasets = records.filter(isDataset);
     store.ontologies = records.filter(item => !isDataset(item));
     store.loadStatus.datasets = store.loadStatus.ontologies;

@@ -147,8 +147,10 @@ three inclusion routes remain available when this class-based route does not app
 | Q2976602 | Taxonomy (industry classification scheme) |
 
 The Datasets & Knowledge Graphs tab shares the resource import, stable URLs and
-eligibility checks. It includes every resource with a KnowledgeGraph or Dataset
-type. Additional types remain in the graph. Both classes specialize
+eligibility checks. All imported types remain searchable. By default a KnowledgeGraph or Dataset
+with a conceptual type appears under Resources until an accepted indexing,
+classification or schema role establishes use on domain records. Other KGs and
+datasets appear under Datasets & KGs. This affects browsing only. Both classes specialize
 StructuredKnowledgeSource. WDQS discovers datasets from these mappings.
 
 | Wikidata class | Rule |

@@ -866,6 +866,10 @@ okg:requiredTargetType a rdf:Property ;
 okg:sourceUses a rdf:Property ; rdfs:label "source uses" ; rdfs:range rdfs:Resource ; rdfs:comment "Original imported P2283 target, retained independently of the normalized union." .
 okg:mentionsResource a rdf:Property ; rdfs:label "resource tag metadata" ; rdfs:range rdfs:Resource ; rdfs:comment "Accepted classification metadata that does not establish an asserted use relationship." .
 okg:usesProjectionVersion a rdf:Property ; rdfs:label "uses projection version" ; rdfs:range xsd:string .
+okg:roleEntity a rdf:Property ;
+    rdfs:label "Wikidata entity for a reviewed relationship target" ;
+    rdfs:comment "Bridges catalog types to the normalized entity IRI used by okg:uses." .
+
 # Specific use is additive. Keep the explicit general edge for non-reasoning clients.
 okg:indexedUsing a rdf:Property, owl:ObjectProperty ;
     rdfs:subPropertyOf okg:uses ;
@@ -877,7 +881,10 @@ okg:indexedUsing a rdf:Property, owl:ObjectProperty ;
 okg:indexedUsingShape a sh:NodeShape ;
     sh:targetSubjectsOf okg:indexedUsing ;
     sh:class okg:StructuredKnowledgeSource ;
-    sh:property [ sh:path okg:indexedUsing ; sh:nodeKind sh:IRI ; sh:class okg:ConceptualStructure ] .
+    sh:property [ sh:path okg:indexedUsing ; sh:nodeKind sh:IRI ;
+        sh:or ( [ sh:class okg:ConceptualStructure ]
+                [ sh:property [ sh:path [ sh:inversePath okg:roleEntity ] ;
+                    sh:qualifiedValueShape [ sh:class okg:ConceptualStructure ] ; sh:qualifiedMinCount 1 ] ] ) ] .
 
 okg:schematizedUsing a rdf:Property, owl:ObjectProperty ;
     rdfs:subPropertyOf okg:uses ;
@@ -889,7 +896,10 @@ okg:schematizedUsing a rdf:Property, owl:ObjectProperty ;
 okg:schematizedUsingShape a sh:NodeShape ;
     sh:targetSubjectsOf okg:schematizedUsing ;
     sh:class okg:StructuredKnowledgeSource ;
-    sh:property [ sh:path okg:schematizedUsing ; sh:nodeKind sh:IRI ; sh:class okg:ConceptualStructure ] .
+    sh:property [ sh:path okg:schematizedUsing ; sh:nodeKind sh:IRI ;
+        sh:or ( [ sh:class okg:ConceptualStructure ]
+                [ sh:property [ sh:path [ sh:inversePath okg:roleEntity ] ;
+                    sh:qualifiedValueShape [ sh:class okg:ConceptualStructure ] ; sh:qualifiedMinCount 1 ] ] ) ] .
 
 okg:classifiedUsing a rdf:Property, owl:ObjectProperty ;
     rdfs:subPropertyOf okg:uses ;
@@ -901,7 +911,10 @@ okg:classifiedUsing a rdf:Property, owl:ObjectProperty ;
 okg:classifiedUsingShape a sh:NodeShape ;
     sh:targetSubjectsOf okg:classifiedUsing ;
     sh:class okg:StructuredKnowledgeSource ;
-    sh:property [ sh:path okg:classifiedUsing ; sh:nodeKind sh:IRI ; sh:class okg:ConceptualStructure ] .
+    sh:property [ sh:path okg:classifiedUsing ; sh:nodeKind sh:IRI ;
+        sh:or ( [ sh:class okg:ConceptualStructure ]
+                [ sh:property [ sh:path [ sh:inversePath okg:roleEntity ] ;
+                    sh:qualifiedValueShape [ sh:class okg:ConceptualStructure ] ; sh:qualifiedMinCount 1 ] ] ) ] .
 
 okg:formulatedIn a rdf:Property, owl:ObjectProperty ;
     rdfs:subPropertyOf okg:uses ;
@@ -913,7 +926,10 @@ okg:formulatedIn a rdf:Property, owl:ObjectProperty ;
 okg:formulatedInShape a sh:NodeShape ;
     sh:targetSubjectsOf okg:formulatedIn ;
     sh:class okg:ConceptualStructure ;
-    sh:property [ sh:path okg:formulatedIn ; sh:nodeKind sh:IRI ; sh:class okg:FormalLanguage ] .
+    sh:property [ sh:path okg:formulatedIn ; sh:nodeKind sh:IRI ;
+        sh:or ( [ sh:class okg:FormalLanguage ]
+                [ sh:property [ sh:path [ sh:inversePath okg:roleEntity ] ;
+                    sh:qualifiedValueShape [ sh:class okg:FormalLanguage ] ; sh:qualifiedMinCount 1 ] ] ) ] .
 
 okg:importsOntology a rdf:Property, owl:ObjectProperty ;
     rdfs:subPropertyOf okg:uses ;
@@ -925,7 +941,10 @@ okg:importsOntology a rdf:Property, owl:ObjectProperty ;
 okg:importsOntologyShape a sh:NodeShape ;
     sh:targetSubjectsOf okg:importsOntology ;
     sh:class okg:Ontology ;
-    sh:property [ sh:path okg:importsOntology ; sh:nodeKind sh:IRI ; sh:class okg:Ontology ] .
+    sh:property [ sh:path okg:importsOntology ; sh:nodeKind sh:IRI ;
+        sh:or ( [ sh:class okg:Ontology ]
+                [ sh:property [ sh:path [ sh:inversePath okg:roleEntity ] ;
+                    sh:qualifiedValueShape [ sh:class okg:Ontology ] ; sh:qualifiedMinCount 1 ] ] ) ] .
 
 okg:serializedUsing a rdf:Property, owl:ObjectProperty ;
     rdfs:subPropertyOf okg:uses ;
@@ -937,7 +956,10 @@ okg:serializedUsing a rdf:Property, owl:ObjectProperty ;
 okg:serializedUsingShape a sh:NodeShape ;
     sh:targetSubjectsOf okg:serializedUsing ;
     sh:class okg:Resource ;
-    sh:property [ sh:path okg:serializedUsing ; sh:nodeKind sh:IRI ; sh:class okg:Resource ] .
+    sh:property [ sh:path okg:serializedUsing ; sh:nodeKind sh:IRI ;
+        sh:or ( [ sh:class okg:Resource ]
+                [ sh:property [ sh:path [ sh:inversePath okg:roleEntity ] ;
+                    sh:qualifiedValueShape [ sh:class okg:Resource ] ; sh:qualifiedMinCount 1 ] ] ) ] .
 
 okg:validatedUsing a rdf:Property, owl:ObjectProperty ;
     rdfs:subPropertyOf okg:uses ;
@@ -949,7 +971,10 @@ okg:validatedUsing a rdf:Property, owl:ObjectProperty ;
 okg:validatedUsingShape a sh:NodeShape ;
     sh:targetSubjectsOf okg:validatedUsing ;
     sh:class okg:Resource ;
-    sh:property [ sh:path okg:validatedUsing ; sh:nodeKind sh:IRI ; sh:class okg:Resource ] .
+    sh:property [ sh:path okg:validatedUsing ; sh:nodeKind sh:IRI ;
+        sh:or ( [ sh:class okg:Resource ]
+                [ sh:property [ sh:path [ sh:inversePath okg:roleEntity ] ;
+                    sh:qualifiedValueShape [ sh:class okg:Resource ] ; sh:qualifiedMinCount 1 ] ] ) ] .
 
 # One evidence node per role and source on the existing subject-target assertion.
 okg:UseRoleEvidence a rdfs:Class ; rdfs:label "Evidence for a specific use" .

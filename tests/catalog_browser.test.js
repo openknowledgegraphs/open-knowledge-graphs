@@ -2095,6 +2095,7 @@ test("legacy job links keep search and freshness on the dedicated board", () => 
 test("a new search spans all catalog types and counts each Wikidata ID once", async () => {
   const resources = syntheticItems(3, "Resource");
   resources[1].types = ["KnowledgeGraph", "Ontology"];
+  resources[1].catalogSection = "datasets";
   resources[1].uses = [{ id: resources[0].wikidataId }];
   resources[2].types = ["Dataset"];
   const software = [{ ...resources[0], title: "Alternative name" }];

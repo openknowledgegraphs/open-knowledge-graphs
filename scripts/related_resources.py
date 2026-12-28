@@ -972,8 +972,8 @@ def refresh_recommendations(root: Path, eligible_urls: set[str] | None = None):
         diagnostics.append(add_related_resources(graph,kind,context=context,candidate_graph=corpus,eligible_urls=eligible_urls))
         path=root/f'data/{stems[kind]}.json';payload=json.loads(path.read_text())
         for item in payload['items']:
-            from catalog_uses import projection as use_projection
-            item['uses']=use_projection(graph,URIRef(item['canonicalUrl']))
+            from catalog_uses import project_item
+            project_item(graph, URIRef(item['canonicalUrl']), item)
             capabilities = capability_projection(graph, URIRef(item['canonicalUrl']))
             if capabilities: item['evaluatesCapabilities'] = capabilities
             else: item.pop('evaluatesCapabilities', None)

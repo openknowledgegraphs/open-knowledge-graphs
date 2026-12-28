@@ -68,5 +68,22 @@ ex:terms a okg:Thesaurus .
 Use separate role evidence nodes for different roles or sources. Preserve
 the existing general evidence list. Do not publish private review paths,
 unresolved leads, mappings, mere mentions or incidental tooling as specific uses.
-Generating the enriched catalog and exposing roles via JSON/API are separate
-pipeline changes.
+The reviewed input is `curation/accepted-use-roles.json`. It is public. Copy only
+verified publication-safe evidence, preserving subjectQid, targetQid, role,
+sourceUrl, scope and evidence. Set status to accepted only after review. Never
+import worker directories or automatically promote a supported candidate.
+The initial scope is resource subjects. The subject must be present in that
+catalog. A role is independent of P2283 and is never exported as a Wikidata edit.
+
+Every assembled refresh replays this file. Removing a row retires its support
+without removing independent P2283 or classification evidence. The RDF role
+target is the same normalized entity as the general edge. okg:roleEntity
+connects it to its typed page for validation. Resource records expose the
+specific keys in uses[].relationships and the corresponding role, quote, scope
+and source URL in uses[].sources. General-only edges omit relationships.
+The API returns these fields in full search results. The detail page embeds
+both predicates in JSON-LD and displays only Uses or Used by.
+
+The additive catalogSection field controls default browsing. It preserves
+the original types array. Compare candidate and published counts, membership,
+overlaps and evidence with `python scripts/catalog_migration.py CANDIDATE BASELINE`.

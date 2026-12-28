@@ -12,6 +12,7 @@ import subprocess
 import sys
 
 import catalog_snapshot as catalog
+from catalog_section import section
 from publication_privacy import is_private_path
 
 ASSETS = ('index.html', 'app.js', 'style.css', 'featured.json', 'contribute.js')
@@ -60,7 +61,7 @@ def validate_selection(source, baseline):
         records = json.loads((baseline / f'data/{filename}.json').read_text())['items']
         if 'datasets' in config and kind != 'software':
             records = [r for r in records
-                       if bool({'KnowledgeGraph', 'Dataset'}.intersection(r.get('types', []))) == (kind == 'datasets')]
+                       if section(r) == kind]
         ids = {r.get('wikidataId', '').rsplit('/', 1)[-1] for r in records}
         seen = set()
         seen_badges = set()
