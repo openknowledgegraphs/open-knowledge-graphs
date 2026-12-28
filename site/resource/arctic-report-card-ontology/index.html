@@ -48,13 +48,18 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138362470/",
-      "name": "Semantics and Provenance Ontologies"
+      "@id": "https://openknowledgegraphs.com/resource/geosparql/",
+      "name": "GeoSPARQL"
     },
     {
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138494239/",
       "name": "Sensitive Data Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138362470/",
+      "name": "Semantics and Provenance Ontologies"
     },
     {
       "@type": "DefinedTermSet",
@@ -65,26 +70,27 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138495087/",
       "name": "Salmon Ontology"
-    },
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/agronomy-ontology/",
-      "name": "Agronomy Ontology"
+      "@id": "http://www.wikidata.org/entity/Q5533918"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/arctic-report-card-ontology/#recommendation-3bc5edec39641e7f1b29",
+      "@id": "https://openknowledgegraphs.com/resource/arctic-report-card-ontology/#recommendation-4ba888adf6fb2b9b3416",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138362470/"
+        "@id": "https://openknowledgegraphs.com/resource/geosparql/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Semantics and Provenance Ontologies",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/arctic-report-card-ontology/\"},{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362470/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "GeoSPARQL",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q5533918\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/arctic-report-card-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q5533918\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/geosparql/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q141717168\",\"target\":\"http://www.wikidata.org/entity/Q5533918\"}]"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/arctic-report-card-ontology/#recommendation-65f768cc1b78a3c7fb00",
@@ -100,12 +106,25 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/arctic-report-card-ontology/#recommendation-3bc5edec39641e7f1b29",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138362470/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Semantics and Provenance Ontologies",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/arctic-report-card-ontology/\"},{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362470/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/arctic-report-card-ontology/#recommendation-f1cec681f79fe36a8a9c",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494508/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "The State of Alaska's Salmon and People Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/arctic-report-card-ontology/\"},{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494508/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
@@ -118,27 +137,19 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138495087/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Salmon Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/arctic-report-card-ontology/\"},{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495087/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/arctic-report-card-ontology/#recommendation-5c832b62122341339b34",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/agronomy-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Agronomy Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/arctic-report-card-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/agronomy-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
     }
   ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Creative Commons Attribution 4.0 International",
+    "sameAs": "http://www.wikidata.org/entity/Q20007257"
+  },
   "releasedEvent": {
     "@type": "PublicationEvent",
     "startDate": "2021-09-14",
@@ -178,6 +189,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q141717168-8AA3016A-AF7B-43AB-8ECD-4B1B2C167F02",
         "description": "source code repository URL: https://github.com/DataONEorg/sem-prov-ontologies"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q141717168-EB8092F2-69AE-4907-973D-14F95BA8AD0E",
+        "description": "copyright license: Creative Commons Attribution 4.0 International"
       }
     ]
   }
@@ -404,21 +420,22 @@
         <a href="https://www.wikidata.org/wiki/Q141717168" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/DataONEorg/sem-prov-ontologies" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
-      <dl class="detail-facts"><div><dt>Latest version</dt><dd>1.0.1</dd></div><div><dt>Released</dt><dd>2021-09-14</dd></div></dl>
+      <dl class="detail-facts"><div><dt>Latest version</dt><dd>1.0.1</dd></div><div><dt>Released</dt><dd>2021-09-14</dd></div><div><dt>License</dt><dd>Creative Commons Attribution 4.0 International</dd></div></dl>
 
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362470/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Semantics and Provenance Ontologies</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494239/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Sensitive Data Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494508/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">The State of Alaska&#x27;s Salmon and People Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495087/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Salmon Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/agronomy-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Agronomy Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/geosparql/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">GeoSPARQL</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494239/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Sensitive Data Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362470/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Semantics and Provenance Ontologies</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494508/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">The State of Alaska&#x27;s Salmon and People Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495087/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Salmon Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=Arctic%20Report%20Card%20Ontology">See job postings mentioning Arctic Report Card Ontology &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/ARCRC" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/ARCRC</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q141717168-83D2202D-FC3E-4CE0-86C0-32D6CDF8E18A">Wikidata statement</a></li></ul></dd></div>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q20007257" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q141717168-EB8092F2-69AE-4907-973D-14F95BA8AD0E">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/ARCRC" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/ARCRC</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q141717168-83D2202D-FC3E-4CE0-86C0-32D6CDF8E18A">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/DataONEorg/sem-prov-ontologies" target="_blank" rel="noopener noreferrer">https://github.com/DataONEorg/sem-prov-ontologies</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q141717168-8AA3016A-AF7B-43AB-8ECD-4B1B2C167F02">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>

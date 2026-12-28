@@ -61,6 +61,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/knowwheregraph/",
+      "name": "KnowWhereGraph"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/rdf-schema/",
       "name": "RDF Schema"
     },
@@ -68,11 +73,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-entity-relations/",
       "name": "Extensions to the OWL-Time Ontology - entity relations"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-temporal-aggregates/",
-      "name": "Extensions to the OWL-Time Ontology - temporal aggregates"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -105,12 +105,26 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q141834611\",\"target\":\"http://www.wikidata.org/entity/Q62210191\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/time-ontology-in-owl/#recommendation-4df9a58370e445429657",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/knowwheregraph/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "KnowWhereGraph",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q62210191\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/knowwheregraph/\"},{\"object\":\"https://www.wikidata.org/wiki/Q62210191\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/time-ontology-in-owl/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q133862523\",\"target\":\"http://www.wikidata.org/entity/Q62210191\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/time-ontology-in-owl/#recommendation-7d7c4f84296300a617fb",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/rdf-schema/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "RDF Schema",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q37033\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/time-ontology-in-owl/\"},{\"object\":\"http://www.wikidata.org/entity/Q37033\",\"predicate\":\"https://openknowledgegraphs.com/ontology#standardsBody\",\"subject\":\"https://openknowledgegraphs.com/resource/rdf-schema/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
@@ -123,22 +137,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-entity-relations/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Extensions to the OWL-Time Ontology - entity relations",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q37033\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/time-ontology-in-owl/\"},{\"object\":\"http://www.wikidata.org/entity/Q37033\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-entity-relations/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Also published by World Wide Web Consortium"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/time-ontology-in-owl/#recommendation-a75b4784a2a2487b718d",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-temporal-aggregates/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Extensions to the OWL-Time Ontology - temporal aggregates",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q37033\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/time-ontology-in-owl/\"},{\"object\":\"http://www.wikidata.org/entity/Q37033\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-temporal-aggregates/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Also published by World Wide Web Consortium"
@@ -451,7 +452,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/core-organization-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Core organization ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/the-event-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">The Event Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rdf-schema/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">RDF Schema</span><span class="detail-related-context">World Wide Web Consortium (this resource: published by; related resource: standardized by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-entity-relations/"><span class="detail-related-reason">Also published by World Wide Web Consortium</span><span class="detail-related-title">Extensions to the OWL-Time Ontology - entity relations</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-temporal-aggregates/"><span class="detail-related-reason">Also published by World Wide Web Consortium</span><span class="detail-related-title">Extensions to the OWL-Time Ontology - temporal aggregates</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/core-organization-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Core organization ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/the-event-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">The Event Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/knowwheregraph/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">KnowWhereGraph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rdf-schema/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">RDF Schema</span><span class="detail-related-context">World Wide Web Consortium (this resource: published by; related resource: standardized by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/extensions-to-the-owl-time-ontology-entity-relations/"><span class="detail-related-reason">Also published by World Wide Web Consortium</span><span class="detail-related-title">Extensions to the OWL-Time Ontology - entity relations</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

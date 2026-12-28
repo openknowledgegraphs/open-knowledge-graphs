@@ -45,6 +45,7 @@
     "name": "Open Knowledge Graphs",
     "url": "https://openknowledgegraphs.com"
   },
+  "version": "1.1.2",
   "mentions": [
     {
       "@type": "DefinedTermSet",
@@ -53,26 +54,29 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/relations-ontology/",
+      "name": "Relations Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/provisional-cell-ontology/",
       "name": "Provisional Cell Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/amphioxus-development-and-anatomy-ontology/",
-      "name": "Amphioxus Development and Anatomy Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/biological-spatial-ontology/",
+      "name": "Biological Spatial Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/",
-      "name": "Antibiotic Resistance Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/",
-      "name": "Ascomycete phenotype ontology"
+      "@id": "https://openknowledgegraphs.com/resource/ctenophore-ontology/",
+      "name": "Ctenophore Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q28729320"
+    },
     {
       "@id": "http://www.wikidata.org/entity/Q4866972"
     }
@@ -93,12 +97,26 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118272\",\"target\":\"http://www.wikidata.org/entity/Q4866972\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/cell-behavior-ontology/#recommendation-66c0752ea9d88a33c975",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/relations-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Relations Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q28729320\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-behavior-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q28729320\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/relations-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118272\",\"target\":\"http://www.wikidata.org/entity/Q28729320\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/cell-behavior-ontology/#recommendation-269bcb46e42fd1be1785",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/provisional-cell-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Provisional Cell Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-behavior-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/provisional-cell-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -106,45 +124,37 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/cell-behavior-ontology/#recommendation-c35da11a7b1381ee4267",
+      "@id": "https://openknowledgegraphs.com/resource/cell-behavior-ontology/#recommendation-0bc68bdf4d60cfeb7ef5",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/amphioxus-development-and-anatomy-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Amphioxus Development and Anatomy Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-behavior-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/amphioxus-development-and-anatomy-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/cell-behavior-ontology/#recommendation-a68fc8aa9142967148db",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/biological-spatial-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Antibiotic Resistance Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-behavior-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Biological Spatial Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-behavior-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/biological-spatial-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/cell-behavior-ontology/#recommendation-4b025f46985e0035136e",
+      "@id": "https://openknowledgegraphs.com/resource/cell-behavior-ontology/#recommendation-f898b1f45a8482370c7b",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/ctenophore-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Ascomycete phenotype ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-behavior-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Ctenophore Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-behavior-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ctenophore-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
     }
   ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Creative Commons Attribution 3.0 Unported",
+    "sameAs": "http://www.wikidata.org/entity/Q14947546"
+  },
   "subjectOf": [
     {
       "@type": "WebSite",
@@ -173,6 +183,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q55118272-03C5C5DB-C23A-4DD6-95E6-ED82025EF5ED",
         "description": "official website: https://bioportal.bioontology.org/ontologies/CBO"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q55118272-5D19B5B5-DBB3-4FE5-B41E-BFF72A828092",
+        "description": "copyright license: Creative Commons Attribution 3.0 Unported"
       },
       {
         "@type": "WebPage",
@@ -404,21 +419,22 @@
         <a href="https://www.wikidata.org/wiki/Q55118272" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
-
+      <dl class="detail-facts"><div><dt>Latest version</dt><dd>1.1.2</dd></div><div><dt>License</dt><dd>Creative Commons Attribution 3.0 Unported</dd></div></dl>
 
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/provisional-cell-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Provisional Cell Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/amphioxus-development-and-anatomy-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Amphioxus Development and Anatomy Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/antibiotic-resistance-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Antibiotic Resistance Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ascomycete-phenotype-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Ascomycete phenotype ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/relations-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Relations Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/provisional-cell-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Provisional Cell Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/biological-spatial-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Biological Spatial Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ctenophore-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Ctenophore Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=CBO">See job postings mentioning Cell Behavior Ontology &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/CBO" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/CBO</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118272-03C5C5DB-C23A-4DD6-95E6-ED82025EF5ED">Wikidata statement</a></li><li><a href="http://cbo.biocomplexity.indiana.edu" target="_blank" rel="noopener noreferrer">http://cbo.biocomplexity.indiana.edu</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118272-FF011171-D09B-4147-B12C-E3F927E90102">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q14947546" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 3.0 Unported</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118272-5D19B5B5-DBB3-4FE5-B41E-BFF72A828092">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/CBO" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/CBO</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118272-03C5C5DB-C23A-4DD6-95E6-ED82025EF5ED">Wikidata statement</a></li><li><a href="http://cbo.biocomplexity.indiana.edu" target="_blank" rel="noopener noreferrer">http://cbo.biocomplexity.indiana.edu</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118272-FF011171-D09B-4147-B12C-E3F927E90102">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>
