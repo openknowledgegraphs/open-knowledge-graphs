@@ -1,16 +1,16 @@
 {
-  "activeCount": 580,
+  "activeCount": 579,
   "classificationCounts": {
-    "not_match": 376,
-    "qualified": 579,
+    "not_match": 380,
+    "qualified": 578,
     "review": 1
   },
   "completeSourceSnapshot": true,
-  "deduplicatedCount": 956,
+  "deduplicatedCount": 959,
   "fetchedCount": 147,
-  "publicSourceCount": 18,
+  "publicSourceCount": 20,
   "publicationPolicy": "aggregator-qualified-or-review",
-  "publishedCount": 580,
+  "publishedCount": 579,
   "queries": [
     "rdf",
     "ontology",
@@ -90,7 +90,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-rdf",
       "returnedCount": 20,
-      "totalCount": 254
+      "totalCount": 255
     },
     {
       "complete": true,
@@ -101,7 +101,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-ontology",
       "returnedCount": 20,
-      "totalCount": 1514
+      "totalCount": 1524
     },
     {
       "complete": true,
@@ -111,7 +111,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-sparql",
       "returnedCount": 20,
-      "totalCount": 186
+      "totalCount": 190
     },
     {
       "complete": true,
@@ -121,7 +121,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-skos",
       "returnedCount": 20,
-      "totalCount": 63
+      "totalCount": 62
     },
     {
       "complete": true,
@@ -131,7 +131,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-shacl",
       "returnedCount": 20,
-      "totalCount": 80
+      "totalCount": 83
     },
     {
       "complete": true,
@@ -151,7 +151,7 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-semantic-web",
       "returnedCount": 20,
-      "totalCount": 541598
+      "totalCount": 527811
     },
     {
       "complete": true,
@@ -161,16 +161,16 @@
       ],
       "queryUri": "https://openknowledgegraphs.com/jobs/source/jooble-query-knowledge-graph",
       "returnedCount": 20,
-      "totalCount": 850722
+      "totalCount": 827933
     }
   ],
   "reconciliation": {
-    "aggregatorRecords": 560,
+    "aggregatorRecords": 563,
     "ambiguous": [],
     "firstPartyRecords": 396,
-    "inputRecords": 956,
+    "inputRecords": 959,
     "mergedAggregatorOccurrences": 0,
-    "outputRecords": 956,
+    "outputRecords": 959,
     "recurringIdentity": {
       "mergedRows": 0,
       "merges": [
@@ -182,8 +182,8 @@
         }
       ],
       "newDiscoveries": [
-        "jooble--1420428834056732885",
-        "jooble--41141553319902698"
+        "jooble-3702014161574917597",
+        "jooble-37925238033994818"
       ],
       "sourcePostingDateChanges": [],
       "unresolved": [
@@ -205,6 +205,20 @@
           "ids": [
             "adzuna-6009844648",
             "adzuna-6022762175"
+          ],
+          "reason": "similar title/location but distinct or unproven employer requisitions; retained separately"
+        },
+        {
+          "ids": [
+            "arbeitnow-filialleiter-gerne-quereinsteiger-berlin-401134",
+            "arbeitnow-filialleiter-gerne-quereinsteiger-berlin-476125"
+          ],
+          "reason": "similar title/location but distinct or unproven employer requisitions; retained separately"
+        },
+        {
+          "ids": [
+            "arbeitnow-stellvertretende-filialleitung-gerne-quereinsteiger-berlin-212488",
+            "arbeitnow-stellvertretende-filialleitung-gerne-quereinsteiger-berlin-301089"
           ],
           "reason": "similar title/location but distinct or unproven employer requisitions; retained separately"
         },
@@ -558,6 +572,13 @@
         },
         {
           "ids": [
+            "adzuna-5879562929",
+            "adzuna-5879623594"
+          ],
+          "reason": "same employer/title/description across source ads; employer requisition unresolved"
+        },
+        {
+          "ids": [
             "adzuna-5907957084",
             "adzuna-5909850918",
             "adzuna-5909901233",
@@ -628,8 +649,30 @@
         },
         {
           "ids": [
-            "arbeitnow-remote-senior-value-engineer-public-sector-227908",
-            "arbeitnow-senior-value-engineer-public-sector-munich-281016"
+            "arbeitnow-filialleiter-gerne-quereinsteiger-berlin-401134",
+            "arbeitnow-filialleiter-gerne-quereinsteiger-berlin-476125",
+            "arbeitnow-filialleiter-gerne-quereinsteiger-mannheim-12895"
+          ],
+          "reason": "same employer/title/description across source ads; employer requisition unresolved"
+        },
+        {
+          "ids": [
+            "arbeitnow-senior-artist-manager-influencer-manager-berlin-230303",
+            "arbeitnow-senior-artist-manager-influencer-manager-mulheim-26066"
+          ],
+          "reason": "same employer/title/description across source ads; employer requisition unresolved"
+        },
+        {
+          "ids": [
+            "arbeitnow-stellvertretende-filialleitung-gerne-quereinsteiger-berlin-212488",
+            "arbeitnow-stellvertretende-filialleitung-gerne-quereinsteiger-berlin-301089"
+          ],
+          "reason": "same employer/title/description across source ads; employer requisition unresolved"
+        },
+        {
+          "ids": [
+            "arbeitnow-stellvertretende-filialleitung-gerne-quereinsteiger-halle-saale-385195",
+            "arbeitnow-stellvertretende-filialleitung-gerne-quereinsteiger-osnabruck-379418"
           ],
           "reason": "same employer/title/description across source ads; employer requisition unresolved"
         },
@@ -645,20 +688,20 @@
   },
   "rejectedCount": 0,
   "requestCount": 8,
-  "retrievedAt": "2026-12-28T06:29:24Z",
-  "runId": "20261228T062924Z-654bf1919f92",
+  "retrievedAt": "2026-12-28T20:18:15Z",
+  "runId": "20261228T201815Z-02a8027b4688",
   "sourceAttributionUrl": "https://jooble.org/",
   "sourceClassificationCounts": {
     "not_match": 0,
-    "qualified": 18,
+    "qualified": 20,
     "review": 0
   },
   "sourceDataset": "https://openknowledgegraphs.com/jobs/source/jooble",
   "sourceKey": "jooble",
   "sourceName": "Jooble",
   "sourceRefreshes": {
-    "adzuna": "2026-12-28T06:29:24Z",
-    "arbeitnow": "2026-12-28T06:29:24Z",
+    "adzuna": "2026-12-28T20:18:15Z",
+    "arbeitnow": "2026-12-28T20:18:15Z",
     "first-party-accenture": "2026-11-11T10:26:17Z",
     "first-party-amazon": "2026-12-28T06:29:24Z",
     "first-party-artsy": "2026-12-28T06:29:24Z",
@@ -693,14 +736,14 @@
     "first-party-topquadrant": "2026-11-16T10:44:48Z",
     "first-party-triply": "2026-12-28T06:29:24Z",
     "first-party-university-of-maryland": "2026-11-15T10:29:44Z",
-    "first-party-university-of-north-carolina-at-chapel-hill": "2026-12-26T06:30:05Z",
+    "first-party-university-of-north-carolina-at-chapel-hill": "2026-12-28T20:18:15Z",
     "first-party-w3c": "2026-12-28T06:29:24Z",
     "first-party-weaviate": "2026-12-28T06:29:24Z",
     "first-party-wikimedia": "2026-12-28T06:29:24Z",
     "first-party-wikimedia-deutschland": "2026-11-24T12:09:46Z",
     "himalayas": "2026-12-28T06:29:24Z",
-    "jobicy": "2026-12-28T06:29:24Z",
-    "jooble": "2026-12-28T06:29:24Z",
+    "jobicy": "2026-12-28T20:18:15Z",
+    "jooble": "2026-12-28T20:18:15Z",
     "retained-multi-source-recovery": "2026-09-17T08:21:53Z"
   }
 }
