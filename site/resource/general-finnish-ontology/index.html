@@ -51,6 +51,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/tsr-ontology/",
+      "name": "TSR ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/finnish-ontology-for-judicial-administration/",
       "name": "Finnish Ontology for Judicial Administration"
     },
@@ -68,21 +73,29 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/bffi-data-model/",
       "name": "BFFI Data Model"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/kanto/",
-      "name": "KANTO"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/general-finnish-ontology/#recommendation-8d50f7bdf4c5832e129e",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/tsr-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "TSR ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q27303896\",\"predicate\":\"http://purl.org/dc/terms/isPartOf\",\"subject\":\"https://openknowledgegraphs.com/resource/tsr-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q27303896\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/general-finnish-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "has_part",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Has part"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/general-finnish-ontology/#recommendation-e031a372620b9bab53da",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/finnish-ontology-for-judicial-administration/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Finnish Ontology for Judicial Administration",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q420747\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/general-finnish-ontology/\"},{\"object\":\"http://www.wikidata.org/entity/Q420747\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/finnish-ontology-for-judicial-administration/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
@@ -95,7 +108,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/koko-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "KOKO ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q420747\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/general-finnish-ontology/\"},{\"object\":\"http://www.wikidata.org/entity/Q420747\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/koko-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
@@ -108,7 +121,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/seko-finnish-medium-of-performance-thesaurus/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "SEKO - Finnish medium of performance thesaurus",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q420747\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/general-finnish-ontology/\"},{\"object\":\"http://www.wikidata.org/entity/Q420747\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/seko-finnish-medium-of-performance-thesaurus/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
@@ -121,22 +134,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/bffi-data-model/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "BFFI Data Model",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q420747\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/general-finnish-ontology/\"},{\"object\":\"http://www.wikidata.org/entity/Q420747\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/bffi-data-model/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Also published by National Library of Finland"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/general-finnish-ontology/#recommendation-3c413d4096cc1a3a6982",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/kanto/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "KANTO",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q420747\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/general-finnish-ontology/\"},{\"object\":\"http://www.wikidata.org/entity/Q420747\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/kanto/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Also published by National Library of Finland"
@@ -469,7 +469,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/finnish-ontology-for-judicial-administration/"><span class="detail-related-reason">Also published by National Library of Finland</span><span class="detail-related-title">Finnish Ontology for Judicial Administration</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/koko-ontology/"><span class="detail-related-reason">Also published by National Library of Finland</span><span class="detail-related-title">KOKO ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/seko-finnish-medium-of-performance-thesaurus/"><span class="detail-related-reason">Also published by National Library of Finland</span><span class="detail-related-title">SEKO - Finnish medium of performance thesaurus</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bffi-data-model/"><span class="detail-related-reason">Also published by National Library of Finland</span><span class="detail-related-title">BFFI Data Model</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/kanto/"><span class="detail-related-reason">Also published by National Library of Finland</span><span class="detail-related-title">KANTO</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/tsr-ontology/"><span class="detail-related-reason">Has part</span><span class="detail-related-title">TSR ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/finnish-ontology-for-judicial-administration/"><span class="detail-related-reason">Also published by National Library of Finland</span><span class="detail-related-title">Finnish Ontology for Judicial Administration</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/koko-ontology/"><span class="detail-related-reason">Also published by National Library of Finland</span><span class="detail-related-title">KOKO ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/seko-finnish-medium-of-performance-thesaurus/"><span class="detail-related-reason">Also published by National Library of Finland</span><span class="detail-related-title">SEKO - Finnish medium of performance thesaurus</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bffi-data-model/"><span class="detail-related-reason">Also published by National Library of Finland</span><span class="detail-related-title">BFFI Data Model</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-color-family="neutral">
+<html lang="en" data-color-family="cream">
   <head>
     <script>
       try {
@@ -37,13 +37,14 @@
   "@id": "https://openknowledgegraphs.com/resource/en-q138495135/",
   "name": "PubMed",
   "description": "Bio2RDF knowledge graph of PubMed biomedical citations",
-  "url": "https://github.com/bio2rdf/bio2rdf-scripts",
+  "url": "https://bio2rdf.org/",
   "sameAs": "https://www.wikidata.org/wiki/Q138495135",
   "isPartOf": {
     "@type": "DataCatalog",
     "name": "Open Knowledge Graphs",
     "url": "https://openknowledgegraphs.com"
   },
+  "version": "3",
   "mentions": [
     {
       "@type": "DefinedTermSet",
@@ -57,18 +58,18 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
-      "name": "Addgene RDF dataset"
+      "@id": "https://openknowledgegraphs.com/resource/bioportal/",
+      "name": "BioPortal"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
-      "name": "Artificial Intelligence Knowledge Graph"
+      "@id": "https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/",
+      "name": "EDDA Study Designs Taxonomy"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/babelnet/",
-      "name": "BabelNet"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138362269/",
+      "name": "SNP-Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -99,46 +100,58 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138495135/#recommendation-74f6de9e5d533364fe85",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138495135/#recommendation-2c4a0da25c206a32b284",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
+        "@id": "https://openknowledgegraphs.com/resource/bioportal/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Addgene RDF dataset",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495135/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/addgene-rdf-dataset/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "BioPortal",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495135/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bioportal/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138495135/#recommendation-6a899e91f4f1e0c31fd4",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138495135/#recommendation-968c59a0b57dd21698eb",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+        "@id": "https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Artificial Intelligence Knowledge Graph",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495135/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "EDDA Study Designs Taxonomy",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495135/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138495135/#recommendation-f1c42bfa80da6b41405e",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138495135/#recommendation-3458619dc271651fc33d",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/babelnet/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138362269/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "BabelNet",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495135/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/babelnet/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "SNP-Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495135/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362269/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
     }
   ],
+  "releasedEvent": {
+    "@type": "PublicationEvent",
+    "startDate": "2015-10-07",
+    "name": "Release 3"
+  },
   "subjectOf": [
+    {
+      "@type": "WebSite",
+      "url": "https://bio2rdf.org/",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138495135/"
+      }
+    },
     {
       "@type": "WebPage",
       "url": "https://github.com/bio2rdf/bio2rdf-scripts",
@@ -160,6 +173,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q138495135-0568F8F9-4A5C-4872-952C-AFB6910BEBD8",
         "description": "source code repository URL: https://github.com/bio2rdf/bio2rdf-scripts"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q138495135-7A669247-FD5F-4FC5-9987-F1B340D75FD7",
+        "description": "official website: https://bio2rdf.org/"
       }
     ]
   }
@@ -375,32 +393,33 @@
 
       <div class="detail-meta">
         <span class="detail-tag">KnowledgeGraph</span>
-
+        <a href="https://openknowledgegraphs.com/?category=life-sciences-healthcare" class="detail-category">Life Sciences &amp; Healthcare</a>
 
       </div>
       <p class="detail-description">Bio2RDF knowledge graph of PubMed biomedical citations</p>
 
 
       <div class="detail-links">
-
+        <a href="https://bio2rdf.org/" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q138495135" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/bio2rdf/bio2rdf-scripts" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
-
+      <dl class="detail-facts"><div><dt>Latest version</dt><dd>3</dd></div><div><dt>Released</dt><dd>2015-10-07</dd></div></dl>
 
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362341/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">The Life Science Resource Registry</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455814/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">bio2rdf-taxon</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Addgene RDF dataset</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Artificial Intelligence Knowledge Graph</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/babelnet/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">BabelNet</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362341/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">The Life Science Resource Registry</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455814/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">bio2rdf-taxon</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bioportal/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BioPortal</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">EDDA Study Designs Taxonomy</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362269/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">SNP-Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=PubMed">See job postings mentioning PubMed &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/bio2rdf/bio2rdf-scripts" target="_blank" rel="noopener noreferrer">https://github.com/bio2rdf/bio2rdf-scripts</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138495135-0568F8F9-4A5C-4872-952C-AFB6910BEBD8">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bio2rdf.org/" target="_blank" rel="noopener noreferrer">https://bio2rdf.org/</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138495135-7A669247-FD5F-4FC5-9987-F1B340D75FD7">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/bio2rdf/bio2rdf-scripts" target="_blank" rel="noopener noreferrer">https://github.com/bio2rdf/bio2rdf-scripts</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138495135-0568F8F9-4A5C-4872-952C-AFB6910BEBD8">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

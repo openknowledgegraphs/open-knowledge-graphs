@@ -59,6 +59,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/rda-recording-methods/",
+      "name": "RDA recording methods"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/rda-track-configuration/",
       "name": "RDA track configuration"
     },
@@ -66,11 +71,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/rda-type-of-recording/",
       "name": "RDA type of recording"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/rda-bibliographic-format/",
-      "name": "RDA bibliographic format"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -101,12 +101,25 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/rda-recording-medium/#recommendation-f451cad8501c796dc875",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/rda-recording-methods/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "RDA recording methods",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-recording-medium/\"},{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-recording-methods/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/rda-recording-medium/#recommendation-3bda7f2312898adb81c9",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/rda-track-configuration/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "RDA track configuration",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-recording-medium/\"},{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-track-configuration/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
@@ -119,22 +132,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/rda-type-of-recording/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "RDA type of recording",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-recording-medium/\"},{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-type-of-recording/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/rda-recording-medium/#recommendation-ba56d9ebd933ab7bcb9b",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/rda-bibliographic-format/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "RDA bibliographic format",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-recording-medium/\"},{\"object\":\"https://github.com/RDARegistry/RDA-Vocabularies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-bibliographic-format/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
@@ -405,7 +405,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-value-vocabularies/"><span class="detail-related-reason">Part of</span><span class="detail-related-title">RDA value vocabularies</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-configuration-of-playback-channels/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">RDA configuration of playback channels</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-track-configuration/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">RDA track configuration</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-type-of-recording/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">RDA type of recording</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-bibliographic-format/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">RDA bibliographic format</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-value-vocabularies/"><span class="detail-related-reason">Part of</span><span class="detail-related-title">RDA value vocabularies</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-configuration-of-playback-channels/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">RDA configuration of playback channels</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-recording-methods/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">RDA recording methods</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-track-configuration/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">RDA track configuration</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-type-of-recording/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">RDA type of recording</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

@@ -48,6 +48,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/quality-of-service-ontology/",
+      "name": "Quality of Service Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/vehicle-sales-ontology/",
       "name": "Vehicle Sales Ontology"
     },
@@ -65,21 +70,29 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138493752/",
       "name": "Auto"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494680/",
-      "name": "Infrastructure"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/era-vocabulary/#recommendation-4541347783364d958400",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/quality-of-service-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Quality of Service Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/era-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/quality-of-service-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Transport & Mobility"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/era-vocabulary/#recommendation-dcbfcff545dc94158106",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/vehicle-sales-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Vehicle Sales Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/era-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/vehicle-sales-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -92,7 +105,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/vsso-the-vehicle-signal-specification-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "VSSo: the Vehicle Signal Specification Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/era-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/vsso-the-vehicle-signal-specification-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -105,7 +118,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/canmore-maritime-craft-type-thesaurus/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Canmore maritime craft type thesaurus",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/era-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/canmore-maritime-craft-type-thesaurus/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -118,22 +131,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138493752/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Auto",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/era-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493752/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Transport & Mobility"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/era-vocabulary/#recommendation-4fc7931a0f53078a45c3",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494680/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Infrastructure",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/era-vocabulary/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TransportMobility\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494680/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Transport & Mobility"
@@ -428,7 +428,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vehicle-sales-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Vehicle Sales Ontology</span><span class="detail-related-context">Transport &amp; Mobility</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vsso-the-vehicle-signal-specification-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">VSSo: the Vehicle Signal Specification Ontology</span><span class="detail-related-context">Transport &amp; Mobility</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/canmore-maritime-craft-type-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Canmore maritime craft type thesaurus</span><span class="detail-related-context">Transport &amp; Mobility</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138493752/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Auto</span><span class="detail-related-context">Transport &amp; Mobility</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494680/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Infrastructure</span><span class="detail-related-context">Transport &amp; Mobility</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/quality-of-service-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Quality of Service Ontology</span><span class="detail-related-context">Transport &amp; Mobility</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vehicle-sales-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Vehicle Sales Ontology</span><span class="detail-related-context">Transport &amp; Mobility</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vsso-the-vehicle-signal-specification-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">VSSo: the Vehicle Signal Specification Ontology</span><span class="detail-related-context">Transport &amp; Mobility</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/canmore-maritime-craft-type-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Canmore maritime craft type thesaurus</span><span class="detail-related-context">Transport &amp; Mobility</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138493752/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Auto</span><span class="detail-related-context">Transport &amp; Mobility</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-color-family="green">
+<html lang="en" data-color-family="cream">
   <head>
     <script>
       try {
@@ -12,11 +12,11 @@
     <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>uc_Sense: An ontology for the characterization of sensory perception; qualities; and attributes - Open Knowledge Graphs</title>
+    <title>OntoSense - Open Knowledge Graphs</title>
     <meta name="description" content="ontology for characterizing sensory perception, qualities and attributes">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
-    <meta property="og:title" content="uc_Sense: An ontology for the characterization of sensory perception; qualities; and attributes - Open Knowledge Graphs">
+    <meta property="og:title" content="OntoSense - Open Knowledge Graphs">
     <meta property="og:description" content="ontology for characterizing sensory perception, qualities and attributes">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/">
@@ -25,7 +25,7 @@
     <meta property="og:image:height" content="1200">
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="uc_Sense: An ontology for the characterization of sensory perception; qualities; and attributes - Open Knowledge Graphs">
+    <meta name="twitter:title" content="OntoSense - Open Knowledge Graphs">
     <meta name="twitter:description" content="ontology for characterizing sensory perception, qualities and attributes">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
@@ -35,10 +35,14 @@
   "@context": "https://schema.org",
   "@type": "DefinedTermSet",
   "@id": "https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/",
-  "name": "uc_Sense: An ontology for the characterization of sensory perception; qualities; and attributes",
+  "name": "OntoSense",
   "description": "ontology for characterizing sensory perception, qualities and attributes",
   "url": "https://github.com/IC-FOODS/uc_Sense",
   "sameAs": "https://www.wikidata.org/wiki/Q55118428",
+  "alternateName": [
+    "uc_Sense",
+    "uc_Sense: An ontology for the characterization of sensory perception; qualities; and attributes"
+  ],
   "isPartOf": {
     "@type": "DataCatalog",
     "name": "Open Knowledge Graphs",
@@ -52,23 +56,23 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/afo-foundational-ontology/",
+      "name": "AFO Foundational Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/behavior-perspective-model/",
       "name": "Behavior Perspective Model"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/cognitive-paradigm-ontology/",
-      "name": "Cognitive Paradigm Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/biomedical-ethics-ontology/",
+      "name": "Biomedical Ethics Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/core-emotion-framework/",
-      "name": "Core Emotion Framework"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/human-experience-realist-ontology/",
-      "name": "Human Experience Realist Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/biomedical-grid-terminology/",
+      "name": "Biomedical Grid Terminology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -92,12 +96,25 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118428\",\"target\":\"http://www.wikidata.org/entity/Q4866972\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/#recommendation-c28d28e969c4a8dd569c",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/afo-foundational-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "AFO Foundational Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/afo-foundational-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/#recommendation-f7ab65bbc70f1d3eea27",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/behavior-perspective-model/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Behavior Perspective Model",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SocialBehavioralSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SocialBehavioralSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/behavior-perspective-model/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -105,43 +122,30 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Social & Behavioral Sciences"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/#recommendation-4289a5ed5b82c2d09a2a",
+      "@id": "https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/#recommendation-d94fd6d8c391d356d709",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/cognitive-paradigm-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Cognitive Paradigm Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SocialBehavioralSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SocialBehavioralSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cognitive-paradigm-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Social & Behavioral Sciences"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/#recommendation-6bfa3df80482e5cae7c5",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/core-emotion-framework/"
+        "@id": "https://openknowledgegraphs.com/resource/biomedical-ethics-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Core Emotion Framework",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SocialBehavioralSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SocialBehavioralSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/core-emotion-framework/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Biomedical Ethics Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/biomedical-ethics-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Social & Behavioral Sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/#recommendation-9a457afdb27d2b59d1bb",
+      "@id": "https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/#recommendation-aa26423282bfab03a891",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/human-experience-realist-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/biomedical-grid-terminology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Human Experience Realist Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SocialBehavioralSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SocialBehavioralSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/human-experience-realist-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Biomedical Grid Terminology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/uc-sense-an-ontology-for-the-characterization-of-sensory-perception-qualities-and-attributes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/biomedical-grid-terminology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Social & Behavioral Sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
     }
   ],
   "subjectOf": [
@@ -371,16 +375,16 @@
     </style>
   </head>
   <body>
-    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="uc_Sense: An ontology for the characterization of sensory perception; qualities; and attributes" data-qid="Q55118428">
+    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="OntoSense" data-qid="Q55118428">
       <nav class="detail-navigation" aria-label="Resource navigation">
         <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
         <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
       </nav>
-      <h1 class="detail-title">uc_Sense: An ontology for the characterization of sensory perception; qualities; and attributes</h1>
-
+      <h1 class="detail-title">OntoSense</h1>
+      <p class="detail-field"><strong>Also known as:</strong> uc_Sense, uc_Sense: An ontology for the characterization of sensory perception; qualities; and attributes</p>
       <div class="detail-meta">
         <span class="detail-tag">Ontology</span>
-        <a href="https://openknowledgegraphs.com/?category=social-behavioral-sciences" class="detail-category">Social &amp; Behavioral Sciences</a>
+        <a href="https://openknowledgegraphs.com/?category=life-sciences-healthcare" class="detail-category">Life Sciences &amp; Healthcare</a>
 
       </div>
       <p class="detail-description">ontology for characterizing sensory perception, qualities and attributes</p>
@@ -398,12 +402,12 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/behavior-perspective-model/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Behavior Perspective Model</span><span class="detail-related-context">Social &amp; Behavioral Sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cognitive-paradigm-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Cognitive Paradigm Ontology</span><span class="detail-related-context">Social &amp; Behavioral Sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/core-emotion-framework/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Core Emotion Framework</span><span class="detail-related-context">Social &amp; Behavioral Sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/human-experience-realist-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Human Experience Realist Ontology</span><span class="detail-related-context">Social &amp; Behavioral Sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/afo-foundational-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">AFO Foundational Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/behavior-perspective-model/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Behavior Perspective Model</span><span class="detail-related-context">Social &amp; Behavioral Sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/biomedical-ethics-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Biomedical Ethics Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/biomedical-grid-terminology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Biomedical Grid Terminology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
-        <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=uc_Sense%3A%20An%20ontology%20for%20the%20characterization%20of%20sensory%20perception%3B%20qualities%3B%20and%20attributes">See job postings mentioning uc_Sense: An ontology for the characterization of sensory perception; qualities; and attributes &rarr;</a>
+        <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=uc_Sense">See job postings mentioning OntoSense &rarr;</a>
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/IC-FOODS/uc_Sense" target="_blank" rel="noopener noreferrer">https://github.com/IC-FOODS/uc_Sense</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118428-9FB74F1C-8482-4CCE-9021-8BC19D9358B3">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
