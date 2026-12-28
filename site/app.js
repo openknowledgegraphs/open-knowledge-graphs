@@ -1033,14 +1033,6 @@
     container.appendChild(link);
   }
 
-  function appendScore(container, item) {
-    if (!scores) return;
-    const line = document.createElement("small");
-    line.className = "activity-value";
-    line.textContent = item._activity == null ? "Unscored" : "Activity score " + item._activity.toFixed(1);
-    container.appendChild(line);
-  }
-
   function typeText(item) {
     return item.types.map(type => type.replace(/([a-z])([A-Z])/g, "$1 $2")).join(", ");
   }
@@ -1061,7 +1053,6 @@
     }
     appendAlternateLink(titleCell, item, result);
     row.appendChild(titleCell);
-    appendScore(titleCell, item);
 
     const descriptionCell = document.createElement("td");
     descriptionCell.className = "description-cell";
@@ -1152,7 +1143,6 @@
       titleCell.textContent = item.title;
     }
     row.appendChild(titleCell);
-    appendScore(titleCell, item);
 
     const descriptionCell = document.createElement("td");
     descriptionCell.className = "description-cell";
@@ -1410,7 +1400,6 @@
     }
     appendAlternateLink(title, item, result);
     card.appendChild(title);
-    appendScore(card, item);
     appendCardDescription(card, item.description || "");
 
     appendCardMetaLine(card, "Type", typeText(item));
@@ -1476,7 +1465,6 @@
       title.textContent = item.title;
     }
     card.appendChild(title);
-    appendScore(card, item);
     appendCardDescription(card, item.description || "");
 
     appendCardMetaLine(
