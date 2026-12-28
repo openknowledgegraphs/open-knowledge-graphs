@@ -2155,3 +2155,16 @@ test("activity sort keeps zero above missing scores and preserves search relevan
   assert.equal(order()[0], resources[0].title);
   assert.equal(get("activity-sort").getAttribute("aria-pressed"), "false");
 });
+
+test("the published unified homepage supplies activity ranks for both data feeds", () => {
+  const script = SITE_SOURCE.match(/<script[^>]*id="activity-ranking"[^>]*>([^<]+)<\/script>/);
+  assert.ok(script, "missing ranks would silently default to alphabetical order");
+  const ranks = JSON.parse(script[1]);
+  for (const kind of ["Resource", "Software"]) {
+    assert.ok(new Set(Object.values(ranks[kind])).size > 1);
+    for (const [qid, rank] of Object.entries(ranks[kind])) {
+      assert.match(qid, /^Q[1-9]\d*$/);
+      assert.ok(Number.isSafeInteger(rank) && rank > 0);
+    }
+  }
+});
