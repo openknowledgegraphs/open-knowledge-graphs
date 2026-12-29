@@ -37,13 +37,37 @@ class PurposeAdmissionTests(unittest.TestCase):
             return json.loads(graph.query(query).serialize(format='json'))['results']['bindings']
         with patch.object(f, 'run_wdqs_query', side_effect=execute), patch.object(f.time, 'sleep'):
             result = f.fetch_software_qids(None, replace(registry, source_inclusions=()))
-        self.assertEqual(result, {'Q1', 'Q2', 'Q3', 'Q11'})
+        self.assertEqual(result, {'Q1', 'Q2', 'Q3'})
         # No per-item allowance is needed and removing the purpose route excludes Q1-3
         # except Q1, which independently qualifies through semantic-web software.
         without = replace(registry, source_inclusions=(), class_mappings=tuple(
             m for m in registry.class_mappings if not m.required_purpose_id))
         with patch.object(f, 'run_wdqs_query', side_effect=execute), patch.object(f.time, 'sleep'):
-            self.assertEqual(f.fetch_software_qids(None, without), {'Q1', 'Q11'})
+            self.assertEqual(f.fetch_software_qids(None, without), {'Q1'})
+
+    def test_memory_needs_independent_evidence_or_review(self):
+        mappings = sc.load_source_mappings()
+        graph = Graph().parse(data="""
+          @prefix wd: <http://www.wikidata.org/entity/> .
+          @prefix wdt: <http://www.wikidata.org/prop/direct/> .
+          wd:Q140639670 wdt:P279 wd:Q7397 .
+          wd:Q900 wdt:P279 wd:Q140639670 .
+          wd:Q901 wdt:P31 wd:Q900 .
+          wd:Q902 wdt:P31 wd:Q140639670, wd:Q124653107 .
+          wd:Q903 wdt:P31 wd:Q140639670 ; wdt:P366 wd:Q120971305 .
+          wd:Q143234258 wdt:P31 wd:Q140639670 .
+          wd:Q142208317 wdt:P31 wd:Q140639670 ; wdt:P366 wd:Q816826 .
+          wd:Q140639972 wdt:P31 wd:Q140639670 .
+        """, format="turtle")
+
+        def execute(session, query, label):
+            return json.loads(graph.query(query).serialize(format="json"))["results"]["bindings"]
+
+        with patch.object(f, "run_wdqs_query", side_effect=execute), patch.object(f.time, "sleep"):
+            selected = f.fetch_software_qids(None, mappings)
+        self.assertTrue({"Q902", "Q903", "Q140639972"} <= selected)
+        self.assertFalse({"Q901", "Q143234258", "Q142208317"} & selected)
+        self.assertNotIn("Q140639670", mappings.class_ids_for(sc.SOFTWARE_DATASET))
 
     def test_invalid_purpose_identifier_and_catalog_rejected(self):
         original = sc.SOURCES_PATH.read_text()

@@ -216,7 +216,6 @@ Software resources are pulled separately, matched against:
 | Wikidata QID | Meaning |
 |---|---|
 | Q124653107 | semantic web software |
-| Q140639670 | AI agent memory software |
 | Q595971 | graph database |
 | Q137916409 | graph database management system |
 | Q108810446 | graph visualization software — direct instances only |
@@ -228,6 +227,26 @@ editors can use non-RDF models; inclusion does not imply RDF/OWL/SPARQL support.
 New imports go through metadata hygiene review; class membership does not establish
 open-source licensing, current availability, or maintenance status. Existing records
 that also match another software class are deduplicated by Wikidata QID.
+
+### AI agent memory software
+
+AI agent memory software (Q140639670) is a discovery lead. Class membership
+alone does not qualify an item, including through subclasses. Require public
+documentation or source code showing how the specific product or version uses
+a knowledge graph, explicit semantic relationships, RDF or an ontology for
+memory. Document what it represents and how the software writes, queries,
+traverses or reasons over it. An optional graph backend qualifies when the
+integration is implemented and documented.
+
+Transcript search, keyword or vector retrieval, generic RAG and graph indexes
+derived solely from embedding similarity are insufficient. Check the exact
+edition before attributing a hosted service's features to a library.
+
+Check the other routes first. If no independent route applies, propose a
+reviewed software inclusion with the QID, evidence URL and rationale in
+`sources.ttl`. A review is required before that entry becomes eligible.
+Keep accurate Wikidata classifications even when a tool falls outside OKG.
+The [December 2026 audit](agent-memory-review.md) gives examples.
 
 ### Software with an explicit knowledge graph construction purpose
 
@@ -246,11 +265,9 @@ never add it merely to satisfy the query. Existing metadata, classification and
 page-quality checks still apply, and overlapping routes deduplicate by QID.
 
 Microsoft GraphRAG qualifies through its documented knowledge graph construction
-pipeline. Repo Mind Light uses the existing AI agent memory software route.
-GraphRAG Zero's documented retrieval component does not currently establish KG
-construction or independent agent-memory functionality; it remains outside OKG's
-current admission routes, while retaining its valid Wikidata identity and the
-Repo Mind Light uses relationship. See issue #293 for the evidence and decisions.
+pipeline. Repo Mind Light and GraphRAG Zero illustrate why graph-guided
+chunk retrieval alone does not establish KG construction. See the
+[agent memory review](agent-memory-review.md) and issue #293.
 
 A resource may be absent because its Wikidata statements do not satisfy any
 configured discovery route. Check all four routes before recommending rejection
