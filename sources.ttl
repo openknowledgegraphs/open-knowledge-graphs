@@ -1152,12 +1152,105 @@ src:class-Q137916409 a okg:SourceClassMapping ;
     okg:sourceDataset src:WikidataDataset ;
     okg:targetTerm okg:Software .
 
-src:class-Q140639670 a okg:SourceClassMapping ;
+# Agent memory (Q140639670) alone does not establish graph functionality.
+# See docs/agent-memory-review.md for the reviewed software below.
+src:include-Q140639972 a okg:SourceInclusion ;
+    dcterms:description "Graphiti. Builds temporal knowledge graphs from incoming episodes and queries entities and relationships over time."@en ;
+    dcterms:source <https://github.com/getzep/graphiti> ;
     okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
     okg:projectionValue "Software" ;
-    okg:sortOrder 11 ;
-    okg:sourceClassId "Q140639670" ;
     okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q140639972 ;
+    okg:targetTerm okg:Software .
+
+src:include-Q142686668 a okg:SourceInclusion ;
+    dcterms:description "Hindsight. Retrieves facts along entity, temporal and causal links alongside semantic and keyword search."@en ;
+    dcterms:source <https://github.com/hindsightai/hindsight> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142686668 ;
+    okg:targetTerm okg:Software .
+
+src:include-Q142555993 a okg:SourceInclusion ;
+    dcterms:description "Komplyt Zero. Spreads activation along stored memory edges after scoring candidate nodes."@en ;
+    dcterms:source <https://github.com/Komplyzen/komplyt-zero> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142555993 ;
+    okg:targetTerm okg:Software .
+
+src:include-Q142385441 a okg:SourceInclusion ;
+    dcterms:description "Linked Open Agent Memory. Stores agent memory as queryable RDF and supports Turtle and JSON-LD serialization."@en ;
+    dcterms:source <https://github.com/OpenLinkSoftware/ai-agent-skills/tree/main/agent-rdf-memory> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142385441 ;
+    okg:targetTerm okg:Software .
+
+src:include-Q140639966 a okg:SourceInclusion ;
+    dcterms:description "Mem0. The open-source 2.2.1 memory store persists entity-to-memory links and follows them to score recall. This decision does not depend on hosted graph features or the retired graph store."@en ;
+    dcterms:source <https://github.com/mem0ai/mem0/blob/v2.2.1/mem0/memory/main.py> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q140639966 ;
+    okg:targetTerm okg:Software .
+
+src:include-Q141108527 a okg:SourceInclusion ;
+    dcterms:description "Mnemoverse. The memory_graph tool traverses weighted concept associations and reports co-activation counts."@en ;
+    dcterms:source <https://github.com/mnemoverse/mcp-memory-server> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q141108527 ;
+    okg:targetTerm okg:Software .
+
+src:include-Q141291089 a okg:SourceInclusion ;
+    dcterms:description "SEAM. Stores entities and claims in a temporal knowledge graph and supports traversal of typed edges."@en ;
+    dcterms:source <https://github.com/Canticle-AI-Research/Seam> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q141291089 ;
+    okg:targetTerm okg:Software .
+
+src:include-Q142043035 a okg:SourceInclusion ;
+    dcterms:description "Supermemory. Connects memories with update, extension and inference relations used to track changing facts."@en ;
+    dcterms:source <https://supermemory.ai/blog/memory-graph-relationship-semantics/> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142043035 ;
+    okg:targetTerm okg:Software .
+
+src:include-Q142136593 a okg:SourceInclusion ;
+    dcterms:description "Unity Ontology. Extracts concepts and relationships from enterprise assets into a graph of reusable ontology fragments."@en ;
+    dcterms:source <https://www.databricks.com/product/unity-ontology> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142136593 ;
+    okg:targetTerm okg:Software .
+
+src:include-Q142842954 a okg:SourceInclusion ;
+    dcterms:description "Worlds. Persists agent knowledge in a graph with a SPARQL query interface."@en ;
+    dcterms:source <https://github.com/wazootech/worlds-sdk-ts> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q142842954 ;
+    okg:targetTerm okg:Software .
+
+src:include-Q140639984 a okg:SourceInclusion ;
+    dcterms:description "Zep. Combines conversations and business data in a temporal knowledge graph for context retrieval."@en ;
+    dcterms:source <https://www.getzep.com/> ;
+    okg:catalogDataset <https://openknowledgegraphs.com/datasets/software> ;
+    okg:projectionValue "Software" ;
+    okg:sourceDataset src:WikidataDataset ;
+    okg:sourceEntity wd:Q140639984 ;
     okg:targetTerm okg:Software .
 
 # QuickStatements batch #299992 (11-12 Dec 2026) made subject heading (Q1128340)

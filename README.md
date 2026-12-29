@@ -1,6 +1,6 @@
 # Open Knowledge Graphs
 
-Open Knowledge Graphs is a static, daily-refreshed catalog of ontology, vocabulary, data standard, schema, semantic software, graph visualization software, graph database, and AI agent memory software records sourced from Wikidata. It publishes both machine-readable artifacts (Turtle + JSON) and a searchable browser UI.
+Open Knowledge Graphs is a static, daily-refreshed catalog of ontology, vocabulary, data standard, schema, semantic software, graph visualization software, graph database, and graph-based AI agent memory software records sourced from Wikidata. It publishes both machine-readable artifacts (Turtle + JSON) and a searchable browser UI.
 
 ## Live Links
 
@@ -29,6 +29,9 @@ explains eligibility for resources and software.
 The [contributor guide's inclusion policy](docs/adding-resources-through-wikidata.md#inclusion-four-alternative-routes)
 is the authoritative explanation of the four alternative routes and shared checks.
 The executable import mappings and reviewed decisions live in [`sources.ttl`](sources.ttl).
+
+For [AI agent memory software](docs/adding-resources-through-wikidata.md#ai-agent-memory-software),
+record the graph or semantic functionality. The memory class alone is insufficient.
 
 Agents working on GitHub issues should start with [AGENTS.md](AGENTS.md), which
 points to the public [issue workflow skill](skills/work-okg-issue/SKILL.md).

@@ -18,6 +18,7 @@ Paths below are relative to this skill. The repository root is `../..`.
   policy, identity checks, sourcing, and resource metadata procedures. Read this
   for resource admission or Wikidata work. Reference its policy rather than
   maintaining another copy of the inclusion rules in this skill.
+- For agent memory candidates apply the [memory evidence check](../../docs/adding-resources-through-wikidata.md#ai-agent-memory-software) before recommending admission.
 - [README](../../README.md): repository setup and build workflows. Read the
   sections relevant to the requested change.
 - [sources.ttl](../../sources.ttl): machine-readable import configuration. Inspect
