@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-color-family="cream">
+<html lang="en" data-color-family="neutral">
   <head>
     <script>
       try {
@@ -13,11 +13,11 @@
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>STITCH: Chemical-Protein Interactions - Open Knowledge Graphs</title>
-    <meta name="description" content="Linked Data version of STITCH which contains information on chemicals and proteins as well as their interactions and links. The links were derived from experiments, databases and the literature. STITCH contains interactions for over 68,000 chemicals">
+    <meta name="description" content="historical Linked Data representation of STITCH chemical–protein interactions">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
     <meta property="og:title" content="STITCH: Chemical-Protein Interactions - Open Knowledge Graphs">
-    <meta property="og:description" content="Linked Data version of STITCH which contains information on chemicals and proteins as well as their interactions and links. The links were derived from experiments, databases and the literature. STITCH contains interactions for over 68,000 chemicals">
+    <meta property="og:description" content="historical Linked Data representation of STITCH chemical–protein interactions">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
@@ -26,7 +26,7 @@
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="STITCH: Chemical-Protein Interactions - Open Knowledge Graphs">
-    <meta name="twitter:description" content="Linked Data version of STITCH which contains information on chemicals and proteins as well as their interactions and links. The links were derived from experiments, databases and the literature. STITCH contains interactions for over 68,000 chemicals">
+    <meta name="twitter:description" content="historical Linked Data representation of STITCH chemical–protein interactions">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
     <link rel="stylesheet" href="../../style.css">
@@ -36,7 +36,7 @@
   "@type": "DefinedTermSet",
   "@id": "https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/",
   "name": "STITCH: Chemical-Protein Interactions",
-  "description": "Linked Data version of STITCH which contains information on chemicals and proteins as well as their interactions and links. The links were derived from experiments, databases and the literature. STITCH contains interactions for over 68,000 chemicals",
+  "description": "historical Linked Data representation of STITCH chemical\u2013protein interactions",
   "url": "https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/",
   "sameAs": "https://www.wikidata.org/wiki/Q111905199",
   "isPartOf": {
@@ -52,6 +52,16 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/",
+      "name": "Artificial Intelligence Knowledge Graph"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/babelnet/",
+      "name": "BabelNet"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/",
       "name": "Bio2RDF::Chembl"
     },
@@ -59,16 +69,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/bio2rdf-goa/",
       "name": "Bio2RDF::Goa"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/bio2rdf-homologene/",
-      "name": "Bio2RDF::Homologene"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/bio2rdf-irefindex/",
-      "name": "Bio2RDF::Irefindex"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -80,10 +80,36 @@
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Addgene RDF dataset",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/addgene-rdf-dataset/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/addgene-rdf-dataset/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/#recommendation-6a899e91f4f1e0c31fd4",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Artificial Intelligence Knowledge Graph",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/#recommendation-f1c42bfa80da6b41405e",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/babelnet/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "BabelNet",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/babelnet/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/#recommendation-853d62165ab45824f953",
@@ -91,12 +117,12 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/bio2rdf-chembl/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Bio2RDF::Chembl",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bio2rdf-chembl/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/bio2rdf-chembl/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/#recommendation-babea6aef08dbff52401",
@@ -104,38 +130,12 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/bio2rdf-goa/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Bio2RDF::Goa",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bio2rdf-goa/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/#recommendation-00cf47238b0f9879463c",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/bio2rdf-homologene/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Bio2RDF::Homologene",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bio2rdf-homologene/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/#recommendation-2fd9c67fd073aa567e4d",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/bio2rdf-irefindex/"
-      },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Bio2RDF::Irefindex",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bio2rdf-irefindex/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Bio2RDF::Goa",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/stitch-chemical-protein-interactions/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/bio2rdf-goa/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     }
   ],
   "identifier": [
@@ -389,10 +389,10 @@
 
       <div class="detail-meta">
         <span class="detail-tag">KnowledgeGraph</span>
-        <a href="https://openknowledgegraphs.com/?category=life-sciences" class="detail-category">Life sciences</a>
+
 
       </div>
-      <p class="detail-description">Linked Data version of STITCH which contains information on chemicals and proteins as well as their interactions and links. The links were derived from experiments, databases and the literature. STITCH contains interactions for over 68,000 chemicals</p>
+      <p class="detail-description">historical Linked Data representation of STITCH chemical–protein interactions</p>
 
 
       <div class="detail-links">
@@ -407,7 +407,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Addgene RDF dataset</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bio2rdf-chembl/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bio2RDF::Chembl</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bio2rdf-goa/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bio2RDF::Goa</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bio2rdf-homologene/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bio2RDF::Homologene</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bio2rdf-irefindex/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bio2RDF::Irefindex</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Addgene RDF dataset</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Artificial Intelligence Knowledge Graph</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/babelnet/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">BabelNet</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bio2rdf-chembl/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Bio2RDF::Chembl</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bio2rdf-goa/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Bio2RDF::Goa</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

@@ -54,23 +54,34 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/covoc-coronavirus-vocabulary-q138494191/",
+      "name": "CoVoc Coronavirus Vocabulary"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/schema-org/",
+      "name": "Schema.org"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/basic-geo-wgs84-lat-long-vocabulary/",
+      "name": "WGS84 Geo Positioning: an RDF vocabulary"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/wdc-schema-org-table-annotation-benchmark/",
       "name": "WDC Schema.org Table Annotation Benchmark"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q138362428"
     },
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/dblp-computer-science-bibliography/",
-      "name": "dblp computer science bibliography"
+      "@id": "http://www.wikidata.org/entity/Q139378266"
     },
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494227/",
-      "name": "NMDC Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494261/",
-      "name": "OSIRIS-REx Analytical Technique"
+      "@id": "http://www.wikidata.org/entity/Q3475322"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -82,10 +93,53 @@
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
       "https://openknowledgegraphs.com/ontology#targetTitle": "DBpedia Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q465\",\"predicate\":\"http://purl.org/dc/terms/isPartOf\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362428/\"},{\"object\":\"https://www.wikidata.org/wiki/Q465\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/dbpedia/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "has_part",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q138362428\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/dbpedia/\"},{\"object\":\"https://www.wikidata.org/wiki/Q138362428\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362428/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q465\",\"target\":\"http://www.wikidata.org/entity/Q138362428\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/dbpedia/#recommendation-5e41838c5c443c9490b7",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/covoc-coronavirus-vocabulary-q138494191/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "CoVoc Coronavirus Vocabulary",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q465\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/covoc-coronavirus-vocabulary-q138494191/\"},{\"object\":\"https://www.wikidata.org/wiki/Q465\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/dbpedia/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Has part"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494191\",\"target\":\"http://www.wikidata.org/entity/Q465\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/dbpedia/#recommendation-8deb44b042fcf21a9c3e",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/schema-org/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Schema.org",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q3475322\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/dbpedia/\"},{\"object\":\"https://www.wikidata.org/wiki/Q3475322\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/schema-org/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q465\",\"target\":\"http://www.wikidata.org/entity/Q3475322\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/dbpedia/#recommendation-6b9e2003f71982473f20",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/basic-geo-wgs84-lat-long-vocabulary/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "WGS84 Geo Positioning: an RDF vocabulary",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q139378266\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/dbpedia/\"},{\"object\":\"https://www.wikidata.org/wiki/Q139378266\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/basic-geo-wgs84-lat-long-vocabulary/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q465\",\"target\":\"http://www.wikidata.org/entity/Q139378266\"}]"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/dbpedia/#recommendation-1f33d91bd6f41fd2d773",
@@ -93,52 +147,13 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/wdc-schema-org-table-annotation-benchmark/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "WDC Schema.org Table Annotation Benchmark",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q465\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/wdc-schema-org-table-annotation-benchmark/\"},{\"object\":\"https://www.wikidata.org/wiki/Q465\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/dbpedia/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
       "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q142742687\",\"target\":\"http://www.wikidata.org/entity/Q465\"}]"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/dbpedia/#recommendation-d9c6471d8610526ac82e",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/dblp-computer-science-bibliography/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "dblp computer science bibliography",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/dbpedia/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/dblp-computer-science-bibliography/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/dbpedia/#recommendation-473296a5f0785a3c2e87",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494227/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "NMDC Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/dbpedia/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494227/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/dbpedia/#recommendation-216814a7edd0ae33c450",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494261/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "OSIRIS-REx Analytical Technique",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/dbpedia/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#KnowledgeGraph\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494261/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Knowledge Graph"
     }
   ],
   "license": [
@@ -164,6 +179,13 @@
     "name": "Release 2016-10"
   },
   "subjectOf": [
+    {
+      "@type": "WebPage",
+      "url": "https://www.dbpedia.org/resources/sparql/",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/dbpedia/"
+      }
+    },
     {
       "@type": "WebSite",
       "url": "https://dbpedia.org/",
@@ -693,12 +715,13 @@
       </div>
       <dl class="detail-facts"><div><dt>Latest version</dt><dd>2016-10</dd></div><div><dt>Released</dt><dd>2017-07-04</dd></div><div><dt>License</dt><dd>Creative Commons Attribution-ShareAlike 3.0 Unported, Creative Commons CC0 License, GNU General Public License, version 2.0</dd></div></dl>
 
+      <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://www.dbpedia.org/resources/sparql/" target="_blank" rel="noopener noreferrer">www.dbpedia.org/resources/sparql &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362428/"><span class="detail-related-reason">Has part</span><span class="detail-related-title">DBpedia Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/wdc-schema-org-table-annotation-benchmark/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">WDC Schema.org Table Annotation Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dblp-computer-science-bibliography/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">dblp computer science bibliography</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494227/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">NMDC Ontology</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494261/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">OSIRIS-REx Analytical Technique</span><span class="detail-related-context">Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362428/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">DBpedia Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/covoc-coronavirus-vocabulary-q138494191/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">CoVoc Coronavirus Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/schema-org/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Schema.org</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-geo-wgs84-lat-long-vocabulary/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">WGS84 Geo Positioning: an RDF vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/wdc-schema-org-table-annotation-benchmark/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">WDC Schema.org Table Annotation Benchmark</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

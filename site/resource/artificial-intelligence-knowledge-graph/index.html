@@ -48,95 +48,115 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138362425/",
-      "name": "Cocoon Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/computer-science-ontology/",
+      "name": "Computer Science Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138362426/",
-      "name": "DataID Core Vocabulary"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494239/",
+      "name": "Sensitive Data Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138362435/",
-      "name": "OMN Lifecycle Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494550/",
+      "name": "Prompt Engineering Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138362438/",
-      "name": "PHDD Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/lacuna/",
+      "name": "Lacuna"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138493742/",
-      "name": "Genealogical Trees"
+      "@id": "https://openknowledgegraphs.com/resource/softwarekg/",
+      "name": "SoftwareKG"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q104843592"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q142068781"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/#recommendation-70ba187970ce11fb6ccb",
+      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/#recommendation-a01dd73ef874cd327468",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138362425/"
+        "@id": "https://openknowledgegraphs.com/resource/computer-science-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Cocoon Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362425/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Computer Science Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q104843592\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"},{\"object\":\"https://www.wikidata.org/wiki/Q104843592\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/computer-science-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q118824858\",\"target\":\"http://www.wikidata.org/entity/Q104843592\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/#recommendation-46e1153acc4eb86f8efd",
+      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/#recommendation-65f768cc1b78a3c7fb00",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138362426/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494239/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "DataID Core Vocabulary",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362426/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Sensitive Data Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494239/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/#recommendation-b1d930a4e94ed7129310",
+      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/#recommendation-69733de018690c9a9036",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138362435/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494550/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "OMN Lifecycle Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362435/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Prompt Engineering Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494550/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/#recommendation-6f8938422b33b5b713dd",
+      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/#recommendation-f8b84cbc36055b6b751b",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138362438/"
+        "@id": "https://openknowledgegraphs.com/resource/lacuna/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "PHDD Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362438/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Lacuna",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/lacuna/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/#recommendation-9eb76697802539478228",
+      "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/#recommendation-9e02c42afea00cf98712",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138493742/"
+        "@id": "https://openknowledgegraphs.com/resource/softwarekg/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Genealogical Trees",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493742/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "SoftwareKG",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/softwarekg/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
+    }
+  ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Creative Commons Attribution 4.0 International",
+    "sameAs": "http://www.wikidata.org/entity/Q20007257"
+  },
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "contentUrl": "https://scholkg.kmi.open.ac.uk/downloads/aikg.zip"
     }
   ],
   "subjectOf": [
@@ -156,6 +176,11 @@
       "@id": "https://openknowledgegraphs.com/resource/artificial-intelligence-knowledge-graph/"
     },
     "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q118824858-6DE8767B-9997-4895-B0E9-91E5B21309AC",
+        "description": "copyright license: Creative Commons Attribution 4.0 International"
+      },
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q118824858-BBF1548C-AD7F-45B4-90D3-0270B0CF3983",
@@ -386,21 +411,23 @@
         <a href="https://www.wikidata.org/wiki/Q118824858" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
+      <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons Attribution 4.0 International</dd></div></dl>
 
-
+      <section class="detail-resource-links"><h2>Downloads</h2><ul><li><a href="https://scholkg.kmi.open.ac.uk/downloads/aikg.zip" target="_blank" rel="noopener noreferrer">Download ZIP &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362425/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Cocoon Ontology</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362426/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">DataID Core Vocabulary</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362435/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">OMN Lifecycle Ontology</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362438/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PHDD Ontology</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138493742/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Genealogical Trees</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/computer-science-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Computer Science Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494239/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Sensitive Data Ontology</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494550/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Prompt Engineering Ontology</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/lacuna/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Lacuna</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/softwarekg/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">SoftwareKG</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=AI-KG">See job postings mentioning Artificial Intelligence Knowledge Graph &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://scholkg.kmi.open.ac.uk/" target="_blank" rel="noopener noreferrer">https://scholkg.kmi.open.ac.uk/</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q118824858-BBF1548C-AD7F-45B4-90D3-0270B0CF3983">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q20007257" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q118824858-6DE8767B-9997-4895-B0E9-91E5B21309AC">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://scholkg.kmi.open.ac.uk/" target="_blank" rel="noopener noreferrer">https://scholkg.kmi.open.ac.uk/</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q118824858-BBF1548C-AD7F-45B4-90D3-0270B0CF3983">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

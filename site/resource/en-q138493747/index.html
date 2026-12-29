@@ -47,6 +47,21 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/geonames-ontology/",
+      "name": "GeoNames ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/foaf/",
+      "name": "FOAF"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/time-ontology-in-owl/",
+      "name": "Time Ontology in OWL"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138493741/",
       "name": "DIAMOND"
     },
@@ -54,31 +69,69 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138494107/",
       "name": "EXTeRnAl Conditions Taxonomy (EXTRACT)"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q1389366"
     },
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494565/",
-      "name": "ASPECT: wind energy vAriableS, ParametErs and ConsTants"
+      "@id": "http://www.wikidata.org/entity/Q29896506"
     },
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138495133/",
-      "name": "NEAT: wiNd Energy tAxonomy of Topics"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/ontology-for-energy-investigations/",
-      "name": "Ontology for Energy Investigations"
+      "@id": "http://www.wikidata.org/entity/Q62210191"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138493747/#recommendation-56b47769fd99f6207715",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/geonames-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "GeoNames ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q29896506\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493747/\"},{\"object\":\"https://www.wikidata.org/wiki/Q29896506\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/geonames-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138493747\",\"target\":\"http://www.wikidata.org/entity/Q29896506\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138493747/#recommendation-e24b46a54e870c4a3393",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/foaf/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "FOAF",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q1389366\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493747/\"},{\"object\":\"https://www.wikidata.org/wiki/Q1389366\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/foaf/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138493747\",\"target\":\"http://www.wikidata.org/entity/Q1389366\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138493747/#recommendation-7aac00ef81041abc8c08",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/time-ontology-in-owl/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Time Ontology in OWL",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q62210191\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493747/\"},{\"object\":\"https://www.wikidata.org/wiki/Q62210191\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/time-ontology-in-owl/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138493747\",\"target\":\"http://www.wikidata.org/entity/Q62210191\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/en-q138493747/#recommendation-e3587c5bc0b28abe7cfd",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138493741/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "DIAMOND",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493747/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493741/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -91,48 +144,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494107/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "EXTeRnAl Conditions Taxonomy (EXTRACT)",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493747/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494107/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Energy & Utilities"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138493747/#recommendation-860348ad7e99cf9a2b2f",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494565/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ASPECT: wind energy vAriableS, ParametErs and ConsTants",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493747/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494565/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Energy & Utilities"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138493747/#recommendation-8efb5b0fe7c295cc9fe3",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138495133/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "NEAT: wiNd Energy tAxonomy of Topics",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493747/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495133/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Energy & Utilities"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138493747/#recommendation-ea6e2b5f81744fcbafbe",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/ontology-for-energy-investigations/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology for Energy Investigations",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493747/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnergyUtilities\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-energy-investigations/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Energy & Utilities"
@@ -143,10 +157,24 @@
     "name": "Apache License 2.0",
     "sameAs": "http://www.wikidata.org/entity/Q13785927"
   },
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "contentUrl": "https://raw.githubusercontent.com/Accenture/OSDU-Ontology/a7da93894d30cec8501c0b5d6f6748d688516d2b/ttl/OSDU.ttl"
+    }
+  ],
   "subjectOf": [
     {
       "@type": "WebSite",
       "url": "https://github.com/Accenture/OSDU-Ontology",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138493747/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/Accenture/OSDU-Ontology",
+      "name": "Source repository",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138493747/"
       }
@@ -164,6 +192,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q138493747-13CD3313-60D3-4AD7-B338-3731D9BAEF2D",
         "description": "copyright license: Apache License 2.0"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q138493747-BABC8052-FE21-4615-8DE2-5D615CD148AE",
+        "description": "source code repository URL: https://github.com/Accenture/OSDU-Ontology"
       },
       {
         "@type": "WebPage",
@@ -383,7 +416,7 @@
       <h1 class="detail-title">OSDU Ontology</h1>
 
       <div class="detail-meta">
-        <span class="detail-tag">KnowledgeGraph</span>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
         <a href="https://openknowledgegraphs.com/?category=energy-utilities" class="detail-category">Energy &amp; Utilities</a>
 
       </div>
@@ -393,16 +426,17 @@
       <div class="detail-links">
         <a href="https://github.com/Accenture/OSDU-Ontology" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q138493747" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
-
+        <a href="https://github.com/Accenture/OSDU-Ontology" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
       <dl class="detail-facts"><div><dt>License</dt><dd>Apache License 2.0</dd></div></dl>
 
+      <section class="detail-resource-links"><h2>Downloads</h2><ul><li><a href="https://raw.githubusercontent.com/Accenture/OSDU-Ontology/a7da93894d30cec8501c0b5d6f6748d688516d2b/ttl/OSDU.ttl" target="_blank" rel="noopener noreferrer">Download TTL &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138493741/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">DIAMOND</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494107/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">EXTeRnAl Conditions Taxonomy (EXTRACT)</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494565/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ASPECT: wind energy vAriableS, ParametErs and ConsTants</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495133/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">NEAT: wiNd Energy tAxonomy of Topics</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontology-for-energy-investigations/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Ontology for Energy Investigations</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/geonames-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">GeoNames ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/foaf/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">FOAF</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/time-ontology-in-owl/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Time Ontology in OWL</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138493741/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">DIAMOND</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494107/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">EXTeRnAl Conditions Taxonomy (EXTRACT)</span><span class="detail-related-context">Energy &amp; Utilities</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -410,7 +444,8 @@
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=OSDU%20Ontology">See job postings mentioning OSDU Ontology &rarr;</a>
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q13785927" target="_blank" rel="noopener noreferrer">Apache License 2.0</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138493747-13CD3313-60D3-4AD7-B338-3731D9BAEF2D">Wikidata statement</a></li></ul></dd></div>
-<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/Accenture/OSDU-Ontology" target="_blank" rel="noopener noreferrer">https://github.com/Accenture/OSDU-Ontology</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138493747-EC493DA9-6020-4825-B1DC-F48BE5854699">Wikidata statement</a></li></ul></dd></div></dl></details>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/Accenture/OSDU-Ontology" target="_blank" rel="noopener noreferrer">https://github.com/Accenture/OSDU-Ontology</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138493747-EC493DA9-6020-4825-B1DC-F48BE5854699">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/Accenture/OSDU-Ontology" target="_blank" rel="noopener noreferrer">https://github.com/Accenture/OSDU-Ontology</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138493747-BABC8052-FE21-4615-8DE2-5D615CD148AE">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

@@ -52,6 +52,16 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/food-ontology/",
+      "name": "Food Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/qudt-quantities-units-dimensions-and-data-types-ontologies/",
+      "name": "QUDT - Quantities, Units, Dimensions and Data Types Ontologies"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/african-public-contract-ontology/",
       "name": "African Public Contract Ontology"
     },
@@ -64,26 +74,55 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138495029/",
       "name": "An Ontology for integration and interoperability of multi-aspect data of Protein food production chains"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q25917172"
     },
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/epcis/",
-      "name": "EPCIS"
+      "@id": "http://www.wikidata.org/entity/Q39053847"
     },
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/sldt-semantic-models/",
-      "name": "sldt-semantic-models"
+      "@id": "http://www.wikidata.org/entity/Q55118395"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/nonfoodkg/#recommendation-356ad2f0befb25c18e8f",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/food-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Food Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118395\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/nonfoodkg/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118395\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/food-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q109296793\",\"target\":\"http://www.wikidata.org/entity/Q55118395\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/nonfoodkg/#recommendation-cd9759cfb47c2468914f",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/qudt-quantities-units-dimensions-and-data-types-ontologies/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "QUDT - Quantities, Units, Dimensions and Data Types Ontologies",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q25917172\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/nonfoodkg/\"},{\"object\":\"https://www.wikidata.org/wiki/Q25917172\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/qudt-quantities-units-dimensions-and-data-types-ontologies/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q109296793\",\"target\":\"http://www.wikidata.org/entity/Q25917172\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/nonfoodkg/#recommendation-df382f6f6eee6b084e6c",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/african-public-contract-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "African Public Contract Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SupplyChain\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/nonfoodkg/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SupplyChain\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/african-public-contract-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -96,7 +135,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/dpp-namespace/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "dpp: namespace",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SupplyChain\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/nonfoodkg/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SupplyChain\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/dpp-namespace/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -109,35 +148,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138495029/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "An Ontology for integration and interoperability of multi-aspect data of Protein food production chains",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SupplyChain\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/nonfoodkg/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SupplyChain\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495029/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Supply chain and commerce"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/nonfoodkg/#recommendation-9f2b197134a792666637",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/epcis/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "EPCIS",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SupplyChain\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/nonfoodkg/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SupplyChain\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/epcis/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Supply chain and commerce"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/nonfoodkg/#recommendation-0283e285ac7a14f800fd",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/sldt-semantic-models/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "sldt-semantic-models",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#SupplyChain\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/nonfoodkg/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#SupplyChain\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/sldt-semantic-models/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Supply chain and commerce"
@@ -430,7 +443,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/african-public-contract-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">African Public Contract Ontology</span><span class="detail-related-context">Supply chain and commerce</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dpp-namespace/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">dpp: namespace</span><span class="detail-related-context">Supply chain and commerce</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495029/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">An Ontology for integration and interoperability of multi-aspect data of Protein food production chains</span><span class="detail-related-context">Supply chain and commerce</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/epcis/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">EPCIS</span><span class="detail-related-context">Supply chain and commerce</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/sldt-semantic-models/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">sldt-semantic-models</span><span class="detail-related-context">Supply chain and commerce</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/food-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Food Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/qudt-quantities-units-dimensions-and-data-types-ontologies/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">QUDT - Quantities, Units, Dimensions and Data Types Ontologies</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/african-public-contract-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">African Public Contract Ontology</span><span class="detail-related-context">Supply chain and commerce</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dpp-namespace/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">dpp: namespace</span><span class="detail-related-context">Supply chain and commerce</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495029/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">An Ontology for integration and interoperability of multi-aspect data of Protein food production chains</span><span class="detail-related-context">Supply chain and commerce</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

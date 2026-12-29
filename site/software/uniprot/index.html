@@ -67,6 +67,28 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/chebi/",
       "name": "ChEBI"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/gene-ontology/",
+      "name": "Gene Ontology"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q12159796"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q135085"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q24265951"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q741108"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q902623"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -78,10 +100,26 @@
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ChEBI",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q1341845\",\"predicate\":\"https://openknowledgegraphs.com/ontology#creditedCreator\",\"subject\":\"https://openknowledgegraphs.com/software/uniprot/\"},{\"object\":\"http://www.wikidata.org/entity/Q1341845\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/chebi/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Shared organization: EMBL's European Bioinformatics Institute (this resource: created by; related resource: published by)"
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q902623\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/software/uniprot/\"},{\"object\":\"https://www.wikidata.org/wiki/Q902623\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/chebi/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q905695\",\"target\":\"http://www.wikidata.org/entity/Q902623\"}]",
+      "https://openknowledgegraphs.com/ontology#supportingReasons": "[{\"code\":\"shared_organization\",\"organization\":\"http://www.wikidata.org/entity/Q1341845\",\"path\":[{\"object\":\"http://www.wikidata.org/entity/Q1341845\",\"predicate\":\"https://openknowledgegraphs.com/ontology#creditedCreator\",\"subject\":\"https://openknowledgegraphs.com/software/uniprot/\"},{\"object\":\"http://www.wikidata.org/entity/Q1341845\",\"predicate\":\"https://openknowledgegraphs.com/ontology#publisher\",\"subject\":\"https://openknowledgegraphs.com/resource/chebi/\"}],\"registryUrl\":\"https://openknowledgegraphs.com/organization/embl-s-european-bioinformatics-institute/\",\"text\":\"Shared organization: EMBL's European Bioinformatics Institute (this resource: created by; related resource: published by)\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/software/uniprot/#recommendation-da668589d18b3100b6a1",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/gene-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Gene Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q135085\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/software/uniprot/\"},{\"object\":\"https://www.wikidata.org/wiki/Q135085\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/gene-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q905695\",\"target\":\"http://www.wikidata.org/entity/Q135085\"}]"
     }
   ],
   "subjectOf": [
@@ -521,7 +559,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/chebi/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">ChEBI</span><span class="detail-related-context">EMBL&#x27;s European Bioinformatics Institute (this resource: created by; related resource: published by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/chebi/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">ChEBI</span><span class="detail-related-support">Shared organization: EMBL&#x27;s European Bioinformatics Institute (this resource: created by; related resource: published by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/gene-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Gene Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

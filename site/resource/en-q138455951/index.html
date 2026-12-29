@@ -47,13 +47,8 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138455950/",
-      "name": "PreMOn FrameNet Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138455952/",
-      "name": "PreMOn PropBank Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/ontolex/",
+      "name": "OntoLex"
     },
     {
       "@type": "DefinedTermSet",
@@ -62,23 +57,73 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/babelnet/",
-      "name": "BabelNet"
+      "@id": "https://openknowledgegraphs.com/resource/dannet/",
+      "name": "DanNet"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/dbnary/",
-      "name": "DBnary"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138455950/",
+      "name": "PreMOn FrameNet Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138455952/",
+      "name": "PreMOn PropBank Ontology"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q96397500"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138455951/#recommendation-92a76392356ba368bf43",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/ontolex/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "OntoLex",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q96397500\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455951/\"},{\"object\":\"https://www.wikidata.org/wiki/Q96397500\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontolex/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138455951\",\"target\":\"http://www.wikidata.org/entity/Q96397500\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138455951/#recommendation-e6a86b9f72f324683af4",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138455953/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "PreMOn VerbNet Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455951/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455953/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138455951/#recommendation-50fc92ae28c8aac1441d",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/dannet/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "DanNet",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455951/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/dannet/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/en-q138455951/#recommendation-77169defc63515acaa53",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138455950/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "PreMOn FrameNet Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455951/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455950/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -91,51 +136,23 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138455952/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "PreMOn PropBank Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455951/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455952/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
-    },
+    }
+  ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "sameAs": "http://www.wikidata.org/entity/Q18199165"
+  },
+  "encoding": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138455951/#recommendation-e6a86b9f72f324683af4",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138455953/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "PreMOn VerbNet Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455951/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455953/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138455951/#recommendation-f1c42bfa80da6b41405e",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/babelnet/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "BabelNet",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455951/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/babelnet/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138455951/#recommendation-1fd12f530655a2b07703",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/dbnary/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "DBnary",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455951/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/dbnary/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
+      "@type": "MediaObject",
+      "contentUrl": "https://premon.fbk.eu/ontology/nb.ttl"
     }
   ],
   "subjectOf": [
@@ -162,6 +179,11 @@
       "@id": "https://openknowledgegraphs.com/resource/en-q138455951/"
     },
     "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q138455951-46DC9F8F-1371-4CC7-AF1C-44D14A14A6E9",
+        "description": "copyright license: Creative Commons Attribution-ShareAlike 4.0 International"
+      },
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q138455951-FCB4316E-D1C3-4694-B281-0E221084D321",
@@ -380,7 +402,7 @@
       <h1 class="detail-title">PreMOn NomBank Ontology</h1>
 
       <div class="detail-meta">
-        <span class="detail-tag">KnowledgeGraph</span>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
         <a href="https://openknowledgegraphs.com/?category=language-linguistics" class="detail-category">Language &amp; Linguistics</a>
 
       </div>
@@ -392,22 +414,24 @@
         <a href="https://www.wikidata.org/wiki/Q138455951" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
+      <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons Attribution-ShareAlike 4.0 International</dd></div></dl>
 
-
-      <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://premon.fbk.eu/ontology/nb" target="_blank" rel="noopener noreferrer">premon.fbk.eu/ontology/nb &nearr;</a></li></ul></section>
+      <section class="detail-resource-links"><h2>Downloads</h2><ul><li><a href="https://premon.fbk.eu/ontology/nb.ttl" target="_blank" rel="noopener noreferrer">Download TTL &nearr;</a></li></ul></section>
+<section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://premon.fbk.eu/ontology/nb" target="_blank" rel="noopener noreferrer">premon.fbk.eu/ontology/nb &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455950/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PreMOn FrameNet Ontology</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455952/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PreMOn PropBank Ontology</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455953/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PreMOn VerbNet Ontology</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/babelnet/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BabelNet</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dbnary/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">DBnary</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontolex/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">OntoLex</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455953/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PreMOn VerbNet Ontology</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dannet/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">DanNet</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455950/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PreMOn FrameNet Ontology</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455952/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PreMOn PropBank Ontology</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=PreMOn%20NomBank%20Ontology">See job postings mentioning PreMOn NomBank Ontology &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://lov.linkeddata.es/dataset/lov/vocabs/pmonb" target="_blank" rel="noopener noreferrer">https://lov.linkeddata.es/dataset/lov/vocabs/pmonb</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138455951-FCB4316E-D1C3-4694-B281-0E221084D321">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q18199165" target="_blank" rel="noopener noreferrer">Creative Commons Attribution-ShareAlike 4.0 International</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138455951-46DC9F8F-1371-4CC7-AF1C-44D14A14A6E9">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://lov.linkeddata.es/dataset/lov/vocabs/pmonb" target="_blank" rel="noopener noreferrer">https://lov.linkeddata.es/dataset/lov/vocabs/pmonb</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138455951-FCB4316E-D1C3-4694-B281-0E221084D321">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

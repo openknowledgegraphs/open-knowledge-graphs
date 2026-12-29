@@ -47,13 +47,13 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494270/",
-      "name": "Material Rock Igneous"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494964/",
+      "name": "Material"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494723/",
-      "name": "Material Rock"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494270/",
+      "name": "Material Rock Igneous"
     },
     {
       "@type": "DefinedTermSet",
@@ -62,38 +62,44 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494964/",
-      "name": "Material"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138495040/",
+      "name": "Material Compound"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138495040/",
-      "name": "Material Compound"
+      "@id": "https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/",
+      "name": "Allotrope Merged Ontology Suite"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q138494964"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494635/#recommendation-a78b01980737b7775614",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494964/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Material",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q138494964\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494635/\"},{\"object\":\"https://www.wikidata.org/wiki/Q138494964\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494964/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494635\",\"target\":\"http://www.wikidata.org/entity/Q138494964\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/en-q138494635/#recommendation-e7633c0ae5532f128e28",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494270/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Material Rock Igneous",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494635/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494270/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494635/#recommendation-f6fc2bc4d2f9ee654186",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494723/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Material Rock",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494635/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494723/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
@@ -112,27 +118,27 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494635/#recommendation-a78b01980737b7775614",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494964/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Material",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494635/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494964/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
-    },
-    {
       "@id": "https://openknowledgegraphs.com/resource/en-q138494635/#recommendation-3c326cc0cbd5fbb83fe2",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138495040/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Material Compound",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494635/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495040/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494635/#recommendation-47dff7808d68e1e6bf1f",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Allotrope Merged Ontology Suite",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494635/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
@@ -165,6 +171,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q138494635-6D9811AB-B708-47F2-A8B0-F1B9EA672564",
         "description": "official website: https://bioportal.bioontology.org/ontologies/MINERAL"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q138494635-AB3A947D-8A97-4432-9C8A-9891ADE752CE",
+        "description": "copyright license: Apache License 2.0; software version identifier: 2.3"
       }
     ]
   }
@@ -379,7 +390,7 @@
       <h1 class="detail-title">Material Mineral</h1>
 
       <div class="detail-meta">
-        <span class="detail-tag">KnowledgeGraph</span>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
         <a href="https://openknowledgegraphs.com/?category=physical-sciences-mathematics" class="detail-category">Physical Sciences &amp; Mathematics</a>
 
       </div>
@@ -391,7 +402,7 @@
         <a href="https://www.wikidata.org/wiki/Q138494635" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
-
+      <dl class="detail-facts"><div><dt>License</dt><dd>See Sources and details</dd></div></dl>
 
       <section class="detail-resource-links"><h2>Downloads</h2><ul><li><a href="https://raw.githubusercontent.com/ESIPFed/sweet/5657fc5234c3df6661eb8e411d68fd1d24f65bbf/2.3/matrMineral.owl" target="_blank" rel="noopener noreferrer">Download OWL &nearr;</a></li></ul></section>
 
@@ -399,14 +410,15 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494270/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Material Rock Igneous</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494723/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Material Rock</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494913/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Material Organic Compound</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494964/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Material</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495040/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Material Compound</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494964/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Material</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494270/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Material Rock Igneous</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494913/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Material Organic Compound</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495040/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Material Compound</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/allotrope-merged-ontology-suite/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Allotrope Merged Ontology Suite</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=Material%20Mineral">See job postings mentioning Material Mineral &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/MINERAL" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/MINERAL</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138494635-6D9811AB-B708-47F2-A8B0-F1B9EA672564">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q13785927" target="_blank" rel="noopener noreferrer">Apache License 2.0</a><ul class="detail-qualifiers"><li>software version identifier: 2.3</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138494635-AB3A947D-8A97-4432-9C8A-9891ADE752CE">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/MINERAL" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/MINERAL</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138494635-6D9811AB-B708-47F2-A8B0-F1B9EA672564">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

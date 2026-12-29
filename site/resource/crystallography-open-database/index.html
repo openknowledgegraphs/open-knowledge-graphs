@@ -56,6 +56,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/protein-data-bank/",
+      "name": "Protein Data Bank"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/cambridge-structural-database/",
       "name": "Cambridge Structural Database"
     },
@@ -68,11 +73,11 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/ncbi-protein/",
       "name": "NCBI Protein"
-    },
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/protein-data-bank/",
-      "name": "Protein Data Bank"
+      "@id": "http://www.wikidata.org/entity/Q903232"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -90,12 +95,25 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/crystallography-open-database/#recommendation-8fd58cad97532c49be3d",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/protein-data-bank/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Protein Data Bank",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/crystallography-open-database/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-data-bank/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/crystallography-open-database/#recommendation-283c9a77ed49d85bf31a",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/cambridge-structural-database/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Cambridge Structural Database",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/crystallography-open-database/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/cambridge-structural-database/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
@@ -108,7 +126,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/molmovdb/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "MolMovDB",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/crystallography-open-database/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/molmovdb/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
@@ -121,22 +139,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/ncbi-protein/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "NCBI Protein",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/crystallography-open-database/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ncbi-protein/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/crystallography-open-database/#recommendation-8fd58cad97532c49be3d",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/protein-data-bank/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Protein Data Bank",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/crystallography-open-database/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-data-bank/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
@@ -454,7 +459,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/inorganic-crystal-structure-database/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Inorganic Crystal Structure Database</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cambridge-structural-database/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Cambridge Structural Database</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/molmovdb/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">MolMovDB</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ncbi-protein/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">NCBI Protein</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/protein-data-bank/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Protein Data Bank</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/inorganic-crystal-structure-database/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Inorganic Crystal Structure Database</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/protein-data-bank/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Protein Data Bank</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cambridge-structural-database/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Cambridge Structural Database</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/molmovdb/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">MolMovDB</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ncbi-protein/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">NCBI Protein</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

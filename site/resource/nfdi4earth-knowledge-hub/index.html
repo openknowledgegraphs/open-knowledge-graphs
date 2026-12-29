@@ -53,6 +53,16 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/dcat/",
+      "name": "DCAT"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/schema-org/",
+      "name": "Schema.org"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138362296/",
       "name": "Hermos"
     },
@@ -65,26 +75,52 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138362470/",
       "name": "Semantics and Provenance Ontologies"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q16892890"
     },
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138455959/",
-      "name": "EUdaphobase Taxonomy Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138455979/",
-      "name": "Environmental Exposure Ontology"
+      "@id": "http://www.wikidata.org/entity/Q3475322"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/#recommendation-f25a8f21b81e8de53cfa",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/dcat/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "DCAT",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q16892890\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/\"},{\"object\":\"https://www.wikidata.org/wiki/Q16892890\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/dcat/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q142575344\",\"target\":\"http://www.wikidata.org/entity/Q16892890\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/#recommendation-8deb44b042fcf21a9c3e",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/schema-org/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Schema.org",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q3475322\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/\"},{\"object\":\"https://www.wikidata.org/wiki/Q3475322\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/schema-org/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q142575344\",\"target\":\"http://www.wikidata.org/entity/Q3475322\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/#recommendation-0b399bdfe6cfc41c8391",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138362296/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Hermos",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362296/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -97,7 +133,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138362306/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Cereal Plant Development",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362306/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -110,35 +146,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138362470/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Semantics and Provenance Ontologies",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362470/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/#recommendation-12573e11d425172e37d5",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138455959/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "EUdaphobase Taxonomy Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455959/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/#recommendation-93e38cddbfe498f5df49",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138455979/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Environmental Exposure Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/nfdi4earth-knowledge-hub/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455979/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
@@ -398,7 +408,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362296/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Hermos</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362306/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Cereal Plant Development</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362470/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Semantics and Provenance Ontologies</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455959/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">EUdaphobase Taxonomy Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455979/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Environmental Exposure Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dcat/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">DCAT</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/schema-org/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Schema.org</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362296/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Hermos</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362306/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Cereal Plant Development</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362470/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Semantics and Provenance Ontologies</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

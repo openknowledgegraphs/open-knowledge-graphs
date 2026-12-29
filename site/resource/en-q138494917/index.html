@@ -47,101 +47,137 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/anatomical-entity-ontology/",
-      "name": "Anatomical Entity Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/",
+      "name": "Medical Subject Headings"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/cell-line-ontology/",
-      "name": "Cell line Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/nci-thesaurus/",
+      "name": "NCI Thesaurus"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/cell-ontology/",
-      "name": "Cell Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/logical-observation-identifiers-names-and-codes/",
+      "name": "Logical Observation Identifiers Names and Codes"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/cephalopod-ontology/",
-      "name": "Cephalopod Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/",
+      "name": "Ontology for Biomedical Investigations"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/",
-      "name": "Chemical Entities of Biological Interest"
+      "@id": "https://openknowledgegraphs.com/resource/units-of-measurement-ontology/",
+      "name": "Units of measurement ontology"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q142068781"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q19404626"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q199897"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q502480"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q7095051"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q81661826"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q902623"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-4a642c346d50664b886a",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-551fd0e82e0f9d94b04c",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/anatomical-entity-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Anatomical Entity Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494917/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/anatomical-entity-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Medical Subject Headings",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494917/\"},{\"object\":\"https://www.wikidata.org/wiki/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/medical-subject-headings/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494917\",\"target\":\"http://www.wikidata.org/entity/Q199897\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-a7875de04ad1a6c3f3b0",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-55a475005071092226a1",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/cell-line-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/nci-thesaurus/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Cell line Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494917/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-line-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "NCI Thesaurus",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q19404626\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494917/\"},{\"object\":\"https://www.wikidata.org/wiki/Q19404626\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/nci-thesaurus/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494917\",\"target\":\"http://www.wikidata.org/entity/Q19404626\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-2636c4be987c7657a381",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-87a98086a65e46c1b07e",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/cell-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/logical-observation-identifiers-names-and-codes/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Cell Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494917/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Logical Observation Identifiers Names and Codes",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q502480\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494917/\"},{\"object\":\"https://www.wikidata.org/wiki/Q502480\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/logical-observation-identifiers-names-and-codes/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494917\",\"target\":\"http://www.wikidata.org/entity/Q502480\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-da19d35fc708b907a2bf",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-57c5993d6a04c3fe27be",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/cephalopod-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Cephalopod Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494917/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/cephalopod-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology for Biomedical Investigations",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q7095051\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494917/\"},{\"object\":\"https://www.wikidata.org/wiki/Q7095051\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494917\",\"target\":\"http://www.wikidata.org/entity/Q7095051\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-7c8fd7298be4b0afce49",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494917/#recommendation-f2556295d2a383c6d0d0",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/"
+        "@id": "https://openknowledgegraphs.com/resource/units-of-measurement-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Chemical Entities of Biological Interest",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494917/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Units of measurement ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q81661826\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494917/\"},{\"object\":\"https://www.wikidata.org/wiki/Q81661826\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/units-of-measurement-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494917\",\"target\":\"http://www.wikidata.org/entity/Q81661826\"}]"
     }
   ],
   "subjectOf": [
     {
       "@type": "WebSite",
       "url": "https://bioportal.bioontology.org/ontologies/HRAVS",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494917/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/hubmapconsortium/hra-vocab",
+      "name": "Source repository",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494917/"
       }
@@ -155,6 +191,11 @@
       "@id": "https://openknowledgegraphs.com/resource/en-q138494917/"
     },
     "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q138494917-9EB01E29-7622-441F-B092-CFEBB67C6C8C",
+        "description": "source code repository URL: https://github.com/hubmapconsortium/hra-vocab"
+      },
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q138494917-A27B987C-5384-435D-B95B-3B9E4580FE84",
@@ -383,7 +424,7 @@
       <div class="detail-links">
         <a href="https://bioportal.bioontology.org/ontologies/HRAVS" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q138494917" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
-
+        <a href="https://github.com/hubmapconsortium/hra-vocab" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
 
 
@@ -392,14 +433,15 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/anatomical-entity-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Anatomical Entity Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cell-line-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Cell line Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cell-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Cell Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cephalopod-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Cephalopod Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Chemical Entities of Biological Interest</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/medical-subject-headings/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Medical Subject Headings</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/nci-thesaurus/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">NCI Thesaurus</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/logical-observation-identifiers-names-and-codes/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Logical Observation Identifiers Names and Codes</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Ontology for Biomedical Investigations</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/units-of-measurement-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Units of measurement ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=HuBMAP%20Research%20Attributes%20Value%20Set">See job postings mentioning HuBMAP Research Attributes Value Set &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/HRAVS" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/HRAVS</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138494917-A27B987C-5384-435D-B95B-3B9E4580FE84">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/HRAVS" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/HRAVS</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138494917-A27B987C-5384-435D-B95B-3B9E4580FE84">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/hubmapconsortium/hra-vocab" target="_blank" rel="noopener noreferrer">https://github.com/hubmapconsortium/hra-vocab</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138494917-9EB01E29-7622-441F-B092-CFEBB67C6C8C">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

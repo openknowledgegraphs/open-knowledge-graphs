@@ -47,95 +47,120 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/chemical-analysis-metadata-platform-champ-ontology-version-0-2/",
-      "name": "Chemical Analysis Metadata Platform (ChAMP) Ontology version 0.2"
+      "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/",
+      "name": "Basic Formal Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/chempedia-rdf/",
-      "name": "ChemPedia RDF"
+      "@id": "https://openknowledgegraphs.com/resource/chebi/",
+      "name": "ChEBI"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138362293/",
-      "name": "Chem2Bio2RDF"
+      "@id": "https://openknowledgegraphs.com/resource/relations-ontology/",
+      "name": "Relations Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138362305/",
-      "name": "PubChem RDF"
+      "@id": "https://openknowledgegraphs.com/resource/bioportal-rex/",
+      "name": "Physico-chemical process"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494036/",
-      "name": "Simple Measurement Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/chemical-methods-ontology/",
+      "name": "Chemical Methods Ontology"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q28729320"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q4866972"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q902623"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138523435/#recommendation-2ebce77cb0bcf275bb2c",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138523435/#recommendation-4f295c53f7b7c4b9b57d",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/chemical-analysis-metadata-platform-champ-ontology-version-0-2/"
+        "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Chemical Analysis Metadata Platform (ChAMP) Ontology version 0.2",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138523435/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/chemical-analysis-metadata-platform-champ-ontology-version-0-2/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Basic Formal Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138523435/\"},{\"object\":\"https://www.wikidata.org/wiki/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/basic-formal-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138523435\",\"target\":\"http://www.wikidata.org/entity/Q4866972\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138523435/#recommendation-e75411b28a0b7f10a4c3",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138523435/#recommendation-cd8453a1bc1b4dc26c76",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/chempedia-rdf/"
+        "@id": "https://openknowledgegraphs.com/resource/chebi/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ChemPedia RDF",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138523435/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/chempedia-rdf/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "ChEBI",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q902623\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138523435/\"},{\"object\":\"https://www.wikidata.org/wiki/Q902623\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/chebi/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138523435\",\"target\":\"http://www.wikidata.org/entity/Q902623\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138523435/#recommendation-46923ba22941a34ceef7",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138523435/#recommendation-66c0752ea9d88a33c975",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138362293/"
+        "@id": "https://openknowledgegraphs.com/resource/relations-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Chem2Bio2RDF",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138523435/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362293/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Relations Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q28729320\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138523435/\"},{\"object\":\"https://www.wikidata.org/wiki/Q28729320\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/relations-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138523435\",\"target\":\"http://www.wikidata.org/entity/Q28729320\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138523435/#recommendation-3118a3075c3359cfa739",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138523435/#recommendation-8f52360edc3ed4360c6a",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138362305/"
+        "@id": "https://openknowledgegraphs.com/resource/bioportal-rex/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "PubChem RDF",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138523435/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362305/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Physico-chemical process",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138523435/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bioportal-rex/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138523435/#recommendation-a464ee87e740037e7b12",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138523435/#recommendation-5f07fd47b11b01745d34",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494036/"
+        "@id": "https://openknowledgegraphs.com/resource/chemical-methods-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Simple Measurement Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138523435/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494036/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Chemical Methods Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138523435/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/chemical-methods-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Physical Sciences & Mathematics"
+    }
+  ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Creative Commons Attribution 4.0 International",
+    "sameAs": "http://www.wikidata.org/entity/Q20007257"
+  },
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "contentUrl": "https://raw.githubusercontent.com/ontologyofchemicalelements/OCE/d2f2a6c2f5b4f43b9b85fc03d74b9cc7529a3bfc/src/oce-merged.owl"
     }
   ],
   "subjectOf": [
@@ -172,6 +197,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q138523435-66C71704-4AF9-49D8-9399-FE6965C3EAE0",
         "description": "official website: https://github.com/ontologyofchemicalelements"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q138523435-CFEE034E-BB06-4335-B736-60FFA471E188",
+        "description": "copyright license: Creative Commons Attribution 4.0 International"
       }
     ]
   }
@@ -386,7 +416,7 @@
       <h1 class="detail-title">Ontology of Chemical Elements</h1>
 
       <div class="detail-meta">
-        <span class="detail-tag">KnowledgeGraph</span>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
         <a href="https://openknowledgegraphs.com/?category=physical-sciences-mathematics" class="detail-category">Physical Sciences &amp; Mathematics</a>
 
       </div>
@@ -398,21 +428,23 @@
         <a href="https://www.wikidata.org/wiki/Q138523435" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/ontologyofchemicalelements/OCE" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
+      <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons Attribution 4.0 International</dd></div></dl>
 
-
+      <section class="detail-resource-links"><h2>Downloads</h2><ul><li><a href="https://raw.githubusercontent.com/ontologyofchemicalelements/OCE/d2f2a6c2f5b4f43b9b85fc03d74b9cc7529a3bfc/src/oce-merged.owl" target="_blank" rel="noopener noreferrer">Download OWL &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/chemical-analysis-metadata-platform-champ-ontology-version-0-2/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Chemical Analysis Metadata Platform (ChAMP) Ontology version 0.2</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/chempedia-rdf/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ChemPedia RDF</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362293/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Chem2Bio2RDF</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362305/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PubChem RDF</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494036/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Simple Measurement Ontology</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/chebi/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">ChEBI</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/relations-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Relations Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bioportal-rex/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Physico-chemical process</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/chemical-methods-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Chemical Methods Ontology</span><span class="detail-related-context">Physical Sciences &amp; Mathematics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=Ontology%20of%20Chemical%20Elements">See job postings mentioning Ontology of Chemical Elements &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/ontologyofchemicalelements" target="_blank" rel="noopener noreferrer">https://github.com/ontologyofchemicalelements</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138523435-66C71704-4AF9-49D8-9399-FE6965C3EAE0">Wikidata statement</a></li></ul></dd></div>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q20007257" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138523435-CFEE034E-BB06-4335-B736-60FFA471E188">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/ontologyofchemicalelements" target="_blank" rel="noopener noreferrer">https://github.com/ontologyofchemicalelements</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138523435-66C71704-4AF9-49D8-9399-FE6965C3EAE0">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/ontologyofchemicalelements/OCE" target="_blank" rel="noopener noreferrer">https://github.com/ontologyofchemicalelements/OCE</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138523435-171482A2-D5C6-427E-9452-806BAA0AFF15">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>

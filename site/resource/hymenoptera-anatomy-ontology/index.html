@@ -37,7 +37,7 @@
   "@id": "https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/",
   "name": "Hymenoptera Anatomy Ontology",
   "description": "ontology of the anatomy of the Hymenoptera (bees, wasps, and ants)",
-  "url": "http://hymao.org",
+  "url": "https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/",
   "sameAs": "https://www.wikidata.org/wiki/Q81661648",
   "alternateName": [
     "HAO",
@@ -51,6 +51,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/collembola-anatomy-ontology/",
+      "name": "Collembola Anatomy Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/biological-collections-ontology/",
       "name": "Biological Collections Ontology"
     },
@@ -61,28 +66,37 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/collembola-anatomy-ontology/",
-      "name": "Collembola Anatomy Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/dictyostelium-discoideum-phenotype-ontology/",
       "name": "Dictyostelium discoideum phenotype ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/flora-phenotype-ontology/",
-      "name": "Flora Phenotype Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138495034/",
+      "name": "GlycanBind"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/#recommendation-870422f4d2f710cf8d60",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/collembola-anatomy-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Collembola Anatomy Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q81661648\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/collembola-anatomy-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q81661648\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q111274067\",\"target\":\"http://www.wikidata.org/entity/Q81661648\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/#recommendation-5347f88defa4d2235d2a",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/biological-collections-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Biological Collections Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/biological-collections-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -95,22 +109,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/clinical-measurement-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Clinical measurement ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/clinical-measurement-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/#recommendation-870422f4d2f710cf8d60",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/collembola-anatomy-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Collembola Anatomy Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/collembola-anatomy-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
@@ -129,14 +130,14 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/#recommendation-6d7999e7d36537c98bd4",
+      "@id": "https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/#recommendation-368a3b3dbbbf87ad0fc5",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/flora-phenotype-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138495034/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Flora Phenotype Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/flora-phenotype-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "GlycanBind",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495034/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
@@ -148,13 +149,6 @@
     "sameAs": "http://www.wikidata.org/entity/Q6938433"
   },
   "subjectOf": [
-    {
-      "@type": "WebSite",
-      "url": "http://hymao.org",
-      "about": {
-        "@id": "https://openknowledgegraphs.com/resource/hymenoptera-anatomy-ontology/"
-      }
-    },
     {
       "@type": "WebPage",
       "url": "https://github.com/hymao/hao",
@@ -426,7 +420,7 @@
 
 
       <div class="detail-links">
-        <a href="http://hymao.org" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
+
         <a href="https://www.wikidata.org/wiki/Q81661648" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/hymao/hao" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
@@ -437,7 +431,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/biological-collections-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Biological Collections Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/clinical-measurement-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Clinical measurement ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/collembola-anatomy-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Collembola Anatomy Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dictyostelium-discoideum-phenotype-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Dictyostelium discoideum phenotype ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/flora-phenotype-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Flora Phenotype Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/collembola-anatomy-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Collembola Anatomy Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/biological-collections-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Biological Collections Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/clinical-measurement-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Clinical measurement ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dictyostelium-discoideum-phenotype-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Dictyostelium discoideum phenotype ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495034/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GlycanBind</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -446,7 +440,7 @@
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Catalog identifiers</dt><dd><ul><li>Linked Open Data Cloud ID: bioportal-hao <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661648-486C9E0E-B18B-42CB-82C0-D95FE7D7C987">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q6938433" target="_blank" rel="noopener noreferrer">Creative Commons CC0 License</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661648-3BB8E727-BCDC-4AA3-A16B-4821A1BEA8F9">Wikidata statement</a></li></ul></dd></div>
-<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="http://hymao.org" target="_blank" rel="noopener noreferrer">http://hymao.org</a> <span class="detail-tag">Preferred statement</span> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661648-A3C72920-E75F-43AF-AD1E-6942C92245C6">Wikidata statement</a></li><li>http://bioportal.bioontology.org/ontologies/1362 (unavailable) <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661648-C7AD5AA0-E5E2-40BC-8EAC-7448A342C62F">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li>http://hymao.org (unavailable) <span class="detail-tag">Preferred statement</span> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661648-A3C72920-E75F-43AF-AD1E-6942C92245C6">Wikidata statement</a></li><li>http://bioportal.bioontology.org/ontologies/1362 (unavailable) <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661648-C7AD5AA0-E5E2-40BC-8EAC-7448A342C62F">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/hymao/hao" target="_blank" rel="noopener noreferrer">https://github.com/hymao/hao</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q81661648-668C2C3C-C2C4-49C4-89D1-B3606714F7B1">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>

@@ -56,96 +56,100 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/clinicaltrials-gov/",
-      "name": "ClinicalTrials.gov"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494917/",
+      "name": "HuBMAP Research Attributes Value Set"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/swedish-subject-headings/",
-      "name": "Swedish Subject Headings"
+      "@id": "https://openknowledgegraphs.com/resource/disgenet/",
+      "name": "DisGeNET"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/aiatsis-subject-thesaurus/",
-      "name": "AIATSIS Subject Thesaurus"
+      "@id": "https://openknowledgegraphs.com/resource/eagle-i-research-resource-ontology/",
+      "name": "Eagle-I Research Resource Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/",
-      "name": "American Folklore Society Ethnographic Thesaurus"
+      "@id": "https://openknowledgegraphs.com/resource/ndf-rt/",
+      "name": "NDF-RT"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/art-architecture-thesaurus/",
-      "name": "Art & Architecture Thesaurus"
+      "@id": "https://openknowledgegraphs.com/resource/the-lens/",
+      "name": "The Lens"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/#recommendation-e54d8fe714ecc9d93d73",
+      "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/#recommendation-0935b8f0486c5ac38f59",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/clinicaltrials-gov/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494917/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ClinicalTrials.gov",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/clinicaltrials-gov/\"},{\"object\":\"https://www.wikidata.org/wiki/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/medical-subject-headings/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "HuBMAP Research Attributes Value Set",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494917/\"},{\"object\":\"https://www.wikidata.org/wiki/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/medical-subject-headings/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
       "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"reviewedRole\",\"quote\":\"The derived condition and intervention browse modules assign MeSH terms COVID-19 and remdesivir to study NCT04280705.\",\"role\":\"indexedUsing\",\"scope\":\"ClinicalTrials.gov derived study browse indexes\",\"source\":\"https://clinicaltrials.gov/api/v2/studies/NCT04280705?fields=NCTId,ConditionMeshTerm,InterventionMeshTerm\"}]"
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494917\",\"target\":\"http://www.wikidata.org/entity/Q199897\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/#recommendation-b9e807cee267a03dea5c",
+      "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/#recommendation-c2d65b1404818f3725ce",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/swedish-subject-headings/"
+        "@id": "https://openknowledgegraphs.com/resource/disgenet/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Swedish Subject Headings",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/medical-subject-headings/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/swedish-subject-headings/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "DisGeNET",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/disgenet/\"},{\"object\":\"https://www.wikidata.org/wiki/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/medical-subject-headings/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q10465472\",\"target\":\"http://www.wikidata.org/entity/Q199897\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/#recommendation-bfd2897eab05e7ff709d",
+      "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/#recommendation-e5e12fb1f81eee808bb6",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/aiatsis-subject-thesaurus/"
+        "@id": "https://openknowledgegraphs.com/resource/eagle-i-research-resource-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "AIATSIS Subject Thesaurus",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/medical-subject-headings/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/aiatsis-subject-thesaurus/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Eagle-I Research Resource Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/eagle-i-research-resource-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/medical-subject-headings/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118366\",\"target\":\"http://www.wikidata.org/entity/Q199897\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/#recommendation-fbef37444198e2811a51",
+      "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/#recommendation-b6eaf4a4b3c3ec495884",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/"
+        "@id": "https://openknowledgegraphs.com/resource/ndf-rt/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "American Folklore Society Ethnographic Thesaurus",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/medical-subject-headings/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "NDF-RT",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/ndf-rt/\"},{\"object\":\"https://www.wikidata.org/wiki/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/medical-subject-headings/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q21008030\",\"target\":\"http://www.wikidata.org/entity/Q199897\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/#recommendation-ab20abd5a3d19075e8f4",
+      "@id": "https://openknowledgegraphs.com/resource/medical-subject-headings/#recommendation-5f3dde9893903ef571fc",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/art-architecture-thesaurus/"
+        "@id": "https://openknowledgegraphs.com/resource/the-lens/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Art & Architecture Thesaurus",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/medical-subject-headings/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/art-architecture-thesaurus/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "The Lens",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/the-lens/\"},{\"object\":\"https://www.wikidata.org/wiki/Q199897\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/medical-subject-headings/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q7144471\",\"target\":\"http://www.wikidata.org/entity/Q199897\"}]"
     }
   ],
   "subjectOf": [
@@ -668,7 +672,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/clinicaltrials-gov/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">ClinicalTrials.gov</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/swedish-subject-headings/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Swedish Subject Headings</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/aiatsis-subject-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">AIATSIS Subject Thesaurus</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/american-folklore-society-ethnographic-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">American Folklore Society Ethnographic Thesaurus</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/art-architecture-thesaurus/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Art &amp; Architecture Thesaurus</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494917/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">HuBMAP Research Attributes Value Set</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/disgenet/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">DisGeNET</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/eagle-i-research-resource-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Eagle-I Research Resource Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ndf-rt/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">NDF-RT</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/the-lens/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">The Lens</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

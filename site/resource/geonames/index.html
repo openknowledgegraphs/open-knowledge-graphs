@@ -51,38 +51,80 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/universal-evidence/",
-      "name": "Universal Evidence"
-    },
-    {
-      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/geonames-ontology/",
       "name": "GeoNames ontology"
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/mira-kg/",
+      "name": "MIRA-KG"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/universal-evidence/",
+      "name": "Universal Evidence"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/basic-geo-wgs84-lat-long-vocabulary/",
+      "name": "WGS84 Geo Positioning: an RDF vocabulary"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138494228/",
       "name": "Ontology of Geographical Region"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q139378266"
     },
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494552/",
-      "name": "ISO 19115 Topic Categories"
+      "@id": "http://www.wikidata.org/entity/Q25275"
     },
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494793/",
-      "name": "Preposition_enabled Spatial Ontology"
+      "@id": "http://www.wikidata.org/entity/Q29896506"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q33547"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/geonames/#recommendation-56b47769fd99f6207715",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/geonames-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "GeoNames ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q29896506\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/geonames/\"},{\"object\":\"https://www.wikidata.org/wiki/Q29896506\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/geonames-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q830106\",\"target\":\"http://www.wikidata.org/entity/Q29896506\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/geonames/#recommendation-13db778afa70ba57e971",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/mira-kg/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "MIRA-KG",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q830106\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/mira-kg/\"},{\"object\":\"https://www.wikidata.org/wiki/Q830106\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/geonames/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q142136599\",\"target\":\"http://www.wikidata.org/entity/Q830106\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/geonames/#recommendation-07b061324989eb8eb197",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/universal-evidence/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Universal Evidence",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q830106\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/universal-evidence/\"},{\"object\":\"https://www.wikidata.org/wiki/Q830106\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/geonames/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
@@ -91,17 +133,18 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q141412248\",\"target\":\"http://www.wikidata.org/entity/Q830106\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/geonames/#recommendation-56b47769fd99f6207715",
+      "@id": "https://openknowledgegraphs.com/resource/geonames/#recommendation-6b9e2003f71982473f20",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/geonames-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/basic-geo-wgs84-lat-long-vocabulary/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "GeoNames ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q830106\",\"predicate\":\"http://purl.org/dc/terms/isPartOf\",\"subject\":\"https://openknowledgegraphs.com/resource/geonames-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q830106\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/geonames/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "has_part",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Has part"
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "WGS84 Geo Positioning: an RDF vocabulary",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q139378266\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/geonames/\"},{\"object\":\"https://www.wikidata.org/wiki/Q139378266\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/basic-geo-wgs84-lat-long-vocabulary/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q830106\",\"target\":\"http://www.wikidata.org/entity/Q139378266\"}]"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/geonames/#recommendation-63358a4210340121c491",
@@ -109,35 +152,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494228/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology of Geographical Region",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Geospatial\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/geonames/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Geospatial\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494228/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Geospatial"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/geonames/#recommendation-afde3532505eda020b23",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494552/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ISO 19115 Topic Categories",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Geospatial\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/geonames/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Geospatial\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494552/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Geospatial"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/geonames/#recommendation-f5596e62b20c131621a0",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494793/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Preposition_enabled Spatial Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Geospatial\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/geonames/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Geospatial\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494793/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Geospatial"
@@ -149,6 +166,13 @@
     "sameAs": "http://www.wikidata.org/entity/Q20007257"
   },
   "subjectOf": [
+    {
+      "@type": "WebPage",
+      "url": "https://download.geonames.org/export/dump/readme.txt",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/geonames/"
+      }
+    },
     {
       "@type": "WebPage",
       "url": "https://marketplace.sshopencloud.eu/tool-or-service/SF6SHP",
@@ -524,13 +548,13 @@
       </div>
       <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons Attribution 4.0 International</dd></div></dl>
 
-      <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://marketplace.sshopencloud.eu/tool-or-service/SF6SHP" target="_blank" rel="noopener noreferrer">marketplace.sshopencloud.eu/tool-or-service/SF6SHP &nearr;</a></li><li><a href="https://tapor.ca/tools/1371" target="_blank" rel="noopener noreferrer">tapor.ca/tools/1371 &nearr;</a></li></ul></section>
+      <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://download.geonames.org/export/dump/readme.txt" target="_blank" rel="noopener noreferrer">download.geonames.org/export/dump/readme.txt &nearr;</a></li><li><a href="https://marketplace.sshopencloud.eu/tool-or-service/SF6SHP" target="_blank" rel="noopener noreferrer">marketplace.sshopencloud.eu/tool-or-service/SF6SHP &nearr;</a></li><li><a href="https://tapor.ca/tools/1371" target="_blank" rel="noopener noreferrer">tapor.ca/tools/1371 &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/universal-evidence/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Universal Evidence</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/geonames-ontology/"><span class="detail-related-reason">Has part</span><span class="detail-related-title">GeoNames ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494228/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Ontology of Geographical Region</span><span class="detail-related-context">Geospatial</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494552/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ISO 19115 Topic Categories</span><span class="detail-related-context">Geospatial</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494793/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Preposition_enabled Spatial Ontology</span><span class="detail-related-context">Geospatial</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/geonames-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">GeoNames ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/mira-kg/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">MIRA-KG</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/universal-evidence/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Universal Evidence</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-geo-wgs84-lat-long-vocabulary/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">WGS84 Geo Positioning: an RDF vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494228/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Ontology of Geographical Region</span><span class="detail-related-context">Geospatial</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

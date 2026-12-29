@@ -53,92 +53,101 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/babelnet/",
-      "name": "BabelNet"
+      "@id": "https://openknowledgegraphs.com/resource/ontolex/",
+      "name": "OntoLex"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/dbnary/",
-      "name": "DBnary"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138495059/",
+      "name": "MARC List for Languages"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138455950/",
-      "name": "PreMOn FrameNet Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/arabic-wordnet/",
+      "name": "Arabic WordNet"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138455951/",
-      "name": "PreMOn NomBank Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/collaborative-interlingual-index/",
+      "name": "Collaborative InterLingual Index"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138455952/",
-      "name": "PreMOn PropBank Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/bulnet/",
+      "name": "BulNet"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q142068781"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q96397500"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/open-english-wordnet/#recommendation-f1c42bfa80da6b41405e",
+      "@id": "https://openknowledgegraphs.com/resource/open-english-wordnet/#recommendation-92a76392356ba368bf43",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/babelnet/"
+        "@id": "https://openknowledgegraphs.com/resource/ontolex/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "BabelNet",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/open-english-wordnet/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/babelnet/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "OntoLex",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q96397500\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/open-english-wordnet/\"},{\"object\":\"https://www.wikidata.org/wiki/Q96397500\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontolex/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q142136596\",\"target\":\"http://www.wikidata.org/entity/Q96397500\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/open-english-wordnet/#recommendation-1fd12f530655a2b07703",
+      "@id": "https://openknowledgegraphs.com/resource/open-english-wordnet/#recommendation-80e99607c739b550501a",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/dbnary/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138495059/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "DBnary",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/open-english-wordnet/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/dbnary/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "MARC List for Languages",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/open-english-wordnet/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495059/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/open-english-wordnet/#recommendation-77169defc63515acaa53",
+      "@id": "https://openknowledgegraphs.com/resource/open-english-wordnet/#recommendation-e52d427b9fcf05fa529d",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138455950/"
+        "@id": "https://openknowledgegraphs.com/resource/arabic-wordnet/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "PreMOn FrameNet Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/open-english-wordnet/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455950/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Arabic WordNet",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/open-english-wordnet/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/arabic-wordnet/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/open-english-wordnet/#recommendation-37d0487d5405cbebaf4f",
+      "@id": "https://openknowledgegraphs.com/resource/open-english-wordnet/#recommendation-e2ba7eb3067f1da8f027",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138455951/"
+        "@id": "https://openknowledgegraphs.com/resource/collaborative-interlingual-index/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "PreMOn NomBank Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/open-english-wordnet/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455951/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Collaborative InterLingual Index",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/open-english-wordnet/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/collaborative-interlingual-index/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/open-english-wordnet/#recommendation-59e88d3b772b86449f8a",
+      "@id": "https://openknowledgegraphs.com/resource/open-english-wordnet/#recommendation-5a89b0fb54496ee6bf37",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138455952/"
+        "@id": "https://openknowledgegraphs.com/resource/bulnet/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "PreMOn PropBank Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/open-english-wordnet/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455952/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "BulNet",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/open-english-wordnet/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bulnet/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
@@ -154,6 +163,12 @@
     "startDate": "2018-06-19",
     "name": "Release 3.1"
   },
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "contentUrl": "https://en-word.net/static/english-wordnet-2026.ttl.gz"
+    }
+  ],
   "subjectOf": [
     {
       "@type": "WebSite",
@@ -407,7 +422,7 @@
       <h1 class="detail-title">Open English Wordnet</h1>
       <p class="detail-field"><strong>Also known as:</strong> English Wordnet, OEWN, Open English WordNet</p>
       <div class="detail-meta">
-        <span class="detail-tag">KnowledgeGraph</span>
+        <span class="detail-tag">ControlledVocabulary</span> <span class="detail-tag">KnowledgeGraph</span>
         <a href="https://openknowledgegraphs.com/?category=language-linguistics" class="detail-category">Language &amp; Linguistics</a>
 
       </div>
@@ -421,12 +436,13 @@
       </div>
       <dl class="detail-facts"><div><dt>Latest version</dt><dd>3.1</dd></div><div><dt>Released</dt><dd>2018-06-19</dd></div><div><dt>License</dt><dd>Creative Commons Attribution 4.0 International</dd></div></dl>
 
+      <section class="detail-resource-links"><h2>Downloads</h2><ul><li><a href="https://en-word.net/static/english-wordnet-2026.ttl.gz" target="_blank" rel="noopener noreferrer">Download GZ &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/babelnet/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BabelNet</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dbnary/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">DBnary</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455950/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PreMOn FrameNet Ontology</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455951/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PreMOn NomBank Ontology</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455952/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PreMOn PropBank Ontology</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontolex/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">OntoLex</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495059/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">MARC List for Languages</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/arabic-wordnet/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Arabic WordNet</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/collaborative-interlingual-index/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Collaborative InterLingual Index</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bulnet/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BulNet</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

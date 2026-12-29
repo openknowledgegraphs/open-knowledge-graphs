@@ -48,13 +48,13 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/cambridge-structural-database/",
-      "name": "Cambridge Structural Database"
+      "@id": "https://openknowledgegraphs.com/resource/crystallography-open-database/",
+      "name": "Crystallography Open Database"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/crystallography-open-database/",
-      "name": "Crystallography Open Database"
+      "@id": "https://openknowledgegraphs.com/resource/cambridge-structural-database/",
+      "name": "Cambridge Structural Database"
     },
     {
       "@type": "DefinedTermSet",
@@ -72,29 +72,40 @@
       "name": "2021 U.S. Gazetteer Files"
     }
   ],
-  "https://openknowledgegraphs.com/ontology#recommendation": [
+  "https://openknowledgegraphs.com/ontology#uses": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/protein-data-bank/#recommendation-283c9a77ed49d85bf31a",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/cambridge-structural-database/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Cambridge Structural Database",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-data-bank/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/cambridge-structural-database/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
+      "@id": "http://www.wikidata.org/entity/Q12159796"
     },
+    {
+      "@id": "http://www.wikidata.org/entity/Q20826683"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q741108"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#recommendation": [
     {
       "@id": "https://openknowledgegraphs.com/resource/protein-data-bank/#recommendation-c0bc6a90126c59fd5d4e",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/crystallography-open-database/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Crystallography Open Database",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-data-bank/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/crystallography-open-database/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/protein-data-bank/#recommendation-283c9a77ed49d85bf31a",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/cambridge-structural-database/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Cambridge Structural Database",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-data-bank/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/cambridge-structural-database/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
@@ -139,6 +150,11 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
     }
   ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Creative Commons CC0 License",
+    "sameAs": "http://www.wikidata.org/entity/Q6938433"
+  },
   "subjectOf": [
     {
       "@type": "WebPage",
@@ -254,6 +270,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q766195-97EF9C55-5253-464F-A467-67E1BAA224CF",
         "description": "Framalibre ID: protein-data-bank"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q766195-B7144BA1-2DAD-42FF-9D01-E13F96185EB8",
+        "description": "copyright license: Creative Commons CC0 License"
       },
       {
         "@type": "WebPage",
@@ -490,7 +511,7 @@
         <a href="https://www.wikidata.org/wiki/Q766195" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
-
+      <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons CC0 License</dd></div></dl>
 
       <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://www.rcsb.org/pages/about-us/history" target="_blank" rel="noopener noreferrer">www.rcsb.org/pages/about-us/history &nearr;</a></li></ul></section>
 
@@ -498,7 +519,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cambridge-structural-database/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Cambridge Structural Database</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/crystallography-open-database/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Crystallography Open Database</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/inorganic-crystal-structure-database/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Inorganic Crystal Structure Database</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2016-u-s-gazetteer-files/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">2016 U.S. Gazetteer Files</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2021-u-s-gazetteer-files/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">2021 U.S. Gazetteer Files</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/crystallography-open-database/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Crystallography Open Database</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cambridge-structural-database/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Cambridge Structural Database</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/inorganic-crystal-structure-database/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Inorganic Crystal Structure Database</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2016-u-s-gazetteer-files/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">2016 U.S. Gazetteer Files</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2021-u-s-gazetteer-files/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">2021 U.S. Gazetteer Files</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -506,6 +527,7 @@
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=PDB">See job postings mentioning Protein Data Bank &rarr;</a>
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Catalog identifiers</dt><dd><ul><li>Freebase ID: /m/0pyd_ <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q766195-154A592D-3E34-4E2D-8485-DB44806A6490">Wikidata statement</a></li><li>OpenAlex ID: C65556437 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q766195-37E336F5-1D73-403F-9760-A1FBFD9DA2BE">Wikidata statement</a></li><li>Microsoft Academic ID (discontinued): 65556437 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q766195-576C3298-3EA0-4C12-8989-74BA6039BC1A">Wikidata statement</a></li><li>OpenDOAR ID: 2960 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q766195-5CCF3670-9F34-47D6-A619-79EADFD0B7E2">Wikidata statement</a></li><li>ScienceDirect topic ID: biochemistry-genetics-and-molecular-biology/protein-data-bank <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q766195-6e68d3b3-4e48-4ad2-0d29-bb2b80621391">Wikidata statement</a></li><li>Framalibre ID: protein-data-bank <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q766195-97EF9C55-5253-464F-A467-67E1BAA224CF">Wikidata statement</a></li><li>ScienceDirect topic ID: immunology-and-microbiology/protein-data-bank <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q766195-dbebeaf9-451d-116b-3d7c-2b9933ab0bcd">Wikidata statement</a></li><li>ScienceDirect topic ID: nursing-and-health-professions/protein-data-bank <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q766195-e7ecb006-4442-97d4-39f5-a7f5a30fc856">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q6938433" target="_blank" rel="noopener noreferrer">Creative Commons CC0 License</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q766195-B7144BA1-2DAD-42FF-9D01-E13F96185EB8">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="http://www.wwpdb.org/" target="_blank" rel="noopener noreferrer">http://www.wwpdb.org/</a><ul class="detail-qualifiers"><li>language of work or name: <a href="http://www.wikidata.org/entity/Q1860" target="_blank" rel="noopener noreferrer">English</a></li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q766195-644FAB78-CD55-4D18-BB28-ECEA708CAD5F">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>

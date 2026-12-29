@@ -48,6 +48,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/geosparql/",
+      "name": "GeoSPARQL"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138494508/",
       "name": "The State of Alaska's Salmon and People Ontology"
     },
@@ -65,21 +70,35 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138494239/",
       "name": "Sensitive Data Ontology"
-    },
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138362296/",
-      "name": "Hermos"
+      "@id": "http://www.wikidata.org/entity/Q5533918"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138495087/#recommendation-4ba888adf6fb2b9b3416",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/geosparql/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "GeoSPARQL",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q5533918\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495087/\"},{\"object\":\"https://www.wikidata.org/wiki/Q5533918\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/geosparql/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138495087\",\"target\":\"http://www.wikidata.org/entity/Q5533918\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/en-q138495087/#recommendation-f1cec681f79fe36a8a9c",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494508/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "The State of Alaska's Salmon and People Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495087/\"},{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494508/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
@@ -92,7 +111,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/arctic-report-card-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Arctic Report Card Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495087/\"},{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/arctic-report-card-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
@@ -105,7 +124,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138362470/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Semantics and Provenance Ontologies",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495087/\"},{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362470/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
@@ -118,25 +137,12 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494239/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Sensitive Data Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495087/\"},{\"object\":\"https://github.com/DataONEorg/sem-prov-ontologies\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494239/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138495087/#recommendation-0b399bdfe6cfc41c8391",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138362296/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Hermos",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495087/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362296/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
     }
   ],
   "releasedEvent": {
@@ -144,6 +150,12 @@
     "startDate": "2021-09-14",
     "name": "Release 1.0.1"
   },
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "contentUrl": "https://raw.githubusercontent.com/DataONEorg/sem-prov-ontologies/740ddd6b60e7aedfe27029982f24f0c221cabcfa/salmon/SALMON.ttl"
+    }
+  ],
   "subjectOf": [
     {
       "@type": "WebSite",
@@ -397,7 +409,7 @@
       <h1 class="detail-title">Salmon Ontology</h1>
 
       <div class="detail-meta">
-        <span class="detail-tag">KnowledgeGraph</span>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
         <a href="https://openknowledgegraphs.com/?category=environment-agriculture" class="detail-category">Environment &amp; Agriculture</a>
 
       </div>
@@ -411,12 +423,13 @@
       </div>
       <dl class="detail-facts"><div><dt>Latest version</dt><dd>1.0.1</dd></div><div><dt>Released</dt><dd>2021-09-14</dd></div><div><dt>License</dt><dd>See Sources and details</dd></div></dl>
 
+      <section class="detail-resource-links"><h2>Downloads</h2><ul><li><a href="https://raw.githubusercontent.com/DataONEorg/sem-prov-ontologies/740ddd6b60e7aedfe27029982f24f0c221cabcfa/salmon/SALMON.ttl" target="_blank" rel="noopener noreferrer">Download TTL &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494508/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">The State of Alaska&#x27;s Salmon and People Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/arctic-report-card-ontology/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Arctic Report Card Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362470/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Semantics and Provenance Ontologies</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494239/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Sensitive Data Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362296/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Hermos</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/geosparql/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">GeoSPARQL</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494508/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">The State of Alaska&#x27;s Salmon and People Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/arctic-report-card-ontology/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Arctic Report Card Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362470/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Semantics and Provenance Ontologies</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494239/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Sensitive Data Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

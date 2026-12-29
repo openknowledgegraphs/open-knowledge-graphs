@@ -56,6 +56,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494646/",
+      "name": "The MOSAiC Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/knowwheregraph/",
       "name": "KnowWhereGraph"
     },
@@ -73,21 +78,30 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/iof-core/",
       "name": "IOF Core"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/soma/",
-      "name": "SOMA"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/#recommendation-cb392de5183e9aff6652",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494646/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "The MOSAiC Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q62211950\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494646/\"},{\"object\":\"https://www.wikidata.org/wiki/Q62211950\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494646\",\"target\":\"http://www.wikidata.org/entity/Q62211950\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/#recommendation-4df9a58370e445429657",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/knowwheregraph/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "KnowWhereGraph",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q62211950\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/knowwheregraph/\"},{\"object\":\"https://www.wikidata.org/wiki/Q62211950\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
@@ -101,7 +115,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/context-ontology-for-industry/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Context Ontology for Industry",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/context-ontology-for-industry/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -114,7 +128,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/industrial-data-ontology-ido/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Industrial Data Ontology (IDO)",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/industrial-data-ontology-ido/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -127,22 +141,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/iof-core/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "IOF Core",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/iof-core/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Engineering & Built Environment"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/#recommendation-cb2275d3ff40b21b9711",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/soma/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "SOMA",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/semantic-sensor-network-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EngineeringBuiltEnvironment\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/soma/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Engineering & Built Environment"
@@ -444,7 +445,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/knowwheregraph/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">KnowWhereGraph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/context-ontology-for-industry/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Context Ontology for Industry</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/industrial-data-ontology-ido/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Industrial Data Ontology (IDO)</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/iof-core/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">IOF Core</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/soma/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">SOMA</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494646/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">The MOSAiC Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/knowwheregraph/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">KnowWhereGraph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/context-ontology-for-industry/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Context Ontology for Industry</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/industrial-data-ontology-ido/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Industrial Data Ontology (IDO)</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/iof-core/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">IOF Core</span><span class="detail-related-context">Engineering &amp; Built Environment</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

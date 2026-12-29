@@ -48,13 +48,8 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/",
-      "name": "Basic Formal Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/core-ontology-for-biology-and-biomedicine/",
-      "name": "Core Ontology for Biology and Biomedicine"
+      "@id": "https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/",
+      "name": "Phenotypic Quality Ontology"
     },
     {
       "@type": "DefinedTermSet",
@@ -63,47 +58,66 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/",
-      "name": "Ontology for Biomedical Investigations"
+      "@id": "https://openknowledgegraphs.com/resource/ontology-for-adverse-events/",
+      "name": "Ontology for Adverse Events"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/",
-      "name": "Pathogen Transmission Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/vaccine-ontology/",
+      "name": "Vaccine Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/informed-consent-ontology/",
+      "name": "Informed Consent Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
     {
+      "@id": "http://www.wikidata.org/entity/Q28729320"
+    },
+    {
       "@id": "http://www.wikidata.org/entity/Q4866972"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q5282129"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q55118415"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q55118417"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q55118497"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q55118569"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q55118646"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q81661634"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q81661810"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/#recommendation-4f295c53f7b7c4b9b57d",
+      "@id": "https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/#recommendation-981a4a6843fc26c2620e",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Basic Formal Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/basic-formal-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Phenotypic Quality Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118569\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118569\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
       "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118644\",\"target\":\"http://www.wikidata.org/entity/Q4866972\"}]"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/#recommendation-b2a967eb4993f07d84e3",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/core-ontology-for-biology-and-biomedicine/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Core Ontology for Biology and Biomedicine",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/core-ontology-for-biology-and-biomedicine/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118644\",\"target\":\"http://www.wikidata.org/entity/Q55118569\"}]"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/#recommendation-3de8bbc5317b26f66037",
@@ -111,40 +125,62 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/disease-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Disease Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/disease-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/disease-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118644\",\"target\":\"http://www.wikidata.org/entity/Q5282129\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/#recommendation-57c5993d6a04c3fe27be",
+      "@id": "https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/#recommendation-e582c62b09040fc61e62",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"
+        "@id": "https://openknowledgegraphs.com/resource/ontology-for-adverse-events/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology for Adverse Events",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118497\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118497\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-adverse-events/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118644\",\"target\":\"http://www.wikidata.org/entity/Q55118497\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/#recommendation-1ae1da2d95190af37631",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/vaccine-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology for Biomedical Investigations",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Vaccine Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118646\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118646\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/vaccine-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118644\",\"target\":\"http://www.wikidata.org/entity/Q55118646\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/#recommendation-d75121366adbc77e9107",
+      "@id": "https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/#recommendation-609ff10ed31a9e2cb068",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/informed-consent-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Pathogen Transmission Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Informed Consent Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118417\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/vaccination-informed-consent-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118417\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/informed-consent-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118644\",\"target\":\"http://www.wikidata.org/entity/Q55118417\"}]"
     }
   ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Creative Commons Attribution 3.0 Unported",
+    "sameAs": "http://www.wikidata.org/entity/Q14947546"
+  },
   "subjectOf": [
     {
       "@type": "WebSite",
@@ -186,6 +222,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q55118644-3E13342F-5812-44A7-8168-23EA0421DF46",
         "description": "official website: https://github.com/VICO-ontology"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q55118644-4AE001AA-A60B-4AB0-99DE-5DE670CA76D7",
+        "description": "copyright license: Creative Commons Attribution 3.0 Unported"
       },
       {
         "@type": "WebPage",
@@ -422,21 +463,22 @@
         <a href="https://www.wikidata.org/wiki/Q55118644" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/VICO-ontology/VICO" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
-
+      <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons Attribution 3.0 Unported</dd></div></dl>
 
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/core-ontology-for-biology-and-biomedicine/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Core Ontology for Biology and Biomedicine</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/disease-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Disease Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Ontology for Biomedical Investigations</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Pathogen Transmission Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Phenotypic Quality Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/disease-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Disease Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontology-for-adverse-events/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Ontology for Adverse Events</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vaccine-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Vaccine Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/informed-consent-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Informed Consent Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=VICO">See job postings mentioning Vaccination Informed Consent Ontology &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li>http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-016-0062-4 (unavailable) <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118644-0D6BD4A7-B749-48C9-ACE3-FA810A4A89C0">Wikidata statement</a></li><li><a href="https://github.com/VICO-ontology" target="_blank" rel="noopener noreferrer">https://github.com/VICO-ontology</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118644-3E13342F-5812-44A7-8168-23EA0421DF46">Wikidata statement</a></li><li><a href="https://github.com/VICO-ontology/VICO" target="_blank" rel="noopener noreferrer">https://github.com/VICO-ontology/VICO</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118644-B9DD8F0C-961A-4E72-AE43-75A303415AB5">Wikidata statement</a></li></ul></dd></div>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q14947546" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 3.0 Unported</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118644-4AE001AA-A60B-4AB0-99DE-5DE670CA76D7">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li>http://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-016-0062-4 (unavailable) <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118644-0D6BD4A7-B749-48C9-ACE3-FA810A4A89C0">Wikidata statement</a></li><li><a href="https://github.com/VICO-ontology" target="_blank" rel="noopener noreferrer">https://github.com/VICO-ontology</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118644-3E13342F-5812-44A7-8168-23EA0421DF46">Wikidata statement</a></li><li><a href="https://github.com/VICO-ontology/VICO" target="_blank" rel="noopener noreferrer">https://github.com/VICO-ontology/VICO</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118644-B9DD8F0C-961A-4E72-AE43-75A303415AB5">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/VICO-ontology/VICO" target="_blank" rel="noopener noreferrer">https://github.com/VICO-ontology/VICO</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118644-B39BBADB-9875-440F-8FA9-5DBECF726E93">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
