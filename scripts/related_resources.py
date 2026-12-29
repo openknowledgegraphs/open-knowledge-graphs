@@ -16,7 +16,7 @@ from urllib.parse import urlsplit, urlunsplit
 from rdflib import Graph, Literal, URIRef
 from rdflib.namespace import DCTERMS, RDF, RDFS, SKOS, XSD
 
-from semantic_config import OKG
+from semantic_config import OKG, ONTOLOGIES_DATASET, RecommendationExemplar, load_source_mappings
 import organization_recommendations as organizations
 
 
@@ -616,6 +616,7 @@ def add_related_resources(
     context: SimilarityContext | None = None,
     candidate_graph: Graph | None = None,
     eligible_urls: set[str] | None = None,
+    exemplars: Iterable[RecommendationExemplar] | None = None,
 ) -> dict[str, object]:
     """Replace related links in one graph and return deterministic diagnostics."""
     clear_recommendations(graph)
@@ -678,6 +679,17 @@ def add_related_resources(
             )
 
     selected_scores: list[PairScore] = []
+    # A pin reserves a slot only for an existing, qualified forward edge.
+    # Reverse uses can otherwise crowd it out on widely reused ontologies.
+    pins = {}
+    if dataset == "resource":
+        if exemplars is None:
+            exemplars = load_source_mappings().recommendation_exemplars
+        for pin in exemplars:
+            if pin.catalog == ONTOLOGIES_DATASET:
+                source = f"http://www.wikidata.org/entity/{pin.subject_qid}"
+                target = f"http://www.wikidata.org/entity/{pin.object_qid}"
+                pins.setdefault(source, []).append((pin.source_property_id, target))
     structural_candidate_count = 0
     below_threshold_count = 0
     for subject in subjects:
@@ -722,6 +734,15 @@ def add_related_resources(
             else:
                 below_threshold_count += 1
         scored.sort(key=ranking_key)
+        pinned = {
+            target for entity in features.source_entities
+            for prop, target in pins.get(entity, ())
+            if (prop == "P2283" and target in features.uses)
+            or (prop == "P361" and target in features.parents)
+        }
+        if pinned:
+            # Stable partition for admission only. Preserve normal display ranks.
+            scored.sort(key=lambda row: pinned.isdisjoint(feature_map[URIRef(row.candidate)].source_entities))
         selected_entities = set()
         distinct = []
         for result in scored:
@@ -732,6 +753,8 @@ def add_related_resources(
             distinct.append(result)
             if len(distinct) == config.max_related:
                 break
+        if pinned:
+            distinct.sort(key=ranking_key)
         for rank, result in enumerate(distinct, 1):
             graph.add((subject, OKG.relatedTo, URIRef(result.candidate)))
             write_recommendation(graph, corpus, result, rank)
@@ -968,8 +991,9 @@ def refresh_recommendations(root: Path, eligible_urls: set[str] | None = None):
     corpus=Graph()
     for graph in graphs.values():corpus+=graph
     context=build_similarity_context(graphs.values());diagnostics=[]
+    exemplars = load_source_mappings(root / "sources.ttl").recommendation_exemplars if (root / "sources.ttl").exists() else None
     for kind,graph in graphs.items():
-        diagnostics.append(add_related_resources(graph,kind,context=context,candidate_graph=corpus,eligible_urls=eligible_urls))
+        diagnostics.append(add_related_resources(graph,kind,context=context,candidate_graph=corpus,eligible_urls=eligible_urls,exemplars=exemplars))
         path=root/f'data/{stems[kind]}.json';payload=json.loads(path.read_text())
         for item in payload['items']:
             from catalog_uses import project_item

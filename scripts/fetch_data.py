@@ -1558,9 +1558,10 @@ def add_related_tools(
     config: SimilarityConfig = RELATED_SIMILARITY_CONFIG,
     context: SimilarityContext | None = None,
     candidate_graph: Graph | None = None,
+    exemplars=None,
 ) -> dict[str, object]:
     """Hardened compatibility entry point for KG-grounded similarity."""
-    return add_related_resources(graph, dataset=dataset, config=config, context=context, candidate_graph=candidate_graph)
+    return add_related_resources(graph, dataset=dataset, config=config, context=context, candidate_graph=candidate_graph, exemplars=exemplars)
 
 
 def related_tools_for_resource(graph: Graph, subject: URIRef) -> list[dict[str, object]]:
@@ -2193,6 +2194,7 @@ def run(dataset="all") -> int:
             ontology_related_diagnostics = add_related_tools(
                 ontology_graph,
                 dataset="resource",
+                exemplars=source_mappings.recommendation_exemplars,
                 context=similarity_context,
                 candidate_graph=recommendation_corpus,
             )
