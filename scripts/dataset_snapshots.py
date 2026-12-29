@@ -356,7 +356,7 @@ def assemble(repository, root, pinned):
     mappings = load_source_mappings(root/'sources.ttl')
     diagnostics = []
     for kind, graph in graphs.items():
-        diagnostics.append(add_related_tools(graph, dataset=kind, context=context, candidate_graph=recommendation_corpus))
+        diagnostics.append(add_related_tools(graph, dataset=kind, context=context, candidate_graph=recommendation_corpus, exemplars=mappings.recommendation_exemplars))
         if kind == 'resource':
             from semantic_config import ONTOLOGIES_DATASET
             # Eligibility of each exemplar is encoded by the admitted graph's

@@ -502,6 +502,26 @@ class ScoringTests(unittest.TestCase):
         related_resources.add_related_resources(graph, "resource")
         self.assertEqual(list(graph.objects(source, OKG.relatedTo)), [])
 
+    def test_pinned_forward_use_survives_crowding_only_with_evidence(self):
+        graph = Graph()
+        bfo = add_resource(graph, "z-bfo", "Q4866972")
+        ro = add_resource(graph, "relations", "Q28729320")
+        for i in range(7):
+            add_resource(graph, f"consumer-{i}", f"Q90{i}",
+                         uses=["http://www.wikidata.org/entity/Q28729320"])
+        claim = (ro, OKG.uses, URIRef("http://www.wikidata.org/entity/Q4866972"))
+        graph.add(claim)
+        related_resources.add_related_resources(graph, "resource", exemplars=())
+        self.assertNotIn((ro, OKG.relatedTo, bfo), graph)
+        related_resources.add_related_resources(graph, "resource")
+        self.assertIn((ro, OKG.relatedTo, bfo), graph)
+        self.assertEqual(len(set(graph.objects(ro, OKG.relatedTo))), 5)
+        related_resources.validate_recommendations(graph)
+        graph.remove(claim)
+        graph.add((bfo, OKG.uses, URIRef("http://www.wikidata.org/entity/Q28729320")))
+        related_resources.add_related_resources(graph, "resource")
+        self.assertNotIn((ro, OKG.relatedTo, bfo), graph)
+
     def test_directional_uses_claim_is_strong_in_both_recommendation_views(self):
         graph = Graph()
         target = add_resource(graph, "linkml", "Q108911530")
