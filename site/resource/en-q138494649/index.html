@@ -47,18 +47,18 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138493739/",
+      "name": "Health and Social Person-centric Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138494285/",
       "name": "SMASH Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494503/",
-      "name": "Social Determinants of Health Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494536/",
-      "name": "Commercial determinant of Health Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494340/",
+      "name": "Non Clinical Determinants of Health"
     },
     {
       "@type": "DefinedTermSet",
@@ -67,18 +67,31 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/bio2rdf-mesh/",
-      "name": "Bio2RDF::Mesh"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138495099/",
+      "name": "Social Determinants of Health Ontology-TaoLab"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494649/#recommendation-3172ec086fcbe02ff295",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138493739/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Health and Social Person-centric Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494649/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493739/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/en-q138494649/#recommendation-105500cef387add63bda",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494285/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "SMASH Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494649/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494285/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -86,30 +99,17 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494649/#recommendation-0250474d9fc7df37a21e",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494649/#recommendation-29890234d2a39f3e1346",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494503/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494340/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Social Determinants of Health Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494649/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494503/\"}]",
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Non Clinical Determinants of Health",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494649/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494340/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494649/#recommendation-e104271398aaaf00a2a1",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494536/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Commercial determinant of Health Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494649/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494536/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/en-q138494649/#recommendation-af9e5fffb56063160f41",
@@ -125,17 +125,17 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494649/#recommendation-5f0adbb8258927163d87",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494649/#recommendation-eac5938f261458269c09",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/bio2rdf-mesh/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138495099/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Bio2RDF::Mesh",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494649/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bio2rdf-mesh/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Social Determinants of Health Ontology-TaoLab",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494649/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495099/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
     }
   ],
   "subjectOf": [
@@ -373,7 +373,7 @@
       <h1 class="detail-title">Social Prescribing Ontology</h1>
 
       <div class="detail-meta">
-        <span class="detail-tag">KnowledgeGraph</span>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
         <a href="https://openknowledgegraphs.com/?category=healthcare" class="detail-category">Healthcare</a>
 
       </div>
@@ -392,7 +392,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494285/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">SMASH Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494503/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Social Determinants of Health Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494536/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Commercial determinant of Health Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494660/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">OntoPsychia, social module</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bio2rdf-mesh/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bio2RDF::Mesh</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138493739/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Health and Social Person-centric Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494285/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">SMASH Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494340/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Non Clinical Determinants of Health</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494660/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">OntoPsychia, social module</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495099/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Social Determinants of Health Ontology-TaoLab</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

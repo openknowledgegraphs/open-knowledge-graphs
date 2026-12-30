@@ -48,6 +48,16 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494244/",
+      "name": "Therapeutic Antibody Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494945/",
+      "name": "FAIR Genomes"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/non-coding-rna-ontology/",
       "name": "Non-Coding RNA Ontology"
     },
@@ -60,16 +70,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/covoc-coronavirus-vocabulary-q138494191/",
       "name": "CoVoc Coronavirus Vocabulary"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/ontology-for-mirna-target/",
-      "name": "Ontology for MIRNA Target"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/",
-      "name": "Addiction Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -82,12 +82,40 @@
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
+      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/#recommendation-08df1ea39b55add59213",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494244/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Therapeutic Antibody Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118529\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494244/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118529\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494244\",\"target\":\"http://www.wikidata.org/entity/Q55118529\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/#recommendation-d3dd3dbede8ab6beb364",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494945/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "FAIR Genomes",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118529\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494945/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118529\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494945\",\"target\":\"http://www.wikidata.org/entity/Q55118529\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/#recommendation-f6b4e396537402dc0ad4",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/non-coding-rna-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Non-Coding RNA Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118485\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118485\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/non-coding-rna-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
@@ -101,7 +129,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Basic Formal Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/\"},{\"object\":\"https://www.wikidata.org/wiki/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/basic-formal-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
@@ -115,39 +143,13 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/covoc-coronavirus-vocabulary-q138494191/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "CoVoc Coronavirus Vocabulary",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118529\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/covoc-coronavirus-vocabulary-q138494191/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118529\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
       "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494191\",\"target\":\"http://www.wikidata.org/entity/Q55118529\"}]"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/#recommendation-43218a83cc169d8620a4",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/ontology-for-mirna-target/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology for MIRNA Target",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://github.com/OmniSearch/omit\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/\"},{\"object\":\"https://github.com/OmniSearch/omit\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceRepo\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-mirna-target/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "same_repository",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same repository"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/#recommendation-cdc082cc45007a3c5bc4",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Addiction Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microrna-target-prediction/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
     }
   ],
   "subjectOf": [
@@ -442,7 +444,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/non-coding-rna-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Non-Coding RNA Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/covoc-coronavirus-vocabulary-q138494191/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">CoVoc Coronavirus Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontology-for-mirna-target/"><span class="detail-related-reason">Same repository</span><span class="detail-related-title">Ontology for MIRNA Target</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Addiction Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494244/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Therapeutic Antibody Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494945/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">FAIR Genomes</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/non-coding-rna-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Non-Coding RNA Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/covoc-coronavirus-vocabulary-q138494191/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">CoVoc Coronavirus Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

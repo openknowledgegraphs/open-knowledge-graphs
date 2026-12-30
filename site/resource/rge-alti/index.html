@@ -52,28 +52,28 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/reference-elevation-model-of-antarctica/",
+      "name": "Reference Elevation Model of Antarctica"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/sonny-s-lidar-dtm1/",
+      "name": "Sonny's LiDAR DTM1"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/sonny-s-lidar-dtm3/",
+      "name": "Sonny's LiDAR DTM3"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/mnt-lidar-hd-ign/",
-      "name": "MNT LiDAR HD - IGN"
+      "name": "MNT LiDAR HD"
     },
     {
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/dgm025/",
       "name": "DGM025"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/digital-terrain-model-1m-of-bavaria/",
-      "name": "digital terrain model 1m of Bavaria"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/digital-terrain-model-1m-of-thuringia/",
-      "name": "digital terrain model 1m of Thuringia"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/2016-u-s-gazetteer-files/",
-      "name": "2016 U.S. Gazetteer Files"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -83,13 +83,52 @@
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
+      "@id": "https://openknowledgegraphs.com/resource/rge-alti/#recommendation-da7316971eb0f63e6add",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/reference-elevation-model-of-antarctica/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Reference Elevation Model of Antarctica",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/rge-alti/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/reference-elevation-model-of-antarctica/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/rge-alti/#recommendation-b26d4da9f47c43344e09",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/sonny-s-lidar-dtm1/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Sonny's LiDAR DTM1",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/rge-alti/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/sonny-s-lidar-dtm1/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/rge-alti/#recommendation-3a436b75f869f585c667",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/sonny-s-lidar-dtm3/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Sonny's LiDAR DTM3",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/rge-alti/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/sonny-s-lidar-dtm3/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/rge-alti/#recommendation-f158b8ae5bb9eb2937fd",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/mnt-lidar-hd-ign/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "MNT LiDAR HD - IGN",
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "MNT LiDAR HD",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/rge-alti/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/mnt-lidar-hd-ign/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
@@ -101,48 +140,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/dgm025/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "DGM025",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/rge-alti/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/dgm025/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/rge-alti/#recommendation-6691c4fba5816038fceb",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/digital-terrain-model-1m-of-bavaria/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "digital terrain model 1m of Bavaria",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/rge-alti/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/digital-terrain-model-1m-of-bavaria/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/rge-alti/#recommendation-b822420e22d875deff0f",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/digital-terrain-model-1m-of-thuringia/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "digital terrain model 1m of Thuringia",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/rge-alti/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/digital-terrain-model-1m-of-thuringia/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/rge-alti/#recommendation-37a0e49733b965f56ca5",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/2016-u-s-gazetteer-files/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "2016 U.S. Gazetteer Files",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/rge-alti/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/2016-u-s-gazetteer-files/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
@@ -425,7 +425,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/mnt-lidar-hd-ign/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">MNT LiDAR HD - IGN</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dgm025/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">DGM025</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/digital-terrain-model-1m-of-bavaria/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">digital terrain model 1m of Bavaria</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/digital-terrain-model-1m-of-thuringia/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">digital terrain model 1m of Thuringia</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2016-u-s-gazetteer-files/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">2016 U.S. Gazetteer Files</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/reference-elevation-model-of-antarctica/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Reference Elevation Model of Antarctica</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/sonny-s-lidar-dtm1/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Sonny&#x27;s LiDAR DTM1</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/sonny-s-lidar-dtm3/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Sonny&#x27;s LiDAR DTM3</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/mnt-lidar-hd-ign/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">MNT LiDAR HD</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/dgm025/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">DGM025</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

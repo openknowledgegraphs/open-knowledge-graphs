@@ -37,7 +37,7 @@
   "@id": "https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/",
   "name": "L\u00edmites municipales, provinciales y auton\u00f3micos",
   "description": "dataset published by National Geographic Insitute, Spain",
-  "url": "http://centrodedescargas.cnig.es/CentroDescargas/catalogo.do?Serie=CAANE",
+  "url": "https://centrodedescargas.cnig.es/CentroDescargas/limites-municipales-provinciales-autonomicos",
   "sameAs": "https://www.wikidata.org/wiki/Q107742870",
   "isPartOf": {
     "@type": "DataCatalog",
@@ -49,6 +49,11 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/division-into-administrative-areas-vector/",
       "name": "Division into administrative areas (vector)"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/nrs-shapefiles-for-scottish-parishes/",
+      "name": "NRS shapefiles for Scottish parishes"
     },
     {
       "@type": "DefinedTermSet",
@@ -64,11 +69,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/2021-u-s-gazetteer-files/",
       "name": "2021 U.S. Gazetteer Files"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/2023-u-s-gazetteer-files/",
-      "name": "2023 U.S. Gazetteer Files"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -86,12 +86,25 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/#recommendation-0b47ff2ab0779f3b04b1",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/nrs-shapefiles-for-scottish-parishes/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "NRS shapefiles for Scottish parishes",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/nrs-shapefiles-for-scottish-parishes/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/#recommendation-e873a6659596769aa12c",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/ons-shapefiles-for-parishes-and-unparished-areas-2020-version-2/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "ONS shapefiles for parishes and unparished areas 2020 version 2",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/ons-shapefiles-for-parishes-and-unparished-areas-2020-version-2/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
@@ -104,7 +117,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/2016-u-s-gazetteer-files/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "2016 U.S. Gazetteer Files",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/2016-u-s-gazetteer-files/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
@@ -117,22 +130,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/2021-u-s-gazetteer-files/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "2021 U.S. Gazetteer Files",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/2021-u-s-gazetteer-files/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/#recommendation-d9f846b043802508bd67",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/2023-u-s-gazetteer-files/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "2023 U.S. Gazetteer Files",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Dataset\",\"predicate\":\"http://www.w3.org/1999/02/22-rdf-syntax-ns#type\",\"subject\":\"https://openknowledgegraphs.com/resource/2023-u-s-gazetteer-files/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_resource_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same resource type: Dataset"
@@ -145,6 +145,13 @@
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/"
       }
+    },
+    {
+      "@type": "WebSite",
+      "url": "https://centrodedescargas.cnig.es/CentroDescargas/limites-municipales-provinciales-autonomicos",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/"
+      }
     }
   ],
   "mainEntityOfPage": {
@@ -153,7 +160,14 @@
     "url": "https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/",
     "mainEntity": {
       "@id": "https://openknowledgegraphs.com/resource/limites-municipales-provinciales-y-autonomicos/"
-    }
+    },
+    "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q107742870-0FE899A1-42B8-4CA6-B74E-384CA8FD5C37",
+        "description": "official website: https://centrodedescargas.cnig.es/CentroDescargas/limites-municipales-provinciales-autonomicos"
+      }
+    ]
   }
 }
     </script>
@@ -374,7 +388,7 @@
 
 
       <div class="detail-links">
-
+        <a href="https://centrodedescargas.cnig.es/CentroDescargas/limites-municipales-provinciales-autonomicos" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q107742870" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
@@ -386,14 +400,14 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/division-into-administrative-areas-vector/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Division into administrative areas (vector)</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ons-shapefiles-for-parishes-and-unparished-areas-2020-version-2/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">ONS shapefiles for parishes and unparished areas 2020 version 2</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2016-u-s-gazetteer-files/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">2016 U.S. Gazetteer Files</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2021-u-s-gazetteer-files/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">2021 U.S. Gazetteer Files</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2023-u-s-gazetteer-files/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">2023 U.S. Gazetteer Files</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/division-into-administrative-areas-vector/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">Division into administrative areas (vector)</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/nrs-shapefiles-for-scottish-parishes/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">NRS shapefiles for Scottish parishes</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ons-shapefiles-for-parishes-and-unparished-areas-2020-version-2/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">ONS shapefiles for parishes and unparished areas 2020 version 2</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2016-u-s-gazetteer-files/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">2016 U.S. Gazetteer Files</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/2021-u-s-gazetteer-files/"><span class="detail-related-reason">Same resource type</span><span class="detail-related-title">2021 U.S. Gazetteer Files</span><span class="detail-related-context">Dataset</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=L%C3%ADmites%20municipales%2C%20provinciales%20y%20auton%C3%B3micos">See job postings mentioning Límites municipales, provinciales y autonómicos &rarr;</a>
       </div>
-
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://centrodedescargas.cnig.es/CentroDescargas/limites-municipales-provinciales-autonomicos" target="_blank" rel="noopener noreferrer">https://centrodedescargas.cnig.es/CentroDescargas/limites-municipales-provinciales-autonomicos</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q107742870-0FE899A1-42B8-4CA6-B74E-384CA8FD5C37">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

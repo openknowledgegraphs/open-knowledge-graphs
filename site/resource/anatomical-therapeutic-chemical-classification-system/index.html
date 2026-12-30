@@ -48,8 +48,18 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494883/",
+      "name": "BrainTeaser Ontology (BTO)"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138455820/",
       "name": "LinkedDrugs: Linked Drug Product Data on a Global Scale"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494945/",
+      "name": "FAIR Genomes"
     },
     {
       "@type": "DefinedTermSet",
@@ -60,26 +70,30 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/kyoto-encyclopedia-of-genes-and-genomes/",
       "name": "Kyoto Encyclopedia of Genes and Genomes"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/australian-approved-name/",
-      "name": "Australian Approved Name"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/diagnostic-and-statistical-manual-of-mental-disorders/",
-      "name": "Diagnostic and Statistical Manual of Mental Disorders"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/#recommendation-b0b4fe1973ed417be28e",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494883/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "BrainTeaser Ontology (BTO)",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q192093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494883/\"},{\"object\":\"https://www.wikidata.org/wiki/Q192093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494883\",\"target\":\"http://www.wikidata.org/entity/Q192093\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/#recommendation-583b2fd8e0deb3dd69d7",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138455820/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "LinkedDrugs: Linked Drug Product Data on a Global Scale",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q192093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455820/\"},{\"object\":\"https://www.wikidata.org/wiki/Q192093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
@@ -88,12 +102,26 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138455820\",\"target\":\"http://www.wikidata.org/entity/Q192093\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/#recommendation-d3dd3dbede8ab6beb364",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494945/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "FAIR Genomes",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q192093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494945/\"},{\"object\":\"https://www.wikidata.org/wiki/Q192093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494945\",\"target\":\"http://www.wikidata.org/entity/Q192093\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/#recommendation-084c17033a063e6fc8e0",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/food-interactions-with-drugs-evidence-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Food Interactions with Drugs Evidence Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q192093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/food-interactions-with-drugs-evidence-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q192093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
@@ -107,39 +135,13 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/kyoto-encyclopedia-of-genes-and-genomes/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Kyoto Encyclopedia of Genes and Genomes",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q192093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/kyoto-encyclopedia-of-genes-and-genomes/\"},{\"object\":\"https://www.wikidata.org/wiki/Q192093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
       "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q909442\",\"target\":\"http://www.wikidata.org/entity/Q192093\"}]"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/#recommendation-f0302f762f045efe9e9d",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/australian-approved-name/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Australian Approved Name",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/australian-approved-name/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/#recommendation-d944808ea8e7560a9a3c",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/diagnostic-and-statistical-manual-of-mental-disorders/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Diagnostic and Statistical Manual of Mental Disorders",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/anatomical-therapeutic-chemical-classification-system/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/diagnostic-and-statistical-manual-of-mental-disorders/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
     }
   ],
   "subjectOf": [
@@ -475,7 +477,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455820/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">LinkedDrugs: Linked Drug Product Data on a Global Scale</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/food-interactions-with-drugs-evidence-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Food Interactions with Drugs Evidence Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/kyoto-encyclopedia-of-genes-and-genomes/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Kyoto Encyclopedia of Genes and Genomes</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/australian-approved-name/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Australian Approved Name</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/diagnostic-and-statistical-manual-of-mental-disorders/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Diagnostic and Statistical Manual of Mental Disorders</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494883/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">BrainTeaser Ontology (BTO)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455820/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">LinkedDrugs: Linked Drug Product Data on a Global Scale</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494945/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">FAIR Genomes</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/food-interactions-with-drugs-evidence-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Food Interactions with Drugs Evidence Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/kyoto-encyclopedia-of-genes-and-genomes/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Kyoto Encyclopedia of Genes and Genomes</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

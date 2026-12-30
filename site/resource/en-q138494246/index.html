@@ -47,92 +47,102 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/bio2rdf-mesh/",
-      "name": "Bio2RDF::Mesh"
+      "@id": "https://openknowledgegraphs.com/resource/mondo-disease-ontology/",
+      "name": "Mondo Disease Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/bio2rdf-ndc/",
-      "name": "Bio2RDF::Ndc"
+      "@id": "https://openknowledgegraphs.com/resource/ontology-for-adverse-events/",
+      "name": "Ontology for Adverse Events"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/bio2rdf-sider/",
-      "name": "Bio2RDF::Sider"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494124/",
+      "name": "Ontology of Information System on Live Births"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/clinicaltrials-gov/",
-      "name": "ClinicalTrials.gov"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494599/",
+      "name": "The Ontology of Information System on Mortality"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/digital-health-and-medical-technologies/",
-      "name": "digital health and medical technologies"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494883/",
+      "name": "BrainTeaser Ontology (BTO)"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q27468140"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q55118497"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494246/#recommendation-5f0adbb8258927163d87",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494246/#recommendation-ae32ed6316e2d7964df5",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/bio2rdf-mesh/"
+        "@id": "https://openknowledgegraphs.com/resource/mondo-disease-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Bio2RDF::Mesh",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494246/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bio2rdf-mesh/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Mondo Disease Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q27468140\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494246/\"},{\"object\":\"https://www.wikidata.org/wiki/Q27468140\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/mondo-disease-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494246\",\"target\":\"http://www.wikidata.org/entity/Q27468140\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494246/#recommendation-a9cbd9c8d86c4f0b4eda",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494246/#recommendation-e582c62b09040fc61e62",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/bio2rdf-ndc/"
+        "@id": "https://openknowledgegraphs.com/resource/ontology-for-adverse-events/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Bio2RDF::Ndc",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494246/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bio2rdf-ndc/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology for Adverse Events",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118497\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494246/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118497\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-adverse-events/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494246\",\"target\":\"http://www.wikidata.org/entity/Q55118497\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494246/#recommendation-b141168ba15fca4160e4",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494246/#recommendation-99fea84bf2dd65636791",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/bio2rdf-sider/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494124/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Bio2RDF::Sider",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494246/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bio2rdf-sider/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology of Information System on Live Births",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494246/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494124/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494246/#recommendation-e54d8fe714ecc9d93d73",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494246/#recommendation-f1716ba3642c47ee61b6",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/clinicaltrials-gov/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494599/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ClinicalTrials.gov",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494246/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/clinicaltrials-gov/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "The Ontology of Information System on Mortality",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494246/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494599/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494246/#recommendation-e882dd3343f0c0444394",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494246/#recommendation-b0b4fe1973ed417be28e",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/digital-health-and-medical-technologies/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494883/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "digital health and medical technologies",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494246/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/digital-health-and-medical-technologies/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "BrainTeaser Ontology (BTO)",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494246/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494883/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
@@ -155,6 +165,11 @@
       "@id": "https://openknowledgegraphs.com/resource/en-q138494246/"
     },
     "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q138494246-0BC472B0-6117-4775-997C-624E774978C2",
+        "description": "copyright license: Creative Commons Attribution-ShareAlike 4.0 International; software version identifier: v1.0.0"
+      },
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q138494246-91D478D5-F167-491A-8BA8-91D72C29083A",
@@ -373,7 +388,7 @@
       <h1 class="detail-title">Digital medicine Outcomes Value Set (DOVeS) Ontology</h1>
 
       <div class="detail-meta">
-        <span class="detail-tag">KnowledgeGraph</span>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
         <a href="https://openknowledgegraphs.com/?category=healthcare" class="detail-category">Healthcare</a>
 
       </div>
@@ -385,21 +400,22 @@
         <a href="https://www.wikidata.org/wiki/Q138494246" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
-
+      <dl class="detail-facts"><div><dt>License</dt><dd>See Sources and details</dd></div></dl>
 
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bio2rdf-mesh/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bio2RDF::Mesh</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bio2rdf-ndc/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bio2RDF::Ndc</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bio2rdf-sider/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bio2RDF::Sider</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/clinicaltrials-gov/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ClinicalTrials.gov</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/digital-health-and-medical-technologies/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">digital health and medical technologies</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/mondo-disease-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Mondo Disease Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontology-for-adverse-events/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Ontology for Adverse Events</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494124/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Ontology of Information System on Live Births</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494599/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">The Ontology of Information System on Mortality</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494883/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BrainTeaser Ontology (BTO)</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=Digital%20medicine%20Outcomes%20Value%20Set%20%28DOVeS%29%20Ontology">See job postings mentioning Digital medicine Outcomes Value Set (DOVeS) Ontology &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/DOVES" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/DOVES</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138494246-91D478D5-F167-491A-8BA8-91D72C29083A">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q18199165" target="_blank" rel="noopener noreferrer">Creative Commons Attribution-ShareAlike 4.0 International</a><ul class="detail-qualifiers"><li>software version identifier: v1.0.0</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138494246-0BC472B0-6117-4775-997C-624E774978C2">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/DOVES" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/DOVES</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138494246-91D478D5-F167-491A-8BA8-91D72C29083A">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

@@ -48,95 +48,126 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138455979/",
-      "name": "Environmental Exposure Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/disease-ontology/",
+      "name": "Disease Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494708/",
-      "name": "Exposure Value Set"
+      "@id": "https://openknowledgegraphs.com/resource/cell-ontology/",
+      "name": "Cell Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/bioportal/",
-      "name": "BioPortal"
+      "@id": "https://openknowledgegraphs.com/resource/clinical-measurement-ontology/",
+      "name": "Clinical measurement ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/",
-      "name": "EDDA Study Designs Taxonomy"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494668/",
+      "name": "Human-Aware Science Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138362269/",
-      "name": "SNP-Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/prov-o-the-prov-ontology/",
+      "name": "PROV-O: The PROV Ontology"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q138494668"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q5282129"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q55118285"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q55118609"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q55118626"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q62213429"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q81661570"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q81661826"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494735/#recommendation-93e38cddbfe498f5df49",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494735/#recommendation-3de8bbc5317b26f66037",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138455979/"
+        "@id": "https://openknowledgegraphs.com/resource/disease-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Environmental Exposure Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494735/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138455979/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Disease Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494735/\"},{\"object\":\"https://www.wikidata.org/wiki/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/disease-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494735\",\"target\":\"http://www.wikidata.org/entity/Q5282129\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494735/#recommendation-ec3976eea4cfd0f2b4a7",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494735/#recommendation-2636c4be987c7657a381",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494708/"
+        "@id": "https://openknowledgegraphs.com/resource/cell-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Exposure Value Set",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494735/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494708/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Cell Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118285\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494735/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118285\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494735\",\"target\":\"http://www.wikidata.org/entity/Q55118285\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494735/#recommendation-2c4a0da25c206a32b284",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494735/#recommendation-1f301df20054a0e67a91",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/bioportal/"
+        "@id": "https://openknowledgegraphs.com/resource/clinical-measurement-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "BioPortal",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494735/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bioportal/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Clinical measurement ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q81661570\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494735/\"},{\"object\":\"https://www.wikidata.org/wiki/Q81661570\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/clinical-measurement-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494735\",\"target\":\"http://www.wikidata.org/entity/Q81661570\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494735/#recommendation-968c59a0b57dd21698eb",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494735/#recommendation-e9ea06687adf8857c951",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494668/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "EDDA Study Designs Taxonomy",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494735/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Human-Aware Science Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q138494668\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494735/\"},{\"object\":\"https://www.wikidata.org/wiki/Q138494668\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494668/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494735\",\"target\":\"http://www.wikidata.org/entity/Q138494668\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494735/#recommendation-3458619dc271651fc33d",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494735/#recommendation-bb2688305294f03a419d",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138362269/"
+        "@id": "https://openknowledgegraphs.com/resource/prov-o-the-prov-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "SNP-Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494735/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138362269/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "PROV-O: The PROV Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q62213429\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494735/\"},{\"object\":\"https://www.wikidata.org/wiki/Q62213429\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/prov-o-the-prov-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494735\",\"target\":\"http://www.wikidata.org/entity/Q62213429\"}]"
     }
   ],
   "license": {
@@ -149,6 +180,12 @@
     "startDate": "2019-12-06",
     "name": "Release 1.0"
   },
+  "encoding": [
+    {
+      "@type": "MediaObject",
+      "contentUrl": "https://raw.githubusercontent.com/tetherless-world/chear-ontology/c75519b4c1a524bfaf3a4c1d840abde5f3fb3b35/chear.ttl"
+    }
+  ],
   "subjectOf": [
     {
       "@type": "WebSite",
@@ -394,7 +431,7 @@
       <h1 class="detail-title">Children&#x27;s Health Exposure Analysis Resource</h1>
 
       <div class="detail-meta">
-        <span class="detail-tag">KnowledgeGraph</span>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
         <a href="https://openknowledgegraphs.com/?category=environment-agriculture" class="detail-category">Environment &amp; Agriculture</a>
 
       </div>
@@ -408,12 +445,13 @@
       </div>
       <dl class="detail-facts"><div><dt>Latest version</dt><dd>1.0</dd></div><div><dt>Released</dt><dd>2019-12-06</dd></div><div><dt>License</dt><dd>Apache License 2.0</dd></div></dl>
 
+      <section class="detail-resource-links"><h2>Downloads</h2><ul><li><a href="https://raw.githubusercontent.com/tetherless-world/chear-ontology/c75519b4c1a524bfaf3a4c1d840abde5f3fb3b35/chear.ttl" target="_blank" rel="noopener noreferrer">Download TTL &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138455979/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Environmental Exposure Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494708/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Exposure Value Set</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bioportal/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BioPortal</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/edda-study-designs-taxonomy/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">EDDA Study Designs Taxonomy</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362269/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">SNP-Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/disease-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Disease Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cell-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Cell Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/clinical-measurement-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Clinical measurement ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494668/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Human-Aware Science Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/prov-o-the-prov-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">PROV-O: The PROV Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

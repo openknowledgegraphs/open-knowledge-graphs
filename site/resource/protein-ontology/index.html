@@ -61,18 +61,18 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494259/",
+      "name": "Ontology of Laboratory Animal Science"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138495101/",
       "name": "Homeostasis imbalance process ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/gene-ontology/",
-      "name": "Gene Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/cell-line-ontology-hpscreg/",
-      "name": "Cell Line Ontology - hPSCreg"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138524236/",
+      "name": "Ontology of Host-Microbiome Interactions"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -110,12 +110,26 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118285\",\"target\":\"http://www.wikidata.org/entity/Q55118584\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/protein-ontology/#recommendation-f140c2dce2831219e7cd",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494259/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology of Laboratory Animal Science",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494259/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494259\",\"target\":\"http://www.wikidata.org/entity/Q55118584\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/protein-ontology/#recommendation-c2633c2af9741afadcd6",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138495101/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Homeostasis imbalance process ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138495101/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
@@ -124,32 +138,18 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138495101\",\"target\":\"http://www.wikidata.org/entity/Q55118584\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/protein-ontology/#recommendation-da668589d18b3100b6a1",
+      "@id": "https://openknowledgegraphs.com/resource/protein-ontology/#recommendation-e33e57c55b9d99a8fc7d",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/gene-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Gene Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/gene-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q135085\",\"target\":\"http://www.wikidata.org/entity/Q55118584\"}]"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/protein-ontology/#recommendation-2ce3df10a5dd468a1226",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/cell-line-ontology-hpscreg/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138524236/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Cell Line Ontology - hPSCreg",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/cell-line-ontology-hpscreg/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology of Host-Microbiome Interactions",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524236/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
       "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494162\",\"target\":\"http://www.wikidata.org/entity/Q55118584\"}]"
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138524236\",\"target\":\"http://www.wikidata.org/entity/Q55118584\"}]"
     }
   ],
   "license": {
@@ -455,7 +455,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cell-line-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Cell line Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cell-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Cell Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495101/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Homeostasis imbalance process ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/gene-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Gene Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cell-line-ontology-hpscreg/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Cell Line Ontology - hPSCreg</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cell-line-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Cell line Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/cell-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Cell Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494259/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Ontology of Laboratory Animal Science</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138495101/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Homeostasis imbalance process ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138524236/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Ontology of Host-Microbiome Interactions</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

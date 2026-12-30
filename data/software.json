@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:22:37Z",
+  "generatedAt": "2026-12-30T06:22:24Z",
   "items": [
     {
       "aliases": [],
@@ -15495,14 +15495,14 @@
       ],
       "homepage": "https://comunica.dev/",
       "latestRelease": {
-        "date": "2026-12-19",
+        "date": "2026-12-29",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/a22ba7ed7916464127294f10671d7d83",
+            "node": "http://www.wikidata.org/value/789f74554f5cc3c5a3d7832232f7be8f",
             "precision": 11,
-            "value": "2026-12-19T00:00:00Z"
+            "value": "2026-12-29T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -15516,17 +15516,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-19T00:00:00Z"
+              "value": "2026-12-29T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/dca4d452410db16abffcec8d08f198e9c1ca0756": {
+          "http://www.wikidata.org/reference/94c77ab2b88c942fac16b86822999bb5b3a2de64": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 5.6.1",
+                "value": "Release 5.6.2",
                 "xml:lang": "en"
               }
             ],
@@ -15534,28 +15534,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-19T00:00:00Z"
+                "value": "2026-12-29T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-22T00:00:00Z"
+                "value": "2026-12-30T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/comunica/comunica/releases/tag/v5.6.1"
+                "value": "https://github.com/comunica/comunica/releases/tag/v5.6.2"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140764067-03A40A16-4A95-4943-BFA6-A3C1ED6DC7D9",
-        "version": "5.6.1"
+        "statement": "http://www.wikidata.org/entity/statement/Q140764067-498A5D0B-E7B2-4A5B-9D20-33ECFBB95511",
+        "version": "5.6.2"
       },
-      "latestVersion": "5.6.1",
+      "latestVersion": "5.6.2",
       "licenses": [
         "MIT License"
       ],
@@ -15676,7 +15676,7 @@
           "title": "SaGe SPARQL query engine"
         }
       ],
-      "releaseDate": "2026-12-19",
+      "releaseDate": "2026-12-29",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -17764,7 +17764,7 @@
           "title": "KGX"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/owlready2/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -17778,13 +17778,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/owlready2/"
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
               }
             ],
             "text": "Same software type: Developer Library"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/cubicweb/#recommendation-e2b570ed669b5d66a4f4",
-          "title": "Owlready2"
+          "recommendationId": "https://openknowledgegraphs.com/software/cubicweb/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
         }
       ],
       "releaseDate": "2025-08-11",
@@ -18332,8 +18332,31 @@
           "title": "KGX"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/owlready2/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/cwm/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/cwm/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/owlready2/",
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -18353,29 +18376,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/cwm/#recommendation-e2b570ed669b5d66a4f4",
           "title": "Owlready2"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/pyshacl/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/cwm/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/pyshacl/"
-              }
-            ],
-            "text": "Same software type: Developer Library"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/cwm/#recommendation-5c2741e297e4258a028a",
-          "title": "pySHACL"
         }
       ],
       "sharedTags": {
@@ -23543,8 +23543,31 @@
           "title": "Resource Description Framework"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/linkml-scala/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/elda-linked-data-api/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/elda-linked-data-api/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/linkml-scala/",
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -23567,7 +23590,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/neosemantics/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -23590,7 +23613,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/owlapi/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -23610,29 +23633,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/elda-linked-data-api/#recommendation-0367110fd6a1a6a99b44",
           "title": "OWLAPI"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/pyshacl/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/elda-linked-data-api/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/pyshacl/"
-              }
-            ],
-            "text": "Same software type: Developer Library"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/elda-linked-data-api/#recommendation-5c2741e297e4258a028a",
-          "title": "pySHACL"
         }
       ],
       "sharedTags": {
@@ -24353,7 +24353,7 @@
           "title": "cwm"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/owlready2/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -24367,13 +24367,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/owlready2/"
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
               }
             ],
             "text": "Same software type: Developer Library"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/emmontopy/#recommendation-e2b570ed669b5d66a4f4",
-          "title": "Owlready2"
+          "recommendationId": "https://openknowledgegraphs.com/software/emmontopy/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
         }
       ],
       "releaseDate": "2026-05-13",
@@ -27093,8 +27093,31 @@
           "title": "Holonic"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/rdflib/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/falkordb-lite/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/falkordb-lite/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/rdflib/",
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -27117,7 +27140,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -27137,29 +27160,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/falkordb-lite/#recommendation-152ead1960411ea8048c",
           "title": "Redland RDF Application Framework"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/apache-jena/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/falkordb-lite/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/apache-jena/"
-              }
-            ],
-            "text": "Same software type: Developer Library"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/falkordb-lite/#recommendation-812b9c593c456fbe122a",
-          "title": "Apache Jena"
         }
       ],
       "releaseDate": "2026-12-26",
@@ -31729,118 +31729,6 @@
         }
       ],
       "wikidataId": "https://www.wikidata.org/wiki/Q124653407"
-    },
-    {
-      "aliases": [
-        "Hugging Face Funes"
-      ],
-      "canonicalUrl": "https://openknowledgegraphs.com/software/funes/",
-      "catalogSection": "software",
-      "categories": [],
-      "creators": [
-        {
-          "name": "Hugging Face",
-          "type": "Organization",
-          "wikidataId": "https://www.wikidata.org/wiki/Q108943604"
-        }
-      ],
-      "description": "software for indexing and recalling past AI coding agent sessions",
-      "detailStatements": [
-        {
-          "label": "https://github.com/huggingface/funes",
-          "property": "http://www.wikidata.org/entity/P1324",
-          "propertyLabel": "source code repository URL",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q143234258-7D0C34F8-0A65-4124-BD6A-E2637EF35B09",
-          "value": {
-            "type": "uri",
-            "value": "https://github.com/huggingface/funes"
-          }
-        },
-        {
-          "label": "Apache License 2.0",
-          "property": "http://www.wikidata.org/entity/P275",
-          "propertyLabel": "copyright license",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q143234258-B61661E4-96EF-4B4E-B476-194DF85C75FD",
-          "value": {
-            "type": "uri",
-            "value": "http://www.wikidata.org/entity/Q13785927"
-          }
-        }
-      ],
-      "documentation": [
-        "https://github.com/huggingface/funes/blob/main/docs/README.md"
-      ],
-      "latestRelease": {
-        "date": "2026-12-09",
-        "datePrecision": "day",
-        "dates": [
-          {
-            "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/6da5fbea5d540646c55f2c5c3f1a2617",
-            "precision": 11,
-            "value": "2026-12-09T00:00:00Z"
-          }
-        ],
-        "qualifiers": {
-          "http://www.wikidata.org/prop/qualifier/P577": [
-            {
-              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-              "type": "literal",
-              "value": "2026-12-09T00:00:00Z"
-            }
-          ]
-        },
-        "rank": "http://wikiba.se/ontology#NormalRank",
-        "references": {
-          "http://www.wikidata.org/reference/f5a91c8d43056ce5b73fa4ce0d98e17fc59d49fd": {
-            "http://www.wikidata.org/prop/reference/P813": [
-              {
-                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-                "type": "literal",
-                "value": "2026-12-28T00:00:00Z"
-              }
-            ],
-            "http://www.wikidata.org/prop/reference/P854": [
-              {
-                "type": "uri",
-                "value": "https://github.com/huggingface/funes/releases/tag/v1.15.0"
-              }
-            ]
-          }
-        },
-        "statement": "http://www.wikidata.org/entity/statement/Q143234258-A8ED718E-FD7E-42A9-8821-78D5340754DB",
-        "version": "1.15.0"
-      },
-      "latestVersion": "1.15.0",
-      "licenses": [
-        "Apache License 2.0"
-      ],
-      "programmingLanguages": [
-        "Rust"
-      ],
-      "releaseDate": "2026-12-09",
-      "releaseDatePrecision": "day",
-      "sharedTags": {
-        "activities": [],
-        "assessment": {
-          "limitedText": true,
-          "status": "pending",
-          "vocabularyVersion": "1.0.0"
-        },
-        "domains": [],
-        "tools": []
-      },
-      "sourceRepo": "https://github.com/huggingface/funes",
-      "title": "funes",
-      "types": [
-        "Software"
-      ],
-      "uses": [],
-      "wikidataId": "https://www.wikidata.org/wiki/Q143234258"
     },
     {
       "aliases": [
@@ -42237,7 +42125,7 @@
           "title": "SPARQL"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -42251,13 +42139,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/"
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
               }
             ],
             "text": "Same software type: Developer Library"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/holonic/#recommendation-152ead1960411ea8048c",
-          "title": "Redland RDF Application Framework"
+          "recommendationId": "https://openknowledgegraphs.com/software/holonic/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
         }
       ],
       "releaseDate": "2026-12-11",
@@ -49894,7 +49782,10 @@
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
       "catalogSection": "software",
-      "categories": [],
+      "categories": [
+        "Physical Sciences & Mathematics"
+      ],
+      "category": "Physical Sciences & Mathematics",
       "description": "Python library for typed simplicial complexes using OWL, SHACL and SPARQL",
       "detailStatements": [
         {
@@ -50076,6 +49967,52 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/knowledge-complex/#recommendation-d6001ef1871e39204f58",
           "title": "Web Ontology Language"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/holonic/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/holonic/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/knowledge-complex/#recommendation-90cad864aa93bf7b6235",
+          "title": "Holonic"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/pyshacl/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/pyshacl/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/knowledge-complex/#recommendation-5c2741e297e4258a028a",
+          "title": "pySHACL"
         }
       ],
       "releaseDate": "2026-09-19",
@@ -50087,9 +50024,25 @@
           "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
-        "domains": [],
+        "domains": [
+          {
+            "broader": [],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "typed simplicial complexes",
+              "reviewState": "reviewed",
+              "source": "https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/822",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics",
+            "label": "Physical Sciences & Mathematics"
+          }
+        ],
         "tools": []
       },
+      "softwareType": "Developer Library",
       "sourceRepo": "https://github.com/DynamicalSystemsGroup/knowledgecomplex",
       "title": "Knowledge Complex",
       "types": [
@@ -60739,14 +60692,14 @@
       ],
       "homepage": "https://mnemoverse.com",
       "latestRelease": {
-        "date": "2026-12-26",
+        "date": "2026-12-30",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/125bb002af29b9e6c6d224d567595402",
+            "node": "http://www.wikidata.org/value/80027b80b89433457fde6ad1a0efadf6",
             "precision": 11,
-            "value": "2026-12-26T00:00:00Z"
+            "value": "2026-12-30T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -60760,17 +60713,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-26T00:00:00Z"
+              "value": "2026-12-30T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/5f998546b4bd710c07039df2c1f2bce512d218a9": {
+          "http://www.wikidata.org/reference/4569ceb0ae85e753b3a394fa07bcdb994b92a3f7": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.23.1",
+                "value": "Release 0.24.0",
                 "xml:lang": "en"
               }
             ],
@@ -60778,28 +60731,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-26T00:00:00Z"
+                "value": "2026-12-30T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-26T00:00:00Z"
+                "value": "2026-12-30T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/mnemoverse/mcp-memory-server/releases/tag/v0.23.1"
+                "value": "https://github.com/mnemoverse/mcp-memory-server/releases/tag/v0.24.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q141108527-B3368BC9-3E7A-455F-937F-501D2AC3125F",
-        "version": "0.23.1"
+        "statement": "http://www.wikidata.org/entity/statement/Q141108527-A804FC2F-D419-487A-9AAC-A072F3EC27F5",
+        "version": "0.24.0"
       },
-      "latestVersion": "0.23.1",
+      "latestVersion": "0.24.0",
       "licenses": [
         "MIT License"
       ],
@@ -60923,7 +60876,7 @@
           "title": "Ontofelia"
         }
       ],
-      "releaseDate": "2026-12-26",
+      "releaseDate": "2026-12-30",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -65192,8 +65145,31 @@
           "title": "Holonic"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/raptor-rdf-syntax-library/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/neo4j-ontology-graph-specification-library/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/neo4j-ontology-graph-specification-library/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/raptor-rdf-syntax-library/",
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -65213,29 +65189,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/neo4j-ontology-graph-specification-library/#recommendation-ade217a5e316bec8a61d",
           "title": "Raptor RDF Syntax Library"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/rdf-encryption/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/neo4j-ontology-graph-specification-library/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/rdf-encryption/"
-              }
-            ],
-            "text": "Same software type: Developer Library"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/neo4j-ontology-graph-specification-library/#recommendation-60bea6f675ff53cf7921",
-          "title": "rdf-encryption"
         }
       ],
       "releaseDate": "2026-12-23",
@@ -68410,8 +68363,31 @@
           "title": "Elda Linked Data API"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/neosemantics/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/linkml-scala/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/linkml-scala/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/neosemantics/",
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -68431,29 +68407,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/linkml-scala/#recommendation-87b99b9f2e80659154e8",
           "title": "neosemantics"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/owlapi/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/linkml-scala/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/owlapi/"
-              }
-            ],
-            "text": "Same software type: Developer Library"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/linkml-scala/#recommendation-0367110fd6a1a6a99b44",
-          "title": "OWLAPI"
         }
       ],
       "releaseDate": "2026-12-18",
@@ -71211,46 +71164,86 @@
             "type": "uri",
             "value": "https://github.com/gogoymh/ontology-anything"
           }
+        },
+        {
+          "label": "https://goyodrive.com/",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q142555994-EFA422EA-46FB-40F8-9DBB-117338A0AC0E",
+          "value": {
+            "type": "uri",
+            "value": "https://goyodrive.com/"
+          }
         }
       ],
       "documentation": [
         "https://github.com/gogoymh/ontology-anything#readme"
       ],
+      "homepage": "https://goyodrive.com/",
       "latestRelease": {
-        "date": "2026-12-13",
+        "date": "2026-12-28",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/092fd23ac002dbe448a02a9a3f8c68db",
+            "node": "http://www.wikidata.org/value/742113669e0fdcfa52efa8dd001e7a66",
             "precision": 11,
-            "value": "2026-12-13T00:00:00Z"
+            "value": "2026-12-28T00:00:00Z"
           }
         ],
         "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
           "http://www.wikidata.org/prop/qualifier/P577": [
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-13T00:00:00Z"
+              "value": "2026-12-28T00:00:00Z"
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/ea355a3c74a5e81cc96b2c56cc0f64612001a7ed": {
+          "http://www.wikidata.org/reference/3bb57295c923f3a9a0fa03f4b411efa49879a56c": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.2.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-28T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-29T00:00:00Z"
+              }
+            ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/gogoymh/ontology-anything/releases/tag/v0.1.0"
+                "value": "https://github.com/gogoymh/ontology-anything/releases/tag/v0.2.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142555994-410ADF64-1E42-40CC-8C70-AB8DF2FB21FE",
-        "version": "0.1.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142555994-7285B7E4-00A9-45AF-A1C7-E3B066CD3311",
+        "version": "0.2.0"
       },
-      "latestVersion": "0.1.0",
+      "latestVersion": "0.2.0",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -71374,7 +71367,7 @@
           "title": "Unified Knowledge Graph RAG on AWS"
         }
       ],
-      "releaseDate": "2026-12-13",
+      "releaseDate": "2026-12-28",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -83945,7 +83938,7 @@
           "title": "KGX"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/pyshacl/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -83959,13 +83952,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/pyshacl/"
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
               }
             ],
             "text": "Same software type: Developer Library"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/owlready2/#recommendation-5c2741e297e4258a028a",
-          "title": "pySHACL"
+          "recommendationId": "https://openknowledgegraphs.com/software/owlready2/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
         }
       ],
       "releaseDate": "2026-06-22",
@@ -90253,8 +90246,31 @@
           "title": "SHACL"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/pyshacl/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/pyshacl/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/",
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -90277,7 +90293,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/cubicweb/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -90297,29 +90313,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/pyshacl/#recommendation-d818e1275205aad88194",
           "title": "CubicWeb"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/cwm/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/pyshacl/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/cwm/"
-              }
-            ],
-            "text": "Same software type: Developer Library"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/pyshacl/#recommendation-26e8f8196983e30d3400",
-          "title": "cwm"
         }
       ],
       "releaseDate": "2026-07-28",
@@ -99107,7 +99100,7 @@
           "title": "Elda Linked Data API"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/linkml-scala/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -99121,13 +99114,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/linkml-scala/"
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
               }
             ],
             "text": "Same software type: Developer Library"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/rdfsharp/#recommendation-0041f5e0ac54e2f9eca2",
-          "title": "ohi LinkML"
+          "recommendationId": "https://openknowledgegraphs.com/software/rdfsharp/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
         }
       ],
       "releaseDate": "2026-12-24",
@@ -101439,7 +101432,7 @@
           "title": "Holonic"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/pyshacl/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -101453,13 +101446,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/pyshacl/"
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
               }
             ],
             "text": "Same software type: Developer Library"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/#recommendation-5c2741e297e4258a028a",
-          "title": "pySHACL"
+          "recommendationId": "https://openknowledgegraphs.com/software/redland-rdf-application-framework/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
         }
       ],
       "releaseDate": "2013-12-28",
@@ -102642,220 +102635,6 @@
       ],
       "uses": [],
       "wikidataId": "https://www.wikidata.org/wiki/Q141736137"
-    },
-    {
-      "aliases": [],
-      "canonicalUrl": "https://openknowledgegraphs.com/software/repo-mind-light/",
-      "catalogSection": "software",
-      "categories": [
-        "Technology & Web"
-      ],
-      "category": "Technology & Web",
-      "description": "software for storing and retrieving GitHub repository context for coding agents and humans",
-      "detailStatements": [
-        {
-          "label": "https://githubnext.com/projects/repo-mind-light/",
-          "property": "http://www.wikidata.org/entity/P856",
-          "propertyLabel": "official website",
-          "qualifiers": [],
-          "rank": "http://wikiba.se/ontology#NormalRank",
-          "statement": "http://www.wikidata.org/entity/statement/Q142208317-1EB665D8-42F8-435E-85F2-240951612DF5",
-          "value": {
-            "type": "uri",
-            "value": "https://githubnext.com/projects/repo-mind-light/"
-          }
-        }
-      ],
-      "documentation": [
-        "https://github.com/orgs/githubnext/packages/container/package/repo-mind-light"
-      ],
-      "homepage": "https://githubnext.com/projects/repo-mind-light/",
-      "latestRelease": {
-        "dates": [],
-        "qualifiers": {},
-        "rank": "http://wikiba.se/ontology#NormalRank",
-        "references": {
-          "http://www.wikidata.org/reference/ddae36cef51249fcb3acbde3e4c7145025d3b58c": {
-            "http://www.wikidata.org/prop/reference/P813": [
-              {
-                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
-                "type": "literal",
-                "value": "2026-11-18T00:00:00Z"
-              }
-            ],
-            "http://www.wikidata.org/prop/reference/P854": [
-              {
-                "type": "uri",
-                "value": "https://github.com/orgs/githubnext/packages/container/package/repo-mind-light"
-              }
-            ]
-          }
-        },
-        "statement": "http://www.wikidata.org/entity/statement/Q142208317-FA42B759-DC33-4653-AB89-5B8E601AEBE9",
-        "version": "0.10.1"
-      },
-      "latestVersion": "0.10.1",
-      "relatedTools": [
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
-          "rank": 1,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/repo-mind-light/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/cognee/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/repo-mind-light/#recommendation-ad7f5ee5c789c79c6ff8",
-          "title": "Cognee"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/genie-ontology/",
-          "rank": 2,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/repo-mind-light/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/genie-ontology/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/repo-mind-light/#recommendation-ec7a88b27ead8ddbf6d0",
-          "title": "Unity Ontology"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/graphiti/",
-          "rank": 3,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/repo-mind-light/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/graphiti/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/repo-mind-light/#recommendation-18eedfa23a797749808d",
-          "title": "Graphiti"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/hindsight/",
-          "rank": 4,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/repo-mind-light/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/hindsight/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/repo-mind-light/#recommendation-760fa6ed6aaf1085b481",
-          "title": "Hindsight"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/komplyt-zero/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/repo-mind-light/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/komplyt-zero/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/repo-mind-light/#recommendation-b6c8f59caeba15013bfd",
-          "title": "Komplyt Zero"
-        }
-      ],
-      "sharedTags": {
-        "activities": [],
-        "assessment": {
-          "limitedText": false,
-          "status": "pending",
-          "vocabularyVersion": "1.0.0"
-        },
-        "domains": [
-          {
-            "broader": [],
-            "catalogPages": [],
-            "evidence": {
-              "field": "description",
-              "method": "human-review",
-              "phrase": "GitHub repository context for coding agents and humans",
-              "reviewState": "reviewed",
-              "source": "https://openknowledgegraphs.com/software/repo-mind-light/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
-            "label": "Technology & Web"
-          }
-        ],
-        "tools": []
-      },
-      "softwareType": "AI Agent Tooling",
-      "title": "Repo Mind Light",
-      "types": [
-        "Software"
-      ],
-      "uses": [
-        {
-          "id": "http://www.wikidata.org/entity/Q142208315",
-          "sources": [
-            {
-              "kind": "wikidata",
-              "predicate": "http://www.wikidata.org/prop/direct/P2283",
-              "source": "https://www.wikidata.org/wiki/Q142208317",
-              "target": "http://www.wikidata.org/entity/Q142208315"
-            }
-          ]
-        }
-      ],
-      "wikidataId": "https://www.wikidata.org/wiki/Q142208317"
     },
     {
       "aliases": [],
@@ -106824,7 +106603,7 @@
           "title": "Elda Linked Data API"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/neosemantics/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -106838,13 +106617,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/neosemantics/"
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
               }
             ],
             "text": "Same software type: Developer Library"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/sansa/#recommendation-87b99b9f2e80659154e8",
-          "title": "neosemantics"
+          "recommendationId": "https://openknowledgegraphs.com/software/sansa/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
         }
       ],
       "releaseDate": "2020-01-16",
@@ -113854,8 +113633,31 @@
           "title": "Elda Linked Data API"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/linkml-scala/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/sophia-rdf-toolkit/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/sophia-rdf-toolkit/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/linkml-scala/",
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -113878,7 +113680,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/neosemantics/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -113898,29 +113700,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/sophia-rdf-toolkit/#recommendation-87b99b9f2e80659154e8",
           "title": "neosemantics"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/owlapi/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/sophia-rdf-toolkit/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/owlapi/"
-              }
-            ],
-            "text": "Same software type: Developer Library"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/sophia-rdf-toolkit/#recommendation-0367110fd6a1a6a99b44",
-          "title": "OWLAPI"
         }
       ],
       "releaseDate": "2026-05-19",
@@ -126617,8 +126396,31 @@
           "title": "Elda Linked Data API"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/linkml-scala/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/knowledge-complex/",
           "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/titanium-json-ld/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/knowledge-complex/"
+              }
+            ],
+            "text": "Same software type: Developer Library"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/titanium-json-ld/#recommendation-07c3ae0c4b5758e24397",
+          "title": "Knowledge Complex"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/linkml-scala/",
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -126641,7 +126443,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/neosemantics/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -126664,7 +126466,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/owlapi/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -126684,29 +126486,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/titanium-json-ld/#recommendation-0367110fd6a1a6a99b44",
           "title": "OWLAPI"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/pyshacl/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/titanium-json-ld/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#DeveloperLibrary",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/pyshacl/"
-              }
-            ],
-            "text": "Same software type: Developer Library"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/titanium-json-ld/#recommendation-5c2741e297e4258a028a",
-          "title": "pySHACL"
         }
       ],
       "releaseDate": "2026-12-20",
@@ -130942,14 +130721,14 @@
       ],
       "homepage": "https://rustic-ai.github.io/uni-db/",
       "latestRelease": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/914188324d9e9438a43e41a007da8f99",
+            "node": "http://www.wikidata.org/value/742113669e0fdcfa52efa8dd001e7a66",
             "precision": 11,
-            "value": "2026-12-27T00:00:00Z"
+            "value": "2026-12-28T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -130963,17 +130742,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-27T00:00:00Z"
+              "value": "2026-12-28T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/e9d4f926034e6a573bdc2d4731327507c528f727": {
+          "http://www.wikidata.org/reference/d7fa271a01c52336b4c53cd8623fa3144701ca43": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 7.0.0",
+                "value": "Release 7.0.1",
                 "xml:lang": "en"
               }
             ],
@@ -130981,28 +130760,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-27T00:00:00Z"
+                "value": "2026-12-28T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-28T00:00:00Z"
+                "value": "2026-12-29T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/rustic-ai/uni-db/releases/tag/v7.0.0"
+                "value": "https://github.com/rustic-ai/uni-db/releases/tag/v7.0.1"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142555840-26880866-F514-4685-B140-5288453F9D84",
-        "version": "7.0.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142555840-A83BA773-A84C-4AB1-BE73-BA0BD8BA99FF",
+        "version": "7.0.1"
       },
-      "latestVersion": "7.0.0",
+      "latestVersion": "7.0.1",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -131126,7 +130905,7 @@
           "title": "HydraDB"
         }
       ],
-      "releaseDate": "2026-12-27",
+      "releaseDate": "2026-12-28",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],

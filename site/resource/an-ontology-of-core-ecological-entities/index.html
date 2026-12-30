@@ -48,6 +48,16 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138493763/",
+      "name": "Soil Food Web Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494068/",
+      "name": "InfraRisk Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/agronomy-ontology/",
       "name": "Agronomy Ontology"
     },
@@ -60,26 +70,43 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/arctic-report-card-ontology/",
       "name": "Arctic Report Card Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/crop-ontology/",
-      "name": "Crop Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494276/",
-      "name": "Metagenome and Microbes Environmental Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/#recommendation-ed298431b4c2be78a2a6",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138493763/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Soil Food Web Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q81661598\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493763/\"},{\"object\":\"https://www.wikidata.org/wiki/Q81661598\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138493763\",\"target\":\"http://www.wikidata.org/entity/Q81661598\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/#recommendation-10152e53ce832bd39fa6",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494068/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "InfraRisk Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494068/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/#recommendation-5c832b62122341339b34",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/agronomy-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Agronomy Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/agronomy-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -92,7 +119,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/animal-trait-ontology-for-livestock/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Animal Trait Ontology for Livestock",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/animal-trait-ontology-for-livestock/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -105,35 +132,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/arctic-report-card-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Arctic Report Card Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/arctic-report-card-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/#recommendation-599971c5fdf6278f4633",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/crop-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Crop Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/crop-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/#recommendation-5b576899bde643a82bf3",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494276/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Metagenome and Microbes Environmental Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/an-ontology-of-core-ecological-entities/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#EnvironmentAgriculture\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494276/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Environment & Agriculture"
@@ -416,7 +417,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/agronomy-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Agronomy Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/animal-trait-ontology-for-livestock/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Animal Trait Ontology for Livestock</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/arctic-report-card-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Arctic Report Card Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/crop-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Crop Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494276/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Metagenome and Microbes Environmental Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138493763/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Soil Food Web Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494068/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">InfraRisk Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/agronomy-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Agronomy Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/animal-trait-ontology-for-livestock/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Animal Trait Ontology for Livestock</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/arctic-report-card-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Arctic Report Card Ontology</span><span class="detail-related-context">Environment &amp; Agriculture</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

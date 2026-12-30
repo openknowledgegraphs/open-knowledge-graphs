@@ -53,6 +53,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138524235/",
+      "name": "VIVO-Integrated Semantic Framework"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/",
       "name": "Addiction Ontology"
     },
@@ -65,11 +70,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/biological-imaging-methods-ontology/",
       "name": "Biological Imaging Methods Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/breast-cancer-grading-ontology/",
-      "name": "Breast Cancer Grading Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -93,12 +93,26 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118537\",\"target\":\"http://www.wikidata.org/entity/Q4866972\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/ontology-of-clinical-research/#recommendation-a59b57405a5c826029c2",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138524235/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "VIVO-Integrated Semantic Framework",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118537\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524235/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118537\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-clinical-research/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138524235\",\"target\":\"http://www.wikidata.org/entity/Q55118537\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/ontology-of-clinical-research/#recommendation-cdc082cc45007a3c5bc4",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Addiction Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-clinical-research/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -111,7 +125,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Alzheimer's Disease Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-clinical-research/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -124,22 +138,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/biological-imaging-methods-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Biological Imaging Methods Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-clinical-research/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/biological-imaging-methods-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-of-clinical-research/#recommendation-39da37a169135421b2f7",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/breast-cancer-grading-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Breast Cancer Grading Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-of-clinical-research/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/breast-cancer-grading-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life Sciences & Healthcare"
@@ -163,6 +164,14 @@
     {
       "@type": "WebSite",
       "url": "http://code.google.com/p/ontology-of-clinical-research/source/browse/trunk/Archive/OCRe-with-BFO.owl",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/ontology-of-clinical-research/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/samsontu/ontology-of-clinical-research",
+      "name": "Source repository",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/ontology-of-clinical-research/"
       }
@@ -203,6 +212,11 @@
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q55118537-4DBCDAFC-725C-4776-91D4-19DACDC35CD3",
         "description": "official website: http://code.google.com/p/ontology-of-clinical-research/source/browse/trunk/Archive/OCRe-with-BFO.owl"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q55118537-5B756CD8-E458-4A7D-B9D1-169D94105D22",
+        "description": "source code repository URL: https://github.com/samsontu/ontology-of-clinical-research"
       }
     ]
   }
@@ -427,7 +441,7 @@
       <div class="detail-links">
         <a href="https://github.com/samsontu/ontology-of-clinical-research" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q55118537" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
-
+        <a href="https://github.com/samsontu/ontology-of-clinical-research" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
 
 
@@ -436,7 +450,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Addiction Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Alzheimer&#x27;s Disease Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/biological-imaging-methods-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Biological Imaging Methods Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/breast-cancer-grading-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Breast Cancer Grading Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138524235/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">VIVO-Integrated Semantic Framework</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/addiction-ontology-q138494181/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Addiction Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/alzheimer-s-disease-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Alzheimer&#x27;s Disease Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/biological-imaging-methods-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Biological Imaging Methods Ontology</span><span class="detail-related-context">Life Sciences &amp; Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -444,7 +458,8 @@
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=OCRe">See job postings mentioning Ontology of Clinical Research &rarr;</a>
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Catalog identifiers</dt><dd><ul><li>Linked Open Data Cloud ID: bioportal-ocre <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118537-494C8954-AC19-4E1A-B646-57F853CA1A07">Wikidata statement</a></li></ul></dd></div>
-<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/samsontu/ontology-of-clinical-research" target="_blank" rel="noopener noreferrer">https://github.com/samsontu/ontology-of-clinical-research</a> <span class="detail-tag">Preferred statement</span> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118537-239E7DEE-D8AA-4E8E-A5A6-A7A7837095C4">Wikidata statement</a></li><li><a href="https://bioportal.bioontology.org/ontologies/OCRE" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/OCRE</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118537-40C7BDE1-33D7-4DF4-8218-C3BB4F9567A5">Wikidata statement</a></li><li><a href="http://code.google.com/p/ontology-of-clinical-research/source/browse/trunk/Archive/OCRe-with-BFO.owl" target="_blank" rel="noopener noreferrer">http://code.google.com/p/ontology-of-clinical-research/source/browse/trunk/Archive/OCRe-with-BFO.owl</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118537-4DBCDAFC-725C-4776-91D4-19DACDC35CD3">Wikidata statement</a></li></ul></dd></div></dl></details>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/samsontu/ontology-of-clinical-research" target="_blank" rel="noopener noreferrer">https://github.com/samsontu/ontology-of-clinical-research</a> <span class="detail-tag">Preferred statement</span> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118537-239E7DEE-D8AA-4E8E-A5A6-A7A7837095C4">Wikidata statement</a></li><li><a href="https://bioportal.bioontology.org/ontologies/OCRE" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/OCRE</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118537-40C7BDE1-33D7-4DF4-8218-C3BB4F9567A5">Wikidata statement</a></li><li><a href="http://code.google.com/p/ontology-of-clinical-research/source/browse/trunk/Archive/OCRe-with-BFO.owl" target="_blank" rel="noopener noreferrer">http://code.google.com/p/ontology-of-clinical-research/source/browse/trunk/Archive/OCRe-with-BFO.owl</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118537-4DBCDAFC-725C-4776-91D4-19DACDC35CD3">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/samsontu/ontology-of-clinical-research" target="_blank" rel="noopener noreferrer">https://github.com/samsontu/ontology-of-clinical-research</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118537-5B756CD8-E458-4A7D-B9D1-169D94105D22">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>
