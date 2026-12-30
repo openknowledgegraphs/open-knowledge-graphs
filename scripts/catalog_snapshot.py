@@ -704,9 +704,8 @@ def _rdf_fingerprint(path: Path) -> str:
 def _sitemap_fingerprint(path: Path) -> str:
     root = ET.parse(path).getroot()
     locations = sorted(
-        element.text.strip()
-        for element in root.findall("{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc")
-        if element.text and element.text.strip()
+        (entry.findtext("{*}loc").strip(), entry.findtext("{*}lastmod") or "")
+        for entry in root.findall("{*}url") if entry.findtext("{*}loc")
     )
     return sha256_bytes(json.dumps(locations, separators=(",", ":")).encode("utf-8"))
 
