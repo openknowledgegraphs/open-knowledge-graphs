@@ -21,6 +21,7 @@ from html.parser import HTMLParser
 import shutil
 import ssl
 import urllib.parse
+import xml.etree.ElementTree as ET
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -1057,7 +1058,59 @@ def make_page(item, dataset, slug, *, page_urls=()):
 
 # --- Sitemap ---
 
-def generate_sitemap(pages):
+def detail_content(document):
+    """Compare visible detail content, links and JSON-LD, ignoring asset churn."""
+    main = re.search(r'<main\b[^>]*>(.*?)</main>', document, re.S)
+    if not main:
+        return None  # Redirect or a page without the detail template.
+    body = main.group(1)
+    text = " ".join(html.unescape(re.sub(r'<[^>]+>', ' ', body)).split())
+    links = re.findall(r'href="([^"]*)"', body)
+    structured = [json.loads(value) for value in re.findall(
+        r'<script type="application/ld\+json">(.*?)</script>', document, re.S)]
+    title = re.search(r'<title>(.*?)</title>', document, re.S)
+    return (title.group(1) if title else '', text, links, structured)
+
+
+def sitemap_dates(site, today):
+    path = site / 'sitemap.xml'
+    dates = {}
+    if path.is_file():
+        for entry in ET.parse(path).findall('{*}url'):
+            value = entry.findtext('{*}lastmod')
+            if not value:
+                continue
+            try:
+                day = date.fromisoformat(value)
+            except ValueError:
+                continue
+            if day <= today:
+                dates[entry.findtext('{*}loc')] = day.isoformat()
+    return dates
+
+
+def detail_lastmod(site, dates, dataset, slug, document, today, previous=None):
+    """Retain known dates. Leave unknown historical dates out of the sitemap."""
+    relative = Path(dataset) / slug / 'index.html'
+    url = f'{BASE_URL}/{dataset}/{slug}/'
+    path = site / relative
+    if not path.is_file():
+        return today.isoformat() if (site / 'sitemap.xml').is_file() else None
+    last = path.read_text(encoding='utf-8')
+    if document != last and detail_content(document) != detail_content(last):
+        return today.isoformat()
+    if url in dates or previous is None:
+        return dates.get(url)
+    # First rollout only. Establish a change between two published snapshots.
+    earlier = previous / 'site' / relative
+    if earlier.is_file() and detail_content(earlier.read_text(encoding='utf-8')) == detail_content(last):
+        return None
+    published = _read_json(site.parent / 'data/manifest.json')['completedAt']
+    day = datetime.fromisoformat(published.replace('Z', '+00:00')).date()
+    return day.isoformat() if day <= today else None
+
+
+def generate_sitemap(pages, lastmods=None):
     """Generate sitemap.xml with all pages."""
     urls = [
         f'  <url>\n    <loc>{BASE_URL}/</loc>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>',
@@ -1074,8 +1127,10 @@ def generate_sitemap(pages):
     ]
 
     for dataset, qid in pages:
+        day = (lastmods or {}).get((dataset, qid))
+        modified = f'\n    <lastmod>{day}</lastmod>' if day else ''
         urls.append(
-            f'  <url>\n    <loc>{BASE_URL}/{dataset}/{qid}/</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.6</priority>\n  </url>'
+            f'  <url>\n    <loc>{BASE_URL}/{dataset}/{qid}/</loc>{modified}\n    <changefreq>weekly</changefreq>\n    <priority>0.6</priority>\n  </url>'
         )
 
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -1397,6 +1452,12 @@ def main(argv=None):
     # Step 6: Generate pages, using the slug already assigned by fetch_data.py
     # (item["canonicalUrl"], e.g. https://openknowledgegraphs.com/software/foops/)
     # so a resource's URI never has to change once its page appears.
+    today = datetime.now(timezone.utc).date()
+    published_site = args.membership_baseline / 'site' if args.membership_baseline else Path(SITE_DIR)
+    dates = sitemap_dates(published_site, today)
+    history = os.environ.get('OKG_PREVIOUS_CATALOG')
+    previous = Path(history) if history and args.membership_baseline and not dates else None
+    lastmods = {}
     generated = 0
     reused = 0
     pages = []
@@ -1413,6 +1474,8 @@ def main(argv=None):
         display_item = page_display_item(item, health)
         page_html = make_page(display_item, dataset, slug, page_urls=survivor_urls)
         page_path = Path(page_dir)/'index.html'
+        lastmods[dataset, slug] = detail_lastmod(
+            published_site, dates, dataset, slug, page_html, today, previous)
         if page_path.exists() and page_path.read_text() == page_html:
             reused += 1
         else:
@@ -1426,10 +1489,10 @@ def main(argv=None):
     print(f"Generated {generated-reused} pages, reused {reused} unchanged pages and wrote {len(redirects)} redirects")
 
     # Step 7: Generate sitemap
-    sitemap = generate_sitemap(pages)
+    sitemap = generate_sitemap(pages, lastmods)
     with open(os.path.join(SITE_DIR, "sitemap.xml"), "w") as f:
         f.write(sitemap)
-    print(f"Sitemap: {len(pages) + 7} URLs")
+    print(f"Sitemap: {sitemap.count('<url>')} URLs")
 
     # Step 8: Save page membership and independently checked link visibility.
     page_slugs["homepageHealth"] = health

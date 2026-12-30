@@ -186,6 +186,14 @@ jobs:
         if: (github.event_name != 'workflow_dispatch' || inputs.initialize_semantic_search != true) && inputs.ui_only != true
         run: python scripts/dataset_snapshots.py assemble --root "$RUNNER_TEMP/catalog-staging" --directory "$RUNNER_TEMP/pinned-datasets"
 
+      - name: Load previous publication for initial sitemap dates
+        if: steps.published_baseline.outputs.path != '' && steps.run.outputs.previous_commit != '' && inputs.ui_only != true
+        run: |
+          if ! grep -q '<lastmod>' "$RUNNER_TEMP/published-baseline/site/sitemap.xml"; then
+            git worktree add --detach "$RUNNER_TEMP/previous-sitemap" "${{ steps.run.outputs.previous_commit }}"
+            echo "OKG_PREVIOUS_CATALOG=$RUNNER_TEMP/previous-sitemap" >> "$GITHUB_ENV"
+          fi
+
       - name: Generate staged detail pages
         if: (github.event_name != 'workflow_dispatch' || inputs.initialize_semantic_search != true) && inputs.ui_only != true
         env:
