@@ -355,6 +355,11 @@ items one field at a time in the Wikidata UI, especially for batches.
 For each new resource or software entry, complete this review as part of the same
 addition workflow, rather than waiting for someone to notice missing related resources:
 
+Vocabulary concepts marked `okg:groupingOnly true` are internal parents, not
+direct classification choices. Use the supported specific domains (for example,
+Life Sciences, Healthcare, or both); existing parent filter links still match
+their descendants.
+
 1. Read the official documentation and the definitions in
    `vocabularies/categories.ttl` and `vocabularies/software-types.ttl`. Review
    applicable domains and, for software, its functional type. Also review relevant
