@@ -1,6 +1,8 @@
 name = "okg-refresh-scheduler"
 main = "src/entry.js"
 compatibility_date = "2026-12-01"
+# Required for the GitHub client's fail-closed redirect: "error" requests.
+compatibility_flags = ["fetch_redirect_error"]
 workers_dev = false
 preview_urls = false
 
