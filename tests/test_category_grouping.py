@@ -29,7 +29,7 @@ class GroupingCategories(unittest.TestCase):
   c=config.load_controlled_vocabulary(ROOT/'vocabularies/categories.ttl')
   self.assertIn(URIRef(self.parent),c.by_iri)
   self.assertNotIn('Life Sciences & Healthcare',c.labels)
-  self.assertIn('Life Sciences',c.labels)
+  self.assertIn('Life sciences',c.labels)
   projected=config.controlled_vocabulary_projection(c,config.load_controlled_vocabulary(ROOT/'vocabularies/software-types.ttl'))
   parent=next(t for t in projected['categories']if t['iri']==self.parent)
   self.assertTrue(parent['groupingOnly'])
