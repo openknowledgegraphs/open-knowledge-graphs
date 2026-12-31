@@ -11184,3 +11184,20 @@
 <https://openknowledgegraphs.com/tag-decisions/fe5f90bf4999621bcd724776c00d7bba1f7cfaf5e32053ecf335ec3a2011292a> <https://openknowledgegraphs.com/ontology#tagDimension> "domains" .
 <https://openknowledgegraphs.com/tag-decisions/fe5f90bf4999621bcd724776c00d7bba1f7cfaf5e32053ecf335ec3a2011292a> <https://openknowledgegraphs.com/ontology#tagSubject> <https://openknowledgegraphs.com/software/knowledge-complex/> .
 <https://openknowledgegraphs.com/tag-decisions/fe5f90bf4999621bcd724776c00d7bba1f7cfaf5e32053ecf335ec3a2011292a> <https://openknowledgegraphs.com/ontology#tagTarget> <https://openknowledgegraphs.com/ontology#PhysicalSciencesMathematics> .
+
+# Agentic GraphRAG functional type, issue 930.
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix okg: <https://openknowledgegraphs.com/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://openknowledgegraphs.com/tag-decisions/d0143bda8e228e0029346ebe354da7850dd769639514cb6d72eb4733b27ee64e> a okg:TagDecision ;
+    dcterms:date "2026-12-31"^^xsd:date ;
+    dcterms:source <https://github.com/ontogr/agentic-graphrag/blob/148d78b3cba68dbe173c9b0ac70d47541f044cf4/pyproject.toml> ;
+    okg:decisionReason "Builds context graphs connecting enterprise knowledge, agent conversations and decisions; agents retrieve evidence and resume work across sessions. Reviewed for issue #930." ;
+    okg:reviewState "reviewed" ;
+    okg:sourceField "description" ;
+    okg:supportingText "open-source framework that builds context graphs and gives AI agents graph retrieval tools with source evidence" ;
+    okg:tagDimension "softwareType" ;
+    okg:tagSubject <https://openknowledgegraphs.com/software/agentic-graphrag/> ;
+    okg:tagTarget okg:AIAgentTooling .
+
