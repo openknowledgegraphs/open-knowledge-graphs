@@ -52,6 +52,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/lexicon-model-for-ontologies-decomp/",
+      "name": "Lexicon Model for Ontologies - Decomp"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/lexinfo/",
       "name": "LexInfo"
     },
@@ -64,11 +69,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/proper-name-ontology/",
       "name": "Proper Name Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/annotation-model-for-anncorra/",
-      "name": "Annotation Model for AnnCorra"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -87,12 +87,25 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138362426\",\"target\":\"http://www.wikidata.org/entity/Q138041106\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/lexvo-org-ontology/#recommendation-e6fe9cd57b7f5327c404",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/lexicon-model-for-ontologies-decomp/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Lexicon Model for Ontologies - Decomp",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/lexvo-org-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/lexicon-model-for-ontologies-decomp/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/lexvo-org-ontology/#recommendation-1eb9f70b120e6f728d7b",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/lexinfo/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "LexInfo",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/lexvo-org-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/lexinfo/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -105,7 +118,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/ontolex/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "OntoLex",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/lexvo-org-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontolex/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -118,22 +131,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/proper-name-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Proper Name Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/lexvo-org-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/proper-name-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/lexvo-org-ontology/#recommendation-7238ba043c7a9f9bb193",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/annotation-model-for-anncorra/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Annotation Model for AnnCorra",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/lexvo-org-ontology/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LanguageLinguistics\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/annotation-model-for-anncorra/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Language & Linguistics"
@@ -435,7 +435,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362426/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">DataID Core Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/lexinfo/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">LexInfo</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontolex/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">OntoLex</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/proper-name-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Proper Name Ontology</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/annotation-model-for-anncorra/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Annotation Model for AnnCorra</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138362426/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">DataID Core Vocabulary</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/lexicon-model-for-ontologies-decomp/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Lexicon Model for Ontologies - Decomp</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/lexinfo/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">LexInfo</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontolex/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">OntoLex</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/proper-name-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Proper Name Ontology</span><span class="detail-related-context">Language &amp; Linguistics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

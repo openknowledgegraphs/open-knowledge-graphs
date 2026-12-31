@@ -37,7 +37,7 @@
   "@id": "https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/",
   "name": "Simple Standard for Sharing Ontology Mappings",
   "description": "Metadata standard",
-  "url": "https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/",
+  "url": "https://mapping-commons.github.io/sssom/",
   "sameAs": "https://www.wikidata.org/wiki/Q108394480",
   "alternateName": "SSSOM",
   "isPartOf": {
@@ -78,18 +78,18 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/prov/",
+      "name": "PROV"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/croissant/",
       "name": "Croissant"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/id3/",
-      "name": "ID3"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/vorbis-comment/",
-      "name": "Vorbis comment"
+      "@id": "https://openknowledgegraphs.com/resource/extensible-metadata-platform/",
+      "name": "Extensible Metadata Platform"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -126,12 +126,25 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/#recommendation-d03b8b0466a3bf7cdce0",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/prov/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "PROV",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/prov/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/#recommendation-2bc5d843f19dccbc2290",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/croissant/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Croissant",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/croissant/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -139,27 +152,14 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/#recommendation-2584fd21d553d9d7b0a4",
+      "@id": "https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/#recommendation-be2b5bacd978d59052b5",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/id3/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ID3",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/id3/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/#recommendation-5ec29d1809b959acb2b9",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/vorbis-comment/"
+        "@id": "https://openknowledgegraphs.com/resource/extensible-metadata-platform/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Vorbis comment",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/vorbis-comment/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Extensible Metadata Platform",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/simple-standard-for-sharing-ontology-mappings/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#TechnologyWeb\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/extensible-metadata-platform/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Technology & Web"
@@ -461,7 +461,7 @@
 
 
       <div class="detail-links">
-
+        <a href="https://mapping-commons.github.io/sssom/" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q108394480" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/mapping-commons/sssom" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
@@ -472,7 +472,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/linkml/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">LinkML</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/metadata-for-images-in-xml-standard/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Metadata for Images in XML Standard</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/croissant/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Croissant</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/id3/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ID3</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vorbis-comment/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Vorbis comment</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/linkml/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">LinkML</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/metadata-for-images-in-xml-standard/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Metadata for Images in XML Standard</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/prov/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">PROV</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/croissant/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Croissant</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/extensible-metadata-platform/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Extensible Metadata Platform</span><span class="detail-related-context">Technology &amp; Web</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -481,7 +481,7 @@
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q18491847" target="_blank" rel="noopener noreferrer">3-clause BSD License</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q108394480-e30d21ba-2bfd-4903-af01-c00641818cf3">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Namespace identifiers</dt><dd><ul><li><a href="http://w3id.org/sssom/" target="_blank" rel="noopener noreferrer">http://w3id.org/sssom/</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q108394480-394786f5-4250-194e-3b99-1e664dfc1fb2">Wikidata statement</a></li></ul></dd></div>
-<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://mapping-commons.github.io/sssom/" target="_blank" rel="noopener noreferrer">https://mapping-commons.github.io/sssom/</a><ul class="detail-qualifiers"><li>language of work or name: <a href="http://www.wikidata.org/entity/Q1860" target="_blank" rel="noopener noreferrer">English</a></li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q108394480-512547a3-420b-1af5-32a6-081faee6d363">Wikidata statement</a></li><li>http://w3id.org/sssom/SSSOM.md (unavailable)<ul class="detail-qualifiers"><li>language of work or name: <a href="http://www.wikidata.org/entity/Q1860" target="_blank" rel="noopener noreferrer">English</a></li></ul> <span class="detail-tag">Preferred statement</span> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q108394480-8452be90-44fc-945e-9fe2-f650aa2c4fbf">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://mapping-commons.github.io/sssom/" target="_blank" rel="noopener noreferrer">https://mapping-commons.github.io/sssom/</a><ul class="detail-qualifiers"><li>language of work or name: <a href="http://www.wikidata.org/entity/Q1860" target="_blank" rel="noopener noreferrer">English</a></li></ul> <span class="detail-tag">Preferred statement</span> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q108394480-512547a3-420b-1af5-32a6-081faee6d363">Wikidata statement</a></li><li>http://w3id.org/sssom/SSSOM.md (unavailable)<ul class="detail-qualifiers"><li>language of work or name: <a href="http://www.wikidata.org/entity/Q1860" target="_blank" rel="noopener noreferrer">English</a></li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q108394480-8452be90-44fc-945e-9fe2-f650aa2c4fbf">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/mapping-commons/sssom" target="_blank" rel="noopener noreferrer">https://github.com/mapping-commons/sssom</a><ul class="detail-qualifiers"><li>version control system: <a href="http://www.wikidata.org/entity/Q186055" target="_blank" rel="noopener noreferrer">Git</a></li><li>web interface software: <a href="http://www.wikidata.org/entity/Q364" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q108394480-72d16878-4787-7b06-99f3-2df64fa63470">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>

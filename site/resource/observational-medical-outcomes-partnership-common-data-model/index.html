@@ -56,6 +56,11 @@
     },
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/clinical-data-acquisition-standards-harmonization/",
+      "name": "Clinical Data Acquisition Standards Harmonization"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/international-patient-summary-fhir-implementation-guide/",
       "name": "International Patient Summary FHIR Implementation Guide"
     },
@@ -68,11 +73,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/hesanda-metadata/",
       "name": "HeSANDA metadata"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/minimal-common-oncology-data-elements/",
-      "name": "minimal Common Oncology Data Elements"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
@@ -90,12 +90,25 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Both classified as: health data interoperability standard"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/observational-medical-outcomes-partnership-common-data-model/#recommendation-10b7cefb33f68c45dbe3",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/clinical-data-acquisition-standards-harmonization/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Clinical Data Acquisition Standards Harmonization",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q61782519\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceType\",\"subject\":\"https://openknowledgegraphs.com/resource/observational-medical-outcomes-partnership-common-data-model/\"},{\"object\":\"http://www.wikidata.org/entity/Q61782519\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceType\",\"subject\":\"https://openknowledgegraphs.com/resource/clinical-data-acquisition-standards-harmonization/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_source_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Both classified as: health data interoperability standard"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/observational-medical-outcomes-partnership-common-data-model/#recommendation-3cc134d1ef21d497f245",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/international-patient-summary-fhir-implementation-guide/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "International Patient Summary FHIR Implementation Guide",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q61782519\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceType\",\"subject\":\"https://openknowledgegraphs.com/resource/observational-medical-outcomes-partnership-common-data-model/\"},{\"object\":\"http://www.wikidata.org/entity/Q61782519\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceType\",\"subject\":\"https://openknowledgegraphs.com/resource/international-patient-summary-fhir-implementation-guide/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_source_type",
@@ -108,7 +121,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/ga4gh-phenopackets/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "GA4GH Phenopackets",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/observational-medical-outcomes-partnership-common-data-model/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ga4gh-phenopackets/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -121,22 +134,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/hesanda-metadata/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "HeSANDA metadata",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/observational-medical-outcomes-partnership-common-data-model/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/hesanda-metadata/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/observational-medical-outcomes-partnership-common-data-model/#recommendation-aa6c35599d39ea0d06e0",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/minimal-common-oncology-data-elements/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "minimal Common Oncology Data Elements",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/observational-medical-outcomes-partnership-common-data-model/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/minimal-common-oncology-data-elements/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
@@ -396,7 +396,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/fast-healthcare-interoperability-resources/"><span class="detail-related-reason">Both classified as</span><span class="detail-related-title">Fast Healthcare Interoperability Resources</span><span class="detail-related-context">health data interoperability standard</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/international-patient-summary-fhir-implementation-guide/"><span class="detail-related-reason">Both classified as</span><span class="detail-related-title">International Patient Summary FHIR Implementation Guide</span><span class="detail-related-context">health data interoperability standard</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ga4gh-phenopackets/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GA4GH Phenopackets</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/hesanda-metadata/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">HeSANDA metadata</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/minimal-common-oncology-data-elements/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">minimal Common Oncology Data Elements</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/fast-healthcare-interoperability-resources/"><span class="detail-related-reason">Both classified as</span><span class="detail-related-title">Fast Healthcare Interoperability Resources</span><span class="detail-related-context">health data interoperability standard</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/clinical-data-acquisition-standards-harmonization/"><span class="detail-related-reason">Both classified as</span><span class="detail-related-title">Clinical Data Acquisition Standards Harmonization</span><span class="detail-related-context">health data interoperability standard</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/international-patient-summary-fhir-implementation-guide/"><span class="detail-related-reason">Both classified as</span><span class="detail-related-title">International Patient Summary FHIR Implementation Guide</span><span class="detail-related-context">health data interoperability standard</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ga4gh-phenopackets/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">GA4GH Phenopackets</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/hesanda-metadata/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">HeSANDA metadata</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

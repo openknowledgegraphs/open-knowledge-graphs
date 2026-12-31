@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en" data-color-family="blue">
+  <head>
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('okg-theme') === 'light' ? 'light' : 'dark';
+      } catch (_) {}
+    </script>
+    <meta charset="utf-8">
+    <script defer src="../../detail-theme.js?v=9f2e965e71ce"></script>
+    <script defer src="../../analytics.js?v=67baae9eddef"></script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
+    <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Resource Description and Access - Open Knowledge Graphs</title>
+    <meta name="description" content="standard for descriptive cataloging providing instructions and guidelines on formulating bibliographic data">
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
+    <meta property="og:title" content="Resource Description and Access - Open Knowledge Graphs">
+    <meta property="og:description" content="standard for descriptive cataloging providing instructions and guidelines on formulating bibliographic data">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://openknowledgegraphs.com/resource/resource-description-and-access/">
+    <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:image:alt" content="Open Knowledge Graphs">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Resource Description and Access - Open Knowledge Graphs">
+    <meta name="twitter:description" content="standard for descriptive cataloging providing instructions and guidelines on formulating bibliographic data">
+    <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
+    <meta name="twitter:image:alt" content="Open Knowledge Graphs">
+    <link rel="stylesheet" href="../../style.css">
+    <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "@id": "https://openknowledgegraphs.com/resource/resource-description-and-access/",
+  "name": "Resource Description and Access",
+  "description": "standard for descriptive cataloging providing instructions and guidelines on formulating bibliographic data",
+  "url": "https://access.rdatoolkit.org/",
+  "sameAs": "https://www.wikidata.org/wiki/Q1519318",
+  "alternateName": [
+    "RDA",
+    "Resource Description & Access"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Open Knowledge Graphs",
+    "url": "https://openknowledgegraphs.com"
+  },
+  "mentions": [
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/resource-description-framework/",
+      "name": "Resource Description Framework"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/rda-fr/",
+      "name": "RDA-FR"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/",
+      "name": "International Standard Bibliographic Description"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/iso-690/",
+      "name": "ISO 690"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/onix-for-books/",
+      "name": "ONIX for Books"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q54872"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/resource-description-and-access/#recommendation-4757497450f85f000221",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/resource-description-framework/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Resource Description Framework",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q54872\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/resource-description-and-access/\"},{\"object\":\"https://www.wikidata.org/wiki/Q54872\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/resource-description-framework/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q1519318\",\"target\":\"http://www.wikidata.org/entity/Q54872\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/resource-description-and-access/#recommendation-d9ab481fa81b95ad9ed3",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/rda-fr/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "RDA-FR",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q856567\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceType\",\"subject\":\"https://openknowledgegraphs.com/resource/resource-description-and-access/\"},{\"object\":\"http://www.wikidata.org/entity/Q856567\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceType\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-fr/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_source_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Both classified as: cataloguing rules"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/resource-description-and-access/#recommendation-6fb31a88dbe3ccc665ff",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "International Standard Bibliographic Description",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/resource-description-and-access/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/resource-description-and-access/#recommendation-8d341e73b6483435a827",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/iso-690/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "ISO 690",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/resource-description-and-access/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/iso-690/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/resource-description-and-access/#recommendation-b629ddaca2ed029498dc",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/onix-for-books/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "ONIX for Books",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/resource-description-and-access/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/onix-for-books/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@type": "WebSite",
+      "url": "https://access.rdatoolkit.org/",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/resource-description-and-access/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P12385",
+      "name": "Gran Enciclop\u00e8dia Catalana ID",
+      "value": "resource-description-and-access"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P1296",
+      "name": "Gran Enciclop\u00e8dia Catalana ID (former scheme)",
+      "value": "0522989"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P1015",
+      "name": "BIBSYS ID",
+      "value": "14062791"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P236",
+      "name": "ISSN",
+      "value": "2167-325X"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P646",
+      "name": "Freebase ID",
+      "value": "/m/04g14ct"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P14225",
+      "name": "NSK ID",
+      "value": "981005692459309366"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P1670",
+      "name": "Canadiana Authorities ID (former scheme)",
+      "value": "1024A5420"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P6366",
+      "name": "Microsoft Academic ID (discontinued)",
+      "value": "158770129"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P4801",
+      "name": "LC and MARC vocabularies ID",
+      "value": "descriptionConventions/rda"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P9984",
+      "name": "CANTIC ID",
+      "value": "981058618361406706"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P11686",
+      "name": "University of Barcelona authority ID",
+      "value": "981058618361406706"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P9374",
+      "name": "ODLIS ID",
+      "value": "r.aspx#rda"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P10565",
+      "name": "Encyclopedia of China (Third Edition) old ID (2021)",
+      "value": "78377"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P10283",
+      "name": "OpenAlex ID",
+      "value": "C158770129"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P214",
+      "name": "VIAF cluster ID",
+      "value": "175972036"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P4801",
+      "name": "LC and MARC vocabularies ID",
+      "value": "genreFormSchemes/rda"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P269",
+      "name": "IdRef ID",
+      "value": "163715653"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P8189",
+      "name": "J9U entity ID",
+      "value": "987007516979405171"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P4619",
+      "name": "National Library of Brazil ID",
+      "value": "000992739"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P3280",
+      "name": "BAnQ authority ID",
+      "value": "0000921172"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P8179",
+      "name": "Canadiana Name Authority ID",
+      "value": "ncf10621625"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P1375",
+      "name": "NSK (obsolete) ID",
+      "value": "000645296"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P10227",
+      "name": "National Library of Ireland ID",
+      "value": "vtls002081339"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P8034",
+      "name": "Vatican Library VcBA ID",
+      "value": "492/87084"
+    }
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://openknowledgegraphs.com/resource/resource-description-and-access/#webpage",
+    "url": "https://openknowledgegraphs.com/resource/resource-description-and-access/",
+    "mainEntity": {
+      "@id": "https://openknowledgegraphs.com/resource/resource-description-and-access/"
+    },
+    "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-052bca94-e946-4e9c-a1ce-da498c510f57",
+        "description": "Gran Enciclop\u00e8dia Catalana ID: resource-description-and-access"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-285A5005-E67F-4266-895E-ABDCA3CA1EDC",
+        "description": "Gran Enciclop\u00e8dia Catalana ID (former scheme): 0522989"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-2a52bce3-4472-5dbb-7bef-b47b50f225a3",
+        "description": "replaces: Anglo-American Cataloguing Rules"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-34869d19-4af0-eb3d-e518-105784ae45b9",
+        "description": "replaces: Regeln f\u00fcr die alphabetische Katalogisierung"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-395e86bd-4dd0-6afd-c91b-e4381df6fd56",
+        "description": "BIBSYS ID: 14062791"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-3E040949-AE23-4BFE-B7FD-8BF908EC5D0E",
+        "description": "Encyclopedia of China (Third Edition) ID (2026): 1uxfKQ; last update: 2023-12-26T00:00:00Z; subject named as: \u300a\u8d44\u6e90\u63cf\u8ff0\u4e0e\u68c0\u7d22\u300b"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-3eca4d04-440f-7654-e1f9-4f8b6de5ec48",
+        "description": "ISSN: 2167-325X"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-4C0B0AF6-FAA8-4B99-AF23-5251531C2FAF",
+        "description": "NL CR AUT ID: ph414359; subject named as: RDA (katalogiza\u010dn\u00ed pravidla)"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-5508117A-353E-4882-BEDE-89DDA2826A08",
+        "description": "Freebase ID: /m/04g14ct"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-57F97D0F-1478-4D95-B6BF-4726C9BDC909",
+        "description": "NSK ID: 981005692459309366"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-6cc6f98e-48b7-e73e-97f2-bacc26854628",
+        "description": "Canadiana Authorities ID (former scheme): 1024A5420"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-733CFF2E-606E-48EC-8500-FA95C9945411",
+        "description": "Microsoft Academic ID (discontinued): 158770129"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-7a53050e-499a-6bb9-9d94-1ae5f023f143",
+        "description": "LC and MARC vocabularies ID: descriptionConventions/rda"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-8B2EC943-7C90-4EEA-BD96-66966AAC0F63",
+        "description": "CANTIC ID: 981058618361406706"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-98CF519F-F920-4687-8702-41C8CEABFD34",
+        "description": "University of Barcelona authority ID: 981058618361406706"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-9ba3a864-4a79-b26b-b57c-85bbb1d806ca",
+        "description": "ODLIS ID: r.aspx#rda"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-A2D53A7F-1B95-4C69-879A-E1B3AD32B842",
+        "description": "Encyclopedia of China (Third Edition) old ID (2021): 78377"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-A6FE2DF0-F278-4AAE-BE5E-0C6900D081DC",
+        "description": "Dictionary of Archives Terminology ID: rda; subject named as: RDA"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-C210A666-DB3F-4A65-9526-526034706074",
+        "description": "official website: https://access.rdatoolkit.org/"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-C231B369-AE81-4410-9047-B3D634F922F1",
+        "description": "File Format Wiki page ID: Resource_Description_and_Access; MediaWiki page ID: 4762"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-CBE855AF-42C4-4BA1-9EBB-3A67CDA87973",
+        "description": "OpenAlex ID: C158770129"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-EC303DBB-1F5F-4AAD-9966-A981CB7328E6",
+        "description": "VIAF cluster ID: 175972036"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-EFC660AB-F25A-4197-8174-C7C9BA25618B",
+        "description": "GND ID: 7710221-6; alternative name: RDA; subject named as: Resource description and access"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-F8761F09-2DC8-458F-A096-AC55C28F0978",
+        "description": "Library of Congress Authorities ID: n2010035897; subject named as: Resource description & access"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-FE2370A9-9440-4BA0-9BD8-316871114FF2",
+        "description": "LC and MARC vocabularies ID: genreFormSchemes/rda"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-FE8D833E-277C-498E-BE11-A08145D13E31",
+        "description": "IdRef ID: 163715653"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-b2e7b632-4c5f-ae46-d878-f4ba5f5a6c82",
+        "description": "J9U entity ID: 987007516979405171"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-d4d666f6-491d-8dfc-27b8-519c44065fb8",
+        "description": "Dictionary of Archives Terminology ID: resource-description-and-access; subject named as: Resource Description and Access"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-e54cdef1-4675-6105-bc16-c7bee4280ac8",
+        "description": "National Library of Brazil ID: 000992739"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1519318-ea3955fe-45b7-e968-a66c-baeb83db0ebc",
+        "description": "BAnQ authority ID: 0000921172"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/q1519318-181c2751-4d2d-1c77-4b2c-0e18036b179d",
+        "description": "Canadiana Name Authority ID: ncf10621625"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/q1519318-2e2e83db-4549-c1b8-de40-7a3b1aff48be",
+        "description": "NSK (obsolete) ID: 000645296"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/q1519318-ea0e3da4-4662-9b5c-21f2-315e34b0afd1",
+        "description": "National Library of Ireland ID: vtls002081339"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/q1519318-f5936c19-4972-c9f2-9dd3-7f7f1829b5c9",
+        "description": "Vatican Library VcBA ID: 492/87084"
+      }
+    ]
+  }
+}
+    </script>
+    <style>
+      .detail-page {
+        max-width: 880px;
+        margin: 2rem auto;
+        padding: 0 1.5rem;
+      }
+      .detail-back {
+        display: inline-block;
+        margin-bottom: 1.5rem;
+        color: var(--brand);
+        text-decoration: none;
+        font-size: 0.9rem;
+      }
+      .detail-back:hover {
+        text-decoration: underline;
+      }
+      .detail-title {
+        font-size: clamp(2rem, 5vw, 2.65rem);
+        margin: 0 0 0.75rem;
+        line-height: 1.3;
+      }
+      .detail-description {
+        font-size: 1.05rem;
+        line-height: 1.6;
+        color: var(--text-secondary, #555);
+        margin-bottom: 1.5rem;
+      }
+      .detail-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+      }
+      .detail-tag {
+        background: var(--bg-muted, #f0f0f0);
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.85rem;
+      }
+      .detail-category {
+        background: var(--highlight, #f6ca67);
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.85rem;
+        text-decoration: none;
+        color: inherit;
+      }
+      .detail-links {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+        flex-wrap: wrap;
+      }
+      .detail-links a {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.5rem 1rem;
+        border: 1px solid var(--brand);
+        border-radius: 6px;
+        text-decoration: none;
+        color: var(--brand);
+        font-size: 0.9rem;
+        transition: background 0.15s, color 0.15s;
+      }
+      .detail-links a:hover {
+        background: var(--brand);
+        color: #fff;
+      }
+      .detail-field {
+        margin: 0.5rem 0;
+        font-size: 0.95rem;
+      }
+      .detail-field strong {
+        color: var(--text-primary, #333);
+      }
+      .detail-related {
+        margin-top: 2rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--bg-muted, #f0f0f0);
+      }
+      .detail-related-heading {
+        font-size: 1.1rem;
+        margin: 0 0 0.75rem;
+      }
+.detail-related-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+.detail-related-links a.detail-related-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  padding: 13px 16px;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: var(--surface-strong);
+  text-decoration: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+.detail-related-card .detail-related-support {
+    display: block; font-size: 0.85em; font-weight: normal;
+}
+.detail-related-card .detail-related-reason {
+  color: var(--text-muted);
+  font-size: .78rem;
+  font-weight: 400;
+  line-height: 1.35;
+  margin-bottom: 5px;
+}
+.detail-related-card .detail-related-title {
+  color: var(--brand-strong);
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.35;
+  padding-right: 22px;
+  overflow-wrap: anywhere;
+}
+.detail-related-card .detail-related-context {
+  color: var(--text-muted);
+  font-size: .78rem;
+  line-height: 1.4;
+  margin-top: 5px;
+}
+.detail-related-card .detail-related-arrow {
+  position: absolute;
+  right: 15px;
+  top: 37px;
+  color: var(--brand-strong);
+  font-size: 1rem;
+}
+.detail-related-links a.detail-related-card:hover {
+  background: var(--surface-strong);
+  border-color: var(--brand);
+  box-shadow: 0 3px 12px rgba(40,60,80,.07);
+}
+.detail-related-links a.detail-related-card:focus-visible {
+  outline: 2px solid var(--brand-strong);
+  outline-offset: 3px;
+}
+@media (max-width: 740px) {
+  .detail-related-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 460px) {
+  .detail-related-links { grid-template-columns: 1fr; }
+  .detail-related-links a.detail-related-card { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .detail-related-links a.detail-related-card { transition: none; }
+}
+
+      .detail-jobs-link {
+        margin-top: 1.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--bg-muted, #f0f0f0);
+      }
+      .detail-jobs-link a {
+        color: var(--brand);
+        text-decoration: none;
+        font-size: 0.95rem;
+      }
+      .detail-jobs-link a:hover {
+        text-decoration: underline;
+      }
+
+      .detail-facts { display: flex; flex-wrap: wrap; gap: 1.5rem 2rem; margin: 2rem 0; padding: 1.25rem 0; border-block: 1px solid var(--line-soft); }
+      .detail-facts > div { flex: 1 1 160px; min-width: 0; }
+      .detail-facts dt { color: var(--text-muted); font-size: .85rem; margin-bottom: .35rem; }
+      .detail-facts dd { margin: 0; overflow-wrap: anywhere; }
+      .detail-resource-links { margin: 1.75rem 0; overflow-wrap: anywhere; }
+      .detail-resource-links h2, .detail-related-heading { font-family: inherit; font-size: 1.1rem; font-weight: 500; }
+      .detail-resource-links ul { list-style: none; padding: 0; margin: 0; }
+      .detail-resource-links li { margin: .5rem 0; }
+      .detail-resource-links a { color: var(--brand-strong); }
+      .detail-sources { margin-top: 2rem; border-block: 1px solid var(--line-soft); }
+      .detail-sources summary { padding: 1rem 0; cursor: pointer; font-size: .95rem; }
+      .detail-properties { margin: 0 0 1rem; }
+      .detail-property { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--line-soft); font-size: .9rem; }
+      .detail-property dt { color: var(--text-muted); }
+      .detail-property dd { margin: 0; overflow-wrap: anywhere; }
+      .detail-property ul { list-style: none; margin: 0; padding: 0; }
+      .detail-property li + li { margin-top: .85rem; }
+      .detail-property a { color: var(--brand-strong); }
+      .detail-property .detail-qualifiers { margin: .4rem 0; color: var(--text-muted); font-size: .85rem; }
+      .detail-property .detail-qualifiers li + li { margin-top: .25rem; }
+      .detail-statement-source { display: block; margin-top: .4rem; font-size: .8rem; }
+      .detail-related { border: 0; padding-top: 0; }
+      .detail-jobs-link { border: 0; padding-top: 0; }
+      .detail-jobs-link a { display: inline-block; padding: .5rem 0; color: var(--brand-strong); }
+      @media (max-width: 540px) {
+        .detail-property { grid-template-columns: 1fr; gap: .4rem; }
+        .detail-facts { display: block; }
+        .detail-facts > div + div { margin-top: 1rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="Resource Description and Access" data-qid="Q1519318">
+      <nav class="detail-navigation" aria-label="Resource navigation">
+        <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
+        <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+      </nav>
+      <h1 class="detail-title">Resource Description and Access</h1>
+      <p class="detail-field"><strong>Also known as:</strong> RDA, Resource Description &amp; Access</p>
+      <div class="detail-meta">
+        <span class="detail-tag">Standard</span>
+        <a href="https://openknowledgegraphs.com/?category=library-cultural-heritage" class="detail-category">Library &amp; Cultural Heritage</a>
+
+      </div>
+      <p class="detail-description">standard for descriptive cataloging providing instructions and guidelines on formulating bibliographic data</p>
+
+
+      <div class="detail-links">
+        <a href="https://access.rdatoolkit.org/" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
+        <a href="https://www.wikidata.org/wiki/Q1519318" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
+
+      </div>
+
+
+
+
+      <div class="detail-related">
+        <h2 class="detail-related-heading">Related resources</h2>
+        <div class="detail-related-links">
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/resource-description-framework/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Resource Description Framework</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-fr/"><span class="detail-related-reason">Both classified as</span><span class="detail-related-title">RDA-FR</span><span class="detail-related-context">cataloguing rules</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">International Standard Bibliographic Description</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/iso-690/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ISO 690</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/onix-for-books/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ONIX for Books</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="detail-jobs-link">
+        <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=RDA">See job postings mentioning Resource Description and Access &rarr;</a>
+      </div>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Catalog identifiers</dt><dd><ul><li>Gran Enciclopèdia Catalana ID: resource-description-and-access <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-052bca94-e946-4e9c-a1ce-da498c510f57">Wikidata statement</a></li><li>Gran Enciclopèdia Catalana ID (former scheme): 0522989 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-285A5005-E67F-4266-895E-ABDCA3CA1EDC">Wikidata statement</a></li><li>BIBSYS ID: 14062791 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-395e86bd-4dd0-6afd-c91b-e4381df6fd56">Wikidata statement</a></li><li>Encyclopedia of China (Third Edition) ID (2026): 1uxfKQ<ul class="detail-qualifiers"><li>last update: 2023-12-26</li><li>subject named as: 《资源描述与检索》</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-3E040949-AE23-4BFE-B7FD-8BF908EC5D0E">Wikidata statement</a></li><li>ISSN: 2167-325X <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-3eca4d04-440f-7654-e1f9-4f8b6de5ec48">Wikidata statement</a></li><li>NL CR AUT ID: ph414359<ul class="detail-qualifiers"><li>subject named as: RDA (katalogizační pravidla)</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-4C0B0AF6-FAA8-4B99-AF23-5251531C2FAF">Wikidata statement</a></li><li>Freebase ID: /m/04g14ct <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-5508117A-353E-4882-BEDE-89DDA2826A08">Wikidata statement</a></li><li>NSK ID: 981005692459309366 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-57F97D0F-1478-4D95-B6BF-4726C9BDC909">Wikidata statement</a></li><li>Canadiana Authorities ID (former scheme): 1024A5420 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-6cc6f98e-48b7-e73e-97f2-bacc26854628">Wikidata statement</a></li><li>Microsoft Academic ID (discontinued): 158770129 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-733CFF2E-606E-48EC-8500-FA95C9945411">Wikidata statement</a></li><li>LC and MARC vocabularies ID: descriptionConventions/rda <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-7a53050e-499a-6bb9-9d94-1ae5f023f143">Wikidata statement</a></li><li>CANTIC ID: 981058618361406706 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-8B2EC943-7C90-4EEA-BD96-66966AAC0F63">Wikidata statement</a></li><li>University of Barcelona authority ID: 981058618361406706 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-98CF519F-F920-4687-8702-41C8CEABFD34">Wikidata statement</a></li><li>ODLIS ID: r.aspx#rda <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-9ba3a864-4a79-b26b-b57c-85bbb1d806ca">Wikidata statement</a></li><li>Encyclopedia of China (Third Edition) old ID (2021): 78377 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-A2D53A7F-1B95-4C69-879A-E1B3AD32B842">Wikidata statement</a></li><li>Dictionary of Archives Terminology ID: rda<ul class="detail-qualifiers"><li>subject named as: RDA</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-A6FE2DF0-F278-4AAE-BE5E-0C6900D081DC">Wikidata statement</a></li><li>File Format Wiki page ID: Resource_Description_and_Access<ul class="detail-qualifiers"><li>MediaWiki page ID: 4762</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-C231B369-AE81-4410-9047-B3D634F922F1">Wikidata statement</a></li><li>OpenAlex ID: C158770129 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-CBE855AF-42C4-4BA1-9EBB-3A67CDA87973">Wikidata statement</a></li><li>VIAF cluster ID: 175972036 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-EC303DBB-1F5F-4AAD-9966-A981CB7328E6">Wikidata statement</a></li><li>GND ID: 7710221-6<ul class="detail-qualifiers"><li>alternative name: RDA</li><li>subject named as: Resource description and access</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-EFC660AB-F25A-4197-8174-C7C9BA25618B">Wikidata statement</a></li><li>Library of Congress Authorities ID: n2010035897<ul class="detail-qualifiers"><li>subject named as: Resource description &amp; access</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-F8761F09-2DC8-458F-A096-AC55C28F0978">Wikidata statement</a></li><li>LC and MARC vocabularies ID: genreFormSchemes/rda <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-FE2370A9-9440-4BA0-9BD8-316871114FF2">Wikidata statement</a></li><li>IdRef ID: 163715653 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-FE8D833E-277C-498E-BE11-A08145D13E31">Wikidata statement</a></li><li>J9U entity ID: 987007516979405171 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-b2e7b632-4c5f-ae46-d878-f4ba5f5a6c82">Wikidata statement</a></li><li>Dictionary of Archives Terminology ID: resource-description-and-access<ul class="detail-qualifiers"><li>subject named as: Resource Description and Access</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-d4d666f6-491d-8dfc-27b8-519c44065fb8">Wikidata statement</a></li><li>National Library of Brazil ID: 000992739 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-e54cdef1-4675-6105-bc16-c7bee4280ac8">Wikidata statement</a></li><li>BAnQ authority ID: 0000921172 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-ea3955fe-45b7-e968-a66c-baeb83db0ebc">Wikidata statement</a></li><li>Canadiana Name Authority ID: ncf10621625 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/q1519318-181c2751-4d2d-1c77-4b2c-0e18036b179d">Wikidata statement</a></li><li>NSK (obsolete) ID: 000645296 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/q1519318-2e2e83db-4549-c1b8-de40-7a3b1aff48be">Wikidata statement</a></li><li>National Library of Ireland ID: vtls002081339 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/q1519318-ea0e3da4-4662-9b5c-21f2-315e34b0afd1">Wikidata statement</a></li><li>Vatican Library VcBA ID: 492/87084 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/q1519318-f5936c19-4972-c9f2-9dd3-7f7f1829b5c9">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://access.rdatoolkit.org/" target="_blank" rel="noopener noreferrer">https://access.rdatoolkit.org/</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-C210A666-DB3F-4A65-9526-526034706074">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Replaces</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q122638" target="_blank" rel="noopener noreferrer">Anglo-American Cataloguing Rules</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-2a52bce3-4472-5dbb-7bef-b47b50f225a3">Wikidata statement</a></li><li><a href="http://www.wikidata.org/entity/Q1424976" target="_blank" rel="noopener noreferrer">Regeln für die alphabetische Katalogisierung</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1519318-34869d19-4af0-eb3d-e518-105784ae45b9">Wikidata statement</a></li></ul></dd></div></dl></details>
+    </main>
+  </body>
+</html>

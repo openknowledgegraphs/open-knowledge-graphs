@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en" data-color-family="blue">
+  <head>
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('okg-theme') === 'light' ? 'light' : 'dark';
+      } catch (_) {}
+    </script>
+    <meta charset="utf-8">
+    <script defer src="../../detail-theme.js?v=9f2e965e71ce"></script>
+    <script defer src="../../analytics.js?v=67baae9eddef"></script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
+    <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Metadata Encoding and Transmission Standard - Open Knowledge Graphs</title>
+    <meta name="description" content="XML standard for descriptive, administrative and structural metadata for digital library objects">
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
+    <meta property="og:title" content="Metadata Encoding and Transmission Standard - Open Knowledge Graphs">
+    <meta property="og:description" content="XML standard for descriptive, administrative and structural metadata for digital library objects">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/">
+    <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:image:alt" content="Open Knowledge Graphs">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Metadata Encoding and Transmission Standard - Open Knowledge Graphs">
+    <meta name="twitter:description" content="XML standard for descriptive, administrative and structural metadata for digital library objects">
+    <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
+    <meta name="twitter:image:alt" content="Open Knowledge Graphs">
+    <link rel="stylesheet" href="../../style.css">
+    <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "@id": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/",
+  "name": "Metadata Encoding and Transmission Standard",
+  "description": "XML standard for descriptive, administrative and structural metadata for digital library objects",
+  "url": "http://www.loc.gov/standards/mets/",
+  "sameAs": "https://www.wikidata.org/wiki/Q1640667",
+  "alternateName": "METS",
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Open Knowledge Graphs",
+    "url": "https://openknowledgegraphs.com"
+  },
+  "version": "1.12.1",
+  "mentions": [
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/",
+      "name": "Preservation Metadata: Implementation Strategies"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/vra-core-4-0/",
+      "name": "VRA Core 4.0"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/china-machine-readable-catalogue-format-for-bibliographic-data/",
+      "name": "China machine-readable catalogue format for bibliographic data"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/electronic-theses-and-dissertations-metadata-standard/",
+      "name": "Electronic Theses and Dissertations Metadata Standard"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/encoded-archival-context/",
+      "name": "Encoded Archival Context"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/#recommendation-cb7af46a677e91d9c75e",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Preservation Metadata: Implementation Strategies",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q131454\",\"predicate\":\"https://openknowledgegraphs.com/ontology#maintainer\",\"subject\":\"https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/\"},{\"object\":\"http://www.wikidata.org/entity/Q131454\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Shared organization: Library of Congress (this resource: maintained by; related resource: developed by)"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/#recommendation-9a5e6770e7ab23c4e209",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/vra-core-4-0/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "VRA Core 4.0",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q131454\",\"predicate\":\"https://openknowledgegraphs.com/ontology#maintainer\",\"subject\":\"https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/\"},{\"object\":\"http://www.wikidata.org/entity/Q131454\",\"predicate\":\"https://openknowledgegraphs.com/ontology#maintainer\",\"subject\":\"https://openknowledgegraphs.com/resource/vra-core-4-0/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Also maintained by Library of Congress"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/#recommendation-b898a3985463ac3b6a95",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/china-machine-readable-catalogue-format-for-bibliographic-data/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "China machine-readable catalogue format for bibliographic data",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/china-machine-readable-catalogue-format-for-bibliographic-data/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/#recommendation-f594498a331a4f95bfde",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/electronic-theses-and-dissertations-metadata-standard/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Electronic Theses and Dissertations Metadata Standard",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/electronic-theses-and-dissertations-metadata-standard/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/#recommendation-27257930bdf1cccc338b",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/encoded-archival-context/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Encoded Archival Context",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/encoded-archival-context/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    }
+  ],
+  "releasedEvent": {
+    "@type": "PublicationEvent",
+    "startDate": "2019-10",
+    "name": "Release 1.12.1"
+  },
+  "subjectOf": [
+    {
+      "@type": "WebSite",
+      "url": "http://www.loc.gov/standards/mets/",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P6366",
+      "name": "Microsoft Academic ID (discontinued)",
+      "value": "2778139395"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P3381",
+      "name": "File Format Wiki page ID",
+      "value": "METS"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P11567",
+      "name": "Dictionary of Archives Terminology ID",
+      "value": "metadata-encoding-and-transmission-standard"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P7510",
+      "name": "XML namespace URL",
+      "value": "http://www.loc.gov/METS/"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P646",
+      "name": "Freebase ID",
+      "value": "/m/026x_35"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P10565",
+      "name": "Encyclopedia of China (Third Edition) old ID (2021)",
+      "value": "37989"
+    }
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/#webpage",
+    "url": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/",
+    "mainEntity": {
+      "@id": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/"
+    },
+    "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1640667-1EB8AAB2-36FE-4FC6-A84D-83B12864A813",
+        "description": "Microsoft Academic ID (discontinued): 2778139395"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1640667-64510C83-7FD9-4569-9455-5D52F7301110",
+        "description": "File Format Wiki page ID: METS"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1640667-6D08042E-3DA2-4CE9-8EA9-87AA63A74157",
+        "description": "Dictionary of Archives Terminology ID: metadata-encoding-and-transmission-standard"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1640667-7b649239-4a06-06d8-5f27-5a66bab73d77",
+        "description": "XML namespace URL: http://www.loc.gov/METS/"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1640667-A6190A65-25F2-4C15-B529-A102ED30CF09",
+        "description": "Freebase ID: /m/026x_35"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1640667-B5682B5E-525D-4DFA-BAF5-ACDF1D506350",
+        "description": "Encyclopedia of China (Third Edition) old ID (2021): 37989"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1640667-CFF723B4-32A8-4DE6-BB2E-387E2D729CDD",
+        "description": "Encyclopedia of China (Third Edition) ID (2026): 35nyL3; last update: 2023-12-21T00:00:00Z; subject named as: \u5143\u6570\u636e\u7f16\u7801\u53ca\u4f20\u8f93\u6807\u51c6"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1640667-E08986B4-1BE9-4569-8A28-DB183D51EE34",
+        "description": "Dictionary of Archives Terminology ID: mets; subject named as: METS"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q1640667-eed44330-4f46-8a6c-b07e-0dbef69a3e3d",
+        "description": "official website: http://www.loc.gov/standards/mets/"
+      }
+    ]
+  }
+}
+    </script>
+    <style>
+      .detail-page {
+        max-width: 880px;
+        margin: 2rem auto;
+        padding: 0 1.5rem;
+      }
+      .detail-back {
+        display: inline-block;
+        margin-bottom: 1.5rem;
+        color: var(--brand);
+        text-decoration: none;
+        font-size: 0.9rem;
+      }
+      .detail-back:hover {
+        text-decoration: underline;
+      }
+      .detail-title {
+        font-size: clamp(2rem, 5vw, 2.65rem);
+        margin: 0 0 0.75rem;
+        line-height: 1.3;
+      }
+      .detail-description {
+        font-size: 1.05rem;
+        line-height: 1.6;
+        color: var(--text-secondary, #555);
+        margin-bottom: 1.5rem;
+      }
+      .detail-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+      }
+      .detail-tag {
+        background: var(--bg-muted, #f0f0f0);
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.85rem;
+      }
+      .detail-category {
+        background: var(--highlight, #f6ca67);
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.85rem;
+        text-decoration: none;
+        color: inherit;
+      }
+      .detail-links {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+        flex-wrap: wrap;
+      }
+      .detail-links a {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.5rem 1rem;
+        border: 1px solid var(--brand);
+        border-radius: 6px;
+        text-decoration: none;
+        color: var(--brand);
+        font-size: 0.9rem;
+        transition: background 0.15s, color 0.15s;
+      }
+      .detail-links a:hover {
+        background: var(--brand);
+        color: #fff;
+      }
+      .detail-field {
+        margin: 0.5rem 0;
+        font-size: 0.95rem;
+      }
+      .detail-field strong {
+        color: var(--text-primary, #333);
+      }
+      .detail-related {
+        margin-top: 2rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--bg-muted, #f0f0f0);
+      }
+      .detail-related-heading {
+        font-size: 1.1rem;
+        margin: 0 0 0.75rem;
+      }
+.detail-related-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+.detail-related-links a.detail-related-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  padding: 13px 16px;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: var(--surface-strong);
+  text-decoration: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+.detail-related-card .detail-related-support {
+    display: block; font-size: 0.85em; font-weight: normal;
+}
+.detail-related-card .detail-related-reason {
+  color: var(--text-muted);
+  font-size: .78rem;
+  font-weight: 400;
+  line-height: 1.35;
+  margin-bottom: 5px;
+}
+.detail-related-card .detail-related-title {
+  color: var(--brand-strong);
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.35;
+  padding-right: 22px;
+  overflow-wrap: anywhere;
+}
+.detail-related-card .detail-related-context {
+  color: var(--text-muted);
+  font-size: .78rem;
+  line-height: 1.4;
+  margin-top: 5px;
+}
+.detail-related-card .detail-related-arrow {
+  position: absolute;
+  right: 15px;
+  top: 37px;
+  color: var(--brand-strong);
+  font-size: 1rem;
+}
+.detail-related-links a.detail-related-card:hover {
+  background: var(--surface-strong);
+  border-color: var(--brand);
+  box-shadow: 0 3px 12px rgba(40,60,80,.07);
+}
+.detail-related-links a.detail-related-card:focus-visible {
+  outline: 2px solid var(--brand-strong);
+  outline-offset: 3px;
+}
+@media (max-width: 740px) {
+  .detail-related-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 460px) {
+  .detail-related-links { grid-template-columns: 1fr; }
+  .detail-related-links a.detail-related-card { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .detail-related-links a.detail-related-card { transition: none; }
+}
+
+      .detail-jobs-link {
+        margin-top: 1.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--bg-muted, #f0f0f0);
+      }
+      .detail-jobs-link a {
+        color: var(--brand);
+        text-decoration: none;
+        font-size: 0.95rem;
+      }
+      .detail-jobs-link a:hover {
+        text-decoration: underline;
+      }
+
+      .detail-facts { display: flex; flex-wrap: wrap; gap: 1.5rem 2rem; margin: 2rem 0; padding: 1.25rem 0; border-block: 1px solid var(--line-soft); }
+      .detail-facts > div { flex: 1 1 160px; min-width: 0; }
+      .detail-facts dt { color: var(--text-muted); font-size: .85rem; margin-bottom: .35rem; }
+      .detail-facts dd { margin: 0; overflow-wrap: anywhere; }
+      .detail-resource-links { margin: 1.75rem 0; overflow-wrap: anywhere; }
+      .detail-resource-links h2, .detail-related-heading { font-family: inherit; font-size: 1.1rem; font-weight: 500; }
+      .detail-resource-links ul { list-style: none; padding: 0; margin: 0; }
+      .detail-resource-links li { margin: .5rem 0; }
+      .detail-resource-links a { color: var(--brand-strong); }
+      .detail-sources { margin-top: 2rem; border-block: 1px solid var(--line-soft); }
+      .detail-sources summary { padding: 1rem 0; cursor: pointer; font-size: .95rem; }
+      .detail-properties { margin: 0 0 1rem; }
+      .detail-property { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--line-soft); font-size: .9rem; }
+      .detail-property dt { color: var(--text-muted); }
+      .detail-property dd { margin: 0; overflow-wrap: anywhere; }
+      .detail-property ul { list-style: none; margin: 0; padding: 0; }
+      .detail-property li + li { margin-top: .85rem; }
+      .detail-property a { color: var(--brand-strong); }
+      .detail-property .detail-qualifiers { margin: .4rem 0; color: var(--text-muted); font-size: .85rem; }
+      .detail-property .detail-qualifiers li + li { margin-top: .25rem; }
+      .detail-statement-source { display: block; margin-top: .4rem; font-size: .8rem; }
+      .detail-related { border: 0; padding-top: 0; }
+      .detail-jobs-link { border: 0; padding-top: 0; }
+      .detail-jobs-link a { display: inline-block; padding: .5rem 0; color: var(--brand-strong); }
+      @media (max-width: 540px) {
+        .detail-property { grid-template-columns: 1fr; gap: .4rem; }
+        .detail-facts { display: block; }
+        .detail-facts > div + div { margin-top: 1rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="Metadata Encoding and Transmission Standard" data-qid="Q1640667">
+      <nav class="detail-navigation" aria-label="Resource navigation">
+        <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
+        <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+      </nav>
+      <h1 class="detail-title">Metadata Encoding and Transmission Standard</h1>
+      <p class="detail-field"><strong>Also known as:</strong> METS</p>
+      <div class="detail-meta">
+        <span class="detail-tag">Standard</span>
+        <a href="https://openknowledgegraphs.com/?category=library-cultural-heritage" class="detail-category">Library &amp; Cultural Heritage</a>
+
+      </div>
+      <p class="detail-description">XML standard for descriptive, administrative and structural metadata for digital library objects</p>
+
+
+      <div class="detail-links">
+        <a href="http://www.loc.gov/standards/mets/" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
+        <a href="https://www.wikidata.org/wiki/Q1640667" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
+        <a href="http://www.loc.gov/METS/" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
+      </div>
+      <dl class="detail-facts"><div><dt>Latest version</dt><dd>1.12.1</dd></div><div><dt>Released</dt><dd>2019-10</dd></div></dl>
+
+
+
+      <div class="detail-related">
+        <h2 class="detail-related-heading">Related resources</h2>
+        <div class="detail-related-links">
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">Preservation Metadata: Implementation Strategies</span><span class="detail-related-context">Library of Congress (this resource: maintained by; related resource: developed by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vra-core-4-0/"><span class="detail-related-reason">Also maintained by Library of Congress</span><span class="detail-related-title">VRA Core 4.0</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/china-machine-readable-catalogue-format-for-bibliographic-data/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">China machine-readable catalogue format for bibliographic data</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/electronic-theses-and-dissertations-metadata-standard/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Electronic Theses and Dissertations Metadata Standard</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/encoded-archival-context/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Encoded Archival Context</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="detail-jobs-link">
+        <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=METS">See job postings mentioning Metadata Encoding and Transmission Standard &rarr;</a>
+      </div>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Catalog identifiers</dt><dd><ul><li>Microsoft Academic ID (discontinued): 2778139395 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1640667-1EB8AAB2-36FE-4FC6-A84D-83B12864A813">Wikidata statement</a></li><li>File Format Wiki page ID: METS <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1640667-64510C83-7FD9-4569-9455-5D52F7301110">Wikidata statement</a></li><li>Dictionary of Archives Terminology ID: metadata-encoding-and-transmission-standard <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1640667-6D08042E-3DA2-4CE9-8EA9-87AA63A74157">Wikidata statement</a></li><li>Freebase ID: /m/026x_35 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1640667-A6190A65-25F2-4C15-B529-A102ED30CF09">Wikidata statement</a></li><li>Encyclopedia of China (Third Edition) old ID (2021): 37989 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1640667-B5682B5E-525D-4DFA-BAF5-ACDF1D506350">Wikidata statement</a></li><li>Encyclopedia of China (Third Edition) ID (2026): 35nyL3<ul class="detail-qualifiers"><li>last update: 2023-12-21</li><li>subject named as: 元数据编码及传输标准</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1640667-CFF723B4-32A8-4DE6-BB2E-387E2D729CDD">Wikidata statement</a></li><li>Dictionary of Archives Terminology ID: mets<ul class="detail-qualifiers"><li>subject named as: METS</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1640667-E08986B4-1BE9-4569-8A28-DB183D51EE34">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Namespace identifiers</dt><dd><ul><li><a href="http://www.loc.gov/METS/" target="_blank" rel="noopener noreferrer">http://www.loc.gov/METS/</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1640667-7b649239-4a06-06d8-5f27-5a66bab73d77">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="http://www.loc.gov/standards/mets/" target="_blank" rel="noopener noreferrer">http://www.loc.gov/standards/mets/</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q1640667-eed44330-4f46-8a6c-b07e-0dbef69a3e3d">Wikidata statement</a></li></ul></dd></div></dl></details>
+    </main>
+  </body>
+</html>

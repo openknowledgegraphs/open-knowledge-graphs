@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en" data-color-family="blue">
+  <head>
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('okg-theme') === 'light' ? 'light' : 'dark';
+      } catch (_) {}
+    </script>
+    <meta charset="utf-8">
+    <script defer src="../../detail-theme.js?v=9f2e965e71ce"></script>
+    <script defer src="../../analytics.js?v=67baae9eddef"></script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="bd589265-f30a-4366-811a-3ce251da50a5" data-domains="openknowledgegraphs.com" data-before-send="okgBeforeSend" data-performance="true" data-errors="true"></script>
+    <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>International Standard Bibliographic Description - Open Knowledge Graphs</title>
+    <meta name="description" content="human-readable standard for description of bibliographic resources">
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+    <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
+    <meta property="og:title" content="International Standard Bibliographic Description - Open Knowledge Graphs">
+    <meta property="og:description" content="human-readable standard for description of bibliographic resources">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/">
+    <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:image:alt" content="Open Knowledge Graphs">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="International Standard Bibliographic Description - Open Knowledge Graphs">
+    <meta name="twitter:description" content="human-readable standard for description of bibliographic resources">
+    <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
+    <meta name="twitter:image:alt" content="Open Knowledge Graphs">
+    <link rel="stylesheet" href="../../style.css">
+    <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "@id": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/",
+  "name": "International Standard Bibliographic Description",
+  "description": "human-readable standard for description of bibliographic resources",
+  "url": "https://www.ifla.org/g/isbd-rg/international-standard-bibliographic-description/",
+  "sameAs": "https://www.wikidata.org/wiki/Q910255",
+  "alternateName": "ISBD",
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Open Knowledge Graphs",
+    "url": "https://openknowledgegraphs.com"
+  },
+  "mentions": [
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/iso-690/",
+      "name": "ISO 690"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/onix-for-books/",
+      "name": "ONIX for Books"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/rda-fr/",
+      "name": "RDA-FR"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/resource-description-and-access/",
+      "name": "Resource Description and Access"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/bibtex/",
+      "name": "BibTeX"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/#recommendation-8d341e73b6483435a827",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/iso-690/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "ISO 690",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/iso-690/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/#recommendation-b629ddaca2ed029498dc",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/onix-for-books/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "ONIX for Books",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/onix-for-books/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/#recommendation-d9ab481fa81b95ad9ed3",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/rda-fr/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "RDA-FR",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/rda-fr/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/#recommendation-9899d73bfc924b20e51f",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/resource-description-and-access/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Resource Description and Access",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/resource-description-and-access/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/#recommendation-28696cf055eb1465b098",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/bibtex/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "BibTeX",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bibtex/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    }
+  ],
+  "subjectOf": [
+    {
+      "@type": "WebSite",
+      "url": "https://www.ifla.org/g/isbd-rg/international-standard-bibliographic-description/",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/"
+      }
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P13613",
+      "name": "Enciclopedia Galega Universal ID",
+      "value": "139416"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P13591",
+      "name": "Yale LUX ID",
+      "value": "concept/d385014d-1d09-4d9a-94f8-05746bf9fb92"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P5398",
+      "name": "TDKIV term ID",
+      "value": "000001289"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P646",
+      "name": "Freebase ID",
+      "value": "/m/02xj6x"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P2163",
+      "name": "FAST ID",
+      "value": "976679"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P1149",
+      "name": "Library of Congress Classification",
+      "value": "Z694.15.I58"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P244",
+      "name": "Library of Congress Authorities ID",
+      "value": "sh91003479"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P12385",
+      "name": "Gran Enciclop\u00e8dia Catalana ID",
+      "value": "international-standard-bibliographic-description"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P13411",
+      "name": "TDKIV Wikibase ID",
+      "value": "Q1301"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P6366",
+      "name": "Microsoft Academic ID (discontinued)",
+      "value": "157578547"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P10565",
+      "name": "Encyclopedia of China (Third Edition) old ID (2021)",
+      "value": "515002"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P3916",
+      "name": "UNESCO Thesaurus ID",
+      "value": "concept3785"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P1296",
+      "name": "Gran Enciclop\u00e8dia Catalana ID (former scheme)",
+      "value": "0033792"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "http://www.wikidata.org/entity/P268",
+      "name": "Biblioth\u00e8que nationale de France ID",
+      "value": "119485182"
+    }
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/#webpage",
+    "url": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/",
+    "mainEntity": {
+      "@id": "https://openknowledgegraphs.com/resource/international-standard-bibliographic-description/"
+    },
+    "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-04a6f43d-4b61-9903-5a71-18b8e506289f",
+        "description": "Enciclopedia Galega Universal ID: 139416"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-13E585BF-EE11-4266-8FF3-C2850DAAC413",
+        "description": "Yale LUX ID: concept/d385014d-1d09-4d9a-94f8-05746bf9fb92"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-1CA28CC5-771E-43EE-BC22-CF169464DE10",
+        "description": "official website: https://www.ifla.org/g/isbd-rg/international-standard-bibliographic-description/"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-38cc22cb-4722-f8aa-d5d1-1f062ee56fc7",
+        "description": "TDKIV term ID: 000001289"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-4CE7F010-6D97-420D-9BCA-019B047CBC7E",
+        "description": "J9U entity ID: 987007530166005171; subject named as (monolingual text): International Standard Bibliographic Description; subject named as (monolingual text): \u05ea\u05d9\u05d0\u05d5\u05e8 \u05d1\u05d9\u05d1\u05dc\u05d9\u05d5\u05d2\u05e8\u05d0\u05e4\u05d9 \u05ea\u05e7\u05e0\u05d9 \u05d1\u05d9\u05e0\u05dc\u05d0\u05d5\u05de\u05d9"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-50880BCF-7B20-4F06-893F-5E772C6B8DBA",
+        "description": "Freebase ID: /m/02xj6x"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-6d2e047a-4718-2711-1eaa-adb021c513c7",
+        "description": "FAST ID: 976679"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-7991b7ac-4bb7-41ba-8293-cc70fe43bc7c",
+        "description": "Library of Congress Classification: Z694.15.I58"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-7cd03607-4d39-67b8-78c3-35fc89ceb20b",
+        "description": "Library of Congress Authorities ID: sh91003479"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-7e250476-3753-4969-b86b-e40932b0750f",
+        "description": "Gran Enciclop\u00e8dia Catalana ID: international-standard-bibliographic-description"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-8313049C-4627-4FDC-8CAE-809C0AB945F7",
+        "description": "TDKIV Wikibase ID: Q1301"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-8A68FC08-77CF-4BDB-85C4-A4F5EFB32F3C",
+        "description": "Microsoft Academic ID (discontinued): 157578547"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-92A45D21-DD57-4FD2-8E38-AC9291356160",
+        "description": "UK Archival Thesaurus ID: f5/mt505/4606/1682/1260/1239/3187; subject named as: ISBD"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-9386397A-50A2-4E8D-B938-F260DBBC58CC",
+        "description": "Encyclopedia of China (Third Edition) ID (2026): 1rAJQW; last update: 2024-12-04T00:00:00Z; subject named as: \u300a\u56fd\u9645\u6807\u51c6\u4e66\u76ee\u8457\u5f55\u300b"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-9847CB80-E679-40FE-B74D-CFBC1CC02EC2",
+        "description": "replaced by: Regeln f\u00fcr die alphabetische Katalogisierung"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-9FDA4E52-FD8A-4E11-8FA3-64F949A97E26",
+        "description": "Encyclopedia of China (Third Edition) old ID (2021): 515002"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-BA56E75C-9DCC-400B-8A51-F7B6491C8A94",
+        "description": "NL CR AUT ID: ph115288; subject named as: mezin\u00e1rodn\u00ed standardn\u00ed bibliografick\u00fd popis"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-C809610D-106D-48EC-B51E-8228D1EEC166",
+        "description": "UNESCO Thesaurus ID: concept3785"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-DADE136F-22E4-458D-8AE9-88CA331247DE",
+        "description": "Gran Enciclop\u00e8dia Catalana ID (former scheme): 0033792"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q910255-be30e1df-4b08-f6e9-4ae2-d0de1f43ac34",
+        "description": "Biblioth\u00e8que nationale de France ID: 119485182"
+      }
+    ]
+  }
+}
+    </script>
+    <style>
+      .detail-page {
+        max-width: 880px;
+        margin: 2rem auto;
+        padding: 0 1.5rem;
+      }
+      .detail-back {
+        display: inline-block;
+        margin-bottom: 1.5rem;
+        color: var(--brand);
+        text-decoration: none;
+        font-size: 0.9rem;
+      }
+      .detail-back:hover {
+        text-decoration: underline;
+      }
+      .detail-title {
+        font-size: clamp(2rem, 5vw, 2.65rem);
+        margin: 0 0 0.75rem;
+        line-height: 1.3;
+      }
+      .detail-description {
+        font-size: 1.05rem;
+        line-height: 1.6;
+        color: var(--text-secondary, #555);
+        margin-bottom: 1.5rem;
+      }
+      .detail-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+      }
+      .detail-tag {
+        background: var(--bg-muted, #f0f0f0);
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.85rem;
+      }
+      .detail-category {
+        background: var(--highlight, #f6ca67);
+        padding: 0.25rem 0.75rem;
+        border-radius: 999px;
+        font-size: 0.85rem;
+        text-decoration: none;
+        color: inherit;
+      }
+      .detail-links {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+        flex-wrap: wrap;
+      }
+      .detail-links a {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.5rem 1rem;
+        border: 1px solid var(--brand);
+        border-radius: 6px;
+        text-decoration: none;
+        color: var(--brand);
+        font-size: 0.9rem;
+        transition: background 0.15s, color 0.15s;
+      }
+      .detail-links a:hover {
+        background: var(--brand);
+        color: #fff;
+      }
+      .detail-field {
+        margin: 0.5rem 0;
+        font-size: 0.95rem;
+      }
+      .detail-field strong {
+        color: var(--text-primary, #333);
+      }
+      .detail-related {
+        margin-top: 2rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--bg-muted, #f0f0f0);
+      }
+      .detail-related-heading {
+        font-size: 1.1rem;
+        margin: 0 0 0.75rem;
+      }
+.detail-related-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+.detail-related-links a.detail-related-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  padding: 13px 16px;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: var(--surface-strong);
+  text-decoration: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+.detail-related-card .detail-related-support {
+    display: block; font-size: 0.85em; font-weight: normal;
+}
+.detail-related-card .detail-related-reason {
+  color: var(--text-muted);
+  font-size: .78rem;
+  font-weight: 400;
+  line-height: 1.35;
+  margin-bottom: 5px;
+}
+.detail-related-card .detail-related-title {
+  color: var(--brand-strong);
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.35;
+  padding-right: 22px;
+  overflow-wrap: anywhere;
+}
+.detail-related-card .detail-related-context {
+  color: var(--text-muted);
+  font-size: .78rem;
+  line-height: 1.4;
+  margin-top: 5px;
+}
+.detail-related-card .detail-related-arrow {
+  position: absolute;
+  right: 15px;
+  top: 37px;
+  color: var(--brand-strong);
+  font-size: 1rem;
+}
+.detail-related-links a.detail-related-card:hover {
+  background: var(--surface-strong);
+  border-color: var(--brand);
+  box-shadow: 0 3px 12px rgba(40,60,80,.07);
+}
+.detail-related-links a.detail-related-card:focus-visible {
+  outline: 2px solid var(--brand-strong);
+  outline-offset: 3px;
+}
+@media (max-width: 740px) {
+  .detail-related-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 460px) {
+  .detail-related-links { grid-template-columns: 1fr; }
+  .detail-related-links a.detail-related-card { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .detail-related-links a.detail-related-card { transition: none; }
+}
+
+      .detail-jobs-link {
+        margin-top: 1.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--bg-muted, #f0f0f0);
+      }
+      .detail-jobs-link a {
+        color: var(--brand);
+        text-decoration: none;
+        font-size: 0.95rem;
+      }
+      .detail-jobs-link a:hover {
+        text-decoration: underline;
+      }
+
+      .detail-facts { display: flex; flex-wrap: wrap; gap: 1.5rem 2rem; margin: 2rem 0; padding: 1.25rem 0; border-block: 1px solid var(--line-soft); }
+      .detail-facts > div { flex: 1 1 160px; min-width: 0; }
+      .detail-facts dt { color: var(--text-muted); font-size: .85rem; margin-bottom: .35rem; }
+      .detail-facts dd { margin: 0; overflow-wrap: anywhere; }
+      .detail-resource-links { margin: 1.75rem 0; overflow-wrap: anywhere; }
+      .detail-resource-links h2, .detail-related-heading { font-family: inherit; font-size: 1.1rem; font-weight: 500; }
+      .detail-resource-links ul { list-style: none; padding: 0; margin: 0; }
+      .detail-resource-links li { margin: .5rem 0; }
+      .detail-resource-links a { color: var(--brand-strong); }
+      .detail-sources { margin-top: 2rem; border-block: 1px solid var(--line-soft); }
+      .detail-sources summary { padding: 1rem 0; cursor: pointer; font-size: .95rem; }
+      .detail-properties { margin: 0 0 1rem; }
+      .detail-property { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--line-soft); font-size: .9rem; }
+      .detail-property dt { color: var(--text-muted); }
+      .detail-property dd { margin: 0; overflow-wrap: anywhere; }
+      .detail-property ul { list-style: none; margin: 0; padding: 0; }
+      .detail-property li + li { margin-top: .85rem; }
+      .detail-property a { color: var(--brand-strong); }
+      .detail-property .detail-qualifiers { margin: .4rem 0; color: var(--text-muted); font-size: .85rem; }
+      .detail-property .detail-qualifiers li + li { margin-top: .25rem; }
+      .detail-statement-source { display: block; margin-top: .4rem; font-size: .8rem; }
+      .detail-related { border: 0; padding-top: 0; }
+      .detail-jobs-link { border: 0; padding-top: 0; }
+      .detail-jobs-link a { display: inline-block; padding: .5rem 0; color: var(--brand-strong); }
+      @media (max-width: 540px) {
+        .detail-property { grid-template-columns: 1fr; gap: .4rem; }
+        .detail-facts { display: block; }
+        .detail-facts > div + div { margin-top: 1rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="detail-page" data-catalog-tab="ontologies" data-resource-title="International Standard Bibliographic Description" data-qid="Q910255">
+      <nav class="detail-navigation" aria-label="Resource navigation">
+        <a href="https://openknowledgegraphs.com/" class="detail-back">&larr; Browse all resources</a>
+        <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+      </nav>
+      <h1 class="detail-title">International Standard Bibliographic Description</h1>
+      <p class="detail-field"><strong>Also known as:</strong> ISBD</p>
+      <div class="detail-meta">
+        <span class="detail-tag">Standard</span>
+        <a href="https://openknowledgegraphs.com/?category=library-cultural-heritage" class="detail-category">Library &amp; Cultural Heritage</a>
+
+      </div>
+      <p class="detail-description">human-readable standard for description of bibliographic resources</p>
+
+
+      <div class="detail-links">
+        <a href="https://www.ifla.org/g/isbd-rg/international-standard-bibliographic-description/" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
+        <a href="https://www.wikidata.org/wiki/Q910255" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
+
+      </div>
+
+
+
+
+      <div class="detail-related">
+        <h2 class="detail-related-heading">Related resources</h2>
+        <div class="detail-related-links">
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/iso-690/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ISO 690</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/onix-for-books/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ONIX for Books</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/rda-fr/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">RDA-FR</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/resource-description-and-access/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Resource Description and Access</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bibtex/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">BibTeX</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="detail-jobs-link">
+        <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=ISBD">See job postings mentioning International Standard Bibliographic Description &rarr;</a>
+      </div>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Catalog identifiers</dt><dd><ul><li>Enciclopedia Galega Universal ID: 139416 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-04a6f43d-4b61-9903-5a71-18b8e506289f">Wikidata statement</a></li><li>Yale LUX ID: concept/d385014d-1d09-4d9a-94f8-05746bf9fb92 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-13E585BF-EE11-4266-8FF3-C2850DAAC413">Wikidata statement</a></li><li>TDKIV term ID: 000001289 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-38cc22cb-4722-f8aa-d5d1-1f062ee56fc7">Wikidata statement</a></li><li>J9U entity ID: 987007530166005171<ul class="detail-qualifiers"><li>subject named as (monolingual text): International Standard Bibliographic Description</li><li>subject named as (monolingual text): תיאור ביבליוגראפי תקני בינלאומי</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-4CE7F010-6D97-420D-9BCA-019B047CBC7E">Wikidata statement</a></li><li>Freebase ID: /m/02xj6x <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-50880BCF-7B20-4F06-893F-5E772C6B8DBA">Wikidata statement</a></li><li>FAST ID: 976679 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-6d2e047a-4718-2711-1eaa-adb021c513c7">Wikidata statement</a></li><li>Library of Congress Classification: Z694.15.I58 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-7991b7ac-4bb7-41ba-8293-cc70fe43bc7c">Wikidata statement</a></li><li>Library of Congress Authorities ID: sh91003479 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-7cd03607-4d39-67b8-78c3-35fc89ceb20b">Wikidata statement</a></li><li>Gran Enciclopèdia Catalana ID: international-standard-bibliographic-description <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-7e250476-3753-4969-b86b-e40932b0750f">Wikidata statement</a></li><li>TDKIV Wikibase ID: Q1301 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-8313049C-4627-4FDC-8CAE-809C0AB945F7">Wikidata statement</a></li><li>Microsoft Academic ID (discontinued): 157578547 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-8A68FC08-77CF-4BDB-85C4-A4F5EFB32F3C">Wikidata statement</a></li><li>UK Archival Thesaurus ID: f5/mt505/4606/1682/1260/1239/3187<ul class="detail-qualifiers"><li>subject named as: ISBD</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-92A45D21-DD57-4FD2-8E38-AC9291356160">Wikidata statement</a></li><li>Encyclopedia of China (Third Edition) ID (2026): 1rAJQW<ul class="detail-qualifiers"><li>last update: 2024-12-04</li><li>subject named as: 《国际标准书目著录》</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-9386397A-50A2-4E8D-B938-F260DBBC58CC">Wikidata statement</a></li><li>Encyclopedia of China (Third Edition) old ID (2021): 515002 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-9FDA4E52-FD8A-4E11-8FA3-64F949A97E26">Wikidata statement</a></li><li>NL CR AUT ID: ph115288<ul class="detail-qualifiers"><li>subject named as: mezinárodní standardní bibliografický popis</li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-BA56E75C-9DCC-400B-8A51-F7B6491C8A94">Wikidata statement</a></li><li>UNESCO Thesaurus ID: concept3785 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-C809610D-106D-48EC-B51E-8228D1EEC166">Wikidata statement</a></li><li>Gran Enciclopèdia Catalana ID (former scheme): 0033792 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-DADE136F-22E4-458D-8AE9-88CA331247DE">Wikidata statement</a></li><li>Bibliothèque nationale de France ID: 119485182 <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-be30e1df-4b08-f6e9-4ae2-d0de1f43ac34">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://www.ifla.org/g/isbd-rg/international-standard-bibliographic-description/" target="_blank" rel="noopener noreferrer">https://www.ifla.org/g/isbd-rg/international-standard-bibliographic-description/</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-1CA28CC5-771E-43EE-BC22-CF169464DE10">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Replaced by</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q1424976" target="_blank" rel="noopener noreferrer">Regeln für die alphabetische Katalogisierung</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q910255-9847CB80-E679-40FE-B74D-CFBC1CC02EC2">Wikidata statement</a></li></ul></dd></div></dl></details>
+    </main>
+  </body>
+</html>

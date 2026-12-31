@@ -47,6 +47,16 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/wikidata/",
+      "name": "Wikidata"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/integrated-authority-file/",
+      "name": "Integrated Authority File"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/q136819122/",
       "name": "Wer leitet Knowledge Graph"
     },
@@ -59,26 +69,55 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/q136819248/",
       "name": "Maschinenbauindustrie Knowledge Graph"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#uses": [
+    {
+      "@id": "http://www.wikidata.org/entity/Q100715873"
     },
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494876/",
-      "name": "Assessment of Indian Economy During Covid-19"
+      "@id": "http://www.wikidata.org/entity/Q2013"
     },
     {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138494088/",
-      "name": "APA Occupational and Employment cluster"
+      "@id": "http://www.wikidata.org/entity/Q36578"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/q136819195/#recommendation-3fb6829c552e7a71c25c",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/wikidata/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Wikidata",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q2013\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/q136819195/\"},{\"object\":\"https://www.wikidata.org/wiki/Q2013\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/wikidata/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q136819195\",\"target\":\"http://www.wikidata.org/entity/Q2013\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/q136819195/#recommendation-7391c31d4b6b2b5698ca",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/integrated-authority-file/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Integrated Authority File",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q36578\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/q136819195/\"},{\"object\":\"https://www.wikidata.org/wiki/Q36578\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/integrated-authority-file/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q136819195\",\"target\":\"http://www.wikidata.org/entity/Q36578\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/q136819195/#recommendation-c6991b10b4bfedecb5f4",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/q136819122/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Wer leitet Knowledge Graph",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/q136819195/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/q136819122/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -91,7 +130,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/q136818859/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Handbuch der Deutschen Aktiengesellschaften Knowledge Graph",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/q136819195/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/q136818859/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -104,40 +143,19 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/q136819248/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Maschinenbauindustrie Knowledge Graph",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/q136819195/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/q136819248/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Finance & Business"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/q136819195/#recommendation-cbf1530e84ce82fed3c8",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494876/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Assessment of Indian Economy During Covid-19",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/q136819195/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494876/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Finance & Business"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/q136819195/#recommendation-328e16f986db7df840fd",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138494088/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "APA Occupational and Employment cluster",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/q136819195/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#FinanceBusiness\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494088/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Finance & Business"
     }
   ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Creative Commons CC0 License",
+    "sameAs": "http://www.wikidata.org/entity/Q6938433"
+  },
   "subjectOf": [
     {
       "@type": "WebPage",
@@ -162,6 +180,11 @@
       "@id": "https://openknowledgegraphs.com/resource/q136819195/"
     },
     "citation": [
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q136819195-0B06ABEB-64D1-42B5-BB1C-D75AB8A47B13",
+        "description": "copyright license: Creative Commons CC0 License"
+      },
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q136819195-eea87b74-46b6-d6f2-9609-245f4621dd92",
@@ -392,7 +415,7 @@
         <a href="https://www.wikidata.org/wiki/Q136819195" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
-
+      <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons CC0 License</dd></div></dl>
 
       <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/datenangebot-des-fdz/" target="_blank" rel="noopener noreferrer">www.bib.uni-mannheim.de/lehren-und-forschen/forschungsdatenzentrum/datenangebot-des-fdz &nearr;</a></li></ul></section>
 
@@ -400,14 +423,15 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/q136819122/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Wer leitet Knowledge Graph</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/q136818859/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Handbuch der Deutschen Aktiengesellschaften Knowledge Graph</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/q136819248/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Maschinenbauindustrie Knowledge Graph</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494876/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Assessment of Indian Economy During Covid-19</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494088/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">APA Occupational and Employment cluster</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/wikidata/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Wikidata</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/integrated-authority-file/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Integrated Authority File</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/q136819122/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Wer leitet Knowledge Graph</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/q136818859/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Handbuch der Deutschen Aktiengesellschaften Knowledge Graph</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/q136819248/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Maschinenbauindustrie Knowledge Graph</span><span class="detail-related-context">Finance &amp; Business</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=Aktienf%C3%BChrer%20Knowledge%20Graph">See job postings mentioning Aktienführer Knowledge Graph &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://akf.kgi.uni-mannheim.de" target="_blank" rel="noopener noreferrer">https://akf.kgi.uni-mannheim.de</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q136819195-eea87b74-46b6-d6f2-9609-245f4621dd92">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q6938433" target="_blank" rel="noopener noreferrer">Creative Commons CC0 License</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q136819195-0B06ABEB-64D1-42B5-BB1C-D75AB8A47B13">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://akf.kgi.uni-mannheim.de" target="_blank" rel="noopener noreferrer">https://akf.kgi.uni-mannheim.de</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q136819195-eea87b74-46b6-d6f2-9609-245f4621dd92">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

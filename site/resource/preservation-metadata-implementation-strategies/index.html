@@ -49,8 +49,18 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/",
+      "name": "Metadata Encoding and Transmission Standard"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/vra-core-4-0/",
       "name": "VRA Core 4.0"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/china-machine-readable-catalogue-format-for-bibliographic-data/",
+      "name": "China machine-readable catalogue format for bibliographic data"
     },
     {
       "@type": "DefinedTermSet",
@@ -61,26 +71,29 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/encoded-archival-context/",
       "name": "Encoded Archival Context"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/lifecycle-data-requirements-guide/",
-      "name": "Lifecycle Data Requirements Guide"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/marc-21/",
-      "name": "MARC 21"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/#recommendation-198e3f72eae1b2f24bd8",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Metadata Encoding and Transmission Standard",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q131454\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/\"},{\"object\":\"http://www.wikidata.org/entity/Q131454\",\"predicate\":\"https://openknowledgegraphs.com/ontology#maintainer\",\"subject\":\"https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Shared organization: Library of Congress (this resource: developed by; related resource: maintained by)"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/#recommendation-9a5e6770e7ab23c4e209",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/vra-core-4-0/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "VRA Core 4.0",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q131454\",\"predicate\":\"https://openknowledgegraphs.com/ontology#developer\",\"subject\":\"https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/\"},{\"object\":\"http://www.wikidata.org/entity/Q131454\",\"predicate\":\"https://openknowledgegraphs.com/ontology#maintainer\",\"subject\":\"https://openknowledgegraphs.com/resource/vra-core-4-0/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_organization",
@@ -88,12 +101,25 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Shared organization: Library of Congress (this resource: developed by; related resource: maintained by)"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/#recommendation-b898a3985463ac3b6a95",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/china-machine-readable-catalogue-format-for-bibliographic-data/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "China machine-readable catalogue format for bibliographic data",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/china-machine-readable-catalogue-format-for-bibliographic-data/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/#recommendation-f594498a331a4f95bfde",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/electronic-theses-and-dissertations-metadata-standard/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Electronic Theses and Dissertations Metadata Standard",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/electronic-theses-and-dissertations-metadata-standard/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -106,35 +132,9 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/encoded-archival-context/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Encoded Archival Context",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/encoded-archival-context/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/#recommendation-f633e801c3deccd26576",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/lifecycle-data-requirements-guide/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Lifecycle Data Requirements Guide",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/lifecycle-data-requirements-guide/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/#recommendation-de53f49b129212f3afb2",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/marc-21/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "MARC 21",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/preservation-metadata-implementation-strategies/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LibraryCulturalHeritage\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/marc-21/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Library & Cultural Heritage"
@@ -540,7 +540,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vra-core-4-0/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">VRA Core 4.0</span><span class="detail-related-context">Library of Congress (this resource: developed by; related resource: maintained by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/electronic-theses-and-dissertations-metadata-standard/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Electronic Theses and Dissertations Metadata Standard</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/encoded-archival-context/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Encoded Archival Context</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/lifecycle-data-requirements-guide/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Lifecycle Data Requirements Guide</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/marc-21/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">MARC 21</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/metadata-encoding-and-transmission-standard/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">Metadata Encoding and Transmission Standard</span><span class="detail-related-context">Library of Congress (this resource: developed by; related resource: maintained by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/vra-core-4-0/"><span class="detail-related-reason">Shared organization</span><span class="detail-related-title">VRA Core 4.0</span><span class="detail-related-context">Library of Congress (this resource: developed by; related resource: maintained by)</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/china-machine-readable-catalogue-format-for-bibliographic-data/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">China machine-readable catalogue format for bibliographic data</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/electronic-theses-and-dissertations-metadata-standard/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Electronic Theses and Dissertations Metadata Standard</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/encoded-archival-context/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Encoded Archival Context</span><span class="detail-related-context">Library &amp; Cultural Heritage</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

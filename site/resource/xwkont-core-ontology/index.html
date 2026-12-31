@@ -13,11 +13,11 @@
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>XwkOnt Core Ontology - Open Knowledge Graphs</title>
-    <meta name="description" content="foundational framework ontology mapping other upper ontologies">
+    <meta name="description" content="core vocabulary for comparing concepts across upper ontologies">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
     <meta property="og:title" content="XwkOnt Core Ontology - Open Knowledge Graphs">
-    <meta property="og:description" content="foundational framework ontology mapping other upper ontologies">
+    <meta property="og:description" content="core vocabulary for comparing concepts across upper ontologies">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/resource/xwkont-core-ontology/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
@@ -26,7 +26,7 @@
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="XwkOnt Core Ontology - Open Knowledge Graphs">
-    <meta name="twitter:description" content="foundational framework ontology mapping other upper ontologies">
+    <meta name="twitter:description" content="core vocabulary for comparing concepts across upper ontologies">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
     <link rel="stylesheet" href="../../style.css">
@@ -36,7 +36,7 @@
   "@type": "DefinedTermSet",
   "@id": "https://openknowledgegraphs.com/resource/xwkont-core-ontology/",
   "name": "XwkOnt Core Ontology",
-  "description": "foundational framework ontology mapping other upper ontologies",
+  "description": "core vocabulary for comparing concepts across upper ontologies",
   "url": "https://xwkont.github.io/xwkont/",
   "sameAs": "https://www.wikidata.org/wiki/Q141438643",
   "alternateName": "xwkont:core",
@@ -63,13 +63,13 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/",
-      "name": "Suggested Upper Merged Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/information-artifact-ontology/",
+      "name": "Information Artifact Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/yamato/",
-      "name": "YAMATO"
+      "@id": "https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/",
+      "name": "Suggested Upper Merged Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -154,38 +154,38 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q141438643\",\"target\":\"http://www.wikidata.org/entity/Q5532347\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/resource/xwkont-core-ontology/#recommendation-1b173d5e4dac18a24d8e",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/information-artifact-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Information Artifact Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118415\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/xwkont-core-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118415\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/information-artifact-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q141438643\",\"target\":\"http://www.wikidata.org/entity/Q55118415\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/xwkont-core-ontology/#recommendation-611552d79883b4905455",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Suggested Upper Merged Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q7635093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/xwkont-core-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q7635093\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
       "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q141438643\",\"target\":\"http://www.wikidata.org/entity/Q7635093\"}]"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/xwkont-core-ontology/#recommendation-fa653c66da6b48bf3fe4",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/yamato/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "YAMATO",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118653\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/xwkont-core-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118653\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/yamato/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q141438643\",\"target\":\"http://www.wikidata.org/entity/Q55118653\"}]"
     }
   ],
   "license": {
     "@type": "CreativeWork",
-    "name": "MIT License",
-    "sameAs": "http://www.wikidata.org/entity/Q334661"
+    "name": "Creative Commons Attribution 4.0 International",
+    "sameAs": "http://www.wikidata.org/entity/Q20007257"
   },
   "subjectOf": [
     {
@@ -239,7 +239,7 @@
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q141438643-6f38540c-4604-6665-2cbe-50a6ff8b3f09",
-        "description": "copyright license: MIT License"
+        "description": "copyright license: Creative Commons Attribution 4.0 International"
       },
       {
         "@type": "WebPage",
@@ -460,10 +460,10 @@
       <p class="detail-field"><strong>Also known as:</strong> xwkont:core</p>
       <div class="detail-meta">
         <span class="detail-tag">Ontology</span>
-        <a href="https://openknowledgegraphs.com/?category=general-cross-domain" class="detail-category">General / Cross-domain</a>
+
 
       </div>
-      <p class="detail-description">foundational framework ontology mapping other upper ontologies</p>
+      <p class="detail-description">core vocabulary for comparing concepts across upper ontologies</p>
 
 
       <div class="detail-links">
@@ -471,14 +471,14 @@
         <a href="https://www.wikidata.org/wiki/Q141438643" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/xwkont/xwkont" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
-      <dl class="detail-facts"><div><dt>License</dt><dd>MIT License</dd></div></dl>
+      <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons Attribution 4.0 International</dd></div></dl>
 
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/descriptive-ontology-for-linguistic-and-cognitive-engineering/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Descriptive Ontology for Linguistic and Cognitive Engineering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/general-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">General Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Suggested Upper Merged Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/yamato/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">YAMATO</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/descriptive-ontology-for-linguistic-and-cognitive-engineering/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Descriptive Ontology for Linguistic and Cognitive Engineering</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/general-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">General Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/information-artifact-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Information Artifact Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/suggested-upper-merged-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Suggested Upper Merged Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
@@ -486,7 +486,7 @@
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=xwkont%3Acore">See job postings mentioning XwkOnt Core Ontology &rarr;</a>
       </div>
       <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Copyright status</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q50423863" target="_blank" rel="noopener noreferrer">copyrighted</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q141438643-04c48e79-4cb8-65d2-756c-a4a5e813165b">Wikidata statement</a></li></ul></dd></div>
-<div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q334661" target="_blank" rel="noopener noreferrer">MIT License</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q141438643-6f38540c-4604-6665-2cbe-50a6ff8b3f09">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q20007257" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 4.0 International</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q141438643-6f38540c-4604-6665-2cbe-50a6ff8b3f09">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Namespace identifiers</dt><dd><ul><li><a href="https://w3id.org/xwkont/core#" target="_blank" rel="noopener noreferrer">https://w3id.org/xwkont/core#</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q141438643-34b2d77b-4c06-e7ab-76d4-4f4e38748e27">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://xwkont.github.io/xwkont/" target="_blank" rel="noopener noreferrer">https://xwkont.github.io/xwkont/</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q141438643-00153E7E-EC96-42F2-854D-0835F2449793">Wikidata statement</a></li></ul></dd></div>
 <div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/xwkont/xwkont" target="_blank" rel="noopener noreferrer">https://github.com/xwkont/xwkont</a><ul class="detail-qualifiers"><li>version control system: <a href="http://www.wikidata.org/entity/Q186055" target="_blank" rel="noopener noreferrer">Git</a></li><li>web interface software: <a href="http://www.wikidata.org/entity/Q364" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q141438643-963fc5db-4f50-5cda-309e-88ecee304ac5">Wikidata statement</a></li></ul></dd></div></dl></details>
