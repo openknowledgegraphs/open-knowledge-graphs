@@ -1,30 +1,16 @@
 const fs = require('fs'), assert = require('assert');
 const source = fs.readFileSync('site/app.js','utf8');
-class Element {
- constructor(){this.children=[];this.attrs={};this.dataset={};}
- appendChild(x){this.children.push(x)} replaceChildren(){this.children=[]}
- setAttribute(k,v){this.attrs[k]=v}
- querySelectorAll(){return this.children.flatMap(x=>[...(x.type==='button'?[x]:[]),...x.querySelectorAll()])}
-}
-global.document={createElement:()=>new Element()};
-const functions=source.slice(source.indexOf('  function normalizeVocabularyOptions'),source.indexOf('  function configureControlledVocabularies'));
-eval(functions + '\nglobal.normalize=normalizeVocabularyOptions;global.render=renderVocabularyButtons;');
-const list=new Element(), container={querySelector:()=>list};
-const options=normalize(JSON.parse(fs.readFileSync('data/controlled_vocabularies.json')).categories);
-const buttons=render(container,options,'category');
-assert.equal(buttons.length,options.length);
-const health=buttons.find(b=>b.dataset.category==='healthcare');
-assert.equal(health.textContent,'Healthcare');
-assert(health.attrs['aria-label'].includes('within Life Sciences & Healthcare'));
-const parent=buttons.find(b=>b.dataset.category==='life-sciences-healthcare');
-assert.equal(parent.textContent, 'Life Sciences & Healthcare');
-assert(parent.attrs['aria-label'].includes('including subcategories'));
-assert.equal(list.children.length, options.length);
-assert(list.children.every(button => button.type === 'button'));
-require(process.cwd()+'/site/shared-tags.js'); const tags=global.OKGTags;
-const vocabulary=JSON.parse(fs.readFileSync('data/tag-vocabularies.json'));
-const index=tags.termIndex(vocabulary);
-const iri='https://openknowledgegraphs.com/ontology#';
-assert(tags.matches({sharedTags:{domains:[{id:iri+'Healthcare'}]}},{domains:[iri+'LifeSciencesHealthcare']},index));
-assert(!tags.matches({sharedTags:{domains:[{id:iri+'LifeSciences'}]}},{domains:[iri+'Healthcare']},index));
-console.log('Compact filter layout with accessible hierarchy, stable filter IDs, parent matching and sibling exclusion pass.');
+const functions = source.slice(source.indexOf('  function normalizeVocabularyOptions'), source.indexOf('  function configureResourceTypes'));
+global.document={createElement:()=>({})};
+eval(functions+'\nglobal.normalize=normalizeVocabularyOptions;global.render=renderFilterOptions;');
+const base='https://openknowledgegraphs.com/ontology#';
+const choices=normalize([{id:'life-sciences-healthcare',label:'Life Sciences & Healthcare',iri:base+'LifeSciencesHealthcare',groupingOnly:true},{id:'life-sciences',label:'Life Sciences',iri:base+'LifeSciences'},{id:'healthcare',label:'Healthcare',iri:base+'Healthcare'}]);
+assert(choices.some(x=>x.id==='life-sciences-healthcare')); // historical filter remains recognized
+const select={children:[],replaceChildren(){this.children=[]},appendChild(x){this.children.push(x)}};
+render(select,choices,'All categories');
+assert.deepEqual(select.children.map(x=>x.textContent),['All categories','Life Sciences','Healthcare']);
+require(process.cwd()+'/site/shared-tags.js');
+const index=OKGTags.termIndex({terms:[{id:base+'LifeSciencesHealthcare',dimension:'domains',groupingOnly:true},{id:base+'LifeSciences',dimension:'domains',broader:[base+'LifeSciencesHealthcare']},{id:base+'Healthcare',dimension:'domains',broader:[base+'LifeSciencesHealthcare']}]});
+for(const child of ['LifeSciences','Healthcare']) assert(OKGTags.matches({sharedTags:{domains:[{id:base+child}]}},{domains:[base+'LifeSciencesHealthcare']},index));
+assert(!OKGTags.matches({sharedTags:{domains:[{id:base+'LifeSciences'}]}},{domains:[base+'Healthcare']},index));
+console.log('Hidden grouping category, old parent filter, and distinct child filters pass.');

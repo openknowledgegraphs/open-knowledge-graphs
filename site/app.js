@@ -222,7 +222,7 @@
       }
       seenIds.add(id);
       seenLabels.add(label);
-      options.push({ id, label, iri: entry.iri, broader: entry.broader || [] });
+      options.push({ id, label, iri: entry.iri, broader: entry.broader || [], groupingOnly: Boolean(entry.groupingOnly) });
     });
     return options;
   }
@@ -230,7 +230,7 @@
   function renderFilterOptions(select, options, allLabel) {
     if (!select) return;
     select.replaceChildren();
-    options.forEach(entry => {
+    options.filter(entry => !entry.groupingOnly).forEach(entry => {
       const option = document.createElement("option");
       option.value = entry.id;
       option.textContent = entry.id === "all" ? allLabel : entry.label;

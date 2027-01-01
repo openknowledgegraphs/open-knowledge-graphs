@@ -70,6 +70,7 @@ class ControlledConcept:
     scope_note: str
     slug: str
     sort_order: int
+    grouping_only: bool = False
 
     @property
     def prompt_definition(self) -> str:
@@ -95,7 +96,7 @@ class ControlledVocabulary:
 
     @property
     def labels(self) -> tuple[str, ...]:
-        return tuple(concept.label for concept in self.concepts)
+        return tuple(concept.label for concept in self.concepts if not concept.grouping_only)
 
     @property
     def label_set(self) -> set[str]:
@@ -103,7 +104,7 @@ class ControlledVocabulary:
 
     @property
     def prompt_definitions(self) -> dict[str, str]:
-        return {concept.label: concept.prompt_definition for concept in self.concepts}
+        return {concept.label: concept.prompt_definition for concept in self.concepts if not concept.grouping_only}
 
 
 def load_controlled_vocabulary(path: Path) -> ControlledVocabulary:
@@ -149,6 +150,7 @@ def load_controlled_vocabulary(path: Path) -> ControlledVocabulary:
                 scope_note=scope_note,
                 slug=slug,
                 sort_order=sort_order,
+                grouping_only=bool(graph.value(subject, OKG.groupingOnly)),
             )
         )
 
@@ -728,6 +730,7 @@ def controlled_vocabulary_projection(
                 "id": concept.slug,
                 "label": concept.label,
                 "iri": str(concept.iri),
+                "groupingOnly": concept.grouping_only,
                 "definition": concept.definition,
                 "scopeNote": concept.scope_note,
                 "broader": sorted(str(parent) for parent in vocabulary.graph.objects(concept.iri, SKOS.broader)),

@@ -123,7 +123,7 @@ def _build_vocabulary(root):
     for name,dim in [('categories.ttl','domains'),('activities.ttl','activities')]:
         v=Graph().parse(root/'vocabularies'/name);g+=v
         for s in v.subjects(RDF.type,SKOS.Concept):
-            terms[str(s)]={'id':str(s),'label':str(v.value(s,SKOS.prefLabel)),'dimension':dim,'definition':str(v.value(s,SKOS.definition)),'boundary':str(v.value(s,SKOS.scopeNote)),'broader':sorted(map(str,v.objects(s,SKOS.broader))),'aliases':sorted(map(str,v.objects(s,SKOS.altLabel))),'slug':str(v.value(s,OKG.urlSlug))}
+            terms[str(s)]={'id':str(s),'label':str(v.value(s,SKOS.prefLabel)),'dimension':dim,'definition':str(v.value(s,SKOS.definition)),'boundary':str(v.value(s,SKOS.scopeNote)),'broader':sorted(map(str,v.objects(s,SKOS.broader))),'aliases':sorted(map(str,v.objects(s,SKOS.altLabel))),'slug':str(v.value(s,OKG.urlSlug)), 'groupingOnly':bool(v.value(s,OKG.groupingOnly))}
     entities={}; by_qid={}
     prior_path=root/'data/tag-vocabularies.json'
     prior_terms=read(prior_path).get('terms',[]) if prior_path.exists() else []
@@ -274,6 +274,7 @@ def validate_response(assignments,record,terms):
     for a in assignments:
         target=a.get('target');field=a.get('field');quote_text=a.get('quote')
         if target not in terms:raise ValueError('Unknown target')
+        if terms[target].get('groupingOnly'):raise ValueError('Grouping concept cannot be assigned directly')
         if terms[target]['dimension']=='tools' and target not in record['candidates']:raise ValueError('Unmatched tool')
         if not evidence_matches(quote_text, record['fields'].get(field,'')):raise ValueError('Unsupported evidence quote')
         if a.get('state') not in ('accepted','suggested'):raise ValueError('Invalid state')
@@ -360,6 +361,8 @@ def assessment_graph(record,assignments,terms,overrides):
         else:
             if target not in terms:raise ValueError('Human decision target not in vocabulary')
             accepted[target]={'target':target,'field':decision['sourceField'] or 'review','quote':decision['supportingText'] or decision['decisionReason'],'relation':'subject-domain' if terms[target]['dimension']=='domains' else 'supports','requirementStatus':'unspecified','requirementGroup':'','state':'reviewed','decisionSource':decision.get('decisionSource','')}
+    # Retired direct categories must not reappear through legacy assessments or corrections.
+    accepted = {target: a for target, a in accepted.items() if not terms[target].get("groupingOnly")}
     for target,a in sorted(accepted.items()):
         t=terms[target];dim=t['dimension'];node=URIRef(BASE+'tag-assignments/'+digest([record['subject'],target,record['key']]))
         g.add((assessment,OKG.tagAssignment,node));g.add((node,RDF.type,OKG.TagAssignment));g.add((node,OKG.tagTarget,URIRef(target)));g.add((node,OKG.tagSubject,s));g.add((node,OKG.tagDimension,Literal(dim)))

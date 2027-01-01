@@ -1067,3 +1067,6 @@ okg:displayTitle a rdf:Property, owl:DatatypeProperty ;
     rdfs:label "reviewed display title"@en ;
     rdfs:comment "Optional OKG presentation name. The upstream name remains in okg:title for provenance and classification evidence."@en ;
     rdfs:range xsd:string .
+
+# Internal vocabulary parents remain addressable but are not direct tags.
+okg:groupingOnly a rdf:Property ; rdfs:label "grouping only" ; rdfs:comment "True for an internal grouping concept retained for hierarchy and filter compatibility, not direct assignment or public category selection." .

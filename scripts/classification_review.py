@@ -204,7 +204,7 @@ def prepare_record(root, r, terms, prior, results, overrides, bindings=None):
         for n in g.objects(a,O.tagAssignment):
             row=node_row(g,n);target=row['target'];field=row['field']
             sem=str(g.value(n,O.termSemanticsHash) or '')
-            compatible=target in terms and (sem==semantics(terms[target]) if sem else target in old_terms and tags.term_semantics(old_terms[target])==tags.term_semantics(terms[target]))
+            compatible=target in terms and not terms[target].get('groupingOnly') and (sem==semantics(terms[target]) if sem else target in old_terms and tags.term_semantics(old_terms[target])==tags.term_semantics(terms[target]))
             relevant=same or (field in old_fields and old_fields[field]==r['fields'].get(field))
             if compatible and relevant:rows.append(row)
             else:invalid=True
@@ -243,7 +243,7 @@ def prepare_record(root, r, terms, prior, results, overrides, bindings=None):
         hashes=baseline.get('fieldHashes', {k:tags.digest(v) for k,v in baseline.get('fields',{}).items()})
         current={k:tags.digest(v) for k,v in r['fields'].items()}
         relevant=bool(hashes) and (hashes==current if field=='review' else field in hashes and hashes[field]==current.get(field))
-        compatible=target in terms and baseline['semantics']==semantics(terms[target])
+        compatible=target in terms and not terms[target].get('groupingOnly') and baseline['semantics']==semantics(terms[target])
         if relevant and compatible:r['overrides'][key]=decision
         else:r['assessment_status']='pending';r['review_reason']='changed'
     type_labels={t['label']:k for k,t in terms.items() if t['dimension']=='softwareType'}
