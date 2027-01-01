@@ -77,7 +77,6 @@ PINNED_PAGES = {
     "/resource/basic-formal-ontology/": "Q4866972",
     "/resource/schema-org-accessibility-properties-for-discoverability-vocabulary/": "Q124134540",
     "/resource/wikidata/": "Q2013",
-    "/resource/open-knowledge-graphs/": "Q138639042",
     "/software/open-knowledge-graphs/": "Q138639042",
     "/software/rdflib/": "Q7276224",
 }
