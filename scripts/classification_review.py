@@ -244,6 +244,13 @@ def prepare_record(root, r, terms, prior, results, overrides, bindings=None):
         current={k:tags.digest(v) for k,v in r['fields'].items()}
         relevant=bool(hashes) and (hashes==current if field=='review' else field in hashes and hashes[field]==current.get(field))
         compatible=target in terms and not terms[target].get('groupingOnly') and baseline['semantics']==semantics(terms[target])
+        # A reviewed correction can span two releases with different source
+        # wording. Require an explicit hash and quote for each alternate.
+        if not relevant and decision.get('tagDimension')=='softwareType' and field in current:
+            quote=baseline.get('alternateSoftwareEvidence',{}).get(current[field])
+            if quote and tags.evidence_matches(quote,r['fields'][field]):
+                decision=dict(decision,supportingText=quote)
+                relevant=True
         if relevant and compatible:r['overrides'][key]=decision
         else:r['assessment_status']='pending';r['review_reason']='changed'
     type_labels={t['label']:k for k,t in terms.items() if t['dimension']=='softwareType'}
@@ -290,7 +297,7 @@ def prepare_record(root, r, terms, prior, results, overrides, bindings=None):
             if not term or term['dimension']!='softwareType':raise ValueError('Invalid software type correction target')
             if decision['reviewState']=='rejected':continue
             field=decision.get('sourceField','')
-            quote=decision.get('supportingText','')
+            quote=r['overrides'][key].get('supportingText','')
             if not quote or not tags.evidence_matches(quote,r['fields'].get(field,'')):
                 r['assessment_status']='pending';r['review_reason']='changed';continue
             accepted.append((key[1],{'field':field,'quote':quote}))
@@ -359,9 +366,12 @@ def correction_bindings(root,kind):
     if public.exists():out.update(json.loads(public.read_text()))
     g=Graph().parse(p) if p.exists() else Graph()
     for s in g.subjects(RDF.type,O.CorrectionEvidence):
-        out[str(g.value(s,O.decisionHash))]={'owner':str(g.value(s,O.tagSubject)),
+        key=str(g.value(s,O.decisionHash))
+        alternate=out.get(key,{}).get('alternateSoftwareEvidence')
+        out[key]={'owner':str(g.value(s,O.tagSubject)),
             'target':str(g.value(s,O.tagTarget)),'fields':json.loads(str(g.value(s,O.evidenceSnapshot))),
             'semantics':str(g.value(s,O.termSemanticsHash))}
+        if alternate:out[key]['alternateSoftwareEvidence']=alternate
     return out
 
 
@@ -371,6 +381,7 @@ def save_bindings(root,kind,bindings):
     for key,row in bindings.items():
         public[key]={k:row[k] for k in ('owner','target','semantics')}
         public[key]['fieldHashes']=row.get('fieldHashes', {k:tags.digest(v) for k,v in row.get('fields',{}).items()})
+        if 'alternateSoftwareEvidence' in row:public[key]['alternateSoftwareEvidence']=row['alternateSoftwareEvidence']
         if 'fields' not in row:continue
         s=URIRef(tags.BASE+'classification-correction-evidence/'+key)
         for pred,val in [(RDF.type,O.CorrectionEvidence),(O.decisionHash,Literal(key)),
