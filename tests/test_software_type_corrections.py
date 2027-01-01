@@ -51,6 +51,18 @@ class SoftwareTypeCorrections(unittest.TestCase):
             for path in ['data/software.ttl','curation/classifications.ttl']:
                 graph=Graph().parse(self.root/path)
                 self.assertEqual(str(graph.value(URIRef(self.owner),tags.OKG.softwareType)),self.target)
+    def test_explicit_alternate_evidence_is_bound_to_one_description(self):
+        self.run_projection()
+        p=self.root/'curation/correction-state/software.json'
+        bindings=tags.read(p)
+        older='Database for storing and querying graphs.'
+        next(iter(bindings.values()))['alternateSoftwareEvidence']={tags.digest(older):older}
+        tags.write_json(p,bindings)
+        for description in (older,older,self.raw['description']):
+            self.write_raw({**self.raw,'description':description})
+            self.assertEqual(self.run_projection()['softwareType'],'Graph Database')
+        self.write_raw({**self.raw,'description':older+' No longer supported.'})
+        self.assertNotIn('softwareType',self.run_projection())
     def test_changed_evidence_does_not_revive_on_second_pass(self):
         self.run_projection()
         self.write_raw({**self.raw,'description':'Now a different tool.'})

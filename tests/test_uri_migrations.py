@@ -126,3 +126,46 @@ class MultipleMergedIdentityTests(unittest.TestCase):
                         [ROW,rows[1]], [rows[0],{**rows[1],'to':'another-target'}]]:
                 path.write_text(json.dumps(bad))
                 with self.assertRaises(ValueError): migrations.load_migrations(root)
+
+
+class CatalogSectionRedirectTests(unittest.TestCase):
+    def setUp(self):
+        self.row = dict(ROW, toDataset="software", to="old-name")
+        self.registry = {kind: {"Q123": "old-name"} for kind in ("resource", "software")}
+        self.pages = {"resource": {}, "software": {"Q123": "old-name"}}
+        self.catalog = {"resource": set(), "software": {"Q123"}}
+
+    def test_wait_for_retirement_and_preserve_reservations(self):
+        rows = [self.row]
+        before = json.loads(json.dumps(self.registry))
+        self.assertEqual(migrations.active_redirects(rows, self.registry, self.pages), [])
+        self.assertEqual(migrations.active_redirects(rows, self.registry, self.registry, self.registry), [])
+        active = migrations.active_redirects(rows, self.registry, self.pages, self.catalog)
+        self.assertEqual(self.registry, before)
+        with tempfile.TemporaryDirectory() as directory:
+            migrations.write_redirects(directory, active)
+            document = (Path(directory) / "resource/old-name/index.html").read_text()
+            self.assertEqual(document, migrations.redirect_document(
+                "https://openknowledgegraphs.com/software/old-name/"))
+
+    def test_reject_missing_destination_and_conflicting_ownership(self):
+        for registry, pages in [
+            (self.registry, {}),
+            ({**self.registry, "software": {"Q456": "old-name"}}, self.pages),
+            (self.registry, {**self.pages, "resource": {"Q456": "old-name"}}),
+        ]:
+            with self.assertRaises(ValueError):
+                migrations.active_redirects([self.row], registry, pages, self.catalog)
+
+    def test_only_resource_to_software_allowed(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "validation").mkdir()
+            for target in ("resource", "../other", "software"):
+                row = dict(self.row, toDataset=target)
+                (root / "validation/uri-migrations.json").write_text(json.dumps([row]))
+                if target == "software":
+                    self.assertEqual(migrations.load_migrations(root), [row])
+                else:
+                    with self.assertRaises(ValueError):
+                        migrations.load_migrations(root)

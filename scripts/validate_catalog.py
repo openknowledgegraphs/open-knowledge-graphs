@@ -24,7 +24,7 @@ from rdflib.namespace import DCTERMS, RDF, RDFS, SKOS
 
 import fetch_data
 import semantic_config
-from uri_migrations import load_migrations, permits, active_redirects, redirect_document
+from uri_migrations import load_migrations, permits, active_redirects, redirect_document, redirect_target
 
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -863,7 +863,8 @@ def validate_page_contracts(
         }
         mapped_slugs = set(mapping.values())
         redirect_slugs = {r["from"] for r in migrations if r["dataset"] == dataset
-                          and mapping.get(r["qid"]) == r["to"]}
+                          and page_qids.get(r.get("toDataset", dataset), {}).get(r["qid"]) == r["to"]
+                          and ("toDataset" not in r or r["qid"] not in indexed)}
         for slug in sorted(actual_slugs - mapped_slugs - redirect_slugs):
             report.error("page-contract", f"Unregistered generated page: site/{dataset}/{slug}/")
 
@@ -1077,7 +1078,7 @@ def validate_catalog(
         catalog_qids = {kind: set(items_by_qid(kind, payloads.get(kind, {}), report))
                         for kind in DATASET_SPECS}
         for row in active_redirects(migrations, registry, pages, catalog_qids):
-            target = f'{BASE_URL}/{row["dataset"]}/{row["to"]}/'
+            target = redirect_target(row)
             path = root / "site" / row["dataset"] / row["from"] / "index.html"
             if not path.is_file() or path.read_text() != redirect_document(target):
                 report.error("uri-redirect", f"Missing or invalid redirect for {row['qid']}")
