@@ -48,6 +48,11 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/protein-ontology/",
+      "name": "Protein Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/food-interactions-with-drugs-evidence-ontology/",
       "name": "Food Interactions with Drugs Evidence Ontology"
     },
@@ -60,11 +65,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/information-artifact-ontology/",
       "name": "Information Artifact Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/protein-ontology/",
-      "name": "Protein Ontology"
     },
     {
       "@type": "DefinedTermSet",
@@ -91,12 +91,26 @@
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
+      "@id": "https://openknowledgegraphs.com/resource/drug-drug-interaction-and-drug-drug-interaction-evidence-ontology/#recommendation-a87ebca8918d0ba724ec",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/protein-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Protein Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/drug-drug-interaction-and-drug-drug-interaction-evidence-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q81661586\",\"target\":\"http://www.wikidata.org/entity/Q55118584\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/resource/drug-drug-interaction-and-drug-drug-interaction-evidence-ontology/#recommendation-084c17033a063e6fc8e0",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/food-interactions-with-drugs-evidence-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Food Interactions with Drugs Evidence Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q81661586\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/food-interactions-with-drugs-evidence-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q81661586\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/drug-drug-interaction-and-drug-drug-interaction-evidence-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
@@ -110,7 +124,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Basic Formal Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/drug-drug-interaction-and-drug-drug-interaction-evidence-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/basic-formal-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
@@ -124,27 +138,13 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/information-artifact-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Information Artifact Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118415\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/drug-drug-interaction-and-drug-drug-interaction-evidence-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118415\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/information-artifact-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
       "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q81661586\",\"target\":\"http://www.wikidata.org/entity/Q55118415\"}]"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/drug-drug-interaction-and-drug-drug-interaction-evidence-ontology/#recommendation-a87ebca8918d0ba724ec",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/protein-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Protein Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/drug-drug-interaction-and-drug-drug-interaction-evidence-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118584\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/protein-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q81661586\",\"target\":\"http://www.wikidata.org/entity/Q55118584\"}]"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/drug-drug-interaction-and-drug-drug-interaction-evidence-ontology/#recommendation-66c0752ea9d88a33c975",
@@ -420,7 +420,7 @@
       <p class="detail-field"><strong>Also known as:</strong> dideo</p>
       <div class="detail-meta">
         <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
-        <a href="https://openknowledgegraphs.com/?category=life-sciences-healthcare" class="detail-category">Life Sciences &amp; Healthcare</a>
+        <a href="https://openknowledgegraphs.com/?category=life-sciences" class="detail-category">Life sciences</a>
 
       </div>
       <p class="detail-description">Ontology for drug-drug interaction evidence.</p>
@@ -438,7 +438,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/food-interactions-with-drugs-evidence-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Food Interactions with Drugs Evidence Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/information-artifact-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Information Artifact Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/protein-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Protein Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/relations-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Relations Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/protein-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Protein Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/food-interactions-with-drugs-evidence-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Food Interactions with Drugs Evidence Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/information-artifact-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Information Artifact Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/relations-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Relations Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

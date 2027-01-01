@@ -51,13 +51,8 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/en-q138493751/",
-      "name": "Ontology for Immune Epitopes"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/",
-      "name": "Pathogen Transmission Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/symptom-ontology/",
+      "name": "Symptom Ontology"
     },
     {
       "@type": "DefinedTermSet",
@@ -73,6 +68,11 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138494265/",
       "name": "Pneumonia Diagnosis Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494307/",
+      "name": "HeLiFit-Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -121,32 +121,18 @@
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/disease-ontology/#recommendation-c09b12eedb928f61b83a",
+      "@id": "https://openknowledgegraphs.com/resource/disease-ontology/#recommendation-cf7c6a6ca5441d4e7e96",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/en-q138493751/"
+        "@id": "https://openknowledgegraphs.com/resource/symptom-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology for Immune Epitopes",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138493751/\"},{\"object\":\"https://www.wikidata.org/wiki/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/disease-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138493751\",\"target\":\"http://www.wikidata.org/entity/Q5282129\"}]"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/disease-ontology/#recommendation-d75121366adbc77e9107",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Pathogen Transmission Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q15304508\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/disease-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q15304508\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Symptom Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q81661810\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/disease-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q81661810\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/symptom-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
       "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q5282129\",\"target\":\"http://www.wikidata.org/entity/Q15304508\"}]"
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q5282129\",\"target\":\"http://www.wikidata.org/entity/Q81661810\"}]"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/disease-ontology/#recommendation-615fef2cbafb7391caba",
@@ -154,7 +140,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/coronavirus-infectious-disease-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Coronavirus Infectious Disease Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/coronavirus-infectious-disease-ontology/\"},{\"object\":\"https://www.wikidata.org/wiki/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/disease-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
@@ -168,7 +154,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494258/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology of Laboratory Animal Medicine",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494258/\"},{\"object\":\"https://www.wikidata.org/wiki/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/disease-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
@@ -182,13 +168,27 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494265/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Pneumonia Diagnosis Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494265/\"},{\"object\":\"https://www.wikidata.org/wiki/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/disease-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
       "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494265\",\"target\":\"http://www.wikidata.org/entity/Q5282129\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/disease-ontology/#recommendation-d596f84c465b195827ae",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494307/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "HeLiFit-Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494307/\"},{\"object\":\"https://www.wikidata.org/wiki/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/disease-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138494307\",\"target\":\"http://www.wikidata.org/entity/Q5282129\"}]"
     }
   ],
   "license": {
@@ -599,7 +599,7 @@
       <p class="detail-field"><strong>Also known as:</strong> DO, Human Disease Ontology</p>
       <div class="detail-meta">
         <span class="detail-tag">ControlledVocabulary</span> <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
-        <a href="https://openknowledgegraphs.com/?category=life-sciences-healthcare" class="detail-category">Life Sciences &amp; Healthcare</a>
+        <a href="https://openknowledgegraphs.com/?category=healthcare" class="detail-category">Healthcare</a>
 
       </div>
       <p class="detail-description">formal ontology of human disease</p>
@@ -618,7 +618,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138493751/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Ontology for Immune Epitopes</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/pathogen-transmission-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Pathogen Transmission Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/coronavirus-infectious-disease-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Coronavirus Infectious Disease Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494258/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Ontology of Laboratory Animal Medicine</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494265/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Pneumonia Diagnosis Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/symptom-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Symptom Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/coronavirus-infectious-disease-ontology/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Coronavirus Infectious Disease Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494258/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Ontology of Laboratory Animal Medicine</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494265/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Pneumonia Diagnosis Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494307/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">HeLiFit-Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

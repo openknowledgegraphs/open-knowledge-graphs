@@ -37,7 +37,7 @@
   "@id": "https://openknowledgegraphs.com/resource/en-q138524213/",
   "name": "Pathogenic Disease Ontology",
   "description": "ontology of human infectious diseases and conditions associated with microbial infection",
-  "url": "https://bioportal.bioontology.org/ontologies/PDO_CAS",
+  "url": "https://bioportal.bioontology.org/ontologies/PDO",
   "sameAs": "https://www.wikidata.org/wiki/Q138524213",
   "isPartOf": {
     "@type": "DataCatalog",
@@ -45,6 +45,16 @@
     "url": "https://openknowledgegraphs.com"
   },
   "mentions": [
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/coronavirus-infectious-disease-ontology/",
+      "name": "Coronavirus Infectious Disease Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494111/",
+      "name": "Human Microbiome Associated Disease Ontology"
+    },
     {
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/en-q138494491/",
@@ -57,28 +67,44 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/",
-      "name": "Adverse Event Reporting Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/",
-      "name": "Apollo Structured Vocabulary"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/autism-dsm-adi-r-ontology/",
-      "name": "Autism-DSM-ADI-R Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138524175/",
+      "name": "The COVID-19 Infectious Disease Ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138524213/#recommendation-615fef2cbafb7391caba",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/coronavirus-infectious-disease-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Coronavirus Infectious Disease Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524213/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/coronavirus-infectious-disease-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138524213/#recommendation-1c3f4ed159a99ee5cf37",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494111/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Human Microbiome Associated Disease Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524213/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494111/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/en-q138524213/#recommendation-f2738c0e87e6885a5138",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138494491/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Human Dermatological Disease Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524213/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494491/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -91,7 +117,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138524174/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Mycosis Infectious Disease Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524213/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524174/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
@@ -99,40 +125,14 @@
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138524213/#recommendation-cd08009a46136e286d0f",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138524213/#recommendation-f81ff5394a3ec3d32b09",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Adverse Event Reporting Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524213/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138524213/#recommendation-9c5778529dccdfd63102",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Apollo Structured Vocabulary",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524213/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138524213/#recommendation-1e33630d2e0213469271",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/autism-dsm-adi-r-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138524175/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Autism-DSM-ADI-R Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524213/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/autism-dsm-adi-r-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "The COVID-19 Infectious Disease Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524213/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#Healthcare\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524175/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Healthcare"
@@ -141,7 +141,7 @@
   "subjectOf": [
     {
       "@type": "WebSite",
-      "url": "https://bioportal.bioontology.org/ontologies/PDO_CAS",
+      "url": "https://bioportal.bioontology.org/ontologies/PDO",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/en-q138524213/"
       }
@@ -158,7 +158,7 @@
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q138524213-F53175C9-1590-4027-96A8-1C38E1BB16D5",
-        "description": "official website: https://bioportal.bioontology.org/ontologies/PDO_CAS"
+        "description": "official website: https://bioportal.bioontology.org/ontologies/PDO"
       }
     ]
   }
@@ -381,7 +381,7 @@
 
 
       <div class="detail-links">
-        <a href="https://bioportal.bioontology.org/ontologies/PDO_CAS" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
+        <a href="https://bioportal.bioontology.org/ontologies/PDO" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q138524213" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
 
       </div>
@@ -392,14 +392,14 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494491/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Human Dermatological Disease Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138524174/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Mycosis Infectious Disease Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/adverse-event-reporting-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Adverse Event Reporting Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/apollo-structured-vocabulary/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Apollo Structured Vocabulary</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/autism-dsm-adi-r-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Autism-DSM-ADI-R Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/coronavirus-infectious-disease-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Coronavirus Infectious Disease Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494111/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Human Microbiome Associated Disease Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494491/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Human Dermatological Disease Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138524174/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Mycosis Infectious Disease Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138524175/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">The COVID-19 Infectious Disease Ontology</span><span class="detail-related-context">Healthcare</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=Pathogenic%20Disease%20Ontology">See job postings mentioning Pathogenic Disease Ontology &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/PDO_CAS" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/PDO_CAS</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138524213-F53175C9-1590-4027-96A8-1C38E1BB16D5">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://bioportal.bioontology.org/ontologies/PDO" target="_blank" rel="noopener noreferrer">https://bioportal.bioontology.org/ontologies/PDO</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q138524213-F53175C9-1590-4027-96A8-1C38E1BB16D5">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>

@@ -47,8 +47,13 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/disease-ontology/",
-      "name": "Disease Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/",
+      "name": "Chemical Entities of Biological Interest"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/gene-ontology/",
+      "name": "Gene Ontology"
     },
     {
       "@type": "DefinedTermSet",
@@ -62,13 +67,8 @@
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/",
-      "name": "Basic Formal Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/",
-      "name": "Chemical Entities of Biological Interest"
+      "@id": "https://openknowledgegraphs.com/resource/plant-ontology/",
+      "name": "Plant ontology"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -105,18 +105,32 @@
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138524160/#recommendation-3de8bbc5317b26f66037",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138524160/#recommendation-7c8fd7298be4b0afce49",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/disease-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Disease Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524160/\"},{\"object\":\"https://www.wikidata.org/wiki/Q5282129\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/disease-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Chemical Entities of Biological Interest",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118295\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524160/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118295\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
       "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138524160\",\"target\":\"http://www.wikidata.org/entity/Q5282129\"}]"
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138524160\",\"target\":\"http://www.wikidata.org/entity/Q55118295\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/en-q138524160/#recommendation-da668589d18b3100b6a1",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/gene-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Gene Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q135085\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524160/\"},{\"object\":\"https://www.wikidata.org/wiki/Q135085\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/gene-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138524160\",\"target\":\"http://www.wikidata.org/entity/Q135085\"}]"
     },
     {
       "@id": "https://openknowledgegraphs.com/resource/en-q138524160/#recommendation-57c5993d6a04c3fe27be",
@@ -124,7 +138,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Ontology for Biomedical Investigations",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q7095051\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524160/\"},{\"object\":\"https://www.wikidata.org/wiki/Q7095051\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
@@ -138,7 +152,7 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Phenotypic Quality Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118569\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524160/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118569\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
@@ -147,32 +161,18 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138524160\",\"target\":\"http://www.wikidata.org/entity/Q55118569\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138524160/#recommendation-4f295c53f7b7c4b9b57d",
+      "@id": "https://openknowledgegraphs.com/resource/en-q138524160/#recommendation-f60a4c02655a2082aa70",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Basic Formal Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524160/\"},{\"object\":\"https://www.wikidata.org/wiki/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/basic-formal-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138524160\",\"target\":\"http://www.wikidata.org/entity/Q4866972\"}]"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/en-q138524160/#recommendation-7c8fd7298be4b0afce49",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/"
+        "@id": "https://openknowledgegraphs.com/resource/plant-ontology/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Chemical Entities of Biological Interest",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118295\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524160/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118295\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Plant ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q7201529\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138524160/\"},{\"object\":\"https://www.wikidata.org/wiki/Q7201529\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/plant-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
       "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
-      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138524160\",\"target\":\"http://www.wikidata.org/entity/Q55118295\"}]"
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q138524160\",\"target\":\"http://www.wikidata.org/entity/Q7201529\"}]"
     }
   ],
   "subjectOf": [
@@ -411,7 +411,7 @@
 
       <div class="detail-meta">
         <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
-        <a href="https://openknowledgegraphs.com/?category=life-sciences-healthcare" class="detail-category">Life Sciences &amp; Healthcare</a>
+        <a href="https://openknowledgegraphs.com/?category=life-sciences" class="detail-category">Life sciences</a>
 
       </div>
       <p class="detail-description">ontology for linking and integrating biological and biomedical ontologies</p>
@@ -429,7 +429,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/disease-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Disease Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Ontology for Biomedical Investigations</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Phenotypic Quality Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Chemical Entities of Biological Interest</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/chemical-entities-of-biological-interest/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Chemical Entities of Biological Interest</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/gene-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Gene Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/ontology-for-biomedical-investigations/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Ontology for Biomedical Investigations</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Phenotypic Quality Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/plant-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Plant ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

@@ -49,14 +49,117 @@
     "name": "Open Knowledge Graphs",
     "url": "https://openknowledgegraphs.com"
   },
-  "softwareVersion": "0.0.11",
+  "softwareVersion": "0.0.12",
+  "applicationCategory": "AI Agent Tooling",
   "programmingLanguage": "Python",
+  "mentions": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://openknowledgegraphs.com/software/falkordb-q141103185/",
+      "name": "FalkorDB"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://openknowledgegraphs.com/software/neo4j/",
+      "name": "Neo4j"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://openknowledgegraphs.com/software/cognee/",
+      "name": "Cognee"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://openknowledgegraphs.com/software/graphiti/",
+      "name": "Graphiti"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://openknowledgegraphs.com/software/trustgraph/",
+      "name": "TrustGraph"
+    }
+  ],
   "https://openknowledgegraphs.com/ontology#uses": [
     {
       "@id": "http://www.wikidata.org/entity/Q133436854"
     },
     {
+      "@id": "http://www.wikidata.org/entity/Q141103185"
+    },
+    {
       "@id": "http://www.wikidata.org/entity/Q142208479"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q1628290"
+    }
+  ],
+  "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/software/agentic-graphrag/#recommendation-cfd537e8bbcf88ff145a",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/software/falkordb-q141103185/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "FalkorDB",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q141103185\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/software/agentic-graphrag/\"},{\"object\":\"https://www.wikidata.org/wiki/Q141103185\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/software/falkordb-q141103185/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q143370979\",\"target\":\"http://www.wikidata.org/entity/Q141103185\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/software/agentic-graphrag/#recommendation-1b3f9094e39237e2e85f",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/software/neo4j/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Neo4j",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q1628290\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/software/agentic-graphrag/\"},{\"object\":\"https://www.wikidata.org/wiki/Q1628290\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/software/neo4j/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q143370979\",\"target\":\"http://www.wikidata.org/entity/Q1628290\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/software/agentic-graphrag/#recommendation-ad7f5ee5c789c79c6ff8",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/software/cognee/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Cognee",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#AIAgentTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/agentic-graphrag/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#AIAgentTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/cognee/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: AI Agent Tooling"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/software/agentic-graphrag/#recommendation-18eedfa23a797749808d",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/software/graphiti/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Graphiti",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#AIAgentTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/agentic-graphrag/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#AIAgentTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/graphiti/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: AI Agent Tooling"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/software/agentic-graphrag/#recommendation-4e71cc3dc2394ccf199e",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/software/trustgraph/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "TrustGraph",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#AIAgentTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/agentic-graphrag/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#AIAgentTooling\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/trustgraph/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: AI Agent Tooling"
     }
   ],
   "license": {
@@ -66,8 +169,8 @@
   },
   "releasedEvent": {
     "@type": "PublicationEvent",
-    "startDate": "2026-12-29",
-    "name": "Release 0.0.11"
+    "startDate": "2026-12-31",
+    "name": "Release 0.0.12"
   },
   "hasPart": [
     {
@@ -335,7 +438,7 @@
       <div class="detail-meta">
         <span class="detail-tag">Software</span>
 
-
+        <a href="https://openknowledgegraphs.com/?tab=software&softwareType=ai-agent-tooling" class="detail-category">AI Agent Tooling</a>
       </div>
       <p class="detail-description">open-source framework that builds context graphs and gives AI agents graph retrieval tools with source evidence</p>
 
@@ -345,10 +448,16 @@
         <a href="https://www.wikidata.org/wiki/Q143370979" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/ontogr/agentic-graphrag" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
-      <dl class="detail-facts"><div><dt>Latest version</dt><dd>0.0.11</dd></div><div><dt>Released</dt><dd>2026-12-29</dd></div><div><dt>License</dt><dd>Apache License 2.0</dd></div></dl>
+      <dl class="detail-facts"><div><dt>Latest version</dt><dd>0.0.12</dd></div><div><dt>Released</dt><dd>2026-12-31</dd></div><div><dt>License</dt><dd>Apache License 2.0</dd></div></dl>
 
 
 
+      <div class="detail-related">
+        <h2 class="detail-related-heading">Related resources</h2>
+        <div class="detail-related-links">
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/software/falkordb-q141103185/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">FalkorDB</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/neo4j/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Neo4j</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/cognee/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">Cognee</span><span class="detail-related-context">AI Agent Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/graphiti/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">Graphiti</span><span class="detail-related-context">AI Agent Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/trustgraph/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">TrustGraph</span><span class="detail-related-context">AI Agent Tooling</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=agrag">See job postings mentioning Agentic GraphRAG &rarr;</a>

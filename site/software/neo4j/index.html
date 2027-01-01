@@ -44,7 +44,7 @@
     "name": "Open Knowledge Graphs",
     "url": "https://openknowledgegraphs.com"
   },
-  "softwareVersion": "2026.10.2",
+  "softwareVersion": "2026.11.0",
   "applicationCategory": "Graph Database",
   "programmingLanguage": [
     "Java",
@@ -63,6 +63,11 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://openknowledgegraphs.com/software/agentic-graphrag/",
+      "name": "Agentic GraphRAG"
+    },
+    {
+      "@type": "SoftwareApplication",
       "@id": "https://openknowledgegraphs.com/software/weknora/",
       "name": "WeKnora"
     },
@@ -70,11 +75,6 @@
       "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/open-research-knowledge-graph/",
       "name": "Open Research Knowledge Graph"
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/orientdb/",
-      "name": "OrientDB"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
@@ -115,12 +115,26 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"assignment\":\"https://openknowledgegraphs.com/tag-assignments/ba9345107693760aa1ab72d98d4ba301dce9a6965823b4128ca45e5ad8b5a5fa\",\"field\":\"description\",\"kind\":\"classification\",\"method\":\"human-review\",\"quote\":\"Neo4j plugin for RDF integration, SHACL validation, and inference\",\"relation\":\"supports\",\"reviewState\":\"reviewed\",\"source\":\"https://openknowledgegraphs.com/software/neosemantics/\",\"target\":\"https://openknowledgegraphs.com/software/neo4j/\"},{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q140676801\",\"target\":\"http://www.wikidata.org/entity/Q1628290\"}]"
     },
     {
+      "@id": "https://openknowledgegraphs.com/software/neo4j/#recommendation-abbac98d9a4c304b7ddf",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Agentic GraphRAG",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q1628290\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/software/agentic-graphrag/\"},{\"object\":\"https://www.wikidata.org/wiki/Q1628290\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/software/neo4j/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q143370979\",\"target\":\"http://www.wikidata.org/entity/Q1628290\"}]"
+    },
+    {
       "@id": "https://openknowledgegraphs.com/software/neo4j/#recommendation-d54ea1063354a7e0e1c0",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/software/weknora/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
       "https://openknowledgegraphs.com/ontology#targetTitle": "WeKnora",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q1628290\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/software/weknora/\"},{\"object\":\"https://www.wikidata.org/wiki/Q1628290\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/software/neo4j/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
@@ -134,32 +148,19 @@
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/open-research-knowledge-graph/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Open Research Knowledge Graph",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q1628290\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/open-research-knowledge-graph/\"},{\"object\":\"https://www.wikidata.org/wiki/Q1628290\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/software/neo4j/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "used_by",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "reverse",
       "https://openknowledgegraphs.com/ontology#reasonText": "Used by",
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q108127463\",\"target\":\"http://www.wikidata.org/entity/Q1628290\"}]"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/software/neo4j/#recommendation-c70e08d1d301c2c41a51",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/orientdb/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "OrientDB",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q137916409\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceType\",\"subject\":\"https://openknowledgegraphs.com/software/neo4j/\"},{\"object\":\"http://www.wikidata.org/entity/Q137916409\",\"predicate\":\"https://openknowledgegraphs.com/ontology#sourceType\",\"subject\":\"https://openknowledgegraphs.com/software/orientdb/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_source_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Both classified as: graph database management system"
     }
   ],
   "releasedEvent": {
     "@type": "PublicationEvent",
-    "startDate": "2026-11-06",
-    "name": "Release 2026.10.2"
+    "startDate": "2026-12-10",
+    "name": "Release 2026.11.0"
   },
   "hasPart": [
     {
@@ -608,14 +609,14 @@
         <a href="https://www.wikidata.org/wiki/Q1628290" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
         <a href="https://github.com/neo4j/neo4j" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
-      <dl class="detail-facts"><div><dt>Latest version</dt><dd>2026.10.2</dd></div><div><dt>Released</dt><dd>2026-11-06</dd></div><div><dt>License</dt><dd>See Sources and details</dd></div></dl>
+      <dl class="detail-facts"><div><dt>Latest version</dt><dd>2026.11.0</dd></div><div><dt>Released</dt><dd>2026-12-10</dd></div><div><dt>License</dt><dd>See Sources and details</dd></div></dl>
 
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/software/linkurious-enterprise/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Linkurious Enterprise</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/neosemantics/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">neosemantics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/weknora/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">WeKnora</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/open-research-knowledge-graph/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Open Research Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/orientdb/"><span class="detail-related-reason">Both classified as</span><span class="detail-related-title">OrientDB</span><span class="detail-related-context">graph database management system</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/software/linkurious-enterprise/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Linkurious Enterprise</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/neosemantics/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">neosemantics</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/agentic-graphrag/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Agentic GraphRAG</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/weknora/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">WeKnora</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/open-research-knowledge-graph/"><span class="detail-related-reason">Used by</span><span class="detail-related-title">Open Research Knowledge Graph</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

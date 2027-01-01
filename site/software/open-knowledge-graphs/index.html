@@ -13,11 +13,11 @@
     <script defer src="../../detail-analytics.js?v=d42270cca168"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Open Knowledge Graphs - Open Knowledge Graphs</title>
-    <meta name="description" content="Browse ontologies, controlled vocabularies, taxonomies, and semantic software from a daily-refreshed RDF catalog.">
+    <meta name="description" content="catalog and semantic web software for discovering ontologies, vocabularies, data standards and graph software">
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
     <link rel="icon" type="image/png" sizes="192x192" href="../../favicon.png">
     <meta property="og:title" content="Open Knowledge Graphs - Open Knowledge Graphs">
-    <meta property="og:description" content="Browse ontologies, controlled vocabularies, taxonomies, and semantic software from a daily-refreshed RDF catalog.">
+    <meta property="og:description" content="catalog and semantic web software for discovering ontologies, vocabularies, data standards and graph software">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://openknowledgegraphs.com/software/open-knowledge-graphs/">
     <meta property="og:image" content="https://openknowledgegraphs.com/og-image.png">
@@ -26,7 +26,7 @@
     <meta property="og:image:alt" content="Open Knowledge Graphs">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Open Knowledge Graphs - Open Knowledge Graphs">
-    <meta name="twitter:description" content="Browse ontologies, controlled vocabularies, taxonomies, and semantic software from a daily-refreshed RDF catalog.">
+    <meta name="twitter:description" content="catalog and semantic web software for discovering ontologies, vocabularies, data standards and graph software">
     <meta name="twitter:image" content="https://openknowledgegraphs.com/og-image.png">
     <meta name="twitter:image:alt" content="Open Knowledge Graphs">
     <link rel="stylesheet" href="../../style.css">
@@ -36,7 +36,7 @@
   "@type": "SoftwareApplication",
   "@id": "https://openknowledgegraphs.com/software/open-knowledge-graphs/",
   "name": "Open Knowledge Graphs",
-  "description": "Browse ontologies, controlled vocabularies, taxonomies, and semantic software from a daily-refreshed RDF catalog.",
+  "description": "catalog and semantic web software for discovering ontologies, vocabularies, data standards and graph software",
   "url": "https://openknowledgegraphs.com/",
   "sameAs": "https://www.wikidata.org/wiki/Q138639042",
   "alternateName": "OKG",
@@ -59,13 +59,13 @@
   "mentions": [
     {
       "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/openmetadata/",
-      "name": "OpenMetadata"
+      "@id": "https://openknowledgegraphs.com/software/dbpedia-knowledge-graph-catalog/",
+      "name": "DBpedia Knowledge Graph Catalog"
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://openknowledgegraphs.com/software/dbpedia-knowledge-graph-catalog/",
-      "name": "DBpedia Knowledge Graph Catalog"
+      "@id": "https://openknowledgegraphs.com/software/openmetadata/",
+      "name": "OpenMetadata"
     },
     {
       "@type": "SoftwareApplication",
@@ -85,27 +85,27 @@
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
     {
-      "@id": "https://openknowledgegraphs.com/software/open-knowledge-graphs/#recommendation-93bce42ab3e405271e23",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/software/openmetadata/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "OpenMetadata",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#MetadataManagement\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/open-knowledge-graphs/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#MetadataManagement\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/openmetadata/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Metadata Management"
-    },
-    {
       "@id": "https://openknowledgegraphs.com/software/open-knowledge-graphs/#recommendation-f2db0f5f050cbd97a75d",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/software/dbpedia-knowledge-graph-catalog/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
       "https://openknowledgegraphs.com/ontology#targetTitle": "DBpedia Knowledge Graph Catalog",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#MetadataManagement\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/open-knowledge-graphs/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#MetadataManagement\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/dbpedia-knowledge-graph-catalog/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Metadata Management"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/software/open-knowledge-graphs/#recommendation-93bce42ab3e405271e23",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/software/openmetadata/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "OpenMetadata",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#MetadataManagement\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/open-knowledge-graphs/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#MetadataManagement\",\"predicate\":\"https://openknowledgegraphs.com/ontology#softwareType\",\"subject\":\"https://openknowledgegraphs.com/software/openmetadata/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_software_type",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same software type: Metadata Management"
@@ -428,7 +428,7 @@
         <a href="https://openknowledgegraphs.com/?category=technology-web" class="detail-category">Technology &amp; Web</a>
         <a href="https://openknowledgegraphs.com/?tab=software&softwareType=metadata-management" class="detail-category">Metadata Management</a>
       </div>
-      <p class="detail-description">Browse ontologies, controlled vocabularies, taxonomies, and semantic software from a daily-refreshed RDF catalog.</p>
+      <p class="detail-description">catalog and semantic web software for discovering ontologies, vocabularies, data standards and graph software</p>
 
 
       <div class="detail-links">
@@ -443,7 +443,7 @@
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/software/openmetadata/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">OpenMetadata</span><span class="detail-related-context">Metadata Management</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/dbpedia-knowledge-graph-catalog/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">DBpedia Knowledge Graph Catalog</span><span class="detail-related-context">Metadata Management</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/topbraid-edg/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">TopBraid EDG</span><span class="detail-related-context">Metadata Management</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/tq-data-foundation/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">TQ Data Foundation</span><span class="detail-related-context">Metadata Management</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/ab-initio-enterprise-meta-environment/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">Ab Initio Enterprise Meta&gt;Environment</span><span class="detail-related-context">Metadata Management</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/software/dbpedia-knowledge-graph-catalog/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">DBpedia Knowledge Graph Catalog</span><span class="detail-related-context">Metadata Management</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/openmetadata/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">OpenMetadata</span><span class="detail-related-context">Metadata Management</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/topbraid-edg/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">TopBraid EDG</span><span class="detail-related-context">Metadata Management</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/tq-data-foundation/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">TQ Data Foundation</span><span class="detail-related-context">Metadata Management</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/software/ab-initio-enterprise-meta-environment/"><span class="detail-related-reason">Same software type</span><span class="detail-related-title">Ab Initio Enterprise Meta&gt;Environment</span><span class="detail-related-context">Metadata Management</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 

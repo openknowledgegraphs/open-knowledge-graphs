@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:21:44Z",
+  "generatedAt": "2027-01-01T06:21:54Z",
   "items": [
     {
       "aliases": [],
@@ -1561,14 +1561,14 @@
       ],
       "homepage": "https://ontogr.github.io/agentic-graphrag/",
       "latestRelease": {
-        "date": "2026-12-29",
+        "date": "2026-12-31",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/789f74554f5cc3c5a3d7832232f7be8f",
+            "node": "http://www.wikidata.org/value/ea62587920dc339c6c39403a72c0e6fa",
             "precision": 11,
-            "value": "2026-12-29T00:00:00Z"
+            "value": "2026-12-31T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -1576,39 +1576,172 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-29T00:00:00Z"
+              "value": "2026-12-31T00:00:00Z"
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/7af35e2e2246e628d8f712b7db51e66642d46df5": {
+          "http://www.wikidata.org/reference/e647aafd880baf11a4f8bed07fa4b106d1cec59a": {
             "http://www.wikidata.org/prop/reference/P577": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-29T00:00:00Z"
+                "value": "2026-12-31T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/ontogr/agentic-graphrag/releases/tag/v0.0.11"
+                "value": "https://github.com/ontogr/agentic-graphrag/releases/tag/v0.0.12"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q143370979-52adc107-42ed-4b45-7da2-453cf0f3e8f5",
-        "version": "0.0.11"
+        "statement": "http://www.wikidata.org/entity/statement/Q143370979-370f6bf0-41d2-2592-75ef-a6e1b7e50114",
+        "version": "0.0.12"
       },
-      "latestVersion": "0.0.11",
+      "latestVersion": "0.0.12",
       "licenses": [
         "Apache License 2.0"
       ],
       "programmingLanguages": [
         "Python"
       ],
-      "releaseDate": "2026-12-29",
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/falkordb-q141103185/",
+          "rank": 1,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q141103185",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q141103185",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/software/falkordb-q141103185/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q143370979",
+                "target": "http://www.wikidata.org/entity/Q141103185"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/agentic-graphrag/#recommendation-cfd537e8bbcf88ff145a",
+          "title": "FalkorDB"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/neo4j/",
+          "rank": 2,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q1628290",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q1628290",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/software/neo4j/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q143370979",
+                "target": "http://www.wikidata.org/entity/Q1628290"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/agentic-graphrag/#recommendation-1b3f9094e39237e2e85f",
+          "title": "Neo4j"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
+          "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/cognee/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/agentic-graphrag/#recommendation-ad7f5ee5c789c79c6ff8",
+          "title": "Cognee"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphiti/",
+          "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphiti/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/agentic-graphrag/#recommendation-18eedfa23a797749808d",
+          "title": "Graphiti"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/trustgraph/",
+          "rank": 5,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/trustgraph/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/agentic-graphrag/#recommendation-4e71cc3dc2394ccf199e",
+          "title": "TrustGraph"
+        }
+      ],
+      "releaseDate": "2026-12-31",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -1620,6 +1753,7 @@
         "domains": [],
         "tools": []
       },
+      "softwareType": "AI Agent Tooling",
       "sourceRepo": "https://github.com/ontogr/agentic-graphrag",
       "title": "Agentic GraphRAG",
       "types": [
@@ -1638,6 +1772,17 @@
           ]
         },
         {
+          "id": "http://www.wikidata.org/entity/Q141103185",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q143370979",
+              "target": "http://www.wikidata.org/entity/Q141103185"
+            }
+          ]
+        },
+        {
           "id": "http://www.wikidata.org/entity/Q142208479",
           "sources": [
             {
@@ -1645,6 +1790,17 @@
               "predicate": "http://www.wikidata.org/prop/direct/P2283",
               "source": "https://www.wikidata.org/wiki/Q143370979",
               "target": "http://www.wikidata.org/entity/Q142208479"
+            }
+          ]
+        },
+        {
+          "id": "http://www.wikidata.org/entity/Q1628290",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q143370979",
+              "target": "http://www.wikidata.org/entity/Q1628290"
             }
           ]
         }
@@ -15242,8 +15398,31 @@
           "title": "Web Ontology Language"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/graphiti/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 3,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/cognee/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/cognee/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphiti/",
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -15266,7 +15445,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/mem0/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -15286,29 +15465,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/cognee/#recommendation-c7d66be1c5c446577460",
           "title": "Mem0"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/trustgraph/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/cognee/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/trustgraph/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/cognee/#recommendation-4e71cc3dc2394ccf199e",
-          "title": "TrustGraph"
         }
       ],
       "releaseDate": "2026-12-28",
@@ -26920,8 +27076,39 @@
       ],
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 1,
+          "reason": {
+            "code": "used_by",
+            "direction": "reverse",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q141103185",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q141103185",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/software/falkordb-q141103185/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q143370979",
+                "target": "http://www.wikidata.org/entity/Q141103185"
+              }
+            ],
+            "text": "Used by"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/falkordb-q141103185/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/auryn/",
+          "rank": 2,
           "reason": {
             "code": "used_by",
             "direction": "reverse",
@@ -26952,7 +27139,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/falkordb-lite/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "used_by",
             "direction": "reverse",
@@ -26983,7 +27170,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/agensgraph/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -27006,7 +27193,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/millenniumdb/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_source_type",
             "direction": "shared",
@@ -27026,29 +27213,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/falkordb-q141103185/#recommendation-9cb81760f3cabd354ffe",
           "title": "MillenniumDB"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/neo4j/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/falkordb-q141103185/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/neo4j/"
-              }
-            ],
-            "text": "Both classified as: graph database management system"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/falkordb-q141103185/#recommendation-1b3f9094e39237e2e85f",
-          "title": "Neo4j"
         }
       ],
       "releaseDate": "2026-12-30",
@@ -27502,8 +27666,31 @@
           "title": "KAG"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/glean/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/fast-graphrag/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/fast-graphrag/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/glean/",
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -27523,29 +27710,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/fast-graphrag/#recommendation-1dd08dd266acfd28d4ed",
           "title": "Glean"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/hindsight/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/fast-graphrag/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/hindsight/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/fast-graphrag/#recommendation-760fa6ed6aaf1085b481",
-          "title": "Hindsight"
         }
       ],
       "sharedTags": {
@@ -34095,8 +34259,31 @@
       ],
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/fast-graphrag/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/glean/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/glean/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/fast-graphrag/",
+          "rank": 2,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -34119,7 +34306,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/hipporag/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -34142,7 +34329,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/kag/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -34165,7 +34352,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/lightrag/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -34185,29 +34372,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/glean/#recommendation-7bb0b33184bd435cde6c",
           "title": "LightRAG"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/genie-ontology/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/glean/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/genie-ontology/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/glean/#recommendation-ec7a88b27ead8ddbf6d0",
-          "title": "Unity Ontology"
         }
       ],
       "sharedTags": {
@@ -37302,8 +37466,31 @@
           "title": "Zep"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/graphiti/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/graphiti/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -37326,7 +37513,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/mem0/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -37349,7 +37536,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/trustgraph/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -37369,29 +37556,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/graphiti/#recommendation-4e71cc3dc2394ccf199e",
           "title": "TrustGraph"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/hindsight/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/graphiti/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/hindsight/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/graphiti/#recommendation-760fa6ed6aaf1085b481",
-          "title": "Hindsight"
         }
       ],
       "releaseDate": "2026-12-16",
@@ -41256,8 +41420,31 @@
       ],
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/hindsight/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/hindsight/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
+          "rank": 2,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -41280,7 +41467,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/graphiti/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -41303,7 +41490,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/mem0/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -41326,7 +41513,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/seam/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -41346,29 +41533,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/hindsight/#recommendation-acc694733b0c45bae15b",
           "title": "SEAM"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/trustgraph/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/hindsight/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/trustgraph/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/hindsight/#recommendation-4e71cc3dc2394ccf199e",
-          "title": "TrustGraph"
         }
       ],
       "releaseDate": "2026-12-22",
@@ -41612,8 +41776,31 @@
           "title": "KAG"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/glean/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/hipporag/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/hipporag/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/glean/",
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -41633,29 +41820,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/hipporag/#recommendation-1dd08dd266acfd28d4ed",
           "title": "Glean"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/hindsight/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/hipporag/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/hindsight/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/hipporag/#recommendation-760fa6ed6aaf1085b481",
-          "title": "Hindsight"
         }
       ],
       "releaseDate": "2025-02-25",
@@ -43158,7 +43322,7 @@
             }
           ]
         },
-        "rank": "http://wikiba.se/ontology#NormalRank",
+        "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
           "http://www.wikidata.org/reference/427bcbde7e0c178650362b9837a55b7a1626ddd7": {
             "http://www.wikidata.org/prop/reference/P854": [
@@ -48106,8 +48270,31 @@
           "title": "LightRAG"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/glean/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/kag/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/kag/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/glean/",
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -48127,29 +48314,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/kag/#recommendation-1dd08dd266acfd28d4ed",
           "title": "Glean"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/kag/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/cognee/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/kag/#recommendation-ad7f5ee5c789c79c6ff8",
-          "title": "Cognee"
         }
       ],
       "releaseDate": "2025-06-28",
@@ -52442,47 +52606,67 @@
       ],
       "homepage": "https://app.linked.archi/la-gram/",
       "latestRelease": {
-        "date": "2026-12-06",
+        "date": "2026-12-31",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/459321f2960a5fc496c40bcaf2b0e3f6",
+            "node": "http://www.wikidata.org/value/ea62587920dc339c6c39403a72c0e6fa",
             "precision": 11,
-            "value": "2026-12-06T00:00:00Z"
+            "value": "2026-12-31T00:00:00Z"
           }
         ],
         "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
           "http://www.wikidata.org/prop/qualifier/P577": [
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-06T00:00:00Z"
+              "value": "2026-12-31T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/3f780055d6e5747bb2fb4d650f5170fe74c7517b": {
+          "http://www.wikidata.org/reference/8b82004206d15773a9302a1f32814ddecb7438ec": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.7.0",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-31T00:00:00Z"
+              }
+            ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-12T00:00:00Z"
+                "value": "2027-01-01T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/linked-archi/la-gram/releases/tag/la-gram-v0.6.0"
+                "value": "https://github.com/linked-archi/la-gram/releases/tag/la-gram-v0.7.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142536996-0923BB1B-DF40-407B-9FFF-F6F09BE1C264",
-        "version": "0.6.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q142536996-24036E78-8653-4E5F-9108-1F0D18E678FC",
+        "version": "0.7.0"
       },
-      "latestVersion": "0.6.0",
+      "latestVersion": "0.7.0",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -52638,7 +52822,7 @@
           "title": "atomRDF"
         }
       ],
-      "releaseDate": "2026-12-06",
+      "releaseDate": "2026-12-31",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -53641,8 +53825,31 @@
           "title": "KAG"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/glean/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/lightrag/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/lightrag/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/glean/",
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -53662,29 +53869,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/lightrag/#recommendation-1dd08dd266acfd28d4ed",
           "title": "Glean"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/hindsight/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/lightrag/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/hindsight/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/lightrag/#recommendation-760fa6ed6aaf1085b481",
-          "title": "Hindsight"
         }
       ],
       "releaseDate": "2026-11-23",
@@ -63841,8 +64025,31 @@
           "title": "Web Ontology Language"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 4,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/ndoli/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/ndoli/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -63862,29 +64069,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/ndoli/#recommendation-ad7f5ee5c789c79c6ff8",
           "title": "Cognee"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/genie-ontology/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/ndoli/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/genie-ontology/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/ndoli/#recommendation-ec7a88b27ead8ddbf6d0",
-          "title": "Unity Ontology"
         }
       ],
       "releaseDate": "2026-07-05",
@@ -64838,14 +65022,14 @@
       ],
       "homepage": "https://neo4j.com/",
       "latestRelease": {
-        "date": "2026-11-06",
+        "date": "2026-12-10",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/5bc26312c5bd7545089583e437ec51ea",
+            "node": "http://www.wikidata.org/value/33aa849ab827bf840cc8539a83fe62ce",
             "precision": 11,
-            "value": "2026-11-06T00:00:00Z"
+            "value": "2026-12-10T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -64859,32 +65043,32 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-11-06T00:00:00Z"
+              "value": "2026-12-10T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/c538ce39740d01a45f7a68fa5ad573d1d5d779c7": {
+          "http://www.wikidata.org/reference/3d14c1f52afdd5004ca8ce16410cb3e70fa0c2f5": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release Notes: Neo4j 2026.10.2",
+                "value": "Release Notes: Neo4j 2026.11.0",
                 "xml:lang": "en"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://neo4j.com/release-notes/database/neo4j-2026102/"
+                "value": "https://neo4j.com/release-notes/database/neo4j-2026-11-0/"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q1628290-ea8f6fa8-4435-8205-bdf5-19b29d86ec7a",
-        "version": "2026.10.2"
+        "statement": "http://www.wikidata.org/entity/statement/Q1628290-abf6e4be-4113-bd0c-bd5a-7549bc7d225c",
+        "version": "2026.11.0"
       },
-      "latestVersion": "2026.10.2",
+      "latestVersion": "2026.11.0",
       "licenses": [
         "GNU Affero General Public License, version 3.0",
         "GNU General Public License, version 3.0"
@@ -64968,8 +65152,39 @@
           "title": "neosemantics"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/weknora/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 3,
+          "reason": {
+            "code": "used_by",
+            "direction": "reverse",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q1628290",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q1628290",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/software/neo4j/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q143370979",
+                "target": "http://www.wikidata.org/entity/Q1628290"
+              }
+            ],
+            "text": "Used by"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/neo4j/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/weknora/",
+          "rank": 4,
           "reason": {
             "code": "used_by",
             "direction": "reverse",
@@ -65000,7 +65215,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/resource/open-research-knowledge-graph/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "used_by",
             "direction": "reverse",
@@ -65028,32 +65243,9 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/neo4j/#recommendation-40b2b0bad9a864cd3978",
           "title": "Open Research Knowledge Graph"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/orientdb/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_source_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/neo4j/"
-              },
-              {
-                "object": "http://www.wikidata.org/entity/Q137916409",
-                "predicate": "https://openknowledgegraphs.com/ontology#sourceType",
-                "subject": "https://openknowledgegraphs.com/software/orientdb/"
-              }
-            ],
-            "text": "Both classified as: graph database management system"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/neo4j/#recommendation-c70e08d1d301c2c41a51",
-          "title": "OrientDB"
         }
       ],
-      "releaseDate": "2026-11-06",
+      "releaseDate": "2026-12-10",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -68008,14 +68200,14 @@
       ],
       "homepage": "https://ohi.dev/",
       "latestRelease": {
-        "date": "2026-12-18",
+        "date": "2026-12-30",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/75e5d4fdebbae37bccb2f9c6f366a0ff",
+            "node": "http://www.wikidata.org/value/80027b80b89433457fde6ad1a0efadf6",
             "precision": 11,
-            "value": "2026-12-18T00:00:00Z"
+            "value": "2026-12-30T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -68029,17 +68221,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-18T00:00:00Z"
+              "value": "2026-12-30T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/e5acbd3d8314715f78363602e3159f7d9eed401b": {
+          "http://www.wikidata.org/reference/7c02445d86a4ccc44cd2ae069610c6a998d75891": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.19.3",
+                "value": "Release 0.20.0",
                 "xml:lang": "en"
               }
             ],
@@ -68047,28 +68239,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-18T00:00:00Z"
+                "value": "2026-12-30T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-19T00:00:00Z"
+                "value": "2026-12-31T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/NeverBlink-OSS/ohi/releases/tag/v0.19.3"
+                "value": "https://github.com/NeverBlink-OSS/ohi/releases/tag/v0.20.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q142266807-FFFAE9D6-02C6-4FEF-B1E2-76C844D6C631",
-        "version": "0.19.3"
+        "statement": "http://www.wikidata.org/entity/statement/Q142266807-003185FA-7355-425A-AEEA-D6237C1BDD0A",
+        "version": "0.20.0"
       },
-      "latestVersion": "0.19.3",
+      "latestVersion": "0.20.0",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -68221,7 +68413,7 @@
           "title": "SHACL"
         }
       ],
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-30",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -68405,14 +68597,14 @@
       ],
       "homepage": "https://linkml.ohi.dev/",
       "latestRelease": {
-        "date": "2026-12-18",
+        "date": "2026-12-30",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/75e5d4fdebbae37bccb2f9c6f366a0ff",
+            "node": "http://www.wikidata.org/value/80027b80b89433457fde6ad1a0efadf6",
             "precision": 11,
-            "value": "2026-12-18T00:00:00Z"
+            "value": "2026-12-30T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -68426,17 +68618,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-18T00:00:00Z"
+              "value": "2026-12-30T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/e5acbd3d8314715f78363602e3159f7d9eed401b": {
+          "http://www.wikidata.org/reference/7c02445d86a4ccc44cd2ae069610c6a998d75891": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.19.3",
+                "value": "Release 0.20.0",
                 "xml:lang": "en"
               }
             ],
@@ -68444,28 +68636,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-18T00:00:00Z"
+                "value": "2026-12-30T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-19T00:00:00Z"
+                "value": "2026-12-31T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/NeverBlink-OSS/ohi/releases/tag/v0.19.3"
+                "value": "https://github.com/NeverBlink-OSS/ohi/releases/tag/v0.20.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140621056-E30AAC99-0831-456D-AC1B-4375FF911120",
-        "version": "0.19.3"
+        "statement": "http://www.wikidata.org/entity/statement/Q140621056-723BAEB5-6522-4136-8BCA-33246FBDFF95",
+        "version": "0.20.0"
       },
-      "latestVersion": "0.19.3",
+      "latestVersion": "0.20.0",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -68590,7 +68782,7 @@
           "title": "neosemantics"
         }
       ],
-      "releaseDate": "2026-12-18",
+      "releaseDate": "2026-12-30",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [],
@@ -69359,14 +69551,14 @@
       ],
       "homepage": "https://github.com/databrickslabs/ontobricks/tree/master/documentation",
       "latestRelease": {
-        "date": "2026-12-12",
+        "date": "2026-12-30",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/e02fbcefff693ced7f8dde91c06017a9",
+            "node": "http://www.wikidata.org/value/80027b80b89433457fde6ad1a0efadf6",
             "precision": 11,
-            "value": "2026-12-12T00:00:00Z"
+            "value": "2026-12-30T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -69380,17 +69572,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-12T00:00:00Z"
+              "value": "2026-12-30T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/5aebf950ee578016e66ffcb38166ec8ff85ea925": {
+          "http://www.wikidata.org/reference/64836dacc7312a56d648ecbddb89f243d5ce7b22": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.9.5",
+                "value": "Release 0.10.0",
                 "xml:lang": "en"
               }
             ],
@@ -69398,28 +69590,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-12T00:00:00Z"
+                "value": "2026-12-30T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-13T00:00:00Z"
+                "value": "2026-12-31T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/databrickslabs/ontobricks/releases/tag/v0.9.5"
+                "value": "https://github.com/databrickslabs/ontobricks/releases/tag/v0.10.0"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q141108893-E7FFC09A-CC6F-40BE-9C07-B8B868553815",
-        "version": "0.9.5"
+        "statement": "http://www.wikidata.org/entity/statement/Q141108893-8F5BF1D0-F7C6-4C6D-B74A-ECDD2C24E902",
+        "version": "0.10.0"
       },
-      "latestVersion": "0.9.5",
+      "latestVersion": "0.10.0",
       "licenses": [
         "proprietary license"
       ],
@@ -69543,7 +69735,7 @@
           "title": "LinkML"
         }
       ],
-      "releaseDate": "2026-12-12",
+      "releaseDate": "2026-12-30",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -69961,14 +70153,14 @@
       ],
       "homepage": "https://github.com/semantification-org/Ontofelia",
       "latestRelease": {
-        "date": "2026-12-26",
+        "date": "2026-12-30",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/125bb002af29b9e6c6d224d567595402",
+            "node": "http://www.wikidata.org/value/80027b80b89433457fde6ad1a0efadf6",
             "precision": 11,
-            "value": "2026-12-26T00:00:00Z"
+            "value": "2026-12-30T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -69982,17 +70174,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-26T00:00:00Z"
+              "value": "2026-12-30T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/39884d6a5a0317a02308b8b6794e90c2cce07575": {
+          "http://www.wikidata.org/reference/e958346f987e9dd88a5ab9d9208a6ad899a1968a": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.1.1",
+                "value": "Release 0.1.2",
                 "xml:lang": "en"
               }
             ],
@@ -70000,28 +70192,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-26T00:00:00Z"
+                "value": "2026-12-30T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-27T00:00:00Z"
+                "value": "2026-12-31T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/semantification-org/Ontofelia/releases/tag/v0.1.1"
+                "value": "https://github.com/semantification-org/Ontofelia/releases/tag/v0.1.2"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q140431948-E89F9D5A-D7B9-4142-80CF-176F7CD4F5D6",
-        "version": "0.1.1"
+        "statement": "http://www.wikidata.org/entity/statement/Q140431948-5325EFFA-ACB3-46F5-AEEA-74885E913A98",
+        "version": "0.1.2"
       },
-      "latestVersion": "0.1.1",
+      "latestVersion": "0.1.2",
       "licenses": [
         "Apache License 2.0"
       ],
@@ -70171,7 +70363,7 @@
           "title": "Mem0"
         }
       ],
-      "releaseDate": "2026-12-26",
+      "releaseDate": "2026-12-30",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -72697,14 +72889,14 @@
       ],
       "homepage": "https://pypi.org/project/ontology-quality-suite/",
       "latestRelease": {
-        "date": "2026-12-29",
+        "date": "2026-12-31",
         "datePrecision": "day",
         "dates": [
           {
             "calendar": "http://www.wikidata.org/entity/Q1985727",
-            "node": "http://www.wikidata.org/value/789f74554f5cc3c5a3d7832232f7be8f",
+            "node": "http://www.wikidata.org/value/ea62587920dc339c6c39403a72c0e6fa",
             "precision": 11,
-            "value": "2026-12-29T00:00:00Z"
+            "value": "2026-12-31T00:00:00Z"
           }
         ],
         "qualifiers": {
@@ -72718,17 +72910,17 @@
             {
               "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
               "type": "literal",
-              "value": "2026-12-29T00:00:00Z"
+              "value": "2026-12-31T00:00:00Z"
             }
           ]
         },
         "rank": "http://wikiba.se/ontology#PreferredRank",
         "references": {
-          "http://www.wikidata.org/reference/649f43f0e6b620622fd2ac431c612fe5553f376d": {
+          "http://www.wikidata.org/reference/b068995eeee68ef8057c2120e6e85283b5c46133": {
             "http://www.wikidata.org/prop/reference/P1476": [
               {
                 "type": "literal",
-                "value": "Release 0.33.0",
+                "value": "Release 0.35.2",
                 "xml:lang": "en"
               }
             ],
@@ -72736,28 +72928,28 @@
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-29T00:00:00Z"
+                "value": "2026-12-31T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P813": [
               {
                 "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
                 "type": "literal",
-                "value": "2026-12-30T00:00:00Z"
+                "value": "2027-01-01T00:00:00Z"
               }
             ],
             "http://www.wikidata.org/prop/reference/P854": [
               {
                 "type": "uri",
-                "value": "https://github.com/pwin/consolidated-ontology-quality-suite-python/releases/tag/v0.33.0"
+                "value": "https://github.com/pwin/consolidated-ontology-quality-suite-python/releases/tag/v0.35.2"
               }
             ]
           }
         },
-        "statement": "http://www.wikidata.org/entity/statement/Q141031254-96BA5733-2974-480E-883C-971156BD5A5F",
-        "version": "0.33.0"
+        "statement": "http://www.wikidata.org/entity/statement/Q141031254-432706EC-9C4B-4520-AB8A-AF8B60C1C4C2",
+        "version": "0.35.2"
       },
-      "latestVersion": "0.33.0",
+      "latestVersion": "0.35.2",
       "licenses": [
         "Apache License 2.0",
         "MIT License"
@@ -72895,7 +73087,7 @@
           "title": "onto-tool"
         }
       ],
-      "releaseDate": "2026-12-29",
+      "releaseDate": "2026-12-31",
       "releaseDatePrecision": "day",
       "sharedTags": {
         "activities": [
@@ -77481,7 +77673,7 @@
           "wikidataId": "https://www.wikidata.org/wiki/Q140443546"
         }
       ],
-      "description": "Browse ontologies, controlled vocabularies, taxonomies, and semantic software from a daily-refreshed RDF catalog.",
+      "description": "catalog and semantic web software for discovering ontologies, vocabularies, data standards and graph software",
       "detailStatements": [
         {
           "label": "https://github.com/SteveHedden/open-knowledge-graphs",
@@ -77629,31 +77821,8 @@
       ],
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/openmetadata/",
-          "rank": 1,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#MetadataManagement",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/open-knowledge-graphs/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#MetadataManagement",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/openmetadata/"
-              }
-            ],
-            "text": "Same software type: Metadata Management"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/open-knowledge-graphs/#recommendation-93bce42ab3e405271e23",
-          "title": "OpenMetadata"
-        },
-        {
           "canonicalUrl": "https://openknowledgegraphs.com/software/dbpedia-knowledge-graph-catalog/",
-          "rank": 2,
+          "rank": 1,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -77673,6 +77842,29 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/open-knowledge-graphs/#recommendation-f2db0f5f050cbd97a75d",
           "title": "DBpedia Knowledge Graph Catalog"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/openmetadata/",
+          "rank": 2,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#MetadataManagement",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/open-knowledge-graphs/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#MetadataManagement",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/openmetadata/"
+              }
+            ],
+            "text": "Same software type: Metadata Management"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/open-knowledge-graphs/#recommendation-93bce42ab3e405271e23",
+          "title": "OpenMetadata"
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/topbraid-edg/",
@@ -77750,7 +77942,7 @@
         "activities": [],
         "assessment": {
           "limitedText": false,
-          "status": "complete",
+          "status": "pending",
           "vocabularyVersion": "1.0.0"
         },
         "domains": [
@@ -77760,33 +77952,16 @@
             "evidence": {
               "field": "description",
               "method": "human-review",
-              "phrase": "Browse ontologies, controlled vocabularies, taxonomies, and semantic software from a daily-refreshed RDF catalog.",
+              "phrase": "catalog and semantic web software for discovering ontologies, vocabularies, data standards and graph software",
               "reviewState": "reviewed",
-              "source": "https://openknowledgegraphs.com/software/open-knowledge-graphs/",
+              "source": "https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/557",
               "vocabularyVersion": "1.0.0"
             },
             "id": "https://openknowledgegraphs.com/ontology#TechnologyWeb",
             "label": "Technology & Web"
           }
         ],
-        "tools": [
-          {
-            "broader": [],
-            "catalogPages": [
-              "https://openknowledgegraphs.com/resource/resource-description-framework/"
-            ],
-            "evidence": {
-              "field": "description",
-              "method": "human-review",
-              "phrase": "Browse ontologies, controlled vocabularies, taxonomies, and semantic software from a daily-refreshed RDF catalog.",
-              "reviewState": "reviewed",
-              "source": "https://openknowledgegraphs.com/software/open-knowledge-graphs/",
-              "vocabularyVersion": "1.0.0"
-            },
-            "id": "https://openknowledgegraphs.com/resource/resource-description-framework/",
-            "label": "Resource Description Framework"
-          }
-        ]
+        "tools": []
       },
       "softwareType": "Metadata Management",
       "sourceRepo": "https://github.com/SteveHedden/open-knowledge-graphs",
@@ -87022,6 +87197,100 @@
     },
     {
       "aliases": [
+        "PopHR"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/population-health-record/",
+      "catalogSection": "software",
+      "categories": [
+        "Healthcare"
+      ],
+      "category": "Healthcare",
+      "description": "semantic web platform integrating population health data and epidemiological knowledge for decision support",
+      "documentation": [
+        "http://onlinelibrary.wiley.com/doi/10.1111/nyas.13271/full",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5977587/"
+      ],
+      "relatedTools": [
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/basic-formal-ontology/",
+          "rank": 1,
+          "reason": {
+            "code": "uses",
+            "direction": "forward",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q4866972",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/population-health-record/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q4866972",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/basic-formal-ontology/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q55118577",
+                "target": "http://www.wikidata.org/entity/Q4866972"
+              }
+            ],
+            "text": "Uses"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/population-health-record/#recommendation-4f295c53f7b7c4b9b57d",
+          "title": "Basic Formal Ontology"
+        }
+      ],
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [
+          {
+            "broader": [
+              "https://openknowledgegraphs.com/ontology#LifeSciencesHealthcare"
+            ],
+            "catalogPages": [],
+            "evidence": {
+              "field": "description",
+              "method": "human-review",
+              "phrase": "semantic web platform integrating population health data and epidemiological knowledge for decision support",
+              "reviewState": "reviewed",
+              "source": "https://github.com/openknowledgegraphs/open-knowledge-graphs/issues/557",
+              "vocabularyVersion": "1.0.0"
+            },
+            "id": "https://openknowledgegraphs.com/ontology#Healthcare",
+            "label": "Healthcare"
+          }
+        ],
+        "tools": []
+      },
+      "title": "Population Health Record",
+      "types": [
+        "Software"
+      ],
+      "uses": [
+        {
+          "id": "http://www.wikidata.org/entity/Q4866972",
+          "sources": [
+            {
+              "kind": "wikidata",
+              "predicate": "http://www.wikidata.org/prop/direct/P2283",
+              "source": "https://www.wikidata.org/wiki/Q55118577",
+              "target": "http://www.wikidata.org/entity/Q4866972"
+            }
+          ]
+        }
+      ],
+      "wikidataId": "https://www.wikidata.org/wiki/Q55118577"
+    },
+    {
+      "aliases": [
         "Prez"
       ],
       "canonicalUrl": "https://openknowledgegraphs.com/software/prez-linked-data-api/",
@@ -91017,22 +91286,25 @@
                 "type": "uri",
                 "value": "http://www.wikidata.org/entity/Q1860"
               }
-            },
-            {
-              "label": "most recent value",
-              "property": "http://www.wikidata.org/entity/P7452",
-              "propertyLabel": "reason for preferred rank",
-              "value": {
-                "type": "uri",
-                "value": "http://www.wikidata.org/entity/Q71533355"
-              }
             }
           ],
-          "rank": "http://wikiba.se/ontology#PreferredRank",
+          "rank": "http://wikiba.se/ontology#NormalRank",
           "statement": "http://www.wikidata.org/entity/statement/Q111016295-379ee80a-4d55-7184-cc45-c4bc2a501716",
           "value": {
             "type": "uri",
             "value": "https://qlever.dev/"
+          }
+        },
+        {
+          "label": "qlever",
+          "property": "http://www.wikidata.org/entity/P9618",
+          "propertyLabel": "AlternativeTo ID",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q111016295-DAEE2093-5D2A-40D5-8A7E-9F61F536A162",
+          "value": {
+            "type": "literal",
+            "value": "qlever"
           }
         },
         {
@@ -107445,8 +107717,31 @@
       ],
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/seam/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/seam/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
+          "rank": 2,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -107469,7 +107764,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/graphiti/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -107492,7 +107787,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/hindsight/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -107515,7 +107810,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/mem0/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -107535,29 +107830,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/seam/#recommendation-c7d66be1c5c446577460",
           "title": "Mem0"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/trustgraph/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/seam/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/trustgraph/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/seam/#recommendation-4e71cc3dc2394ccf199e",
-          "title": "TrustGraph"
         }
       ],
       "sharedTags": {
@@ -111733,7 +112005,7 @@
           "id": "http://www.wikidata.org/entity/Q2288360",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/b77a664bb8d25745ec1dcd7699eff4395e7606e5a7718d36d97f33a70a8b8eb3",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/ca1219442168e248c9ebfe70833b68c3da408c2b7aa2a7f3a9753eb3b3a9718b",
               "field": "description",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -111749,7 +112021,7 @@
           "id": "https://openknowledgegraphs.com/entities/java",
           "sources": [
             {
-              "assignment": "https://openknowledgegraphs.com/tag-assignments/467decc87e7e2aeedac6464186c210e38c597707096c30c8bb4221f62675a9fd",
+              "assignment": "https://openknowledgegraphs.com/tag-assignments/a8ffc70a931ad164b6e790bc87e2db7b53c55ac6bd1ed21a2335666e06914883",
               "field": "programmingLanguages",
               "kind": "classification",
               "method": "entity-match+contextual-v2:gpt-5.4-2026-03-05:source-boundaries-4",
@@ -129289,8 +129561,31 @@
       ],
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/graphiti/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/trustgraph/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/trustgraph/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/graphiti/",
+          "rank": 2,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -129313,7 +129608,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -129336,7 +129631,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/mem0/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -129359,7 +129654,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/web-algebra/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -129379,29 +129674,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/trustgraph/#recommendation-3c3027b16a1df6ac3452",
           "title": "Web-Algebra"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/hindsight/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/trustgraph/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/hindsight/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/trustgraph/#recommendation-760fa6ed6aaf1085b481",
-          "title": "Hindsight"
         }
       ],
       "releaseDate": "2026-11-19",
@@ -132076,8 +132348,31 @@
       ],
       "relatedTools": [
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 1,
+          "reason": {
+            "code": "shared_software_type",
+            "direction": "shared",
+            "path": [
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/genie-ontology/"
+              },
+              {
+                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
+                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
+              }
+            ],
+            "text": "Same software type: AI Agent Tooling"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/software/genie-ontology/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/software/cognee/",
+          "rank": 2,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -132100,7 +132395,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/graphiti/",
-          "rank": 2,
+          "rank": 3,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -132123,7 +132418,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/komplyt-zero/",
-          "rank": 3,
+          "rank": 4,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -132146,7 +132441,7 @@
         },
         {
           "canonicalUrl": "https://openknowledgegraphs.com/software/mem0/",
-          "rank": 4,
+          "rank": 5,
           "reason": {
             "code": "shared_software_type",
             "direction": "shared",
@@ -132166,29 +132461,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/software/genie-ontology/#recommendation-c7d66be1c5c446577460",
           "title": "Mem0"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/ndoli/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_software_type",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/genie-ontology/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
-                "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/ndoli/"
-              }
-            ],
-            "text": "Same software type: AI Agent Tooling"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/software/genie-ontology/#recommendation-d54d86fd971871f86187",
-          "title": "ndoli"
         }
       ],
       "sharedTags": {
@@ -135448,7 +135720,7 @@
           "title": "TrustGraph"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/software/graphiti/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/agentic-graphrag/",
           "rank": 5,
           "reason": {
             "code": "shared_software_type",
@@ -135462,13 +135734,13 @@
               {
                 "object": "https://openknowledgegraphs.com/ontology#AIAgentTooling",
                 "predicate": "https://openknowledgegraphs.com/ontology#softwareType",
-                "subject": "https://openknowledgegraphs.com/software/graphiti/"
+                "subject": "https://openknowledgegraphs.com/software/agentic-graphrag/"
               }
             ],
             "text": "Same software type: AI Agent Tooling"
           },
-          "recommendationId": "https://openknowledgegraphs.com/software/web-algebra/#recommendation-18eedfa23a797749808d",
-          "title": "Graphiti"
+          "recommendationId": "https://openknowledgegraphs.com/software/web-algebra/#recommendation-abbac98d9a4c304b7ddf",
+          "title": "Agentic GraphRAG"
         }
       ],
       "releaseDate": "2026-12-02",
@@ -138697,6 +138969,46 @@
         }
       ],
       "wikidataId": "https://www.wikidata.org/wiki/Q122173423"
+    },
+    {
+      "aliases": [
+        "CMOD"
+      ],
+      "canonicalUrl": "https://openknowledgegraphs.com/software/wikigenomes/",
+      "catalogSection": "software",
+      "categories": [],
+      "description": "Web application interface for viewing and editing microbial genetic data in Wikidata",
+      "detailStatements": [
+        {
+          "label": "http://www.wikigenomes.org",
+          "property": "http://www.wikidata.org/entity/P856",
+          "propertyLabel": "official website",
+          "qualifiers": [],
+          "rank": "http://wikiba.se/ontology#NormalRank",
+          "statement": "http://www.wikidata.org/entity/statement/Q26489220-f0a6d473-4481-31b1-79dc-e09d1ce5cfc8",
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikigenomes.org"
+          }
+        }
+      ],
+      "homepage": "http://www.wikigenomes.org",
+      "sharedTags": {
+        "activities": [],
+        "assessment": {
+          "limitedText": false,
+          "status": "pending",
+          "vocabularyVersion": "1.0.0"
+        },
+        "domains": [],
+        "tools": []
+      },
+      "title": "WikiGenomes",
+      "types": [
+        "Software"
+      ],
+      "uses": [],
+      "wikidataId": "https://www.wikidata.org/wiki/Q26489220"
     },
     {
       "aliases": [

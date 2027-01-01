@@ -37,9 +37,13 @@
   "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/",
   "name": "Ontology for Microbial Phenotypes",
   "description": "ontology for microbial phenotypes and characteristics",
-  "url": "http://www.biomedcentral.com/content/pdf/s12866-014-0294-3.pdf",
+  "url": "http://microbialphenotypes.org",
   "sameAs": "https://www.wikidata.org/wiki/Q55118526",
-  "alternateName": "OMP",
+  "alternateName": [
+    "OMP",
+    "Ontology of Microbial Phenotypes",
+    "omp"
+  ],
   "isPartOf": {
     "@type": "DataCatalog",
     "name": "Open Knowledge Graphs",
@@ -48,43 +52,80 @@
   "mentions": [
     {
       "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/",
+      "name": "Phenotypic Quality Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://openknowledgegraphs.com/resource/gene-ontology/",
+      "name": "Gene Ontology"
+    },
+    {
+      "@type": "DefinedTermSet",
       "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/",
       "name": "Basic Formal Ontology"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/acgt-master-ontology/",
-      "name": "ACGT Master Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/chebi/",
+      "name": "ChEBI"
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/bioreactor-fermentation-process-ontology/",
-      "name": "Bioreactor Fermentation Process Ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/c-elegans-development-ontology/",
-      "name": "C. elegans development ontology"
-    },
-    {
-      "@type": "DefinedTermSet",
-      "@id": "https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/",
-      "name": "C. elegans Gross Anatomy Ontology"
+      "@id": "https://openknowledgegraphs.com/resource/en-q138494895/",
+      "name": "METPO"
     }
   ],
   "https://openknowledgegraphs.com/ontology#uses": [
     {
+      "@id": "http://www.wikidata.org/entity/Q135085"
+    },
+    {
       "@id": "http://www.wikidata.org/entity/Q4866972"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q55118569"
+    },
+    {
+      "@id": "http://www.wikidata.org/entity/Q902623"
     }
   ],
   "https://openknowledgegraphs.com/ontology#recommendation": [
+    {
+      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/#recommendation-981a4a6843fc26c2620e",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Phenotypic Quality Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q55118569\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/\"},{\"object\":\"https://www.wikidata.org/wiki/Q55118569\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118526\",\"target\":\"http://www.wikidata.org/entity/Q55118569\"}]"
+    },
+    {
+      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/#recommendation-da668589d18b3100b6a1",
+      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
+      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
+        "@id": "https://openknowledgegraphs.com/resource/gene-ontology/"
+      },
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
+      "https://openknowledgegraphs.com/ontology#targetTitle": "Gene Ontology",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q135085\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/\"},{\"object\":\"https://www.wikidata.org/wiki/Q135085\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/gene-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118526\",\"target\":\"http://www.wikidata.org/entity/Q135085\"}]"
+    },
     {
       "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/#recommendation-4f295c53f7b7c4b9b57d",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
         "@id": "https://openknowledgegraphs.com/resource/basic-formal-ontology/"
       },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 1,
+      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
       "https://openknowledgegraphs.com/ontology#targetTitle": "Basic Formal Ontology",
       "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/\"},{\"object\":\"https://www.wikidata.org/wiki/Q4866972\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/basic-formal-ontology/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
@@ -93,62 +134,64 @@
       "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118526\",\"target\":\"http://www.wikidata.org/entity/Q4866972\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/#recommendation-526a6ab5e6fcfa5e0162",
+      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/#recommendation-cd8453a1bc1b4dc26c76",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/acgt-master-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 2,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "ACGT Master Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/acgt-master-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/#recommendation-88ecbafb6dcd269c695c",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/bioreactor-fermentation-process-ontology/"
-      },
-      "https://openknowledgegraphs.com/ontology#recommendationRank": 3,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "Bioreactor Fermentation Process Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/bioreactor-fermentation-process-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
-    },
-    {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/#recommendation-27af0928134c6de63220",
-      "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
-      "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/c-elegans-development-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/chebi/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 4,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "C. elegans development ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/c-elegans-development-ontology/\"}]",
-      "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
-      "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
-      "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
+      "https://openknowledgegraphs.com/ontology#targetTitle": "ChEBI",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"http://www.wikidata.org/entity/Q902623\",\"predicate\":\"https://openknowledgegraphs.com/ontology#uses\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/\"},{\"object\":\"https://www.wikidata.org/wiki/Q902623\",\"predicate\":\"https://openknowledgegraphs.com/ontology#wikidataId\",\"subject\":\"https://openknowledgegraphs.com/resource/chebi/\"}]",
+      "https://openknowledgegraphs.com/ontology#reasonCode": "uses",
+      "https://openknowledgegraphs.com/ontology#reasonDirection": "forward",
+      "https://openknowledgegraphs.com/ontology#reasonText": "Uses",
+      "https://openknowledgegraphs.com/ontology#evidenceSources": "[{\"kind\":\"wikidata\",\"predicate\":\"http://www.wikidata.org/prop/direct/P2283\",\"source\":\"https://www.wikidata.org/wiki/Q55118526\",\"target\":\"http://www.wikidata.org/entity/Q902623\"}]"
     },
     {
-      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/#recommendation-0777f55cdb199cbd3fe4",
+      "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/#recommendation-74f7b8dc228aa03068a3",
       "@type": "https://openknowledgegraphs.com/ontology#Recommendation",
       "https://openknowledgegraphs.com/ontology#recommendationTarget": {
-        "@id": "https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/"
+        "@id": "https://openknowledgegraphs.com/resource/en-q138494895/"
       },
       "https://openknowledgegraphs.com/ontology#recommendationRank": 5,
-      "https://openknowledgegraphs.com/ontology#targetTitle": "C. elegans Gross Anatomy Ontology",
-      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/\"}]",
+      "https://openknowledgegraphs.com/ontology#targetTitle": "METPO",
+      "https://openknowledgegraphs.com/ontology#evidencePath": "[{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/\"},{\"object\":\"https://openknowledgegraphs.com/ontology#LifeSciences\",\"predicate\":\"https://openknowledgegraphs.com/ontology#category\",\"subject\":\"https://openknowledgegraphs.com/resource/en-q138494895/\"}]",
       "https://openknowledgegraphs.com/ontology#reasonCode": "shared_category",
       "https://openknowledgegraphs.com/ontology#reasonDirection": "shared",
       "https://openknowledgegraphs.com/ontology#reasonText": "Same domain: Life sciences"
     }
   ],
+  "license": {
+    "@type": "CreativeWork",
+    "name": "Creative Commons Attribution 3.0 Unported",
+    "sameAs": "http://www.wikidata.org/entity/Q14947546"
+  },
   "subjectOf": [
     {
+      "@type": "WebPage",
+      "url": "https://doi.org/10.1186/s12866-014-0294-3",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/"
+      }
+    },
+    {
       "@type": "WebSite",
-      "url": "http://www.biomedcentral.com/content/pdf/s12866-014-0294-3.pdf",
+      "url": "https://github.com/microbialphenotypes/OMP-ontology",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "url": "http://microbialphenotypes.org",
+      "about": {
+        "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://github.com/microbialphenotypes/OMP-ontology",
+      "name": "Source repository",
       "about": {
         "@id": "https://openknowledgegraphs.com/resource/ontology-for-microbial-phenotypes/"
       }
@@ -165,7 +208,22 @@
       {
         "@type": "WebPage",
         "url": "http://www.wikidata.org/entity/statement/Q55118526-0010C1BB-59B5-4350-ABCE-4376B7E42027",
-        "description": "official website: http://www.biomedcentral.com/content/pdf/s12866-014-0294-3.pdf"
+        "description": "official website: https://github.com/microbialphenotypes/OMP-ontology"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q55118526-0C3304B0-1E32-48EC-94F7-0EA6F20A7A9E",
+        "description": "official website: http://microbialphenotypes.org"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q55118526-3E0AC68C-C2FD-4789-AAAB-D968C33C37B6",
+        "description": "source code repository URL: https://github.com/microbialphenotypes/OMP-ontology; version control system: Git; web interface software: GitHub"
+      },
+      {
+        "@type": "WebPage",
+        "url": "http://www.wikidata.org/entity/statement/Q55118526-8FDBE0E4-8BD2-4E82-B1FB-66288868364E",
+        "description": "copyright license: Creative Commons Attribution 3.0 Unported"
       }
     ]
   }
@@ -378,9 +436,9 @@
         <button class="theme-toggle" type="button" aria-pressed="false">Light mode</button>
       </nav>
       <h1 class="detail-title">Ontology for Microbial Phenotypes</h1>
-      <p class="detail-field"><strong>Also known as:</strong> OMP</p>
+      <p class="detail-field"><strong>Also known as:</strong> OMP, Ontology of Microbial Phenotypes, omp</p>
       <div class="detail-meta">
-        <span class="detail-tag">Ontology</span>
+        <span class="detail-tag">KnowledgeGraph</span> <span class="detail-tag">Ontology</span>
         <a href="https://openknowledgegraphs.com/?category=life-sciences" class="detail-category">Life sciences</a>
 
       </div>
@@ -388,25 +446,28 @@
 
 
       <div class="detail-links">
-        <a href="http://www.biomedcentral.com/content/pdf/s12866-014-0294-3.pdf" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
+        <a href="http://microbialphenotypes.org" data-link-type="homepage" target="_blank" rel="noopener noreferrer">Homepage &nearr;</a>
         <a href="https://www.wikidata.org/wiki/Q55118526" data-link-type="wikidata" target="_blank" rel="noopener noreferrer">Wikidata &nearr;</a>
-
+        <a href="https://github.com/microbialphenotypes/OMP-ontology" data-link-type="source" target="_blank" rel="noopener noreferrer">Source &nearr;</a>
       </div>
+      <dl class="detail-facts"><div><dt>License</dt><dd>Creative Commons Attribution 3.0 Unported</dd></div></dl>
 
-
+      <section class="detail-resource-links"><h2>Documentation</h2><ul><li><a href="https://doi.org/10.1186/s12866-014-0294-3" target="_blank" rel="noopener noreferrer">doi.org/10.1186/s12866-014-0294-3 &nearr;</a></li></ul></section>
 
 
       <div class="detail-related">
         <h2 class="detail-related-heading">Related resources</h2>
         <div class="detail-related-links">
-          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/acgt-master-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">ACGT Master Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/bioreactor-fermentation-process-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">Bioreactor Fermentation Process Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/c-elegans-development-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">C. elegans development ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/c-elegans-gross-anatomy-ontology/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">C. elegans Gross Anatomy Ontology</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
+          <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/phenotypic-quality-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Phenotypic Quality Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/gene-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Gene Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/basic-formal-ontology/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">Basic Formal Ontology</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/chebi/"><span class="detail-related-reason">Uses</span><span class="detail-related-title">ChEBI</span><span class="detail-related-arrow" aria-hidden="true">→</span></a> <a class="detail-related-card" href="https://openknowledgegraphs.com/resource/en-q138494895/"><span class="detail-related-reason">Same domain</span><span class="detail-related-title">METPO</span><span class="detail-related-context">Life sciences</span><span class="detail-related-arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
 
       <div class="detail-jobs-link">
         <a href="https://openknowledgegraphs.com/?tab=jobs&amp;q=OMP">See job postings mentioning Ontology for Microbial Phenotypes &rarr;</a>
       </div>
-      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="http://www.biomedcentral.com/content/pdf/s12866-014-0294-3.pdf" target="_blank" rel="noopener noreferrer">http://www.biomedcentral.com/content/pdf/s12866-014-0294-3.pdf</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118526-0010C1BB-59B5-4350-ABCE-4376B7E42027">Wikidata statement</a></li></ul></dd></div></dl></details>
+      <details class="detail-sources"><summary>Sources and details</summary><dl class="detail-properties"><div class="detail-property"><dt>Licenses</dt><dd><ul><li><a href="http://www.wikidata.org/entity/Q14947546" target="_blank" rel="noopener noreferrer">Creative Commons Attribution 3.0 Unported</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118526-8FDBE0E4-8BD2-4E82-B1FB-66288868364E">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Official websites</dt><dd><ul><li><a href="https://github.com/microbialphenotypes/OMP-ontology" target="_blank" rel="noopener noreferrer">https://github.com/microbialphenotypes/OMP-ontology</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118526-0010C1BB-59B5-4350-ABCE-4376B7E42027">Wikidata statement</a></li><li><a href="http://microbialphenotypes.org" target="_blank" rel="noopener noreferrer">http://microbialphenotypes.org</a> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118526-0C3304B0-1E32-48EC-94F7-0EA6F20A7A9E">Wikidata statement</a></li></ul></dd></div>
+<div class="detail-property"><dt>Source repositories</dt><dd><ul><li><a href="https://github.com/microbialphenotypes/OMP-ontology" target="_blank" rel="noopener noreferrer">https://github.com/microbialphenotypes/OMP-ontology</a><ul class="detail-qualifiers"><li>version control system: <a href="http://www.wikidata.org/entity/Q186055" target="_blank" rel="noopener noreferrer">Git</a></li><li>web interface software: <a href="http://www.wikidata.org/entity/Q364" target="_blank" rel="noopener noreferrer">GitHub</a></li></ul> <a class="detail-statement-source" href="http://www.wikidata.org/entity/statement/Q55118526-3E0AC68C-C2FD-4789-AAAB-D968C33C37B6">Wikidata statement</a></li></ul></dd></div></dl></details>
     </main>
   </body>
 </html>
