@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import test from "node:test";
+import { DatabaseSync } from "node:sqlite";
+import { readFileSync } from "node:fs";
 import worker, { resetCatalogCache } from "../src/index.js";
 
 function makeDb({ rows = {}, latest = null } = {}) {
@@ -409,4 +411,109 @@ test('exhausted or unavailable usage budget falls back without AI or Vectorize c
   assert.equal(body.fallbackReason,fail?'usage-budget-unavailable':'daily-search-limit');
   assert.equal(body.results[0].title,'Graph tool');
  }
+});
+
+function withQueryLog(t, schema) {
+  const sqlite = new DatabaseSync(":memory:");
+  sqlite.exec(schema);
+  t.after(() => sqlite.close());
+  const base = makeDb();
+  const db = {
+    prepare(sql) {
+      if (!sql.includes("INSERT INTO queries")) return base.prepare(sql);
+      return { bind: (...args) => ({ run: async () => sqlite.prepare(sql).run(...args) }) };
+    },
+  };
+  return { sqlite, db };
+}
+
+const LEGACY_QUERIES = `CREATE TABLE queries (id INTEGER PRIMARY KEY AUTOINCREMENT, query TEXT, category TEXT, type TEXT, path TEXT, results INTEGER, timestamp TEXT);`;
+const CURRENT_QUERIES = `${LEGACY_QUERIES}\n${readFileSync(new URL("../migrations/0004_query_client_class.sql", import.meta.url), "utf8")}`;
+
+test("search log records the client class, never the raw agent or header", async (t) => {
+  const origin = originFixture({ software: [{ title: "Alpha", wikidataId: "https://www.wikidata.org/wiki/Q6" }] });
+  withFetch(t, origin.fetchImpl);
+  const { sqlite, db } = withQueryLog(t, CURRENT_QUERIES);
+  const lines = [];
+  t.mock.method(console, "log", line => lines.push(line));
+  const env = { ORIGIN: "https://origin.test", DB: db };
+  const send = headers => worker.fetch(new Request("https://api.test/software?q=Alpha", { headers }), env);
+
+  assert.equal((await send({ "User-Agent": "okg-mcp/1.0.0", "X-OKG-Client": "mcp" })).status, 200);
+  assert.equal((await send({ "User-Agent": "okg-mcp/1.0.0 okg-task22-verifier", "X-OKG-Client": "mcp" })).status, 200);
+  assert.equal((await send({ "User-Agent": "curl/8.7.1 private-marker", "X-OKG-Client": "private-marker" })).status, 200);
+  assert.equal((await send({})).status, 200);
+
+  const rows = sqlite.prepare("SELECT * FROM queries ORDER BY id").all();
+  assert.deepEqual(rows.map(row => row.client_class), [
+    "okg_mcp_server",
+    "okg_publication_verifier",
+    "other_http_tool",
+    "empty_ua",
+  ]);
+  assert.ok(!JSON.stringify(rows).includes("private-marker"));
+  assert.ok(!JSON.stringify(rows).includes("curl/8.7.1"));
+  const logged = lines.filter(line => String(line).includes('"event":"search"'));
+  assert.equal(logged.length, 4);
+  assert.ok(!logged.join("\n").includes("private-marker"));
+  assert.equal(JSON.parse(logged[1]).clientClass, "okg_publication_verifier");
+});
+
+test("before the client_class column exists the search is still logged without it", async (t) => {
+  const origin = originFixture({ software: [{ title: "Alpha", wikidataId: "https://www.wikidata.org/wiki/Q6" }] });
+  withFetch(t, origin.fetchImpl);
+  const { sqlite, db } = withQueryLog(t, LEGACY_QUERIES);
+  t.mock.method(console, "log", () => {});
+  const errors = [];
+  t.mock.method(console, "error", (...args) => errors.push(args.join(" ")));
+  const response = await worker.fetch(
+    new Request("https://api.test/software?q=Alpha", { headers: { "User-Agent": "okg-mcp/1.0.0" } }),
+    { ORIGIN: "https://origin.test", DB: db }
+  );
+  assert.equal(response.status, 200);
+  const rows = sqlite.prepare("SELECT query, path FROM queries").all();
+  assert.deepEqual(rows.map(row => ({ ...row })), [{ query: "Alpha", path: "/software" }]);
+  assert.deepEqual(errors, []);
+});
+
+test("a failing search log never fails the search", async (t) => {
+  const origin = originFixture({ software: [{ title: "Alpha", wikidataId: "https://www.wikidata.org/wiki/Q6" }] });
+  withFetch(t, origin.fetchImpl);
+  const base = makeDb();
+  const db = { prepare: sql => sql.includes("INSERT INTO queries") ? { bind: () => ({ run: async () => { throw new Error("D1 unavailable"); } }) } : base.prepare(sql) };
+  t.mock.method(console, "log", () => {});
+  const errors = [];
+  t.mock.method(console, "error", (...args) => errors.push(args.join(" ")));
+  const { response } = await requestJson({ ORIGIN: "https://origin.test", DB: db }, "/software?q=Alpha");
+  assert.equal(response.status, 200);
+  assert.equal(errors.length, 1);
+  assert.match(errors[0], /D1 log error/);
+});
+
+test("semantic searches log the client class too", async (t) => {
+  const origin = originFixture();
+  withFetch(t, origin.fetchImpl);
+  const { sqlite, db } = withQueryLog(t, CURRENT_QUERIES);
+  const base = makeDb({ rows: { G1: { generation_id: "G1", status: "ready", vector_count: 1 } } });
+  t.mock.method(console, "log", () => {});
+  const env = {
+    ORIGIN: "https://origin.test",
+    DB: { prepare: sql => sql.includes("INSERT INTO queries") ? db.prepare(sql) : base.prepare(sql) },
+    AI: { run: async () => ({ data: [[0.1, 0.2]] }) },
+    VECTORIZE: {
+      query: async () => ({
+        matches: [{
+          id: "G1:software:Q1", namespace: "G1", score: 0.9,
+          metadata: { generationId: "G1", dataset: "software", title: "Graph tool", wikidataId: "https://www.wikidata.org/wiki/Q1" },
+        }],
+      }),
+    },
+  };
+  const response = await worker.fetch(new Request("https://api.test/software?q=graph", {
+    headers: { "User-Agent": "okg-mcp/1.0.0 okg-task22-verifier", "X-OKG-Client": "verifier", "CF-Connecting-IP": "192.0.2.1" },
+  }), env);
+  const body = await response.json();
+  assert.equal(body.searchMode, "semantic");
+  const rows = sqlite.prepare("SELECT client_class, results FROM queries").all();
+  assert.deepEqual(rows.map(row => ({ ...row })), [{ client_class: "okg_publication_verifier", results: 1 }]);
 });

@@ -250,5 +250,23 @@ class SearchClientTests(unittest.IsolatedAsyncioTestCase):
         self.assertFalse(client._text_match(item, ["example.test"], None))
 
 
+class ClientIdentityTests(unittest.IsolatedAsyncioTestCase):
+    async def asyncTearDown(self) -> None:
+        await client.close_http_client()
+
+    async def test_requests_identify_the_mcp_server(self) -> None:
+        await client.close_http_client()
+        http = client.get_http_client()
+        self.assertEqual(http.headers["User-Agent"], f"okg-mcp/{client.CLIENT_VERSION}")
+        self.assertEqual(http.headers["X-OKG-Client"], "mcp")
+
+    async def test_embedding_caller_can_name_itself(self) -> None:
+        await client.close_http_client()
+        with patch.object(client, "CLIENT_NAME", "verifier"), patch.object(client, "USER_AGENT_SUFFIX", "okg-task22-verifier"):
+            http = client.get_http_client()
+            self.assertEqual(http.headers["User-Agent"], f"okg-mcp/{client.CLIENT_VERSION} okg-task22-verifier")
+            self.assertEqual(http.headers["X-OKG-Client"], "verifier")
+
+
 if __name__ == "__main__":
     unittest.main()

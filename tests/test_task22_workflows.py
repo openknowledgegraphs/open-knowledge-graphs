@@ -491,6 +491,27 @@ class Task22SurfaceVerifierTests(unittest.TestCase):
                 )
             )
 
+    def test_verifier_identifies_its_requests_to_the_api(self) -> None:
+        self.assertIn('"X-OKG-Client": "verifier"', VERIFIER_PATH.read_text(encoding="utf-8"))
+        events: list[str] = []
+        fake_client = SimpleNamespace(
+            BASE_URL="", STATIC_URL="", CLIENT_NAME="mcp", USER_AGENT_SUFFIX="", _static_cache={},
+        )
+
+        async def close_http_client() -> None:
+            events.append("close")
+
+        async def verify_registered_mcp_tools(_mcp, _generation, _allow) -> None:
+            events.append(f"verify:{fake_client.CLIENT_NAME}:{fake_client.USER_AGENT_SUFFIX}")
+
+        fake_client.close_http_client = close_http_client
+        package = SimpleNamespace(client=fake_client, server=SimpleNamespace(mcp=object()))
+        with patch.dict("sys.modules", {"okg_mcp": package}), patch.object(
+            self.verifier, "verify_registered_mcp_tools", verify_registered_mcp_tools
+        ):
+            asyncio.run(self.verifier.verify_mcp_surfaces("https://pages.example", "https://api.example", "G"))
+        self.assertEqual(events, ["close", "verify:verifier:okg-task22-verifier", "close"])
+
 
 class WorkerDeploymentSnapshotTests(unittest.TestCase):
     @classmethod

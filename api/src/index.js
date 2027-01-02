@@ -3,6 +3,7 @@ import { formatVectorResult, matchesTextQuery } from "./semantic.js";
 import { EMBED_MODEL, embeddingProfile } from "./embedding-config.js";
 import {hasSearchIndexes, loadSearchIndexes, queryMatcher, hydrateMatches, resetSearchIndexCache} from './compact-search.js';
 import { readinessQueries } from "./vector-readiness.js";
+import { clientClass } from "./client-class.js";
 
 import {searchAllowance, cachedEmbedding, resetEmbeddingCache} from "./semantic-budget.js";
 
@@ -110,7 +111,7 @@ export async function handleSearch(url, env, path, request) {
   const generationId = manifest.generationId;
   const vectorState = await getVectorState(env, generationId);
   const mode = searchModeFor(env, vectorState);
-  const params = { q, category, type, limit, path };
+  const params = { q, category, type, limit, path, clientLabel: clientClass(request) };
   if (hasSharedSelection || (category && (manifest.artifacts || []).some(a => a.path === "data/tag-vocabularies.json"))) {
     return searchSharedTags(url, env, params, manifest);
   }
@@ -162,7 +163,7 @@ function searchModeFor(env, vectorState) {
 }
 
 async function semanticSearch(env, params, generationId, embedding) {
-  const { q, category, type, limit, path } = params;
+  const { q, category, type, limit, path, clientLabel } = params;
   const filter = {};
   const requiredDataset = selectedDataset(path, type);
   if (requiredDataset) filter.dataset = requiredDataset;
@@ -204,7 +205,7 @@ async function semanticSearch(env, params, generationId, embedding) {
       items = items.map(item => ({...item, ...(records.get(item.canonicalUrl) || {})}));
     }
   }
-  await logQuery(env, { q, category, type, path, total: items.length });
+  await logQuery(env, { q, category, type, path, clientLabel, total: items.length });
 
   return json({
     query: q,
@@ -238,7 +239,7 @@ async function fallbackSearch(env, params, manifest, vectorGenerationId, fallbac
 }
 
 export async function textSearch(env, params, snapshot, vectorGenerationId, fallbackReason) {
-  const { q, category, type, limit, path } = params;
+  const { q, category, type, limit, path, clientLabel } = params;
   const results = [];
   for (const dataset of selectedDatasets(path, type)) {
     for (const item of snapshot.datasets[dataset]) {
@@ -248,7 +249,7 @@ export async function textSearch(env, params, snapshot, vectorGenerationId, fall
   }
 
   const total = results.length;
-  await logQuery(env, { q, category, type, path, total });
+  await logQuery(env, { q, category, type, path, clientLabel, total });
   return json({
     query: q,
     category: category || null,
@@ -502,8 +503,16 @@ function unavailableSearchResponse(error, catalogGenerationId = null, vectorGene
   );
 }
 
-async function logQuery(env, { q, category, type, path, total }) {
+const QUERY_INSERT =
+  "INSERT INTO queries (query, category, type, path, results, timestamp, client_class) VALUES (?, ?, ?, ?, ?, ?, ?)";
+const LEGACY_QUERY_INSERT =
+  "INSERT INTO queries (query, category, type, path, results, timestamp) VALUES (?, ?, ?, ?, ?, ?)";
+
+// clientLabel is a counting label from self-reported request headers
+// (src/client-class.js). It is logged only; nothing depends on it.
+async function logQuery(env, { q, category, type, path, total, clientLabel }) {
   const timestamp = new Date().toISOString();
+  const label = clientLabel || "unknown";
   console.log(
     JSON.stringify({
       event: "search",
@@ -512,18 +521,27 @@ async function logQuery(env, { q, category, type, path, total }) {
       type: type || null,
       path,
       results: total,
+      clientClass: label,
       timestamp,
     })
   );
 
   if (env.DB) {
+    const base = [q, category || null, type || null, path, total, timestamp];
     try {
-      await env.DB.prepare(
-        "INSERT INTO queries (query, category, type, path, results, timestamp) VALUES (?, ?, ?, ?, ?, ?)"
-      )
-        .bind(q, category || null, type || null, path, total, timestamp)
-        .run();
+      await env.DB.prepare(QUERY_INSERT).bind(...base, label).run();
     } catch (error) {
+      // Before migration 0004 is applied the client_class column does not
+      // exist yet; keep logging the search without it rather than dropping the row.
+      if (/client_class/.test(String(error?.message))) {
+        try {
+          await env.DB.prepare(LEGACY_QUERY_INSERT).bind(...base).run();
+          return;
+        } catch (legacyError) {
+          console.error("D1 log error:", legacyError.message);
+          return;
+        }
+      }
       console.error("D1 log error:", error.message);
     }
   }

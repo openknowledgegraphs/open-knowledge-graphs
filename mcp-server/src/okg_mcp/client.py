@@ -10,6 +10,7 @@ import asyncio
 import hashlib
 import json
 import time
+from importlib.metadata import PackageNotFoundError, version
 from typing import Any
 
 import httpx
@@ -18,6 +19,18 @@ BASE_URL = "https://api.openknowledgegraphs.com"
 STATIC_URL = "https://openknowledgegraphs.com/data"
 TIMEOUT = 30.0
 CACHE_TTL = 3600.0  # 1 hour
+
+try:
+    CLIENT_VERSION = version("okg-mcp")
+except PackageNotFoundError:  # running from a source tree without an install
+    CLIENT_VERSION = "0"
+
+# Sent on every request so the API's search log can count MCP use apart from
+# direct API calls. Both values are self-reported labels for counting only.
+# A first-party caller embedding this client (the publication verifier) sets
+# CLIENT_NAME and USER_AGENT_SUFFIX before the shared client is created.
+CLIENT_NAME = "mcp"
+USER_AGENT_SUFFIX = ""
 
 # Module-level shared HTTP client (initialized lazily)
 _http_client: httpx.AsyncClient | None = None
@@ -35,11 +48,19 @@ class StaticSnapshotIntegrityError(RuntimeError):
     """Raised when static bytes do not match the generation manifest."""
 
 
+def request_headers() -> dict[str, str]:
+    """Identifying headers for API and static requests."""
+    user_agent = f"okg-mcp/{CLIENT_VERSION}"
+    if USER_AGENT_SUFFIX:
+        user_agent = f"{user_agent} {USER_AGENT_SUFFIX}"
+    return {"User-Agent": user_agent, "X-OKG-Client": CLIENT_NAME}
+
+
 def get_http_client() -> httpx.AsyncClient:
     """Return the shared HTTP client, creating it if needed."""
     global _http_client
     if _http_client is None or _http_client.is_closed:
-        _http_client = httpx.AsyncClient(timeout=TIMEOUT)
+        _http_client = httpx.AsyncClient(timeout=TIMEOUT, headers=request_headers())
     return _http_client
 
 
