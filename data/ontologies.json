@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:26:33Z",
+  "generatedAt": "2027-01-02T06:27:38Z",
   "items": [
     {
       "aliases": [
@@ -301423,8 +301423,39 @@
           "title": "ICD-11"
         },
         {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/online-mendelian-inheritance-in-man/",
+          "canonicalUrl": "https://openknowledgegraphs.com/software/metpa/",
           "rank": 4,
+          "reason": {
+            "code": "used_by",
+            "direction": "reverse",
+            "path": [
+              {
+                "object": "http://www.wikidata.org/entity/Q909442",
+                "predicate": "https://openknowledgegraphs.com/ontology#uses",
+                "subject": "https://openknowledgegraphs.com/software/metpa/"
+              },
+              {
+                "object": "https://www.wikidata.org/wiki/Q909442",
+                "predicate": "https://openknowledgegraphs.com/ontology#wikidataId",
+                "subject": "https://openknowledgegraphs.com/resource/kyoto-encyclopedia-of-genes-and-genomes/"
+              }
+            ],
+            "sources": [
+              {
+                "kind": "wikidata",
+                "predicate": "http://www.wikidata.org/prop/direct/P2283",
+                "source": "https://www.wikidata.org/wiki/Q17148412",
+                "target": "http://www.wikidata.org/entity/Q909442"
+              }
+            ],
+            "text": "Used by"
+          },
+          "recommendationId": "https://openknowledgegraphs.com/resource/kyoto-encyclopedia-of-genes-and-genomes/#recommendation-1277011d3811d6d00700",
+          "title": "MetPA"
+        },
+        {
+          "canonicalUrl": "https://openknowledgegraphs.com/resource/online-mendelian-inheritance-in-man/",
+          "rank": 5,
           "reason": {
             "code": "shared_category",
             "direction": "shared",
@@ -301444,29 +301475,6 @@
           },
           "recommendationId": "https://openknowledgegraphs.com/resource/kyoto-encyclopedia-of-genes-and-genomes/#recommendation-f1e8d534d8e96237aad9",
           "title": "Online Mendelian Inheritance in Man"
-        },
-        {
-          "canonicalUrl": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/",
-          "rank": 5,
-          "reason": {
-            "code": "shared_category",
-            "direction": "shared",
-            "path": [
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/kyoto-encyclopedia-of-genes-and-genomes/"
-              },
-              {
-                "object": "https://openknowledgegraphs.com/ontology#LifeSciences",
-                "predicate": "https://openknowledgegraphs.com/ontology#category",
-                "subject": "https://openknowledgegraphs.com/resource/addgene-rdf-dataset/"
-              }
-            ],
-            "text": "Same domain: Life sciences"
-          },
-          "recommendationId": "https://openknowledgegraphs.com/resource/kyoto-encyclopedia-of-genes-and-genomes/#recommendation-74f6de9e5d533364fe85",
-          "title": "Addgene RDF dataset"
         }
       ],
       "sharedTags": {
@@ -455146,6 +455154,13 @@
         "Library & Cultural Heritage"
       ],
       "category": "Library & Cultural Heritage",
+      "creators": [
+        {
+          "name": "Stanisław Goldman",
+          "type": "Person",
+          "wikidataId": "https://www.wikidata.org/wiki/Q27704628"
+        }
+      ],
       "description": "Polish-language Wikisource document",
       "sharedTags": {
         "activities": [],

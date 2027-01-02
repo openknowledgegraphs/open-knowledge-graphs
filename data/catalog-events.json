@@ -3,6 +3,20 @@
   "dateSemantics": "Catalog inclusion is not proof of deployment. Release dates are never discovery dates.",
   "events": [
     {
+      "id": "https://openknowledgegraphs.com/catalog-events/49ff0ed0e745ace05117d5452c795bfeeb8d3b7e265d51aa79606c1730b5a0fb",
+      "type": "new-to-okg",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q17148412",
+      "wikidataId": "http://www.wikidata.org/entity/Q17148412",
+      "title": "MetPA",
+      "url": "https://openknowledgegraphs.com/software/metpa/",
+      "date": "2027-01-02",
+      "datePrecision": "day",
+      "discoveredAt": "2027-01-02T06:52:31Z",
+      "eligible": true,
+      "dateBasis": "catalog-observation"
+    },
+    {
       "id": "https://openknowledgegraphs.com/catalog-events/dd7f24bd54a2eda0d91ff379630a8837f3f3af5b59386f5e82613dfb75bce6a8",
       "type": "new-to-okg",
       "kind": "resource",
@@ -17,6 +31,84 @@
       "dateBasis": "catalog-observation"
     },
     {
+      "id": "https://openknowledgegraphs.com/catalog-events/d807257f2fa3e90474be558696cb3730ee0935ed328559d3dfcef6325d7cc48e",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q142555839",
+      "wikidataId": "http://www.wikidata.org/entity/Q142555839",
+      "title": "Grafeo",
+      "url": "https://openknowledgegraphs.com/software/grafeo/",
+      "date": "2027-01-01",
+      "datePrecision": "day",
+      "discoveredAt": "2027-01-02T06:52:31Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2027-01-01",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/f47724b097ae8300300d77619be2ce79",
+            "precision": 11,
+            "value": "2027-01-01T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2027-01-01T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/3a3dc8243d0aa9fbb1e8b85b0005af45216632ac": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.6.5",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2027-01-01T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2027-01-02T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/GrafeoDB/grafeo/releases/tag/v0.6.5"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142555839-5C964389-A2BE-4DC6-89F4-A39C65E92133",
+        "version": "0.6.5"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/995be9f42620f57aadd6f8168b522f5bd72ebe936087e335248bf75923859fd1"
+      ]
+    },
+    {
       "id": "https://openknowledgegraphs.com/catalog-events/9928c31a160b57fd2fa621ceeb24311f958ea6a26384db07e9fee17ac2508293",
       "type": "new-to-okg",
       "kind": "software",
@@ -29,6 +121,84 @@
       "discoveredAt": "2027-01-01T14:16:17Z",
       "eligible": true,
       "dateBasis": "catalog-observation"
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/53e2005c30c7ec0bbaf32378de7dbdb8e4108e44ed5f3aba9d85a5ba31ba1be2",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q141762523",
+      "wikidataId": "http://www.wikidata.org/entity/Q141762523",
+      "title": "GestaltDB",
+      "url": "https://openknowledgegraphs.com/software/gestaltdb/",
+      "date": "2027-01-01",
+      "datePrecision": "day",
+      "discoveredAt": "2027-01-02T06:52:31Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2027-01-01",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/f47724b097ae8300300d77619be2ce79",
+            "precision": 11,
+            "value": "2027-01-01T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2027-01-01T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/dfb17e2ae849c7bfcb842385e737fc5b194ad40e": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 0.18.6",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2027-01-01T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2027-01-02T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/mylonasc/gestaltdb/releases/tag/v0.18.6"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q141762523-FB674A73-57E5-4370-BED3-A4D62317FE9F",
+        "version": "0.18.6"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/8c8ea4d02501759662ee7e4c25818ad38a52e74cf90ccae6c1e06cded1b79517"
+      ]
     },
     {
       "id": "https://openknowledgegraphs.com/catalog-events/3f7c411e31145ec1dee416ac61898251b4627bc0478e309bb807a8a1d0945597",
@@ -254,6 +424,84 @@
       },
       "history": [
         "https://openknowledgegraphs.com/release-observations/86fc0445077b44fc3ef012f82c65b3a4b8ac885edcd4c6ea400e7319cdd81cd5"
+      ]
+    },
+    {
+      "id": "https://openknowledgegraphs.com/catalog-events/bbd74aa5990fba42b60f2ba7f4dd963aec5ae1400f1891a1c6dee988020de3da",
+      "type": "release",
+      "kind": "software",
+      "identity": "https://openknowledgegraphs.com/catalog-identities/software/Q142555840",
+      "wikidataId": "http://www.wikidata.org/entity/Q142555840",
+      "title": "Uni",
+      "url": "https://openknowledgegraphs.com/software/uni/",
+      "date": "2026-12-31",
+      "datePrecision": "day",
+      "discoveredAt": "2027-01-02T06:52:31Z",
+      "eligible": true,
+      "dateBasis": "release",
+      "release": {
+        "date": "2026-12-31",
+        "datePrecision": "day",
+        "dates": [
+          {
+            "calendar": "http://www.wikidata.org/entity/Q1985727",
+            "node": "http://www.wikidata.org/value/ea62587920dc339c6c39403a72c0e6fa",
+            "precision": 11,
+            "value": "2026-12-31T00:00:00Z"
+          }
+        ],
+        "qualifiers": {
+          "http://www.wikidata.org/prop/qualifier/P548": [
+            {
+              "type": "uri",
+              "value": "http://www.wikidata.org/entity/Q2804309"
+            }
+          ],
+          "http://www.wikidata.org/prop/qualifier/P577": [
+            {
+              "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+              "type": "literal",
+              "value": "2026-12-31T00:00:00Z"
+            }
+          ]
+        },
+        "rank": "http://wikiba.se/ontology#PreferredRank",
+        "references": {
+          "http://www.wikidata.org/reference/838ddf20c517f9e296c4811a7f5ffd0dcdd45894": {
+            "http://www.wikidata.org/prop/reference/P1476": [
+              {
+                "type": "literal",
+                "value": "Release 7.1.1",
+                "xml:lang": "en"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P577": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2026-12-31T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P813": [
+              {
+                "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+                "type": "literal",
+                "value": "2027-01-01T00:00:00Z"
+              }
+            ],
+            "http://www.wikidata.org/prop/reference/P854": [
+              {
+                "type": "uri",
+                "value": "https://github.com/rustic-ai/uni-db/releases/tag/v7.1.1"
+              }
+            ]
+          }
+        },
+        "statement": "http://www.wikidata.org/entity/statement/Q142555840-B5DC26B0-F680-432B-891B-F38BE928BCF9",
+        "version": "7.1.1"
+      },
+      "history": [
+        "https://openknowledgegraphs.com/release-observations/9704d8839dccf89d079a3434d3030fc9f91d448ea01278787761aca258b8d640"
       ]
     },
     {
@@ -977,7 +1225,7 @@
       "date": "2026-12-30",
       "datePrecision": "day",
       "discoveredAt": "2026-12-31T06:51:59Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-12-30",
@@ -1133,7 +1381,7 @@
       "date": "2026-12-30",
       "datePrecision": "day",
       "discoveredAt": "2026-12-31T06:51:59Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-12-30",
@@ -6490,7 +6738,7 @@
       "date": "2026-12-20",
       "datePrecision": "day",
       "discoveredAt": "2026-12-22T06:51:49Z",
-      "eligible": true,
+      "eligible": false,
       "dateBasis": "release",
       "release": {
         "date": "2026-12-20",
